@@ -1,82 +1,134 @@
-# Discord Datamining Weekly Interpretation Report - 2026-07-08
+# Discord Datamining Weekly Report - 2026-07-11
 
-## 처리 기간 / Build
-- 처리 기간: 2026-07-04T04:12:38Z ~ 2026-07-08T04:01:40Z (이전 성공 cutoff 이후, KST 실행일 2026-07-08)
-- build_hash: 5d560fda299df0a8ae5c529ec5b95a2108e9c797
-- source bundle: canary/web.3816f5249034f3b3.js
-- 실험 row 24개 / 고유 id 23개, API row 11개, 문자열 row 369개를 확인했습니다.
-- disposition: interpreted 1, deleted_preserved_context 18, unresolved_needs_evidence 3, deletion_only_no_context 2
+- 처리 기간: `2026-07-08T04:01:40Z` - `2026-07-11T04:01:18Z`
+- 실행 시각: `2026-07-11 13:01:18 KST`
+- build_hash: `ce3047251b85be9d91de687766e8719707a31251`
+- 근거 번들: `canary/web.85381fe312566be7.js`
+- 입력 기준: `data/history.json`을 우선 확인했고, local history가 최신 웹 데이터보다 실험 4개와 문자열 37개 뒤처져 있어 tracked `data/web/*` row를 합쳐 처리했습니다.
 
 ## 핵심 요약
-- `latest_changes.json`의 실험/API/string 변경 배열은 비어 있었지만, `history.json` 기준으로 cutoff 이후 실험/API/문자열 변경이 확인됐습니다.
-- 새 public analysis는 Windows 데스크톱의 카메라/마이크 권한 확인 실험 1개에만 추가했습니다.
-- 기존 근거가 있던 결제, Nitro, Quest, DM 관련 삭제 row 18개에는 기존 해석 맥락을 보존했습니다. 삭제 사실만으로 rollout/rollback은 단정하지 않았습니다.
-- `quest-home-layout-visual-tweaks`, `autoclipping-marketing`, `server-tag-game-profiles-desktop`은 사용자 영향 가능성은 있지만 현재 번들에서 실험 소비 경로가 부족해 unresolved로 남겼습니다.
+
+- 이번 창에서 확인된 실험 row는 16개입니다. public analysis를 새로 쓰거나 채운 row는 9개이며, 근거가 부족한 6개는 unresolved로 남겼습니다.
+- 새로 해석한 실험은 보호자 동의 경고 fetch, Battle.net 연결 마이그레이션, Nitro 월간→연간 전환 문구입니다. 이전 unresolved였던 Auto-Clip marketing도 현재 소비 코드와 안내 UI 근거가 확인되어 별도로 승격했습니다.
+- 기존 해석은 Nitro 맞춤 혜택 표시와 월간→연간 전환 안내 위치를 보강했습니다. 특히 연간 전환 위치 실험은 현재 확인된 소비 위치가 Nitro 탭 말풍선뿐이라 그 범위로 문장을 좁혔습니다.
+- 실험 외 변화로는 age-verification Incode session API, Guild Rooms/Living Room, bulk ban v2, Wishlist/Shop discovery 문구, Family Center 보호자 연결 문구, Game Shops desktop-only 안내가 확인됐습니다.
 
 ## 실험 전수 분석 결과
-### Interpreted / Newly Added
-|id|status|importance|summary|
-|---|---|---|---|
-|2026-07-windows-camera-mic-permissions|added|medium|Windows 데스크톱에서 카메라와 마이크를 쓰기 전에 Discord가 실제 권한 상태를 확인하도록 바꾸는 실험입니다.|
 
-### Deleted / Preserved Context
-|id|status|importance|summary|
-|---|---|---|---|
-|2025-10-payment-elements-launch|deleted|high|결제 수단 추가 화면을 통합 결제 선택기로 여는 실험입니다.|
-|2025-12-orb-redemption-thru-orders|deleted|medium|Shop에서 Orbs로 아이템을 교환할 때 주문을 먼저 만들고 확정하는 흐름을 시험합니다.|
-|2026-02-gift-cards|deleted|medium|결제 화면에서 기프트 카드 잔액을 결제 수단으로 쓰고 새 코드를 등록할 수 있게 하는 실험입니다.|
-|2026-03-orders-dual-write|deleted|high|결제 화면에서 주문을 먼저 만들고 결제 수단 변경 내용을 같은 주문에 반영하는 실험입니다.|
-|2026-04-boosting-pre-checkout-modal-refresh-v2|deleted|medium|서버 부스트 구매 창을 새 계획 선택·확인 흐름으로 바꾸는 실험입니다.|
-|2026-05-boosting-pre-checkout-modal-refresh-monthly-rate|deleted|medium|서버 부스트 구매 창에서 합계와 함께 월 기준 가격을 표시하는 실험입니다.|
-|2026-05-nitro-home-header|deleted|high|Nitro Home 구독자 히어로 헤더의 여러 레이아웃 처리군을 비교하는 실험입니다.|
-|2026-05-quest-home-reward-claim|deleted|medium|완료한 Quest 보상을 Quest Home에서 바로 수령하도록 안내하는 흐름을 조정하는 실험입니다.|
-|2026-06-add-to-dm-customize|deleted|high|1:1 DM에 사람을 추가하기 전에 그룹 DM 구성과 취소 버튼을 조정하는 실험입니다.|
-|2026-06-add-to-dm-title|deleted|medium|기존 1:1 DM에서 사람을 더 추가할 때 초대 모달의 제목 문구를 바꾸는 실험입니다.|
-|2026-06-annual-plan-checkout-copy|deleted|medium|Nitro 연간 플랜 화면에서 할인 문구와 강조 배지를 다르게 보여 주는 실험입니다.|
-|2026-06-bulk-nitro-gifting|deleted|medium|Nitro 선물 결제에서 같은 선물을 여러 개 고르는 수량 선택 UI를 시험합니다.|
-|2026-06-monthly-to-yearly-upsells|deleted|medium|월간 Nitro 사용자에게 연간 플랜 전환 안내를 어디에 보여줄지 바꾸는 실험입니다.|
-|2026-06-nitro-basic-card-color|deleted|low|Nitro Basic 카드의 초록색 강조 배경을 일반 카드 스타일로 바꿔 보는 실험입니다.|
-|2026-06-nitro-gifting-price-copy-tweaks|deleted|medium|Nitro 선물 화면에서 가격 표시, 새 가격 문구, 한 달 기본 선택을 함께 비교하는 실험입니다.|
-|2026-06-otp-orders-phase-1|deleted|medium|Shop과 게임 스토어 결제에서 결제 전에 주문 정보를 먼저 만드는 흐름을 확대하는 실험입니다.|
-|2026-06-pix-for-otp|deleted|medium|브라질 결제 화면에서 Pix 결제 추가 버튼을 보여주는 실험입니다.|
+### interpreted
 
-### Unresolved
-|id|status|reason|
-|---|---|---|
-|2026-06-quest-home-layout-visual-tweaks|needs_config_consumer|modified to add variant 4 and still exported from the Quest experiment module, but no current .Mk consumer or useConfig/getConfig read was found|
-|2026-07-autoclipping-marketing|needs_evidence|no current experiment id match or config consumer; existing Clips/autoclipping code is not enough to link marketing behavior to this experiment|
-|2026-07-server-tag-game-profiles-desktop|needs_evidence|Server Tag copy appeared in the same window, but the experiment id was not found in the current bundle and no game-profile desktop consumer was confirmed|
+| id | timestamp | status | reason | evidence_notes |
+| --- | --- | --- | --- | --- |
+| 2026-07-parental-consent-warning-fetch | 2026-07-08T14:21:57Z | added | current client reads enabled before fetching parental-consent warning state and uses the response for modal/banner surfaces | GET /users/@me/parental-consent/warning, PARENTAL_CONSENT_WARNING_FETCH_SUCCESS, ParentalConsentWarningModal. |
+| 2026-06-battlenet-social-sdk-migration | 2026-07-08T18:15:44.403811+00:00 | added | Battle.net connection config reads the migration experiment and strings describe app-account and linked-role migration | Battle.net migrationData consumer plus Korean migration/deprecation strings. |
+| 2026-07-monthly-to-yearly-upsell-copy | 2026-07-09T02:17:38Z | added | current consumer calculates eligible yearly switch content and strings add savings/perk-retention copy | useMonthlyToYearlyUpsellContent plus WBEYyz/UZWxcy/deiBu8 strings. |
+| 2026-07-monthly-to-yearly-upsell-copy | 2026-07-09T02:43:30.244545+00:00 | modified | modified row carries the same confirmed yearly-switch copy consumer and string evidence | Same consumer and copy-family evidence as the added row. |
 
-### Skipped / No Current Surface
-|id|status|reason|
-|---|---|---|
-|2026-05-quest-home-new-layout|deleted|Deleted in this window with no prior evidence-backed Codex interpretation and no current usage surface to preserve.|
-|2025-12-quest-cta-refactor-rollout|deleted|Deleted in this window with no prior evidence-backed Codex interpretation and no current usage surface to preserve.|
+### strengthened_existing
+
+| id | timestamp | status | reason | evidence_notes |
+| --- | --- | --- | --- | --- |
+| 2026-06-ml-offer-creation-ui-upgrade | 2026-07-08T15:19:18.770046+00:00 | modified | prior interpretation was synchronized to the current NitroTabButton consumer | Nitro tab offer badge style and popover/tooltip surface are still consumed by current code. |
+| 2026-06-monthly-to-yearly-upsells | 2026-07-08T23:59:13.206790+00:00 | added | existing yearly-upsell placement interpretation was corrected to the currently confirmed Nitro tab popover consumer | Raw placement names include multiple surfaces; current bundle confirms NitroTabButton popover only. |
+
+### deleted_preserved_context
+
+| id | timestamp | status | reason | evidence_notes |
+| --- | --- | --- | --- | --- |
+| social-entrypoints-v2-activity-panel-p0-visual-upgrade | 2026-07-09T15:00:53Z | deleted | deleted in this window, but prior Codex analysis had concrete activity-panel Quest card evidence | Prior context copied without claiming rollout or rollback. |
+| 2026-05-quest-home-reward-claim | 2026-07-10T21:56:25Z | deleted | deleted in this window, but prior Quest Home reward-claim interpretation had concrete consumer evidence | Prior context copied without claiming rollout or rollback. |
+
+### unresolved_needs_evidence
+
+| id | timestamp | status | reason | evidence_notes |
+| --- | --- | --- | --- | --- |
+| 2026-07-activity-entrypoint-ui | 2026-07-09T15:00:53Z | added | new activity entrypoint row has no exact current id match or config consumer | Activity/Quest panel chunks searched; no behavior-linked consumer confirmed. |
+| 2026-07-smag-wishlist-recommendations-dismiss-threshold | 2026-07-09T22:37:43Z | added | wishlist recommendation context exists but no dismissal-threshold experiment consumer was found | Kept out of public analysis; added to unresolved. |
+| 2026-07-smag-wishlist-nitro-first-slot | 2026-07-10T00:43:48Z | added | wishlist/Nitro recommendation context exists but no first-slot placement consumer was found | Kept out of public analysis; added to unresolved. |
+| 2026-07-smag-dm-sidebar-nitro-recommendation | 2026-07-10T16:35:32Z | added | Wishlist & Recommendations strings exist but no experiment id or DM-sidebar Nitro recommendation consumer was found | Kept out of public analysis; added to unresolved. |
+| 2026-07-shop-this-look | 2026-07-10T17:43:08Z | added | Shop this Look string exists but no current experiment id or Shop consumer linkage was found | Kept out of public analysis; added to unresolved. |
+| 2026-07-quest-bar-secondary-cta | 2026-07-10T22:13:34Z | added | definition/export exists with showPlayInstantlyLabel, but no config consumer was found | Kept out of public analysis; added to unresolved. |
+
+### deletion_only_no_context
+
+| id | timestamp | status | reason | evidence_notes |
+| --- | --- | --- | --- | --- |
+| 2026-03-mobile-orbs | 2026-07-09T17:08:57Z | deleted | deleted with no prior evidence-backed Codex interpretation and no current usage surface to preserve | No public analysis written. |
+| 2025-01-virtual-currency-rollout | 2026-07-09T17:08:57Z | deleted | deleted with no prior evidence-backed Codex interpretation and no current usage surface to preserve | No public analysis written. |
 
 ## 중요한 실험 상세 해석
-### 2026-07-windows-camera-mic-permissions
-Windows 데스크톱에서 카메라와 마이크를 쓰기 전에 Discord가 실제 권한 상태를 확인하도록 바꾸는 실험입니다. 기본 상태에서는 Windows 데스크톱이 카메라와 마이크 권한을 항상 허용된 것처럼 취급하는 경로가 남아 있습니다. 비교안에서는 Windows에서도 권한 확인이 켜져, 통화나 카메라 사용 흐름에서 Discord가 시스템의 카메라·마이크 허용 상태를 확인하고 필요하면 권한 요청 또는 설정 화면 이동으로 이어질 수 있습니다. 현재 Canary 사용처는 Linux는 그대로 항상 허용으로 두고 Windows에서만 이 확인을 활성화하는 방식입니다. 실제 안내 문구나 노출 타이밍은 별도 문자열로 확인되지 않았습니다.
 
-근거: 현재 Canary의 native permission helper가 `checkPermissionsEnabled` 설정값을 읽고, Windows에서 카메라/마이크 권한 확인을 우회하지 않도록 분기합니다. 권한 설정 이동도 Windows의 마이크/웹캠 privacy settings URI로 이어집니다.
+### 보호자 동의 경고 fetch
+
+- id: `2026-07-parental-consent-warning-fetch`
+- 요약: 보호자 연결이 필요한 계정에 경고 정보를 받아와 모달이나 상단 안내로 보여줄 수 있게 하는 실험입니다.
+- 근거: 현재 번들에서 보호자 동의 경고 API 호출, success dispatch, 모달/배너 조건 사용처가 확인됨.
+- source_context: GET /users/@me/parental-consent/warning, ParentalConsentWarningModal, Family Center guardian copy updated in strings
+
+### Battle.net 연결 마이그레이션
+
+- id: `2026-06-battlenet-social-sdk-migration`
+- 요약: Battle.net 연결을 새 앱 계정 연결 방식으로 옮기기 위한 안내와 연결 경로를 켜는 실험입니다.
+- 근거: Battle.net migrationData consumer and Korean linked-role migration strings confirm the user-facing migration surface.
+- source_context: Battle.net connection config, wUXupS/iMCLA5/8ej+nd Korean strings
+
+### Nitro 연간 전환 문구
+
+- id: `2026-07-monthly-to-yearly-upsell-copy`
+- 요약: 월간 Nitro 사용자가 연간 플랜으로 바꿀 때 보이는 제목과 설명 문구를 여러 방식으로 바꾸는 실험입니다.
+- 근거: Current copy consumer computes yearly-plan savings and selects opportunity/convenience/loyalty wording.
+- source_context: useMonthlyToYearlyUpsellContent, WBEYyz/UZWxcy/deiBu8 English strings
+
+### Nitro 연간 전환 위치
+
+- id: `2026-06-monthly-to-yearly-upsells`
+- 요약: 월간 Nitro 사용자에게 연간 플랜 전환 안내를 어디에 보여줄지 바꾸는 실험입니다.
+- 근거: Existing interpretation was narrowed to the currently confirmed Nitro tab popover consumer.
+- source_context: NitroTabButton, NITRO_TAB_POPOVER
+
+### Nitro 맞춤 혜택 표시
+
+- id: `2026-06-ml-offer-creation-ui-upgrade`
+- 요약: Nitro 탭 버튼에 맞춤 혜택이 있을 때 배지 모양과 추가 안내 방식을 바꾸는 실험입니다.
+- 근거: Existing analysis remains grounded in the current Nitro tab button consumer.
+- source_context: NitroTabButton badgeStyle/surface config
+
+### Auto-Clip 소개 안내
+
+- id: `2026-07-autoclipping-marketing`
+- 요약: 게임을 플레이한 적이 있는 사용자에게 Auto-Clip을 켜 보라는 안내를 보여주는 실험입니다.
+- 근거: Previously unresolved carry-forward was promoted after current consumer and UI copy were found.
+- source_context: enableMarketing config, RunningGameStore game-history check, Auto clipping is here CTA
 
 ## 실험에서 나타나지 않는 변화
-- Family Center / Guardian 연결: 보호자 연결 해제 copy가 부모/자녀 표현에서 guardian 중심으로 바뀌고, 일부 지역의 13-16세 청소년은 연결된 보호자가 필요하다는 안내가 추가됐습니다.
-- Guild Rooms / Living Room: Living Room 전환 문구와 방 안 object 생성/수정/삭제 API가 함께 나타나, 음성 채널과 별도 방 공간 사이를 오가는 흐름이 계속 확장되는 것으로 보입니다.
-- Social Layer storefront: 파트너 SDK storefront 조회 API와 live/draft/scheduled storefront 미리보기 문구가 추가되어, 게임/앱 상점 공개 상태를 Discord 안에서 확인하는 관리 흐름이 보강됐습니다.
-- Billing / Shop / Orbs cleanup: 주문 요약, 기프트 카드, Pix, Orbs, Xbox Game Pass, 연간 플랜 할인 등 결제 관련 문자열과 관련 실험들이 대량 삭제됐습니다. 삭제만으로 출시나 롤백 방향은 단정하지 않았습니다.
-- Server Tag / Game profile hints: Server Tag를 다른 사람이 어떻게 보게 되는지 설명하는 문구와 게임 실행 후 계정 연결을 안내하는 문구가 추가됐습니다. 실험과의 직접 연결은 아직 확인되지 않았습니다.
-- DM navigation: You Bar에서 오른쪽으로 스와이프해 DM으로 돌아가라는 모바일 안내 문구가 추가됐습니다.
 
-## unresolved 후보와 다음 확인 포인트
-- `2026-06-quest-home-layout-visual-tweaks`: variant 4가 추가됐고 export는 보이지만 현재 번들에서 `.Mk` consumer나 `useConfig`/`getConfig` read가 확인되지 않았습니다.
-- `2026-07-autoclipping-marketing`: Clips/autoclipping 코드 자체는 있지만 이 실험 id와 연결되는 소비 경로가 없습니다.
-- `2026-07-server-tag-game-profiles-desktop`: Server Tag 문자열은 보이지만 실험 id가 현재 번들에 없고 game profile desktop consumer도 확인되지 않았습니다.
-- 기존 carry-forward 후보 20개도 현재 번들에서 재검색했고, 새 사용자-facing 소비 근거가 없어 full metadata를 유지했습니다.
+| area | summary | evidence_notes | confidence |
+| --- | --- | --- | --- |
+| 연령 인증 | 새 Incode age-verification 세션 API가 추가되어, 별도 인증 공급자 세션을 생성하는 흐름이 준비되는 것으로 보입니다. | API aliases ENDPOINT_AGE_VERIFICATION_INCODE_SESSION and CREATE_INCODE_SESSION both map to /age-verification/incode/session. | medium |
+| Guild Rooms / Living Room | 길드 안의 room 객체 API와 Living Room 관련 문자열이 함께 추가되어, 길드 내부의 방/거실형 공간 흐름이 계속 확장되는 신호가 있습니다. | GUILD_ROOM / ENDPOINT_GUILDS_ROOMS map to /guilds/:param/rooms/:param, and strings add Living Room, Living Room placement, and Living Room Note. | medium |
+| 서버 moderation bulk ban | bulk ban v2 API가 추가되어 서버 단위 대량 차단 흐름의 새 버전이 준비되고 있습니다. | ENDPOINT_GUILDS_BULK_BAN_V2 and BULK_GUILD_BAN_V2 both point to /guilds/:param/bulk-ban/v2. | medium |
+| Nitro 연간 전환 | 연간 전환 실험과 별도로, 문자열 변경에서도 Nitro 혜택 유지, 한 번 결제, 절약 금액을 강조하는 문구가 추가됐습니다. | English strings WBEYyz, UZWxcy, and deiBu8 add or modify annual-switch copy. | high |
+| Wishlist / Shop discovery | Wishlist & Recommendations와 Shop this Look 문구가 추가됐지만, 관련 새 실험 id들은 아직 소비 코드와 연결되지 않았습니다. | Strings yBivur and xNdRDO are present; smag wishlist/shop experiment rows remain unresolved due missing exact consumer linkage. | low_to_medium |
+| Family Center 보호자 연결 | 한국어 보호자 연결 문구가 “Discord를 완전히 이용할 수 있다”는 결과 중심 설명으로 바뀌어, 계정 접근 유지 안내가 더 직접적으로 변했습니다. | Korean string 2O6ltn changed from scanning/accepting a guardian request to explaining Family Center visibility and full Discord access. | medium |
+| Game Shops | Game Shops가 현재 데스크톱 전용이라는 문자열이 추가되어, 게임 상점 기능의 플랫폼 제한 안내가 준비된 것으로 보입니다. | English string XjhkM5 adds “Discord Game Shops are currently desktop-only”. | medium |
+
+## Unresolved 후보와 다음 확인 포인트
+
+- 현재 unresolved 후보는 27개입니다. 이번 run에서 `2026-07-autoclipping-marketing`은 근거가 확인되어 제거했고, 새로 6개를 추가했습니다.
+
+| id | timestamp | status | reason | next_check_hint |
+| --- | --- | --- | --- | --- |
+| 2026-07-activity-entrypoint-ui | 2026-07-09T15:00:53Z | needs_evidence | the experiment row was added after the prior activity-panel experiment deletion, but no current exact id match or config consumer was found in the Canary bundle | Look for an exact id match or a consumer tied to the activity panel entrypoint before writing public analysis. |
+| 2026-07-smag-wishlist-recommendations-dismiss-threshold | 2026-07-09T22:37:43Z | needs_evidence | wishlist recommendation APIs and strings exist, but this experiment id had no current exact id match or dismissal-threshold consumer | Recheck wishlist recommendation modules for a dismissal counter or threshold config consumer. |
+| 2026-07-smag-wishlist-nitro-first-slot | 2026-07-10T00:43:48Z | needs_evidence | wishlist recommendation and Suggested Gifts wording are present, but no current exact id match or first-slot Nitro placement consumer was confirmed | Search current wishlist recommendation rendering for a Nitro-first-slot config read or visible placement consumer. |
+| 2026-07-smag-dm-sidebar-nitro-recommendation | 2026-07-10T16:35:32Z | needs_evidence | Wishlist & Recommendations and Suggested Gifts strings point to gift discovery, but the experiment id was not found and no DM-sidebar Nitro recommendation consumer was confirmed | Look for a DM sidebar recommendation component that reads this experiment or a matching config export. |
+| 2026-07-shop-this-look | 2026-07-10T17:43:08Z | needs_evidence | the string “Shop this Look” was added in the same window, but the experiment id was absent from current Canary JavaScript and no linked Shop surface consumer was found | Re-search Shop/Collectibles chunks for a consumer that ties the string to the experiment before adding analysis. |
+| 2026-07-quest-bar-secondary-cta | 2026-07-10T22:13:34Z | needs_evidence | the experiment definition/export is present with showPlayInstantlyLabel, but no useConfig/getConfig consumer or exported-symbol consumer was found in the current bundle | Find a Quest bar component that reads the exported experiment before writing user-facing analysis. |
 
 ## 검증 및 커밋/푸시 결과
-- 검증 상태: 통과. `data/history.json`, `latest_changes.json`, public web JSON, report JSON 모두 JSON 유효성 검사를 통과했습니다.
-- forbidden fallback phrase 검색: hit 없음.
-- public report 민감정보 검색: token/secret/authorization/cookie/private parser logic marker hit 없음.
-- `git diff --check`: 통과.
-- 데이터/리포트 커밋: `63c39cf` (`Add weekly datamining interpretations`) pushed to `origin/main`.
-- publish 결과 metadata: `Record weekly report publish result` 커밋으로 최종 push 상태를 기록합니다.
+
+- JSON 유효성: passed (`data/history.json`, `data/latest_changes.json`, public web JSON, report JSON)
+- forbidden fallback phrase 검색: passed
+- public report 민감정보 검색: passed
+- git diff --check: passed
+- commit/push: pending
