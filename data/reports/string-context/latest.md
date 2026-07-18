@@ -1,122 +1,89 @@
-# Discord String Context Report - 2026-07-16
+# Discord String Context Report - 2026-07-18
 
-- Generated at: 2026-07-16T09:15:49.744650Z
-- Period: 2026-07-14T16:30:31Z to 2026-07-16T03:40:27.628690+00:00
-- Build hash: `3a1da3a5a35ffe5e1b03067962b0215da57ccb6e`
-- Scope: current history rows after the previous cutoff, Korean counterparts of confirmed English analyses, and deferred-label rechecks.
-- Result: 19 clusters, 80 string rows annotated, 69 deferred candidates.
-- History reconciliation: 96 rows imported from the current local source snapshot; no previously published web annotations required restoration.
-- Search signals: Search Console was not used. Public results supplied official Orbs and Shop context, while exact Game server hosting, Badge Directory, and Clips queries did not provide a stronger official product explanation. Current localization, public experiment/API data, reports, and client consumers remained the evidence base.
-- Source note: latest_changes.json still has empty string_changes dictionaries, so no string_context block was added.
+- Generated at: 2026-07-18T09:18:05.111321Z
+- Period: 2026-07-16T17:48:42Z to 2026-07-17T23:51:02Z
+- Build hash: `3dbc0b8a4fa50002e8a6442008bfb1f4c9f4f624`
+- Scope: string history rows after the previous cutoff plus prioritized deferred carry-forwards.
+- Result: 16 clusters, 50 processed string rows (49 new analyses and 1 refreshed analysis), 57 deferred candidates.
+- History reconciliation: the public ignored history rows already matched the current source snapshot and tracked web rows; only the stale history build header required synchronization.
+- Search signals: Search Console and public Google search were not used. Current strings, public experiment/API/report data, and current client consumers supplied sufficient evidence.
+- Source note: latest_changes.json has empty nested string_changes dictionaries, so no string_context block was added.
 
 ## Clusters
 
 |Cluster|Intent type|Confidence|Rows|Keys|Summary|
 |---|---|---:|---:|---|---|
-|age-verification-method-choice|account_or_safety_notice|high|6|rgXXcW, fm7qBC, eZvwAe, NeVlw/, ARmJ0M, 5yWXmT|나이 인증에서 영상 셀피 또는 정부 발급 신분증 스캔을 고르는 화면입니다.|
-|age-verification-start-error|error_or_blocked_action|high|1|jJgRaH|나이 인증 세션을 시작하지 못해 창을 닫고 다시 시도하라는 오류입니다.|
-|server-activity-insights|feature_or_setting_explanation|medium|2|xRxGFl, qfBFn4|Server Insights에서 시간대별 활동과 활동·유입 출처를 보는 분석 라벨입니다.|
-|paid-subscription-perk-access|billing_or_subscription_issue|medium|2|yxMJHw, GcPSts|유료 구독 시작 전에는 특정 특전을 사용할 수 없다는 접근 제한입니다.|
-|family-center-guardian-access|account_or_safety_notice|high|6|aCUVfL, 2O6ltn, hOEHFn, eiABQz, PGQBnk, Or6hgl|일부 13~16세 청소년 계정의 계속 이용에 필요한 보호자 연결 안내입니다.|
-|family-center-disconnect|account_or_safety_notice|high|7|sCbKs4, o0JXuK, XyRW4c, WH+Gba, PlrZal, F2lccv, 0ki7+P|청소년·보호자 연결 해제 시 알림과 활동 정보 접근 변경을 설명합니다.|
-|game-server-hosting|feature_or_setting_explanation|high|10|NurDjc, NzrGEi, GJNQYz, s0N1nM, pTinR2, y85Eg9, 8HAQUb, SXQd3c, 34GMP9, xMpGuO|Discord Shop에서 게임 서버 호스팅 플랜을 구독하고 관리하는 제품 표면입니다.|
-|nitro-boost-recurring-subscription|billing_or_subscription_issue|high|2|jHqrJW, +nPHMl|Nitro와 Boost가 반복 결제되는 구독임을 밝히는 고지입니다.|
-|community-onboarding-linked-roles|server_or_permission_notice|high|2|TC0upt, D/wRWb|YouTube·Twitch 연결로 서버 역할과 이모지 접근을 받는 온보딩 옵션입니다.|
-|youtube-channel-name-error|error_or_blocked_action|high|1|SXH74p|YouTube 채널 이름 앞뒤 공백 때문에 연결을 계속할 수 없다는 오류입니다.|
-|orbs-shop-discount-pricing|quest_or_reward_status|high|3|ckguyq, QfcKZ5, iFXcjn|Shop에서 할인 전후 Orbs 가격을 함께 보여 주는 문구입니다.|
-|game-shop-purchase-and-claim|billing_or_subscription_issue|high|6|Zr0Z4K, XjhkM5, NBFa62, AYQq05|PC·계정 연결·게임 내 수령 조건 때문에 Game Shop 구매가 막힐 때의 안내입니다.|
-|clips-engine-status|voice_video_or_device_issue|medium|3|YvJKD+, +QNUov, Jc3hn1|Clips 엔진 초기화, 비활성화 상태, 작업 메뉴 라벨입니다.|
-|badge-directory-legacy-levels|feature_or_setting_explanation|high|8|wYaDmz, WDhIz2, 6zFA/T, +ED/nf, wzZHKl|Badge Directory에서 배지 레벨·날짜·레거시 단계 이름을 보여 줍니다.|
-|server-boost-purchase-perks|server_or_permission_notice|medium|4|LcefAL, RTaZb4, l9n4QZ|Boost 플랜의 포함 수량과 서버 특전·추가 구매 조건을 설명합니다.|
-|server-discovery-enforcement|server_or_permission_notice|high|5|vzfXql, bYdG3f, /TfvyR, ED4mGc, BoiiWz|활동 요구 조건 실패와 Server Discovery 제거 경고입니다.|
-|server-tag-unlock-and-style|server_or_permission_notice|high|7|PHT1N2, 9/wzjF, yo0g7X, T1IxYH, GcEkAP|Boost로 Server Tag를 열고 배지의 기본색·강조색을 고르는 흐름입니다.|
-|nitro-annual-switch|billing_or_subscription_issue|medium|2|deiBu8, UZWxcy|기존 Nitro 혜택을 유지하며 연간 결제로 전환하는 안내입니다.|
-|storefront-draft-publishing|feature_or_setting_explanation|high|3|c2I5Ti, WOZod0, Id33AH|Game Shop storefront의 초안·예약·라이브 게시 상태를 설명합니다.|
+|image-crop-accessibility|feature_or_setting_explanation|high|7|40CNiu, 8drK3z, IBQxkI, Mrgs5G, SXIgR9, YIfE3a, jUze6F|이미지 편집기에서 자르기 위치를 확인하고 키보드로 이미지를 재배치하는 접근성 안내입니다.|
+|console-connection-labels|feature_or_setting_explanation|medium|2|CoT7ML, ikuLkv|Discord 계정 연결 화면에서 Xbox와 PlayStation Network를 구분하는 플랫폼 라벨입니다.|
+|nitro-profile-style-preview|feature_or_setting_explanation|high|4|VzqqFC, X0ir7L|Nitro 프로필 스타일을 적용했을 때의 모습을 미리 보고 임의 조합을 골라 보는 프리뷰 흐름입니다.|
+|friend-decoration-shop|feature_or_setting_explanation|high|9|Eh5+1F, bqZVd/, TrOccu, xNdRDO|친구가 사용 중인 프로필 장식을 살펴보고 마음에 드는 장식을 Shop에서 찾는 기능 안내입니다.|
+|message-request-notification|account_or_safety_notice|high|1|Bx4/Lf|누군가 메시지 요청을 보냈으며 탭해서 검토할 수 있다는 알림입니다.|
+|nameplate-member-list-preview|feature_or_setting_explanation|high|1|95pCSf|선택한 Nameplate가 서버 멤버 목록에서 어떻게 보일지 읽어 주는 미리보기 접근성 문구입니다.|
+|recurring-subscription-consent|billing_or_subscription_issue|high|1|A+qfZ+|구매 버튼을 누르면 반복 구독이 시작되고 체험·할인 뒤 정가로 갱신된다는 결제 동의 문구입니다.|
+|thread-voice-join-block|server_or_permission_notice|high|2|yBjQ3q, yaoRu1|스레드의 음성 통화에 참여할 권한이 없거나 현재 참여할 수 없다는 차단 안내입니다.|
+|clips-playback-game-events|feature_or_setting_explanation|high|6|MhIx41, PMLPER, fYdqnM|저장된 Discord Clip의 재생 막대에서 처치·연속 처치·사망 시점을 표시하는 게임 이벤트 라벨입니다.|
+|view-profile-picture-action|feature_or_setting_explanation|medium|1|xB7MI3|사용자의 프로필 사진을 별도로 열어 보는 동작 라벨입니다.|
+|dynamic-profile-decoration|feature_or_setting_explanation|high|8|+drfVi, dCou7i|프로필을 열 때마다 여러 애니메이션 중 하나를 임의로 보여 주는 Dynamic 장식 유형입니다.|
+|automatic-device-theme|feature_or_setting_explanation|medium|2|+tBsvs|Discord 테마를 기기의 라이트·다크 모드 설정에 맞춰 자동으로 바꾸는 옵션 설명입니다.|
+|channel-topic-navigation-ko|empty_state_or_navigation|medium|2|UcQjDe, QeJIbA|채널 안의 진행 중인 대화를 주제별로 둘러보는 탐색 안내의 한국어 counterpart입니다.|
+|you-bar-dm-navigation-ko|empty_state_or_navigation|medium|2|gMFchc, V3j11+|You Bar에서 오른쪽으로 스와이프해 DM 목록으로 빠르게 돌아가는 탐색 안내의 한국어 counterpart입니다.|
+|quest-orbs-cannot-unlock-ko|quest_or_reward_status|medium|1|opIMQ5|Quest 또는 Orbs 보상에서 아직 잠금 해제 조건을 충족하지 못했음을 나타내는 한국어 상태 라벨입니다.|
+|nitro-annual-savings-ko|billing_or_subscription_issue|medium|1|WBEYyz|Nitro를 연간 결제로 전환할 때 절약 금액을 보여 주는 CTA의 한국어 counterpart입니다.|
 
 ## Annotated Strings
 
 |Key|Lang|Status|Cluster|Value|
 |---|---|---|---|---|
-|YvJKD+|en|added|clips-engine-status|Clips Actions|
-|+QNUov|en|added|clips-engine-status|Initializing Clips Engine|
-|Jc3hn1|en|added|clips-engine-status|Clipping is disabled|
-|LcefAL|en|added|server-boost-purchase-perks|Boost {server}|
-|LcefAL|en|added|server-boost-purchase-perks|Boost {server}|
-|NurDjc|en|added|game-server-hosting|View Plans|
-|NzrGEi|en|added|game-server-hosting|99.9% Uptime|
-|GJNQYz|en|added|game-server-hosting|Modpack Installer|
-|s0N1nM|en|added|game-server-hosting|DDoS Protection|
-|pTinR2|en|added|game-server-hosting|Backups|
-|y85Eg9|en|added|game-server-hosting|Your game server hosting subscriptions.|
-|8HAQUb|en|added|game-server-hosting|Get discounts on all game servers with Nitro|
-|SXQd3c|en|added|game-server-hosting|Pick a game, spin up a server, and start playing. Subscribe in the Shop!|
-|34GMP9|en|added|game-server-hosting|Game server hosting|
-|xMpGuO|en|added|game-server-hosting|Play multiplayer games with your friends in just minutes, with simple setup and full admin panel control.|
-|RTaZb4|en|added|server-boost-purchase-perks|Includes {num, plural, one {# Boost} other {# Boosts}}|
-|aCUVfL|en|modified|family-center-guardian-access|Connect a guardian to your Discord account|
-|2O6ltn|en|modified|family-center-guardian-access|After connecting, your guardian will have visibility into your activity in Family Center. [Learn more]({link})|
-|ckguyq|en|added|orbs-shop-discount-pricing|Price: {orbAmount} orbs after {discountPercentage}% discount|
-|QfcKZ5|en|added|orbs-shop-discount-pricing|Originally {orbAmount} orbs|
-|l9n4QZ|en|modified|server-boost-purchase-perks|Your server has the perks of every level, plus some additional ones. Any other perks still need to be purchased with boosts|
-|TC0upt|en|added|community-onboarding-linked-roles|Link YouTube to get member roles.|
-|D/wRWb|en|added|community-onboarding-linked-roles|Link Twitch to get subscriber roles and emoji.|
-|iFXcjn|en|modified|orbs-shop-discount-pricing|**Nitro Exclusive: Purchase {applicationName} items with Orbs!** Ends {endDate}.|
-|jHqrJW|en|added|nitro-boost-recurring-subscription|Nitro is a recurring subscription. Cancel anytime in your settings.|
-|+nPHMl|en|added|nitro-boost-recurring-subscription|Boosts are a recurring subscription. Cancel anytime in your settings.|
-|Zr0Z4K|en|added|game-shop-purchase-and-claim|Claim your existing purchase in-game to buy this again.|
-|Zr0Z4K|en|added|game-shop-purchase-and-claim|Claim your existing purchase in-game to buy this again.|
-|wYaDmz|en|modified|badge-directory-legacy-levels|Level unlocked|
-|WDhIz2|en|modified|badge-directory-legacy-levels|Date unlocked|
-|6zFA/T|en|added|badge-directory-legacy-levels|Very, very early|
-|+ED/nf|en|added|badge-directory-legacy-levels|Lost to time|
-|wzZHKl|en|added|badge-directory-legacy-levels|iykyk|
-|PHT1N2|en|added|server-tag-unlock-and-style|Primary|
-|9/wzjF|en|added|server-tag-unlock-and-style|Accent|
-|vzfXql|ko|modified|server-discovery-enforcement|[{guildName}]({onClickGuild}) 서버가 1주 동안 찾기 활동 요구 사항을 충족하지 못했어요. 4주 연속 충족하지 못하면 찾기에서 자동으로 제거됩니다.|
-|deiBu8|ko|modified|nitro-annual-switch|이미 누리고 있는 Nitro 특전 그대로. 한 번 전환으로 1년 내내 즐기세요.|
-|c2I5Ti|ko|modified|storefront-draft-publishing|스토어 초안 미리 보기|
-|bYdG3f|ko|modified|server-discovery-enforcement|[{guildName}]({onClickGuild}) 서버가 더 이상 모든 요구 사항을 충족하지 않아 서버 찾기에서 제거되었어요. 자세한 내용은 [서버 설정]({onClick})을 확인하세요.|
-|WOZod0|ko|modified|storefront-draft-publishing|이 초안은 {timestamp}에 라이브 상태가 됩니다.|
-|UZWxcy|ko|modified|nitro-annual-switch|기존의 Nitro 혜택은 모두 그대로 유지돼요. 한 번의 결제로 계속 이용해 보세요.|
-|Id33AH|ko|modified|storefront-draft-publishing|이 초안에는 예약된 게시 시간이 없습니다.|
-|/TfvyR|ko|modified|server-discovery-enforcement|[{guildName}]({onClickGuild}) 서버가 3주 연속 찾기 활동 요구 사항을 충족하지 못했어요. 1주 더 충족하지 못하면 찾기에서 제거됩니다.|
-|yxMJHw|ko|added|paid-subscription-perk-access|유료 구독이 시작되면 이 특전을 이용할 수 있습니다|
-|yo0g7X|ko|added|server-tag-unlock-and-style|멤버들이 Discord 어디에서나 소속 서버를 자랑하며 활동할 수 있습니다.|
-|xRxGFl|ko|added|server-activity-insights|활동 및 출처|
-|wzZHKl|ko|added|badge-directory-legacy-levels|아는 사람만 알지|
-|sCbKs4|ko|added|family-center-disconnect|이 보호자와 연결을 해제하면 내 Discord 활동 정보에 대한 보호자의 액세스 권한이 제거된다는 점을 이해했습니다.|
-|rgXXcW|ko|added|age-verification-method-choice|영상 셀카 찍기|
-|qfBFn4|ko|added|server-activity-insights|시간대별 서버 활동|
-|o0JXuK|ko|added|family-center-disconnect|{username} 님과의 연결을 끊으시겠습니까?|
-|jJgRaH|ko|added|age-verification-start-error|나이 인증을 시작할 수 없습니다. 이 창을 닫고 다시 시도해 주세요.|
-|hOEHFn|ko|added|family-center-guardian-access|거주 지역의 법률에 따라 13~16세 청소년 사용자는 보호자를 연결해야 합니다. 연결된 보호자가 없으면 Discord에 계속 액세스할 수 없습니다.|
-|fm7qBC|ko|added|age-verification-method-choice|일반적으로 가장 빠르고 완전히 자동으로 진행돼요. 연령을 확인할 수 없는 경우 신분증을 대신 스캔할 수 있어요.|
-|eiABQz|ko|added|family-center-guardian-access|내가 Discord를 계속 사용하려면 내 계정에 최소 1명의 보호자가 연결되어 있어야 한다는 점을 이해했습니다.|
-|eZvwAe|ko|added|age-verification-method-choice|연령을 어떻게 인증하시겠어요?|
-|Zr0Z4K|ko|added|game-shop-purchase-and-claim|게임 내 기존 구매 항목을 받기 하여 다시 구매하세요.|
-|XyRW4c|ko|added|family-center-disconnect|{username} 님과 연결을 해제하면 상대방에게 삭제 알림이 전송됩니다. 또한 해당 사용자의 Discord 활동 정보에 대한 내 액세스 권한도 취소됩니다.|
-|XjhkM5|ko|added|game-shop-purchase-and-claim|Discord 게임 스토어는 현재 PC에서만 이용할 수 있습니다.|
-|WH+Gba|ko|added|family-center-disconnect|진행하면 이 계정 사용자의 보호자로서 연결된 상태가 해제됩니다.|
-|T1IxYH|ko|added|server-tag-unlock-and-style|배지 색상 선택|
-|SXH74p|ko|added|youtube-channel-name-error|bHookYouTube 채널 이름 중 하나에 앞뒤 공백이 포함되어 있습니다. YouTube 스튜디오에서 [채널 이름을 업데이트]({link})한 후 다시 시도해 주세요.|
-|PlrZal|ko|added|family-center-disconnect|{username} 님과 끊으면 연결이 끊겼다는 알림이 전송되며, 해당 사용자의 Discord 활동 정보에 대한 회원님의 액세스 권한이 취소됩니다.|
-|PGQBnk|ko|added|family-center-guardian-access|청소년 자녀가 Discord를 계속 사용하려면 이 계정에 최소 1명의 보호자가 연결되어 있어야 한다는 점을 이해했습니다.|
-|Or6hgl|ko|added|family-center-guardian-access|거주 지역의 법률에 따라 13~16세 청소년 사용자는 보호자를 연결해야 합니다. 연결된 보호자가 없으면 {username} 님은 Discord에 계속 액세스할 수 없습니다.|
-|NeVlw/|ko|added|age-verification-method-choice|신분증 스캔|
-|NBFa62|ko|added|game-shop-purchase-and-claim|계속하려면 Discord PC 버전에서 이 링크를 여세요.|
-|GcPSts|ko|added|paid-subscription-perk-access|현재 이 특전에 액세스할 수 없습니다|
-|GcEkAP|ko|added|server-tag-unlock-and-style|부스트로 서버 태그 잠금 해제|
-|F2lccv|ko|added|family-center-disconnect|진행하면 {username} 님의 보호자로서 연결된 상태가 해제됩니다|
-|ED4mGc|ko|added|server-discovery-enforcement|서버가 3주 연속으로 서버 찾기 활동 요구 조건을 충족하지 못했어요. 1주 더 조건을 통과하지 못하면 서버 찾기에서 자동으로 제거돼요.|
-|BoiiWz|ko|added|server-discovery-enforcement|서버가 1주간 서버 찾기 활동 요구 조건을 충족하지 못했어요. 4주 연속으로 조건을 통과하지 못하면 서버 찾기에서 자동으로 제거돼요.|
-|AYQq05|ko|added|game-shop-purchase-and-claim|{applicationName}을(를) 실행하고 게임 내에서 계정을 연결하세요.|
-|ARmJ0M|ko|added|age-verification-method-choice|운전면허증, 여권 또는 기타 정부 발급 신분증을 사용하세요.|
-|6zFA/T|ko|added|badge-directory-legacy-levels|초창기 멤버|
-|5yWXmT|ko|added|age-verification-method-choice|가장 적합한 옵션을 선택하세요.|
-|0ki7+P|ko|added|family-center-disconnect|이 청소년 자녀와 연결을 해제하면 자녀의 Discord 활동 정보에 대한 내 액세스 권한이 제거된다는 점을 이해했습니다.|
-|+ED/nf|ko|added|badge-directory-legacy-levels|시간 속에 잊혀지다|
-|PHT1N2|ko|added|server-tag-unlock-and-style|기본|
-|9/wzjF|ko|added|server-tag-unlock-and-style|강조|
+|+tBsvs|en|added|automatic-device-theme|Match your device's light or dark mode.|
+|xNdRDO|en|added|friend-decoration-shop|Shop this Look|
+|+drfVi|en|added|dynamic-profile-decoration|Dynamic|
+|+drfVi|en|added|dynamic-profile-decoration|Dynamic|
+|dCou7i|en|added|dynamic-profile-decoration|Shows a random animation from a set every load|
+|dCou7i|en|modified|dynamic-profile-decoration|Selects an animation at random every profile visit|
+|dCou7i|en|modified|dynamic-profile-decoration|Selects an animation at random every profile visit|
+|dCou7i|en|modified|dynamic-profile-decoration|This item shows a random animation each visit|
+|dCou7i|en|modified|dynamic-profile-decoration|Selects an animation at random every profile visit|
+|dCou7i|en|modified|dynamic-profile-decoration|This item shows a random animation each visit|
+|+tBsvs|ko|added|automatic-device-theme|기기의 라이트 또는 다크 모드에 맞추어요.|
+|QeJIbA|ko|added|channel-topic-navigation-ko|이 채널에서 진행 중인 대화를 둘러보세요.|
+|UcQjDe|ko|added|channel-topic-navigation-ko|주제별로 채팅 탐색하기|
+|V3j11+|ko|added|you-bar-dm-navigation-ko|You Bar에서 오른쪽으로 스와이프하여 개인 메시지로 돌아가세요.|
+|WBEYyz|ko|added|nitro-annual-savings-ko|확정하고 {amount} 절약하기|
+|gMFchc|ko|added|you-bar-dm-navigation-ko|개인 메시지로 더 빠르게 이동하기|
+|opIMQ5|ko|added|quest-orbs-cannot-unlock-ko|잠금 해제 불가|
+|xNdRDO|ko|added|friend-decoration-shop|이 룩 쇼핑하기|
+|40CNiu|en|added|image-crop-accessibility|Image editor, {filename}|
+|8drK3z|en|added|image-crop-accessibility|{leftValue}% from left, {rightValue}% from right|
+|IBQxkI|en|added|image-crop-accessibility|Horizontal crop position|
+|Mrgs5G|en|added|image-crop-accessibility|{topValue}% from top, {bottomValue}% from bottom|
+|SXIgR9|en|added|image-crop-accessibility|Vertical crop position|
+|YIfE3a|en|added|image-crop-accessibility|$[{arrowKeys}](arrowKeysHook) to reposition. Hold $[{shiftKey}](shiftKeyHook) to move faster.|
+|jUze6F|en|added|image-crop-accessibility|Zoom in to enable repositioning|
+|CoT7ML|en|added|console-connection-labels|XBOX|
+|ikuLkv|en|added|console-connection-labels|PSN|
+|VzqqFC|en|added|nitro-profile-style-preview|Surprise Me!|
+|VzqqFC|en|added|nitro-profile-style-preview|Surprise Me!|
+|X0ir7L|en|added|nitro-profile-style-preview|You're previewing what your profile could look like with Nitro|
+|X0ir7L|en|added|nitro-profile-style-preview|You're previewing what your profile could look like with Nitro|
+|Eh5+1F|en|added|friend-decoration-shop|You can now easily find your friends’ decorations from here|
+|bqZVd/|en|added|friend-decoration-shop|Check it out|
+|Bx4/Lf|en|added|message-request-notification|Sent you a message request. Tap to review.|
+|Eh5+1F|en|modified|friend-decoration-shop|Learn about your friend’s decos. Get inspired. Or jealous.|
+|TrOccu|en|added|friend-decoration-shop|Like what you see?|
+|xNdRDO|en|modified|friend-decoration-shop|Shop This Look|
+|95pCSf|en|added|nameplate-member-list-preview|Preview of your Nameplate in the member list: {a11y_text}|
+|A+qfZ+|en|modified|recurring-subscription-consent|By clicking '{purchaseButtonText}', you are signing up for a recurring subscription. You'll be charged {totalDue} today, and {trialOrDiscountPrice} for {trialDuration}. When your trial ends on {trialOrDiscountEndDate, date, long}, you'll be charged {fullRenewalPrice} plus applicable taxes every {interval} until you cancel. Prices subject to change. We'll send you a reminder before your trial ends. Cancel anytime in your Settings. [Paid Services Terms]({paidServicesTermsUrl}) apply. Have questions? [Contact us]({contactUsUrl}) or see our [Subscriptions FAQ]({subscriptionsFaqUrl}).|
+|yBjQ3q|en|added|thread-voice-join-block|You do not have permission to join voice in this thread.|
+|yaoRu1|en|added|thread-voice-join-block|You cannot join voice in this thread.|
+|MhIx41|en|added|clips-playback-game-events|Death|
+|PMLPER|en|added|clips-playback-game-events|Multikill|
+|fYdqnM|en|added|clips-playback-game-events|Kill|
+|MhIx41|en|added|clips-playback-game-events|Death|
+|PMLPER|en|added|clips-playback-game-events|Multikill|
+|fYdqnM|en|added|clips-playback-game-events|Kill|
+|xB7MI3|en|added|view-profile-picture-action|View Profile Picture|
+|Eh5+1F|en|modified|friend-decoration-shop|See what decos your friend’s rocking. Grab your faves|
+|TrOccu|en|modified|friend-decoration-shop|Shop this look|
 
 ## Deferred
 
@@ -155,32 +122,16 @@
 |z5Rnl8|en|deleted_without_current_consumer|React with {renderedEmoji}|Recheck only if the key returns or a current emoji activity/reaction consumer is confirmed.|
 |z5Rnl8|ko|deleted_without_current_consumer|{renderedEmoji} 이모지로 반응하기|Recheck only if the key returns or a current emoji activity/reaction consumer is confirmed.|
 |T3WBRp|ko|low_context_label|대화|Annotate only when a named feature, field, offer, or screen is confirmed for this exact key.|
-|yBivur|ko|cluster_limit_recheck|위시리스트 및 추천|Prioritize this concrete counterpart or feature cluster in the next string-context run.|
-|xNdRDO|ko|cluster_limit_recheck|이 룩 쇼핑하기|Prioritize this concrete counterpart or feature cluster in the next string-context run.|
+|yBivur|ko|deleted_replaced_copy|위시리스트 및 추천|Recheck only if this exact key returns in an active Shop or wishlist consumer.|
 |uA3dAs|ko|low_context_label|선택한 이미지: {name}|Annotate only when a named feature, field, offer, or screen is confirmed for this exact key.|
 |poZZGL|ko|low_context_label|{count}개 메시지|Annotate only when a named feature, field, offer, or screen is confirmed for this exact key.|
-|opIMQ5|ko|cluster_limit_recheck|잠금 해제 불가|Prioritize this concrete counterpart or feature cluster in the next string-context run.|
-|gMFchc|ko|cluster_limit_recheck|개인 메시지로 더 빠르게 이동하기|Prioritize this concrete counterpart or feature cluster in the next string-context run.|
-|WBEYyz|ko|cluster_limit_recheck|확정하고 {amount} 절약하기|Prioritize this concrete counterpart or feature cluster in the next string-context run.|
 |VcZC22|ko|low_context_label|진행 불가|Annotate only when a named feature, field, offer, or screen is confirmed for this exact key.|
-|V3j11+|ko|cluster_limit_recheck|You Bar에서 오른쪽으로 스와이프하여 개인 메시지로 돌아가세요.|Prioritize this concrete counterpart or feature cluster in the next string-context run.|
-|UcQjDe|ko|cluster_limit_recheck|주제별로 채팅 탐색하기|Prioritize this concrete counterpart or feature cluster in the next string-context run.|
-|QeJIbA|ko|cluster_limit_recheck|이 채널에서 진행 중인 대화를 둘러보세요.|Prioritize this concrete counterpart or feature cluster in the next string-context run.|
 |9kh9qq|ko|low_context_label|선택한 파일: {name}|Annotate only when a named feature, field, offer, or screen is confirmed for this exact key.|
 |8bCGTO|ko|low_context_label|선택한 이모지: {name}|Annotate only when a named feature, field, offer, or screen is confirmed for this exact key.|
-|+tBsvs|ko|cluster_limit_recheck|기기의 라이트 또는 다크 모드에 맞추어요.|Prioritize this concrete counterpart or feature cluster in the next string-context run.|
 |hY8Ft1|en|low_context_label|Offer Eligible|Annotate only when a named feature, field, offer, or screen is confirmed for this exact key.|
 |qiUAeh|en|low_context_label|Swipe up for more|Annotate only when a named feature, field, offer, or screen is confirmed for this exact key.|
 |hY8Ft1|en|low_context_label|Offer Eligible|Annotate only when a named feature, field, offer, or screen is confirmed for this exact key.|
 |qiUAeh|en|low_context_label|Swipe up for more|Annotate only when a named feature, field, offer, or screen is confirmed for this exact key.|
-|dCou7i|en|superseded_copy|This item shows a random animation each visit|Annotate the settled current Dynamic item copy in a later run if it remains stable.|
-|dCou7i|en|superseded_copy|Selects an animation at random every profile visit|Annotate the settled current Dynamic item copy in a later run if it remains stable.|
-|dCou7i|en|superseded_copy|This item shows a random animation each visit|Annotate the settled current Dynamic item copy in a later run if it remains stable.|
-|dCou7i|en|superseded_copy|Selects an animation at random every profile visit|Annotate the settled current Dynamic item copy in a later run if it remains stable.|
-|+drfVi|en|cluster_limit_recheck|Dynamic|Prioritize this concrete counterpart or feature cluster in the next string-context run.|
-|dCou7i|en|superseded_copy|Selects an animation at random every profile visit|Annotate the settled current Dynamic item copy in a later run if it remains stable.|
-|dCou7i|en|superseded_copy|Shows a random animation from a set every load|Annotate the settled current Dynamic item copy in a later run if it remains stable.|
-|+drfVi|en|cluster_limit_recheck|Dynamic|Prioritize this concrete counterpart or feature cluster in the next string-context run.|
 |vELYWk|ko|deleted_replaced_copy|Discord 계정에 대한 액세스 권한을 유지하려면 보호자와 연결하세요|Recheck only if the exact key returns; use the current replacement wording for active product context.|
 |pDByAB|ko|deleted_replaced_copy|연결하면 보호자가 Family Center에서 회원님의 활동을 볼 수 있고, 회원님은 Discord를 완전히 이용할 수 있어요. [자세히 알아보기]({link})|Recheck only if the exact key returns; use the current replacement wording for active product context.|
 |ovecl/|ko|deleted_replaced_copy|QR 코드를 보호자와 공유하세요|Recheck only if the exact key returns; use the current replacement wording for active product context.|
@@ -191,25 +142,14 @@
 |6JV39E|en|deleted_replaced_copy|Share this code with your guardian|Recheck only if the exact key returns; use the current replacement wording for active product context.|
 |ykmNSo|en|low_context_label|Must be {min} or more.|Annotate only when a named feature, field, offer, or screen is confirmed for this exact key.|
 |KiDDCk|en|low_context_label|Must be {max} or less.|Annotate only when a named feature, field, offer, or screen is confirmed for this exact key.|
+|LeYU4d|en|placeholder_low_context|{name} ({count})|Keep deferred unless the exact key is tied to a named inbox, notification group, or user-facing error.|
+|qiUAeh|en|deleted_low_context_label|Swipe up for more|Recheck only if the exact key returns beside a named mobile surface or concrete content type.|
+|yBivur|en|deleted_replaced_copy|Wishlist & Recommendations|Recheck only if this exact key returns in an active Shop or wishlist consumer.|
+|yBivur|ko|deleted_replaced_copy|위시리스트 및 추천|Recheck only if this exact key returns in an active Korean Shop or wishlist consumer.|
 
-## Validation
+## Validation and Publish
 
-- Status: passed
-- python3 -m json.tool data/web/meta.json: passed
-- python3 -m json.tool data/web/strings.ko.json: passed
-- python3 -m json.tool data/web/strings.en.json: passed
-- python3 -m json.tool data/latest_changes.json: passed
-- python3 -m json.tool data/reports/string-context/latest.json: passed
-- python3 -m json.tool data/reports/string-context/2026-07-16.json: passed
-- python3 -m json.tool data/history.json: passed
-- history/web annotation multiset parity: passed
-- scoped sensitive-content and overclaim scan: passed
-- git diff --check: passed
-
-## Publish
-
-- Status: pushed
-- Pushed: True
-- Pushed at: 2026-07-16T09:19:38Z
-- Commit: `f2c661dc` Add July 16 string context interpretations
-- Notes: Report publish metadata is committed by a follow-up commit after the data/report publish commit.
+- Validation: pending
+- Publish: pending
+- Data/report commit: pending
+- latest_changes.string_context updated: false
