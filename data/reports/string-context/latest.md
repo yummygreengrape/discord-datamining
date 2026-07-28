@@ -1,199 +1,176 @@
-# Discord string context report — 2026-07-24
+# Discord string context report — 2026-07-28
 
-- Generated: `2026-07-24T09:12:52.506Z`
-- Period: `2026-07-22T13:08:06Z` to `2026-07-23T23:17:13.458249+00:00`
-- Build: `4e340e1865a8357c1b93415e720e57a712c92c8b`
-- Clusters: 13
+- Generated: `2026-07-28T09:12:22.356Z`
+- Period: `2026-07-24T16:47:37Z` to `2026-07-28T06:08:46.953457+00:00`
+- Build: `f570ed9078bb26acbe317b9e471d1245b09e50c8`
+- Clusters: 11
 - Annotated strings: 80
-- Deferred: 429
+- Deferred: 514
 - `latest_changes.json` string_context: not added (current payload has no string rows)
 
 ## Outcome
 
-The new history window contained 262 string rows. 80 high-value rows were annotated across 13 product clusters; 182 new-window rows and 247 prior carry-forwards remain deferred. The public history snapshot was synchronized to the current 4e340e1865a8357c1b93415e720e57a712c92c8b build before annotation.
+The history window contained 165 string rows. 80 high-value rows were annotated across 11 product clusters; 85 new-window rows and 429 prior carry-forwards remain deferred. The ignored public history snapshot was synchronized to the current f570ed9078bb26acbe317b9e471d1245b09e50c8 source before annotation.
 
 ## Annotated clusters
 
-### Game server creation and provider terms
+### Game Servers creation, limits, and plan timing
 
-- Keys: `+aRmAc`, `2zdDw5`, `6AKZvg`, `CrCSF3`, `F5W36W`, `H9ti8H`, `FEWMXW`
-- Intent: `feature_or_setting_explanation`
-- Confidence: `high`
-- Rows: 7
-- Summary: Discord 안에서 제휴 호스팅 업체의 게임 서버를 만들고, 생성 완료 뒤 Shop의 Game Servers 탭에서 관리하는 흐름입니다.
-- English: A flow for creating a partner-hosted game server from Discord and managing it from the Shop's Game Servers tab after setup.
-- Evidence: 현재 Game Servers localization은 생성·플랜·완료·Shop 관리 문구를 한 화면군에 두며, `2026-06-game-server-hosting-in-shop` 실험과 Discord의 공개 Game Servers 도움말이 같은 기능을 가리킵니다.
-
-### Game server plan changes and billing dates
-
-- Keys: `6TgadG`, `7n6Qq+`, `DLedT1`, `I143Ml`, `MmcIbA`, `QBFUMO`, `UGbET9`, `yUWVlo`, `9A6cRW`, `3aEgK6`
+- Keys: `34GMP9`, `6TgadG`, `CrCSF3`, `FEWMXW`, `Yi+FzV`, `xMpGuO`, `yUWVlo`
 - Intent: `billing_or_subscription_issue`
 - Confidence: `high`
-- Rows: 10
-- Summary: 게임 서버 호스팅 플랜의 업그레이드·다운그레이드·재활성화 시점과 다음 결제일을 설명하는 구독 관리 문구입니다.
-- English: Subscription-management copy explaining when a game-server hosting upgrade, downgrade, or reactivation takes effect and when billing resumes.
-- Evidence: 같은 Game Servers 문자열 묶음이 즉시 일할 계산 업그레이드, 다음 갱신 시 다운그레이드, 재활성화 청구일, Renews/Cancels 날짜를 직접 구분합니다.
+- Rows: 8
+- Summary: Discord Shop의 Game Servers에서 서버를 만들고 확인하거나 플랜을 바꿀 때 보이는 문구입니다.
+- English: Copy shown when creating, viewing, or changing a hosted game server from Discord's Shop.
+- Evidence: 현재 Canary localization과 Game Server Pricing 실험에 생성·관리·플랜·제한 문구가 함께 확인됩니다.
 
-### Game server management and cancellation outcome
+### Nitro profile style presets
 
-- Keys: `zjfaGH`, `XR1WrB`, `vnyGvc`, `F/BDbC`, `5z1yII`
-- Intent: `billing_or_subscription_issue`
-- Confidence: `high`
-- Rows: 5
-- Summary: 게임 서버 구독을 Shop에서 관리하고, 해지 시 접근 종료일과 서버 데이터 삭제 결과를 확인하는 문구입니다.
-- English: Copy for managing a game-server subscription in the Shop and confirming the access end date and server-data deletion caused by cancellation.
-- Evidence: 현재 Game Servers 묶음은 Shop 관리 동작, 해지 유지 버튼, 결제 기간 종료일, 접근 상실과 영구 데이터 삭제 경고를 함께 제공합니다.
-
-### Message reminders
-
-- Keys: `AE4yja`, `fRSRc0`, `iBFuNE`, `a6gcZ/`, `FOR_LATER_EMPTY_REMINDERS_BODY_NATIVE`, `FOR_LATER_EMPTY_REMINDERS_BODY_WEB`, `FOR_LATER_EMPTY_REMINDERS_TITLE`
-- Intent: `feature_or_setting_explanation`
-- Confidence: `high`
-- Rows: 7
-- Summary: 중요한 메시지에 나중에 다시 확인할 리마인더를 설정하고 Reminders 목록에서 관리하는 기능 문구입니다.
-- English: Copy for setting a reminder on an important message and managing it later from the Reminders list.
-- Evidence: 현재 localization은 Reminders 빈 상태, 우클릭·길게 누르기 안내, Remove Reminder, Bookmarks와 Nitro 연결 문구를 함께 포함하고 공개 Discord 도움말도 같은 흐름을 설명합니다.
-
-### Bookmarks and reminders separation
-
-- Keys: `NaRCXT`, `w1o+75`, `FOR_LATER_EMPTY_ALL_BODY_NATIVE`, `FOR_LATER_EMPTY_ALL_BODY_WEB`
+- Keys: `4IYwrw`, `M2Hj9s`, `PiPq7M`, `bBRdiB`
 - Intent: `feature_or_setting_explanation`
 - Confidence: `high`
 - Rows: 4
-- Summary: Bookmarks 빈 상태 안내에서 리마인더 설명이 빠지고, Reminders 안내가 별도 문구로 분리된 변경입니다.
-- English: A copy change that removes reminder instructions from the Bookmarks empty state as dedicated Reminders instructions are added separately.
-- Evidence: 같은 시점에 Bookmarks의 우클릭·길게 누르기 문구에서 reminder 절이 제거되고 별도 Reminders 제목·본문·삭제 동작이 추가됐습니다.
+- Summary: Nitro 프로필 스타일을 프리셋으로 미리 보거나 무작위 조합을 시험하는 화면의 라벨입니다.
+- English: Labels for previewing a Nitro profile-style preset or trying a random combination of profile customizations.
+- Evidence: 현재 Canary 프로필 문자열에서 profile preset, preview, Surprise Me, Nitro customizations가 같은 묶음으로 확인됩니다.
 
-### Vibegrations app builder
+### Waiting for Voice Server connection status
 
-- Keys: `s/ZOdr`, `psMGvL`, `blwjBG`, `onCPw6`, `ViaTTs`, `ikAiBJ`, `ahRdoJ`, `GYoWRk`, `0ce6LB`, `hOcVAj`
-- Intent: `feature_or_setting_explanation`
-- Confidence: `high`
-- Rows: 10
-- Summary: Vibegrations는 Discord 안에서 아이디어를 설명하고 서버용 앱 또는 Activity 프로젝트를 생성·빌드하는 실험적 제작 화면의 이름입니다.
-- English: Vibegrations is the name of an experimental creation surface for describing, generating, and building a server app or Discord Activity project inside Discord.
-- Evidence: 현재 클라이언트에 Vibegrations 프로젝트·게시 API, `conjuring` 길드 경로, `2026-07-vibegrations-guild` 실험이 함께 있고 같은 시점에 97개 빌더 문자열이 추가됐습니다.
-
-### Vibegrations preview server and permissions
-
-- Keys: `kxgA0e`, `SJUldG`, `ZYlNAm`, `BrIO8n`, `H/1a4G`
-- Intent: `server_or_permission_notice`
-- Confidence: `high`
-- Rows: 5
-- Summary: Vibegrations 앱 미리보기를 실행할 테스트 서버를 지정하고, 봇 권한이 부족할 때 다시 추가하도록 안내하는 문구입니다.
-- English: Copy for choosing a test server for a Vibegrations app preview and re-adding the bot when its requested permissions are missing.
-- Evidence: 같은 Vibegrations 묶음에 Preview Servers, preferred server, test bot, Needs Manage Channels, Missing permissions, re-add bot 안내가 함께 있습니다.
-
-### Vibegrations publishing and project lifecycle
-
-- Keys: `6L9Vwt`, `pb94Ix`, `fNP6Cd`, `MKjK9r`, `l7+3Cp`, `cqbvos`, `NmF939`
-- Intent: `error_or_blocked_action`
-- Confidence: `high`
-- Rows: 7
-- Summary: Vibegrations 프로젝트를 빌드·게시하거나, 실패 상태를 확인하고, 프로젝트를 영구 삭제하는 수명 주기 문구입니다.
-- English: Lifecycle copy for building and publishing a Vibegrations project, diagnosing failures, and permanently deleting the project.
-- Evidence: 동일한 Vibegrations 화면군이 build, preview, publish API와 Build/Publish 상태, Logs, Danger zone 및 비가역 삭제 경고를 함께 제공합니다.
-
-### Guild Rooms room selection
-
-- Keys: `4KcB5R`, `kmzWUc`, `Rqmi9/`
-- Intent: `feature_or_setting_explanation`
-- Confidence: `high`
-- Rows: 3
-- Summary: 서버의 Guild Rooms 기능에서 음성 공간이 사용할 방을 고르고 Living Room 같은 방 유형을 선택하는 화면 문구입니다.
-- English: Copy for choosing which room a voice space uses in the Guild Rooms feature, including a Living Room option.
-- Evidence: 현재 Living Room locale 묶음은 Choose a Room, 좌석·메모·식물 동작을 포함하고, 같은 시점의 `2026-06_guild_rooms` 수정은 multipleRoomsEnabled와 room variants를 유지합니다.
-
-### Age verification method errors
-
-- Keys: `1RD2jW`, `Bkmk4Y`, `b7VAIk`
-- Intent: `account_or_safety_notice`
-- Confidence: `high`
-- Rows: 3
-- Summary: 나이 확인 방법 목록을 불러오거나 선택한 인증 방식을 여는 데 실패했거나, 해당 방식이 아직 구현되지 않았다는 안내입니다.
-- English: Notices that age-verification methods could not be loaded, a selected method could not be opened, or that a verification flow is not implemented yet.
-- Evidence: 현재 age verification localization은 방법 선택, 영상 셀피, 신분증 스캔, Reload와 이 세 오류 문구를 한 묶음으로 제공합니다.
-
-### Mobile widget editing restriction
-
-- Keys: `kv8ULD`
-- Intent: `feature_or_setting_explanation`
+- Keys: `uQle7a`
+- Intent: `voice_video_or_device_issue`
 - Confidence: `high`
 - Rows: 1
-- Summary: Discord 모바일에서는 아직 위젯 편집을 지원하지 않으므로 웹이나 데스크톱 앱을 사용하라는 제한 안내입니다.
-- English: A limitation notice saying widget editing is not yet available on mobile and should be done in the web or desktop app.
-- Evidence: 문구 자체가 mobile, web, desktop을 직접 구분하며 현재 데이터에는 widget config editor와 application widget 관련 실험 기록이 함께 있습니다.
+- Summary: 음성 채널 연결 중 Discord가 음성 서버 응답을 기다리고 있음을 나타내는 연결 상태입니다.
+- English: A connection status indicating that Discord is waiting for the voice server while joining a voice channel.
+- Evidence: 현재 Canary 연결 상태 묶음과 같은 시점의 Awaiting Endpoint 삭제가 상태 이름 변경을 뒷받침합니다.
 
-### Nitro monthly Orbs promo removal
+### Vibegrations app editing, shipping, and deletion
 
-- Keys: `50J7mj`, `7igrTt`, `NU5ZId`, `xPfigP`
-- Intent: `quest_or_reward_status`
-- Confidence: `high`
-- Rows: 8
-- Summary: Nitro로 매월 Orbs를 받고 Shop의 룩에 쓰도록 안내하던 영어·한국어 프로모션 문구의 삭제 기록입니다.
-- English: A deletion record for English and Korean promotional copy about receiving monthly Orbs with Nitro and spending them on Shop looks.
-- Evidence: 2026-07-23에 네 key의 영어·한국어 8개 문구와 `2026-05-orbs-purchase-upsell-banner`, `2026-05-orbs-shop-upsell-banner` 실험이 같은 시간대에 삭제됐습니다.
-
-### Magic Builder creations
-
-- Keys: `2tYpRK`, `Bo5fE3`, `F2dRba`, `GnEJ3o`, `LcuTXC`, `oMDaqr`, `sPSPIs`, `TU9IGR`, `Xmvb23`, `YnAFtT`
+- Keys: `4hUJBy`, `6xTawd`, `KV+ICm`, `NkPaHG`, `QDGuNS`, `Z6F624`, `ahRdoJ`, `fYHrcD`, `kvcg+H`, `tqKZCi`, `uAMVJ4`
 - Intent: `feature_or_setting_explanation`
 - Confidence: `medium`
+- Rows: 11
+- Summary: Vibegrations 앱 프로젝트의 이름을 바꾸고, 게시하거나, 앱과 작업공간을 삭제하는 제작 화면 문구입니다.
+- English: Copy for renaming, publishing, or deleting an app project and its workspace in the Vibegrations creation surface.
+- Evidence: 동일 시점의 앱 수명주기 문자열 묶음과 현재 Vibegrations 길드 실험이 같은 제한적 제작 표면을 가리킵니다.
+
+### Custom Typing Indicator
+
+- Keys: `E5VRaj`, `LIcrQP`, `MiMvXU`, `PJmudq`, `ZDK4Nn`, `k6c2yP`, `l8CZ7+`, `lSBp2M`, `oZJRsx`, `pT+BVM`, `uGxDiu`, `yezU3E`
+- Intent: `feature_or_setting_explanation`
+- Confidence: `medium`
+- Rows: 12
+- Summary: 기본 입력 중 점 세 개 표시를 이모지·아바타·애니메이션으로 바꾸는 사용자 지정 입력 표시 기능의 문구입니다.
+- English: Copy for a Custom Typing Indicator that replaces the default three dots with emojis, an avatar, or animation.
+- Evidence: 동일 시점에 기능명, 설명, 이모지·애니메이션 제어, 상대방 노출 안내가 함께 추가되었습니다.
+
+### Nitro reward availability after paid subscription starts
+
+- Keys: `2S/5mX`, `rJbFM3`
+- Intent: `billing_or_subscription_issue`
+- Confidence: `high`
+- Rows: 4
+- Summary: 무료 체험 중에는 잠겨 있고 유료 Nitro 구독이 시작된 뒤 받을 수 있는 보상 상태 안내입니다.
+- English: A reward status explaining that the item stays locked until the paid Nitro subscription begins.
+- Evidence: 동일 시점의 상태·자격 문구와 공개 subscription reward eligibility API 이름이 유료 시작 시점 기준을 뒷받침합니다.
+
+### Nitro free Shop item claim
+
+- Keys: `F7Swt9`, `SlS71X`, `UvLTEv`, `qIVU1h`
+- Intent: `billing_or_subscription_issue`
+- Confidence: `high`
 - Rows: 10
-- Summary: Magic Builder는 아이디어를 설명해 App 프로젝트를 만들고 Your Creations에서 관리하는 제작 화면으로 보입니다.
-- English: Magic Builder appears to be a creation surface for describing an idea, producing an App project, and managing it under Your Creations.
-- Evidence: 같은 timestamp에 Magic Builder, Your Creations, App, 프로젝트 제목·수정 시각, 아이디어 입력, 게시 전 비공개, 삭제·접근 불가 안내가 함께 추가됐습니다.
+- Summary: Nitro 특전으로 무료 Shop 아이템을 받을 수 있으며 표시된 날짜 전까지 Shop에서 수령하라는 안내입니다.
+- English: A Nitro perk notice saying a free Shop item is ready and should be claimed from the Shop by the displayed date.
+- Evidence: 현재 Canary의 Nitro Home 문자열에 준비 완료·Shop 이동·수령 기한·특전 목록 문구가 함께 있습니다.
 
-## Deferred highlights
+### Overdue message reminders
 
-- `XhROZk` (ko): 또는 — `low_context_label`
-- `XhROZk` (en): or — `low_context_label`
-- `DWC99q` (en): Enabled — `low_context_label`
-- `DWC99q` (ko): 활성화됨 — `low_context_label`
-- `93KE7U` (en): Duck — `low_context_label`
-- `uNGhdg` (ko): 싫어요 — `low_context_label`
-- `7iRs51` (ko): 좋아요 — `low_context_label`
-- `0JYT98` (ko): {count}개 음향 숨기기 — `low_context_label`
-- `KUwsC0` (en): Progress — `low_context_label`
-- `5LcHT0` (en): April 2026 — `low_context_label`
-- `5LcHT0` (en): April 2026 — `low_context_label`
-- `KUwsC0` (ko): 진행 상황 — `low_context_label`
-- `5LcHT0` (ko): 2026년 4월 — `low_context_label`
+- Keys: `yBmFPA`
+- Intent: `feature_or_setting_explanation`
+- Confidence: `high`
+- Rows: 2
+- Summary: 설정한 확인 시간이 지난 Discord 메시지 리마인더의 개수를 표시하는 문구입니다.
+- English: A count of Discord message reminders whose scheduled review time has already passed.
+- Evidence: 동일 시점의 overdue count와 기존 Reminders 제목·삭제 동작·Bookmarks 분리 문자열이 같은 기능을 확인합니다.
 
-The JSON report retains all 429 deferred entries with checked context and next-check hints.
+### Profile Widgets block editor
+
+- Keys: `+VhwRe`, `7bPRjd`, `9AY+/x`, `Li5ivv`, `RyK5Ww`, `fQqXGl`, `g2jVww`, `i3vRzP`, `mZddSK`
+- Intent: `feature_or_setting_explanation`
+- Confidence: `high`
+- Rows: 14
+- Summary: Discord 프로필 Board에 위젯 블록을 만들고 필드·이미지·레이아웃을 편집하는 도구의 라벨입니다.
+- English: Labels for building Profile Widget blocks and editing their fields, images, and layout on a Discord profile Board.
+- Evidence: 현재 Canary Profile Widgets 문자열 묶음에 블록·필드·이미지·레이아웃 편집 라벨이 직접 함께 확인됩니다.
+
+### Clips Gallery and latest clips
+
+- Keys: `JeTeAF`, `zY8Ghg`
+- Intent: `feature_or_setting_explanation`
+- Confidence: `medium`
+- Rows: 2
+- Summary: Discord Clips를 모아 보거나 최신 클립을 표시하는 갤러리·목록 라벨입니다.
+- English: Gallery and list labels for browsing Discord Clips or showing the latest captured clips.
+- Evidence: 현재 Canary에서 Clips Gallery가 Profile Widgets 문자열 옆에 있고, 기존 Clips API·실험 및 최신 클립 문구가 같은 기능명을 뒷받침합니다.
+
+### Call of Duty: MW4 Nitro Reward
+
+- Keys: `+FvISQ`, `6vVfeK`, `Dkm10r`, `IcD/7p`, `QzRqcq`, `RuZS+B`, `YJsqDS`, `fcopjf`, `hworR+`, `ieA3V0`, `kL6q6w`, `nsmhS2`
+- Intent: `quest_or_reward_status`
+- Confidence: `medium`
+- Rows: 12
+- Summary: Nitro Rewards에서 Call of Duty: MW4 얼리 액세스 베타용 일회성 코드를 받고 사용하는 프로모션 문구입니다.
+- English: Promotion copy for claiming and redeeming a one-time Call of Duty: MW4 Early Access Beta code through Nitro Rewards.
+- Evidence: 동일 시점의 26개 MW4 보상 문자열이 전체 수령·사용·종료 흐름을 만들며, 공개 Call of Duty 공식 페이지는 베타 일정과 코드 사용 방식을 보조적으로 확인합니다.
+
+## Deferred
+
+- Carry-forward entries rechecked: 429
+- New-window entries deferred: 85
+- `bulk_deleted_campaign_copy_not_selected`: 169
+- `new_window_not_selected_within_run_cap`: 78
+- `vibegrations_cluster_cap_not_selected`: 75
+- `low_context_label`: 53
+- `current_translation_or_copy_not_selected`: 49
+- `deleted_without_current_consumer`: 47
+- `deleted_campaign_or_copy_not_selected`: 19
+- `deleted_replaced_copy`: 11
+- `translation_polish_low_search_intent`: 5
+- `copy_polish_or_context_not_selected`: 4
+- `internal_or_low_public_context`: 2
+- `placeholder_low_context`: 1
+- `deleted_low_context_label`: 1
+
+Representative low-context carry-forwards remain deferred:
+
+- `93KE7U` (`Duck`): exact product interaction remains unconfirmed.
+- `0JYT98` (`{count}개 음향 숨기기`): exact product interaction remains unconfirmed.
+- `uNGhdg` (`싫어요`): exact product interaction remains unconfirmed.
+- `7iRs51` (`좋아요`): exact product interaction remains unconfirmed.
+- `XhROZk` (`or / 또는`): exact product interaction remains unconfirmed.
 
 ## Search signals
 
-Public Google results were used only as secondary signals. Current localization, bundle consumers, experiments, and report evidence remained authoritative.
+- Search Console was not used.
+- Public search titles and snippets were secondary signals only.
+- Official Call of Duty pages confirm the MW4 beta and code-redemption model, but not the scope of a Discord/Nitro offer.
+- No relevant official Discord result was found for Custom Typing Indicator or the free Shop item copy.
 
-- `Discord Good Vibegrations app builder` — no_relevant_public_result: no relevant public result
-- `site:discord.com game servers Discord Shockbyte` — relevant_official_discord_result: Game Servers — Discord
-- `Discord message reminders bookmarks Nitro` — relevant_official_discord_result: Message Bookmarks and Reminders — Discord
-- `Discord Guild Rooms Living Room` — discord_specific_unofficial_result: Discord is adding a new view to voice channels called Living Room
+## Validation and publish
 
-## Validation
+- Status: `pending`
+- `pending` — required JSON syntax checks
+- `pending` — 80 selected analysis-row changes
+- `pending` — history/source/web full-row and annotation parity
+- `pending` — paired required-field and English-language checks
+- `pending` — scoped private-path, token, SEO, and overclaim scan
+- `pending` — public and private repository security tests
+- `pending` — git diff --check
+- `pending` — data commit pushed to origin/main
 
-Status: `passed`
-Completed: `2026-07-24T09:15:54.682Z`
+- Commit: pending validation and publish
 
-- `python3 -m json.tool data/web/meta.json`: passed
-- `python3 -m json.tool data/web/strings.ko.json`: passed
-- `python3 -m json.tool data/web/strings.en.json`: passed
-- `python3 -m json.tool data/latest_changes.json`: passed
-- `python3 -m json.tool data/reports/string-context/latest.json`: passed
-- `python3 -m json.tool data/reports/string-context/2026-07-24.json`: passed
-- `python3 -m json.tool data/history.json`: passed
-- `262 source rows imported without core payload changes`: passed
-- `80 selected analysis-row changes`: passed
-- `history/source/web full-row and annotation parity`: passed
-- `80-row paired required-field and English-language checks`: passed
-- `analysis-only tracked web comparison`: passed
-- `scoped private-path, token, SEO, and overclaim scan`: passed
-- `report pointer parity`: passed
-- `compact tracked web JSON`: passed
-- `git diff --check`: passed
-- `data commit pushed to origin/main`: passed
+## Security/privacy impact
 
-## Commits
-
-- `abe54fe9` Add July 24 string context interpretations — pushed
+No trust boundary, collection field, storage recipient, retention rule, deletion path, or access control changed. This run adds only public product-string interpretation metadata and report artifacts; it does not add Discord user content, identifiers, credentials, private runner state, or new external recipients.
