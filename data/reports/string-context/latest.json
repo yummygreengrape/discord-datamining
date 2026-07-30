@@ -1,66 +1,228 @@
 {
-  "generated_at": "2026-07-28T09:12:22.356Z",
+  "generated_at": "2026-07-30T09:14:41.320Z",
   "period": {
-    "start": "2026-07-24T16:47:37Z",
-    "end": "2026-07-28T06:08:46.953457+00:00",
-    "timezone_note": "Run date is 2026-07-28 KST. The ignored public history had 52,760 rows while the current private source and tracked web datasets had 52,891 rows; the public history was synchronized before annotation."
+    "start": "2026-07-25T23:20:03Z",
+    "end": "2026-07-30T07:28:22.103159+00:00",
+    "source_cutoff": "2026-07-28T06:08:46.953457+00:00",
+    "timezone_note": "Run date is 2026-07-30 KST. The ignored public history snapshot was behind the current source by 115 rows and was synchronized before annotation; two earlier Reset Favorites rows were promoted from the deferred set."
   },
-  "build_hash": "f570ed9078bb26acbe317b9e471d1245b09e50c8",
+  "build_hash": "030eff063637fed723fcec3c381808b76a5b75f8",
   "counts": {
-    "clusters": 11,
+    "clusters": 16,
     "annotated_strings": 80,
     "newly_annotated_strings": 80,
     "refreshed_analysis_strings": 0,
     "annotated_file_rows": 160,
-    "deferred": 514,
-    "new_history_rows_after_cutoff": 165,
-    "new_window_annotated_strings": 80,
-    "carry_forward_annotated_strings": 0,
-    "promoted_deferred_strings": 0,
+    "deferred": 781,
+    "new_history_rows_after_cutoff": 347,
+    "new_window_annotated_strings": 78,
+    "carry_forward_annotated_strings": 2,
+    "promoted_deferred_strings": 2,
     "restored_public_annotations": 0,
     "latest_changes_string_context_keys": 0,
     "history_rows_updated": 80,
-    "history_rows_imported_after_cutoff": 131,
+    "history_rows_imported_after_cutoff": 115,
     "history_build_header_synchronized": true,
-    "web_en_rows_updated": 68,
-    "web_ko_rows_updated": 12,
-    "carry_forward_deferred": 429,
-    "new_window_deferred": 85,
-    "total_annotated_history_rows_after_run": 530,
-    "total_unique_annotated_identities_after_run": 518
+    "web_en_rows_updated": 42,
+    "web_ko_rows_updated": 38,
+    "carry_forward_deferred": 512,
+    "new_window_deferred": 269,
+    "total_annotated_history_rows_after_run": 610,
+    "total_unique_annotated_identities_after_run": 589,
+    "selected_unique_identity_count": 71
   },
   "clusters": [
     {
-      "id": "game-server-updated-copy",
-      "title": "Game Servers creation, limits, and plan timing",
+      "id": "clips-editing-quality",
+      "title": "Clips editing, audio, text, and quality controls",
       "keys": [
-        "34GMP9",
+        "/VVQKJ",
+        "8bZyov",
+        "GtvDbf",
+        "JrcRaE",
+        "KRnA2D",
+        "LYpz7y",
+        "ai9fWO",
+        "h8DSx/",
+        "huZ6Mm",
+        "iQZQyA",
+        "v2jEIc",
+        "zSN9vp"
+      ],
+      "intent_type": "feature_or_setting_explanation",
+      "confidence": "medium",
+      "related_terms": [
+        "Edit Clip",
+        "Clip Info",
+        "Add text",
+        "Soundboard",
+        "Speaker",
+        "Stroke color",
+        "Clip Quality"
+      ],
+      "source_context": "현재 Canary localization이 편집 라벨을 한 Clips 묶음에 두고, Clip Quality 설명과 Clips 관련 실험들이 같은 제품 표면을 뒷받침합니다.",
+      "summary": "Discord Clips에서 텍스트·오디오 요소를 편집하거나 녹화 화질을 정하는 화면의 라벨입니다.",
+      "summary_en": "Labels for editing text and audio elements in Discord Clips or choosing recording quality.",
+      "annotated_count": 14
+    },
+    {
+      "id": "favorites-channels-dms",
+      "title": "Channel and DM Favorites, Nitro access, and reset",
+      "keys": [
+        "/x2jT7",
+        "0lHa0Z",
+        "0nZZEk",
+        "A3ZjbM",
+        "YkET6R",
+        "ZzcwNk",
+        "qJUI2v"
+      ],
+      "intent_type": "feature_or_setting_explanation",
+      "confidence": "high",
+      "related_terms": [
+        "Favorites",
+        "Add to Favorites",
+        "Get Nitro",
+        "Reset Favorites",
+        "Hide Favorites",
+        "channels",
+        "DMs"
+      ],
+      "source_context": "현재 Canary 소비자는 Favorites 코치마크에서 Add to Favorites와 Get Nitro를 자격에 따라 나누며, `2026-01-favorites-server` 실험과 초기화 문자열이 같은 표면을 확인합니다.",
+      "summary": "자주 쓰는 채널과 DM을 Favorites에 고정하고, 필요하면 목록을 초기화하는 기능 안내입니다.",
+      "summary_en": "A feature for pinning frequently used channels and DMs in Favorites and resetting the list when needed.",
+      "annotated_count": 12
+    },
+    {
+      "id": "favorite-gif-search",
+      "title": "Favorite GIF search",
+      "keys": [
+        "+Kakw+",
+        "ZH4o6l"
+      ],
+      "intent_type": "empty_state_or_navigation",
+      "confidence": "high",
+      "related_terms": [
+        "Search Favorites",
+        "favorite GIFs",
+        "GIF picker",
+        "search results",
+        "Tenor"
+      ],
+      "source_context": "현재 Canary GIF 검색 소비자가 Favorites 결과 유형에서 두 문자열을 직접 사용합니다.",
+      "summary": "Discord GIF 선택기에서 즐겨찾기한 GIF만 검색할 때 사용하는 검색창과 결과 없음 문구입니다.",
+      "summary_en": "The search field and empty state used when searching only favorited GIFs in Discord's GIF picker.",
+      "annotated_count": 2
+    },
+    {
+      "id": "profile-widget-game-stats",
+      "title": "Profile Widgets game discovery and Game Stats",
+      "keys": [
+        "+p0UgM",
+        "4r2FsW",
+        "EKR8Ps",
+        "NpchGq",
+        "Rpf6Ak",
+        "bKOzux",
+        "fBRUk1",
+        "mW75GT",
+        "mcdIFp",
+        "r/EUap"
+      ],
+      "intent_type": "feature_or_setting_explanation",
+      "confidence": "high",
+      "related_terms": [
+        "Profile Widgets",
+        "Game Stats",
+        "Showcase",
+        "Interests",
+        "Search games",
+        "Favorite Game",
+        "Connect Account"
+      ],
+      "source_context": "현재 Canary localization과 Profile Widgets 저장 소비자가 게임 검색·카테고리·통계 위젯을 같은 프로필 편집 흐름에 둡니다.",
+      "summary": "프로필 위젯에서 게임을 찾고 Game Stats·Showcase·Interests 위젯을 추가하는 선택 화면의 문구입니다.",
+      "summary_en": "Copy for finding games and adding Game Stats, Showcase, or Interests widgets to a Discord profile.",
+      "annotated_count": 19
+    },
+    {
+      "id": "connection-orbs",
+      "title": "Game account relinking and Discord Orbs",
+      "keys": [
+        "DfSSdL",
+        "qV9zT6",
+        "wUXupS"
+      ],
+      "intent_type": "feature_or_setting_explanation",
+      "confidence": "high",
+      "related_terms": [
+        "Connection changes",
+        "Update Connection",
+        "Linked Roles",
+        "in-game social features",
+        "Discord Orbs",
+        "Link account"
+      ],
+      "source_context": "현재 Canary 문자열이 연결 갱신·Linked Roles·Discord Orbs를 같은 묶음에 두며, 영어 수정과 한국어 번역이 동일한 의미를 확인합니다.",
+      "summary": "외부 게임 계정 연결을 새 소셜 기능용으로 갱신하고, 일부 흐름에서 Discord Orbs를 주는 안내입니다.",
+      "summary_en": "A prompt to update an external game-account link for new social features, with Discord Orbs in some variants.",
+      "annotated_count": 5
+    },
+    {
+      "id": "reminders",
+      "title": "Message Reminders, overdue items, and limit reached",
+      "keys": [
+        "AE4yja",
+        "Anr1Dg",
+        "a6gcZ/",
+        "fRSRc0",
+        "iBFuNE",
+        "yBmFPA"
+      ],
+      "intent_type": "feature_or_setting_explanation",
+      "confidence": "high",
+      "related_terms": [
+        "Reminders",
+        "overdue reminders",
+        "Remove Reminder",
+        "limit reached",
+        "Bookmarks",
+        "message follow-up"
+      ],
+      "source_context": "현재 Canary의 Reminders 제목·생성·제거·기한 초과·한도 문자열이 같은 메시지 후속 확인 기능을 직접 구성합니다.",
+      "summary": "Discord 메시지에 나중 확인할 리마인더를 만들고, 기한 초과·빈 목록·최대 개수 상태를 관리하는 안내입니다.",
+      "summary_en": "Copy for creating Discord message reminders and handling overdue, empty-list, and maximum-count states.",
+      "annotated_count": 6
+    },
+    {
+      "id": "game-servers-ko",
+      "title": "Game Servers Korean creation, limits, and plan timing",
+      "keys": [
+        "2zdDw5",
         "6TgadG",
-        "CrCSF3",
-        "FEWMXW",
+        "7n6Qq+",
+        "H9ti8H",
         "Yi+FzV",
-        "xMpGuO",
-        "yUWVlo"
+        "xMpGuO"
       ],
       "intent_type": "billing_or_subscription_issue",
       "confidence": "high",
       "related_terms": [
         "Game Servers",
-        "Host your own game server",
-        "View Game Server",
-        "Upgrade",
-        "Downgrade",
         "Shop",
+        "hosted server",
+        "reactivate subscription",
+        "Downgrade",
         "server limit"
       ],
-      "source_context": "현재 Canary localization과 Game Server Pricing 실험에 생성·관리·플랜·제한 문구가 함께 확인됩니다.",
-      "summary": "Discord Shop의 Game Servers에서 서버를 만들고 확인하거나 플랜을 바꿀 때 보이는 문구입니다.",
-      "summary_en": "Copy shown when creating, viewing, or changing a hosted game server from Discord's Shop.",
-      "annotated_count": 8
+      "source_context": "현재 Canary의 한·영 Game Servers localization과 Game Server Pricing 실험이 생성·관리·플랜·제한 문구를 같은 표면에 둡니다.",
+      "summary": "Discord Shop의 Game Servers에서 서버를 만들고 관리하거나 플랜·구독 상태를 바꿀 때 보이는 한국어 안내입니다.",
+      "summary_en": "Korean copy shown when creating, managing, or changing the plan or subscription state of a hosted Game Server in Discord's Shop.",
+      "annotated_count": 6
     },
     {
-      "id": "nitro-profile-style-presets",
-      "title": "Nitro profile style presets",
+      "id": "profile-styles-ko",
+      "title": "Nitro profile style presets in Korean",
       "keys": [
         "4IYwrw",
         "M2Hj9s",
@@ -76,100 +238,14 @@
         "Nitro customizations",
         "profile preview"
       ],
-      "source_context": "현재 Canary 프로필 문자열에서 profile preset, preview, Surprise Me, Nitro customizations가 같은 묶음으로 확인됩니다.",
-      "summary": "Nitro 프로필 스타일을 프리셋으로 미리 보거나 무작위 조합을 시험하는 화면의 라벨입니다.",
-      "summary_en": "Labels for previewing a Nitro profile-style preset or trying a random combination of profile customizations.",
+      "source_context": "현재 Canary의 한국어 프로필 문자열이 profile preset, preview, Profile Styles와 Nitro customizations를 한 묶음으로 확인합니다.",
+      "summary": "Nitro 프로필 스타일을 프리셋으로 미리 보거나 무작위 조합을 시험하는 한국어 라벨입니다.",
+      "summary_en": "Korean labels for previewing a Nitro profile-style preset or trying a random combination of customizations.",
       "annotated_count": 4
     },
     {
-      "id": "voice-server-waiting-status",
-      "title": "Waiting for Voice Server connection status",
-      "keys": [
-        "uQle7a"
-      ],
-      "intent_type": "voice_video_or_device_issue",
-      "confidence": "high",
-      "related_terms": [
-        "Waiting for Voice Server",
-        "RTC Connecting",
-        "Checking Route",
-        "No Route",
-        "Voice Connected",
-        "Awaiting Endpoint"
-      ],
-      "source_context": "현재 Canary 연결 상태 묶음과 같은 시점의 Awaiting Endpoint 삭제가 상태 이름 변경을 뒷받침합니다.",
-      "summary": "음성 채널 연결 중 Discord가 음성 서버 응답을 기다리고 있음을 나타내는 연결 상태입니다.",
-      "summary_en": "A connection status indicating that Discord is waiting for the voice server while joining a voice channel.",
-      "annotated_count": 1
-    },
-    {
-      "id": "vibegrations-app-lifecycle",
-      "title": "Vibegrations app editing, shipping, and deletion",
-      "keys": [
-        "4hUJBy",
-        "6xTawd",
-        "KV+ICm",
-        "NkPaHG",
-        "QDGuNS",
-        "Z6F624",
-        "ahRdoJ",
-        "fYHrcD",
-        "kvcg+H",
-        "tqKZCi",
-        "uAMVJ4"
-      ],
-      "intent_type": "feature_or_setting_explanation",
-      "confidence": "medium",
-      "related_terms": [
-        "Vibegrations",
-        "Good Vibegrations",
-        "App Name",
-        "Ship it",
-        "Production published",
-        "Delete App",
-        "workspace"
-      ],
-      "source_context": "동일 시점의 앱 수명주기 문자열 묶음과 현재 Vibegrations 길드 실험이 같은 제한적 제작 표면을 가리킵니다.",
-      "summary": "Vibegrations 앱 프로젝트의 이름을 바꾸고, 게시하거나, 앱과 작업공간을 삭제하는 제작 화면 문구입니다.",
-      "summary_en": "Copy for renaming, publishing, or deleting an app project and its workspace in the Vibegrations creation surface.",
-      "annotated_count": 11
-    },
-    {
-      "id": "custom-typing-indicator",
-      "title": "Custom Typing Indicator",
-      "keys": [
-        "E5VRaj",
-        "LIcrQP",
-        "MiMvXU",
-        "PJmudq",
-        "ZDK4Nn",
-        "k6c2yP",
-        "l8CZ7+",
-        "lSBp2M",
-        "oZJRsx",
-        "pT+BVM",
-        "uGxDiu",
-        "yezU3E"
-      ],
-      "intent_type": "feature_or_setting_explanation",
-      "confidence": "medium",
-      "related_terms": [
-        "Custom Typing Indicator",
-        "Typing Suggestion",
-        "is yapping",
-        "Emojis",
-        "Animation",
-        "avatar",
-        "three dots"
-      ],
-      "source_context": "동일 시점에 기능명, 설명, 이모지·애니메이션 제어, 상대방 노출 안내가 함께 추가되었습니다.",
-      "summary": "기본 입력 중 점 세 개 표시를 이모지·아바타·애니메이션으로 바꾸는 사용자 지정 입력 표시 기능의 문구입니다.",
-      "summary_en": "Copy for a Custom Typing Indicator that replaces the default three dots with emojis, an avatar, or animation.",
-      "annotated_count": 12
-    },
-    {
-      "id": "nitro-reward-delayed-until-paid",
-      "title": "Nitro reward availability after paid subscription starts",
+      "id": "nitro-reward-ko",
+      "title": "Nitro reward availability after paid subscription starts in Korean",
       "keys": [
         "2S/5mX",
         "rJbFM3"
@@ -183,860 +259,957 @@
         "free trial",
         "reward eligibility"
       ],
-      "source_context": "동일 시점의 상태·자격 문구와 공개 subscription reward eligibility API 이름이 유료 시작 시점 기준을 뒷받침합니다.",
-      "summary": "무료 체험 중에는 잠겨 있고 유료 Nitro 구독이 시작된 뒤 받을 수 있는 보상 상태 안내입니다.",
-      "summary_en": "A reward status explaining that the item stays locked until the paid Nitro subscription begins.",
-      "annotated_count": 4
+      "source_context": "같이 추가된 한국어 상태·자격 문구와 기존 영어 흐름이 유료 구독 시작 조건을 직접 확인합니다.",
+      "summary": "무료 체험 중에는 잠겨 있고 유료 Nitro 구독이 시작된 뒤 받을 수 있는 보상의 한국어 상태 안내입니다.",
+      "summary_en": "Korean reward-status copy explaining that an item stays locked until the paid Nitro subscription begins.",
+      "annotated_count": 2
     },
     {
-      "id": "nitro-free-shop-item",
-      "title": "Nitro free Shop item claim",
+      "id": "nitro-shop-ko",
+      "title": "Nitro free Shop item claim in Korean",
       "keys": [
-        "F7Swt9",
         "SlS71X",
-        "UvLTEv",
         "qIVU1h"
       ],
       "intent_type": "billing_or_subscription_issue",
       "confidence": "high",
       "related_terms": [
-        "free Shop item",
-        "Go to Shop",
-        "claim by date",
         "Nitro Home",
-        "Nitro Perks"
+        "free Shop item",
+        "claim by date",
+        "Go to Shop",
+        "Nitro perks"
       ],
-      "source_context": "현재 Canary의 Nitro Home 문자열에 준비 완료·Shop 이동·수령 기한·특전 목록 문구가 함께 있습니다.",
-      "summary": "Nitro 특전으로 무료 Shop 아이템을 받을 수 있으며 표시된 날짜 전까지 Shop에서 수령하라는 안내입니다.",
-      "summary_en": "A Nitro perk notice saying a free Shop item is ready and should be claimed from the Shop by the displayed date.",
-      "annotated_count": 10
-    },
-    {
-      "id": "overdue-message-reminders",
-      "title": "Overdue message reminders",
-      "keys": [
-        "yBmFPA"
-      ],
-      "intent_type": "feature_or_setting_explanation",
-      "confidence": "high",
-      "related_terms": [
-        "overdue reminders",
-        "Message Reminders",
-        "Bookmarks",
-        "Inbox",
-        "Remove Reminder"
-      ],
-      "source_context": "동일 시점의 overdue count와 기존 Reminders 제목·삭제 동작·Bookmarks 분리 문자열이 같은 기능을 확인합니다.",
-      "summary": "설정한 확인 시간이 지난 Discord 메시지 리마인더의 개수를 표시하는 문구입니다.",
-      "summary_en": "A count of Discord message reminders whose scheduled review time has already passed.",
+      "source_context": "현재 Canary의 한국어 준비 완료·수령 기한과 영어 Shop 이동·Nitro 특전 문자열이 같은 수령 흐름을 구성합니다.",
+      "summary": "Nitro 특전으로 무료 Shop 아이템이 준비되었고 표시된 날짜 전까지 수령하라는 한국어 안내입니다.",
+      "summary_en": "Korean Nitro-perk copy saying a free Shop item is ready and should be claimed by the displayed date.",
       "annotated_count": 2
     },
     {
-      "id": "profile-widgets-block-editor",
-      "title": "Profile Widgets block editor",
+      "id": "voice-server-ko",
+      "title": "Waiting for Voice Server in Korean",
       "keys": [
-        "+VhwRe",
-        "7bPRjd",
-        "9AY+/x",
-        "Li5ivv",
-        "RyK5Ww",
-        "fQqXGl",
-        "g2jVww",
-        "i3vRzP",
-        "mZddSK"
+        "uQle7a"
       ],
-      "intent_type": "feature_or_setting_explanation",
+      "intent_type": "voice_video_or_device_issue",
+      "confidence": "high",
+      "related_terms": [
+        "Waiting for Voice Server",
+        "Connecting",
+        "RTC Connecting",
+        "Checking Route",
+        "No Route",
+        "Voice Connected"
+      ],
+      "source_context": "현재 Canary의 연결 상태 소비자가 `AWAITING_ENDPOINT`를 이 문구에 직접 매핑합니다.",
+      "summary": "음성 채널 연결 중 Discord가 음성 서버 응답을 기다리고 있음을 나타내는 한국어 연결 상태입니다.",
+      "summary_en": "A Korean connection status indicating that Discord is waiting for the voice server while joining a voice channel.",
+      "annotated_count": 1
+    },
+    {
+      "id": "profile-widget-mobile-ko",
+      "title": "Profile Widget editing unavailable on mobile in Korean",
+      "keys": [
+        "kv8ULD"
+      ],
+      "intent_type": "error_or_blocked_action",
       "confidence": "high",
       "related_terms": [
         "Profile Widgets",
-        "Board",
-        "Add Block",
-        "Add Field",
-        "Add Image",
-        "Hero",
-        "Contained",
-        "Layout"
+        "widget editing",
+        "mobile",
+        "web app",
+        "desktop app"
       ],
-      "source_context": "현재 Canary Profile Widgets 문자열 묶음에 블록·필드·이미지·레이아웃 편집 라벨이 직접 함께 확인됩니다.",
-      "summary": "Discord 프로필 Board에 위젯 블록을 만들고 필드·이미지·레이아웃을 편집하는 도구의 라벨입니다.",
-      "summary_en": "Labels for building Profile Widget blocks and editing their fields, images, and layout on a Discord profile Board.",
-      "annotated_count": 14
+      "source_context": "현재 Canary의 Profile Widgets localization이 모바일 제한과 웹·데스크톱 대안을 한 문구에서 직접 확인합니다.",
+      "summary": "모바일에서는 Profile Widget 편집을 아직 할 수 없고 웹이나 데스크톱 앱을 사용하라는 한국어 제한 안내입니다.",
+      "summary_en": "A Korean notice that Profile Widget editing is not yet available on mobile and should be done on web or desktop.",
+      "annotated_count": 1
     },
     {
-      "id": "clips-gallery-and-latest",
-      "title": "Clips Gallery and latest clips",
+      "id": "clips-gallery-ko",
+      "title": "Clips Gallery in Korean",
       "keys": [
-        "JeTeAF",
         "zY8Ghg"
       ],
       "intent_type": "feature_or_setting_explanation",
       "confidence": "medium",
       "related_terms": [
         "Clips Gallery",
-        "Latest Clips",
         "Discord Clips",
-        "profile widget",
-        "captured clips"
+        "Profile Widgets",
+        "captured clips",
+        "latest clips"
       ],
-      "source_context": "현재 Canary에서 Clips Gallery가 Profile Widgets 문자열 옆에 있고, 기존 Clips API·실험 및 최신 클립 문구가 같은 기능명을 뒷받침합니다.",
-      "summary": "Discord Clips를 모아 보거나 최신 클립을 표시하는 갤러리·목록 라벨입니다.",
-      "summary_en": "Gallery and list labels for browsing Discord Clips or showing the latest captured clips.",
-      "annotated_count": 2
+      "source_context": "현재 Canary 소비자가 `CLIPS_GALLERY` 위젯 유형을 이 한국어 localization 키에 직접 연결합니다.",
+      "summary": "Discord Clips를 모아 보여 주는 갤러리 또는 프로필 위젯의 한국어 라벨입니다.",
+      "summary_en": "The Korean label for a gallery or profile widget that collects Discord Clips.",
+      "annotated_count": 1
     },
     {
-      "id": "mw4-nitro-reward",
-      "title": "Call of Duty: MW4 Nitro Reward",
+      "id": "nitro-orbs-storefront",
+      "title": "Nitro-exclusive storefront items purchasable with Orbs",
       "keys": [
-        "+FvISQ",
-        "6vVfeK",
-        "Dkm10r",
-        "IcD/7p",
-        "QzRqcq",
-        "RuZS+B",
-        "YJsqDS",
-        "fcopjf",
-        "hworR+",
-        "ieA3V0",
-        "kL6q6w",
-        "nsmhS2"
+        "hxYr9D"
       ],
       "intent_type": "quest_or_reward_status",
       "confidence": "medium",
       "related_terms": [
-        "Nitro Rewards",
-        "Call of Duty: MW4",
-        "Early Access Beta",
-        "Claim Reward",
-        "one-time code",
-        "redeem",
-        "expires"
+        "Nitro Exclusive",
+        "Discord Orbs",
+        "storefront",
+        "application items",
+        "while supplies last",
+        "end date"
       ],
-      "source_context": "동일 시점의 26개 MW4 보상 문자열이 전체 수령·사용·종료 흐름을 만들며, 공개 Call of Duty 공식 페이지는 베타 일정과 코드 사용 방식을 보조적으로 확인합니다.",
-      "summary": "Nitro Rewards에서 Call of Duty: MW4 얼리 액세스 베타용 일회성 코드를 받고 사용하는 프로모션 문구입니다.",
-      "summary_en": "Promotion copy for claiming and redeeming a one-time Call of Duty: MW4 Early Access Beta code through Nitro Rewards.",
-      "annotated_count": 12
+      "source_context": "현재 Canary storefront localization과 같은 시점의 Orbs 배너 실험이 Nitro 전용·재고·종료일 조건을 함께 확인합니다.",
+      "summary": "Nitro 회원이 재고와 종료 기한이 남아 있는 동안 특정 앱 아이템을 Orbs로 받을 수 있다는 배너입니다.",
+      "summary_en": "A banner saying Nitro members can get selected application items with Orbs while supply and time remain.",
+      "annotated_count": 1
+    },
+    {
+      "id": "clips-timeline-comments",
+      "title": "Clips player timeline comments",
+      "keys": [
+        "XfP4bO"
+      ],
+      "intent_type": "feature_or_setting_explanation",
+      "confidence": "high",
+      "related_terms": [
+        "Timeline comments",
+        "Clips player",
+        "speaking indicators",
+        "clip timeline",
+        "HAS_TIMELINE_COMMENTS"
+      ],
+      "source_context": "현재 Canary Clips 플레이어 소비자가 `HAS_TIMELINE_COMMENTS` 플래그와 이 localization 키를 직접 연결합니다.",
+      "summary": "Discord Clips 플레이어에서 타임라인 댓글 표시를 켜고 끄는 옵션의 라벨입니다.",
+      "summary_en": "The label for toggling timeline comments in the Discord Clips player.",
+      "annotated_count": 1
+    },
+    {
+      "id": "verification-method-errors-ko",
+      "title": "Verification method loading and availability errors in Korean",
+      "keys": [
+        "1RD2jW",
+        "Bkmk4Y",
+        "b7VAIk"
+      ],
+      "intent_type": "account_or_safety_notice",
+      "confidence": "high",
+      "related_terms": [
+        "verification methods",
+        "try again",
+        "open method",
+        "flow unavailable",
+        "account verification"
+      ],
+      "source_context": "현재 Canary 한국어 localization에서 세 오류가 verification method와 flow 문구로 함께 확인되며, 기존 영어 키도 같은 상태 구분을 사용합니다.",
+      "summary": "인증 방법을 불러오거나 열 수 없거나, 해당 인증 절차가 아직 지원되지 않을 때 보이는 한국어 상태 안내입니다.",
+      "summary_en": "Korean status copy shown when verification methods cannot be loaded or opened, or when a verification flow is not yet supported.",
+      "annotated_count": 3
     }
   ],
   "annotated_strings": [
     {
-      "key": "JeTeAF",
-      "lang": "ko",
+      "key": "YkET6R",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-25T23:20:03Z",
+      "value": "Reset Favorites",
+      "change": "new_analysis",
+      "cluster": "favorites-channels-dms",
+      "window": "carry_forward"
+    },
+    {
+      "key": "ZzcwNk",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-25T23:20:03Z",
+      "value": "Empties Favorites and restores its first-run state.",
+      "change": "new_analysis",
+      "cluster": "favorites-channels-dms",
+      "window": "carry_forward"
+    },
+    {
+      "key": "/VVQKJ",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Soundboard",
+      "change": "new_analysis",
+      "cluster": "clips-editing-quality",
+      "window": "new"
+    },
+    {
+      "key": "GtvDbf",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Text settings",
+      "change": "new_analysis",
+      "cluster": "clips-editing-quality",
+      "window": "new"
+    },
+    {
+      "key": "JrcRaE",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Clip Info",
+      "change": "new_analysis",
+      "cluster": "clips-editing-quality",
+      "window": "new"
+    },
+    {
+      "key": "KRnA2D",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Audio",
+      "change": "new_analysis",
+      "cluster": "clips-editing-quality",
+      "window": "new"
+    },
+    {
+      "key": "LYpz7y",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Remove Text",
+      "change": "new_analysis",
+      "cluster": "clips-editing-quality",
+      "window": "new"
+    },
+    {
+      "key": "ai9fWO",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Speaker",
+      "change": "new_analysis",
+      "cluster": "clips-editing-quality",
+      "window": "new"
+    },
+    {
+      "key": "huZ6Mm",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Stroke width",
+      "change": "new_analysis",
+      "cluster": "clips-editing-quality",
+      "window": "new"
+    },
+    {
+      "key": "iQZQyA",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Stroke color",
+      "change": "new_analysis",
+      "cluster": "clips-editing-quality",
+      "window": "new"
+    },
+    {
+      "key": "v2jEIc",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Add text here",
+      "change": "new_analysis",
+      "cluster": "clips-editing-quality",
+      "window": "new"
+    },
+    {
+      "key": "zSN9vp",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Add text",
+      "change": "new_analysis",
+      "cluster": "clips-editing-quality",
+      "window": "new"
+    },
+    {
+      "key": "qV9zT6",
+      "lang": "en",
       "status": "modified",
-      "timestamp": "2026-07-28T05:37:50.955989+00:00",
-      "value": "최신 클립",
+      "timestamp": "2026-07-28T19:13:22Z",
+      "value": "We're updating the **{connectionName}** connection to power new in-game social features. Link your account to stay connected and get $[orbs](orbsIconHook) {orbCount} Discord Orbs!",
       "change": "new_analysis",
-      "cluster": "clips-gallery-and-latest"
+      "cluster": "connection-orbs",
+      "window": "new"
     },
     {
-      "key": "i3vRzP",
+      "key": "qV9zT6",
+      "lang": "en",
+      "status": "modified",
+      "timestamp": "2026-07-28T19:21:38.922695+00:00",
+      "value": "We're updating the bHook{connectionName} connection to power new in-game social features. Link your account to stay connected and get orbsIconHookHookorbs {orbCount} Discord Orbs!",
+      "change": "new_analysis",
+      "cluster": "connection-orbs",
+      "window": "new"
+    },
+    {
+      "key": "XfP4bO",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T00:15:50.995652+00:00",
+      "value": "Timeline comments",
+      "change": "new_analysis",
+      "cluster": "clips-timeline-comments",
+      "window": "new"
+    },
+    {
+      "key": "hxYr9D",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T00:53:20Z",
+      "value": "**Nitro Exclusive: Get {applicationName} items with Orbs while supplies last!** Ends {endDate}.",
+      "change": "new_analysis",
+      "cluster": "nitro-orbs-storefront",
+      "window": "new"
+    },
+    {
+      "key": "/x2jT7",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T02:17:58Z",
+      "value": "Add top channels and DMs here for quick access. Only with Nitro.",
+      "change": "new_analysis",
+      "cluster": "favorites-channels-dms",
+      "window": "new"
+    },
+    {
+      "key": "0lHa0Z",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T02:17:58Z",
+      "value": "Add to Favorites",
+      "change": "new_analysis",
+      "cluster": "favorites-channels-dms",
+      "window": "new"
+    },
+    {
+      "key": "0nZZEk",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T02:17:58Z",
+      "value": "Get Nitro",
+      "change": "new_analysis",
+      "cluster": "favorites-channels-dms",
+      "window": "new"
+    },
+    {
+      "key": "A3ZjbM",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T02:17:58Z",
+      "value": "Favorite this with Nitro",
+      "change": "new_analysis",
+      "cluster": "favorites-channels-dms",
+      "window": "new"
+    },
+    {
+      "key": "qJUI2v",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T02:17:58Z",
+      "value": "Right-click any channel or DM so they're always within reach.",
+      "change": "new_analysis",
+      "cluster": "favorites-channels-dms",
+      "window": "new"
+    },
+    {
+      "key": "/x2jT7",
       "lang": "ko",
       "status": "added",
-      "timestamp": "2026-07-28T03:13:09.205487+00:00",
-      "value": "이미지 추가",
+      "timestamp": "2026-07-29T02:20:21.496071+00:00",
+      "value": "즐겨 찾는 채널과 DM을 여기에 추가하여 빠르게 액세스하세요. Nitro에서만 가능합니다.",
       "change": "new_analysis",
-      "cluster": "profile-widgets-block-editor"
+      "cluster": "favorites-channels-dms",
+      "window": "new"
     },
     {
-      "key": "UvLTEv",
+      "key": "0lHa0Z",
       "lang": "ko",
       "status": "added",
-      "timestamp": "2026-07-28T03:13:09.205487+00:00",
-      "value": "모든 Nitro 특전 보기",
+      "timestamp": "2026-07-29T02:20:21.496071+00:00",
+      "value": "즐겨찾기에 추가하기",
       "change": "new_analysis",
-      "cluster": "nitro-free-shop-item"
+      "cluster": "favorites-channels-dms",
+      "window": "new"
     },
     {
-      "key": "RyK5Ww",
+      "key": "0nZZEk",
       "lang": "ko",
       "status": "added",
-      "timestamp": "2026-07-28T03:13:09.205487+00:00",
-      "value": "이미지 제거",
+      "timestamp": "2026-07-29T02:20:21.496071+00:00",
+      "value": "Nitro 구독하기",
       "change": "new_analysis",
-      "cluster": "profile-widgets-block-editor"
+      "cluster": "favorites-channels-dms",
+      "window": "new"
     },
     {
-      "key": "Li5ivv",
+      "key": "A3ZjbM",
       "lang": "ko",
       "status": "added",
-      "timestamp": "2026-07-28T03:13:09.205487+00:00",
-      "value": "제목",
+      "timestamp": "2026-07-29T02:20:21.496071+00:00",
+      "value": "Discord Nitro로 즐겨찾기에 추가하기",
       "change": "new_analysis",
-      "cluster": "profile-widgets-block-editor"
+      "cluster": "favorites-channels-dms",
+      "window": "new"
     },
     {
-      "key": "F7Swt9",
+      "key": "qJUI2v",
       "lang": "ko",
       "status": "added",
-      "timestamp": "2026-07-28T03:13:09.205487+00:00",
-      "value": "상점으로 가기",
+      "timestamp": "2026-07-29T02:20:21.496071+00:00",
+      "value": "채널이나 DM을 마우스 오른쪽 버튼으로 클릭하여 항상 손이 닿는 곳에 두세요.",
       "change": "new_analysis",
-      "cluster": "nitro-free-shop-item"
+      "cluster": "favorites-channels-dms",
+      "window": "new"
     },
     {
-      "key": "9AY+/x",
+      "key": "+Kakw+",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T02:33:06Z",
+      "value": "Search Favorites",
+      "change": "new_analysis",
+      "cluster": "favorite-gif-search",
+      "window": "new"
+    },
+    {
+      "key": "ZH4o6l",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T02:33:06Z",
+      "value": "No favorite GIFs match your search.",
+      "change": "new_analysis",
+      "cluster": "favorite-gif-search",
+      "window": "new"
+    },
+    {
+      "key": "Anr1Dg",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T19:35:41Z",
+      "value": "You've reached the limit for reminders ({max, number} total). To add more, please delete a few reminders.",
+      "change": "new_analysis",
+      "cluster": "reminders",
+      "window": "new"
+    },
+    {
+      "key": "+p0UgM",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T20:52:17Z",
+      "value": "No games match your search",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "+p0UgM",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T20:52:17Z",
+      "value": "No games match your search",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "4r2FsW",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T20:52:17Z",
+      "value": "Showcase",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "4r2FsW",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T20:52:17Z",
+      "value": "Showcase",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "EKR8Ps",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T20:52:17Z",
+      "value": "Game Stats",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "EKR8Ps",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T20:52:17Z",
+      "value": "Game Stats",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "NpchGq",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T20:52:17Z",
+      "value": "Interests",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "NpchGq",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T20:52:17Z",
+      "value": "Interests",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "bKOzux",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T20:52:17Z",
+      "value": "Widget categories",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "bKOzux",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T20:52:17Z",
+      "value": "Widget categories",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "fBRUk1",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T20:52:17Z",
+      "value": "Search games",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "fBRUk1",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T20:52:17Z",
+      "value": "Search games",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "mW75GT",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T20:52:17Z",
+      "value": "Game Stats widget options",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "mW75GT",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T20:52:17Z",
+      "value": "Game Stats widget options",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "mcdIFp",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T20:52:17Z",
+      "value": "You’ve added every widget in {tabName}! 🎉 Check out the other tabs for more widgets you can add.",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "mcdIFp",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T20:52:17Z",
+      "value": "You’ve added every widget in {tabName}! 🎉 Check out the other tabs for more widgets you can add.",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "r/EUap",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T20:52:17Z",
+      "value": "{count, plural, one {# game} other {# games}}",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "r/EUap",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T20:52:17Z",
+      "value": "{count, plural, one {# game} other {# games}}",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "/VVQKJ",
       "lang": "ko",
       "status": "added",
-      "timestamp": "2026-07-28T03:13:09.205487+00:00",
-      "value": "필드 추가",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "사운드보드",
       "change": "new_analysis",
-      "cluster": "profile-widgets-block-editor"
+      "cluster": "clips-editing-quality",
+      "window": "new"
     },
     {
-      "key": "+VhwRe",
+      "key": "8bZyov",
       "lang": "ko",
       "status": "added",
-      "timestamp": "2026-07-28T03:13:09.205487+00:00",
-      "value": "히어로 영역",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "클립 품질",
       "change": "new_analysis",
-      "cluster": "profile-widgets-block-editor"
+      "cluster": "clips-editing-quality",
+      "window": "new"
     },
     {
-      "key": "YJsqDS",
-      "lang": "en",
+      "key": "ai9fWO",
+      "lang": "ko",
       "status": "added",
-      "timestamp": "2026-07-28T00:11:01Z",
-      "value": "Call of Duty: MW4 Reward",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "스피커",
       "change": "new_analysis",
-      "cluster": "mw4-nitro-reward"
+      "cluster": "clips-editing-quality",
+      "window": "new"
     },
     {
-      "key": "ieA3V0",
-      "lang": "en",
+      "key": "h8DSx/",
+      "lang": "ko",
       "status": "added",
-      "timestamp": "2026-07-28T00:11:01Z",
-      "value": "One-time code reward. [Terms apply.]({termsUrl})",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "클립을 녹화할 때 사용될 화질이에요. 화질이 높을수록 파일 크기가 커져요.",
       "change": "new_analysis",
-      "cluster": "mw4-nitro-reward"
-    },
-    {
-      "key": "6vVfeK",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-28T00:11:01Z",
-      "value": "Early Access to MW4",
-      "change": "new_analysis",
-      "cluster": "mw4-nitro-reward"
-    },
-    {
-      "key": "nsmhS2",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-28T00:11:01Z",
-      "value": "Redeem your Early Access Beta code. Early Access ends {date}.",
-      "change": "new_analysis",
-      "cluster": "mw4-nitro-reward"
-    },
-    {
-      "key": "IcD/7p",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-28T00:11:01Z",
-      "value": "Early Access has ended",
-      "change": "new_analysis",
-      "cluster": "mw4-nitro-reward"
-    },
-    {
-      "key": "fcopjf",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-28T00:11:01Z",
-      "value": "Unlock Reward",
-      "change": "new_analysis",
-      "cluster": "mw4-nitro-reward"
-    },
-    {
-      "key": "hworR+",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-28T00:11:01Z",
-      "value": "Redeem your code to play the Call of Duty: MW4 Early Access Beta {validDates}.",
-      "change": "new_analysis",
-      "cluster": "mw4-nitro-reward"
-    },
-    {
-      "key": "kL6q6w",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-28T00:11:01Z",
-      "value": "Claim your code for the Call of Duty: MW4 Early Access Beta.",
-      "change": "new_analysis",
-      "cluster": "mw4-nitro-reward"
-    },
-    {
-      "key": "QzRqcq",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-28T00:11:01Z",
-      "value": "Play MW4 early with Nitro",
-      "change": "new_analysis",
-      "cluster": "mw4-nitro-reward"
-    },
-    {
-      "key": "+FvISQ",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-28T00:11:01Z",
-      "value": "Nitro Rewards gets you into the MW4 Early Access Beta.",
-      "change": "new_analysis",
-      "cluster": "mw4-nitro-reward"
-    },
-    {
-      "key": "Dkm10r",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-28T00:11:01Z",
-      "value": "Your next Nitro Reward",
-      "change": "new_analysis",
-      "cluster": "mw4-nitro-reward"
-    },
-    {
-      "key": "RuZS+B",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-28T00:11:01Z",
-      "value": "Get Call of Duty: MW4 Beta Early Access, available {validDates}.",
-      "change": "new_analysis",
-      "cluster": "mw4-nitro-reward"
-    },
-    {
-      "key": "Li5ivv",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T23:33:44Z",
-      "value": "Title",
-      "change": "new_analysis",
-      "cluster": "profile-widgets-block-editor"
-    },
-    {
-      "key": "RyK5Ww",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T23:33:44Z",
-      "value": "Remove Image",
-      "change": "new_analysis",
-      "cluster": "profile-widgets-block-editor"
-    },
-    {
-      "key": "g2jVww",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T23:33:44Z",
-      "value": "Remove Block",
-      "change": "new_analysis",
-      "cluster": "profile-widgets-block-editor"
-    },
-    {
-      "key": "fQqXGl",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T23:33:44Z",
-      "value": "Layout",
-      "change": "new_analysis",
-      "cluster": "profile-widgets-block-editor"
-    },
-    {
-      "key": "+VhwRe",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T23:33:44Z",
-      "value": "Hero",
-      "change": "new_analysis",
-      "cluster": "profile-widgets-block-editor"
-    },
-    {
-      "key": "7bPRjd",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T23:33:44Z",
-      "value": "Contained",
-      "change": "new_analysis",
-      "cluster": "profile-widgets-block-editor"
-    },
-    {
-      "key": "i3vRzP",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T23:33:44Z",
-      "value": "Add Image",
-      "change": "new_analysis",
-      "cluster": "profile-widgets-block-editor"
-    },
-    {
-      "key": "9AY+/x",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T23:33:44Z",
-      "value": "Add Field",
-      "change": "new_analysis",
-      "cluster": "profile-widgets-block-editor"
-    },
-    {
-      "key": "mZddSK",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T23:33:44Z",
-      "value": "Add Block",
-      "change": "new_analysis",
-      "cluster": "profile-widgets-block-editor"
+      "cluster": "clips-editing-quality",
+      "window": "new"
     },
     {
       "key": "zY8Ghg",
-      "lang": "en",
+      "lang": "ko",
       "status": "added",
-      "timestamp": "2026-07-27T23:13:35Z",
-      "value": "Clips Gallery",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "클립 갤러리",
       "change": "new_analysis",
-      "cluster": "clips-gallery-and-latest"
+      "cluster": "clips-gallery-ko",
+      "window": "new"
     },
     {
-      "key": "qIVU1h",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T21:35:45Z",
-      "value": "Your free Shop item is ready for you",
-      "change": "new_analysis",
-      "cluster": "nitro-free-shop-item"
-    },
-    {
-      "key": "UvLTEv",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T21:35:45Z",
-      "value": "See All Nitro Perks",
-      "change": "new_analysis",
-      "cluster": "nitro-free-shop-item"
-    },
-    {
-      "key": "F7Swt9",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T21:35:45Z",
-      "value": "Go to Shop",
-      "change": "new_analysis",
-      "cluster": "nitro-free-shop-item"
-    },
-    {
-      "key": "SlS71X",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T21:35:45Z",
-      "value": "Head to the Shop and claim your item by {date, date, short}.",
-      "change": "new_analysis",
-      "cluster": "nitro-free-shop-item"
-    },
-    {
-      "key": "yBmFPA",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T21:35:45Z",
-      "value": "{count, plural, one {# overdue reminder} other {# overdue reminders}}",
-      "change": "new_analysis",
-      "cluster": "overdue-message-reminders"
-    },
-    {
-      "key": "2S/5mX",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T20:51:24Z",
-      "value": "This reward becomes available when your paid subscription starts",
-      "change": "new_analysis",
-      "cluster": "nitro-reward-delayed-until-paid"
-    },
-    {
-      "key": "rJbFM3",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T20:51:24Z",
-      "value": "Not Available Yet",
-      "change": "new_analysis",
-      "cluster": "nitro-reward-delayed-until-paid"
-    },
-    {
-      "key": "qIVU1h",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T21:35:45Z",
-      "value": "Your free Shop item is ready for you",
-      "change": "new_analysis",
-      "cluster": "nitro-free-shop-item"
-    },
-    {
-      "key": "UvLTEv",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T21:35:45Z",
-      "value": "See All Nitro Perks",
-      "change": "new_analysis",
-      "cluster": "nitro-free-shop-item"
-    },
-    {
-      "key": "F7Swt9",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T21:35:45Z",
-      "value": "Go to Shop",
-      "change": "new_analysis",
-      "cluster": "nitro-free-shop-item"
-    },
-    {
-      "key": "SlS71X",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T21:35:45Z",
-      "value": "Head to the Shop and claim your item by {date, date, short}.",
-      "change": "new_analysis",
-      "cluster": "nitro-free-shop-item"
-    },
-    {
-      "key": "yBmFPA",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T21:35:45Z",
-      "value": "{count, plural, one {# overdue reminder} other {# overdue reminders}}",
-      "change": "new_analysis",
-      "cluster": "overdue-message-reminders"
-    },
-    {
-      "key": "2S/5mX",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T20:51:24Z",
-      "value": "This reward becomes available when your paid subscription starts",
-      "change": "new_analysis",
-      "cluster": "nitro-reward-delayed-until-paid"
-    },
-    {
-      "key": "rJbFM3",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T20:51:24Z",
-      "value": "Not Available Yet",
-      "change": "new_analysis",
-      "cluster": "nitro-reward-delayed-until-paid"
-    },
-    {
-      "key": "PJmudq",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T17:51:55Z",
-      "value": "Custom Typing indictator",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator"
-    },
-    {
-      "key": "MiMvXU",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T17:51:55Z",
-      "value": "Say something before you say anything, Those three dots are doing the bare minimum. Swap them for your favourite emojis or your avatar, give them some moves.",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator"
-    },
-    {
-      "key": "ZDK4Nn",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T17:51:55Z",
-      "value": "Typing Suggestion",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator"
-    },
-    {
-      "key": "pT+BVM",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T17:51:55Z",
-      "value": "Typing Indicator",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator"
-    },
-    {
-      "key": "E5VRaj",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T17:51:55Z",
-      "value": "is yapping",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator"
-    },
-    {
-      "key": "LIcrQP",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T17:51:55Z",
-      "value": "Custom Typing indictator",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator"
-    },
-    {
-      "key": "lSBp2M",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T17:51:55Z",
-      "value": "Say something before you say anything, Those three dots are doing the bare minimum.",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator"
-    },
-    {
-      "key": "l8CZ7+",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T17:51:55Z",
-      "value": "Emojis",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator"
-    },
-    {
-      "key": "k6c2yP",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T17:51:55Z",
-      "value": "This will appear for every user that you message as your replacement for your typing indicator. [Help Center]({helpCenterUrl})",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator"
-    },
-    {
-      "key": "uGxDiu",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T17:51:55Z",
-      "value": "Custom Typing indictator",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator"
-    },
-    {
-      "key": "yezU3E",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T17:51:55Z",
-      "value": "Say something before you say anything, Those three dots are doing the bare minimum. Swap them for your favourite emojis or your avatar, give them some moves.",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator"
-    },
-    {
-      "key": "oZJRsx",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-27T17:51:55Z",
-      "value": "Animation",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator"
-    },
-    {
-      "key": "6xTawd",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-07-24T20:04:24Z",
-      "value": "No preview yet.",
-      "change": "new_analysis",
-      "cluster": "vibegrations-app-lifecycle"
-    },
-    {
-      "key": "ahRdoJ",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-07-24T20:04:24Z",
-      "value": "Write a message…",
-      "change": "new_analysis",
-      "cluster": "vibegrations-app-lifecycle"
-    },
-    {
-      "key": "QDGuNS",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-24T20:04:24Z",
-      "value": "Thinking...",
-      "change": "new_analysis",
-      "cluster": "vibegrations-app-lifecycle"
-    },
-    {
-      "key": "uAMVJ4",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-24T20:04:24Z",
-      "value": "Ship it",
-      "change": "new_analysis",
-      "cluster": "vibegrations-app-lifecycle"
-    },
-    {
-      "key": "NkPaHG",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-24T20:04:24Z",
-      "value": "Couldn’t update the app name. Try again.",
-      "change": "new_analysis",
-      "cluster": "vibegrations-app-lifecycle"
-    },
-    {
-      "key": "kvcg+H",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-24T20:04:24Z",
-      "value": "Production published",
-      "change": "new_analysis",
-      "cluster": "vibegrations-app-lifecycle"
-    },
-    {
-      "key": "fYHrcD",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-24T20:04:24Z",
-      "value": "Nothing to ship yet",
-      "change": "new_analysis",
-      "cluster": "vibegrations-app-lifecycle"
-    },
-    {
-      "key": "tqKZCi",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-24T20:04:24Z",
-      "value": "Couldn’t delete the app. Try again.",
-      "change": "new_analysis",
-      "cluster": "vibegrations-app-lifecycle"
-    },
-    {
-      "key": "4hUJBy",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-24T20:04:24Z",
-      "value": "Permanently delete this app and workspace",
-      "change": "new_analysis",
-      "cluster": "vibegrations-app-lifecycle"
-    },
-    {
-      "key": "KV+ICm",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-24T20:04:24Z",
-      "value": "Delete App",
-      "change": "new_analysis",
-      "cluster": "vibegrations-app-lifecycle"
-    },
-    {
-      "key": "Z6F624",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-24T20:04:24Z",
-      "value": "App Name",
-      "change": "new_analysis",
-      "cluster": "vibegrations-app-lifecycle"
-    },
-    {
-      "key": "34GMP9",
+      "key": "DfSSdL",
       "lang": "ko",
       "status": "modified",
-      "timestamp": "2026-07-24T18:56:07.280579+00:00",
-      "value": "나만의 게임 서버를 호스팅해 보세요",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "새로운 게임 내 소셜 기능을 지원하기 위해 bHook{connectionName} 연결을 업데이트하고 있어요. 계속 연결을 유지하려면 bHook{applicationName} 계정을 링크하세요. (orbsIconHookHookorbs {orbCount} Orbs도 받으실 수 있어요!)",
       "change": "new_analysis",
-      "cluster": "game-server-updated-copy"
+      "cluster": "connection-orbs",
+      "window": "new"
     },
     {
-      "key": "yUWVlo",
+      "key": "qV9zT6",
       "lang": "ko",
       "status": "added",
-      "timestamp": "2026-07-24T18:56:07.280579+00:00",
-      "value": "업그레이드",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "새로운 게임 내 소셜 기능을 지원하기 위해 bHook{connectionName} 연결을 업데이트하고 있어요. 계속 연결을 유지하고 orbsIconHookHookorbs {orbCount} Orbs도 받으려면 계정을 링크하세요!",
       "change": "new_analysis",
-      "cluster": "game-server-updated-copy"
+      "cluster": "connection-orbs",
+      "window": "new"
     },
     {
-      "key": "FEWMXW",
+      "key": "wUXupS",
+      "lang": "ko",
+      "status": "modified",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "새로운 게임 내 소셜 기능을 지원하기 위해 bHook{connectionName} 연결을 업데이트하고 있어요. 계속 연결을 유지하고 이러한 [추가 기능]({helpCenterLink})을 잠금 해제하려면 [bHook{applicationName} 계정을 링크하세요.]({connectionEntrypointUrl})",
+      "change": "new_analysis",
+      "cluster": "connection-orbs",
+      "window": "new"
+    },
+    {
+      "key": "2zdDw5",
       "lang": "ko",
       "status": "added",
-      "timestamp": "2026-07-24T18:56:07.280579+00:00",
-      "value": "게임 서버 보기",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "\"{cta}\"을(를) 클릭하면 {provider}에서 호스팅하는 게임 서버를 만들 수 있어요. 이러한 서버와 그 안에서 일어나는 모든 활동은 {provider} 기반이며, [{provider}의 서비스 이용 약관]({termsOfServiceUrl})이 적용돼요. Discord는 이러한 서버를 모니터링하지 않아요. [지원 센터]({helpCenterUrl})에서 게임 서버를 사용할 때 긍정적으로 참여하는 방법에 대한 유용한 팁을 확인하실 수 있어요.",
       "change": "new_analysis",
-      "cluster": "game-server-updated-copy"
-    },
-    {
-      "key": "CrCSF3",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-07-24T18:56:07.280579+00:00",
-      "value": "게임 서버가 생성되었어요!",
-      "change": "new_analysis",
-      "cluster": "game-server-updated-copy"
-    },
-    {
-      "key": "uQle7a",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-24T18:36:38Z",
-      "value": "Waiting for Voice Server",
-      "change": "new_analysis",
-      "cluster": "voice-server-waiting-status"
-    },
-    {
-      "key": "bBRdiB",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-24T17:34:06Z",
-      "value": "Try a random profile look with Nitro customizations",
-      "change": "new_analysis",
-      "cluster": "nitro-profile-style-presets"
-    },
-    {
-      "key": "PiPq7M",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-24T17:34:06Z",
-      "value": "{presetName} profile preset",
-      "change": "new_analysis",
-      "cluster": "nitro-profile-style-presets"
-    },
-    {
-      "key": "M2Hj9s",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-24T17:34:06Z",
-      "value": "Now previewing profile preset: {presetName}",
-      "change": "new_analysis",
-      "cluster": "nitro-profile-style-presets"
-    },
-    {
-      "key": "4IYwrw",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-24T17:34:06Z",
-      "value": "Back to profile styles overview",
-      "change": "new_analysis",
-      "cluster": "nitro-profile-style-presets"
+      "cluster": "game-servers-ko",
+      "window": "new"
     },
     {
       "key": "6TgadG",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-07-24T17:01:45Z",
-      "value": "Downgrades to {planName} on {date, date, medium}.",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "{date}에 {planName} 플랜으로 다운그레이드돼요.",
       "change": "new_analysis",
-      "cluster": "game-server-updated-copy"
+      "cluster": "game-servers-ko",
+      "window": "new"
     },
     {
-      "key": "34GMP9",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-07-24T16:47:37Z",
-      "value": "Host your own game server",
+      "key": "7n6Qq+",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "확인을 클릭하면 게임 서버 구독이 다시 활성화돼요. 오늘은 요금이 청구되지 않아요. {date}에 {price}의 금액이 청구되며, 청구 주기는 예정대로 계속돼요.",
       "change": "new_analysis",
-      "cluster": "game-server-updated-copy"
+      "cluster": "game-servers-ko",
+      "window": "new"
     },
     {
-      "key": "xMpGuO",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-07-24T16:47:37Z",
-      "value": "Pick a game, spin up a server, and start playing in seconds!",
+      "key": "H9ti8H",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "게임 서버가 준비됐어요! 언제든지 상점의 '게임 서버' 탭에서 관리하세요.",
       "change": "new_analysis",
-      "cluster": "game-server-updated-copy"
+      "cluster": "game-servers-ko",
+      "window": "new"
     },
     {
       "key": "Yi+FzV",
-      "lang": "en",
+      "lang": "ko",
       "status": "added",
-      "timestamp": "2026-07-24T16:47:37Z",
-      "value": "You’ve reached the limit of {maxInstances} game servers.",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "게임 서버 제한인 {maxInstances}개에 도달했어요.",
       "change": "new_analysis",
-      "cluster": "game-server-updated-copy"
+      "cluster": "game-servers-ko",
+      "window": "new"
+    },
+    {
+      "key": "xMpGuO",
+      "lang": "ko",
+      "status": "modified",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "게임을 선택하고 서버를 실행하여 몇 초 만에 플레이를 시작하세요!",
+      "change": "new_analysis",
+      "cluster": "game-servers-ko",
+      "window": "new"
+    },
+    {
+      "key": "2S/5mX",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "이 보상은 유료 구독이 시작되면 받을 수 있어요",
+      "change": "new_analysis",
+      "cluster": "nitro-reward-ko",
+      "window": "new"
+    },
+    {
+      "key": "rJbFM3",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "아직 이용할 수 없어요",
+      "change": "new_analysis",
+      "cluster": "nitro-reward-ko",
+      "window": "new"
+    },
+    {
+      "key": "SlS71X",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "상점으로 가서 {date}까지 아이템을 수령하세요.",
+      "change": "new_analysis",
+      "cluster": "nitro-shop-ko",
+      "window": "new"
+    },
+    {
+      "key": "qIVU1h",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "무료 상점 아이템이 준비되었어요",
+      "change": "new_analysis",
+      "cluster": "nitro-shop-ko",
+      "window": "new"
+    },
+    {
+      "key": "4IYwrw",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "프로필 스타일 개요로 돌아가기",
+      "change": "new_analysis",
+      "cluster": "profile-styles-ko",
+      "window": "new"
+    },
+    {
+      "key": "M2Hj9s",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "현재 프로필 프리셋 미리 보는 중: {presetName}",
+      "change": "new_analysis",
+      "cluster": "profile-styles-ko",
+      "window": "new"
+    },
+    {
+      "key": "PiPq7M",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "{presetName} 프로필 프리셋",
+      "change": "new_analysis",
+      "cluster": "profile-styles-ko",
+      "window": "new"
+    },
+    {
+      "key": "bBRdiB",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "Nitro 사용자 지정으로 무작위 프로필 룩을 만들어 보세요",
+      "change": "new_analysis",
+      "cluster": "profile-styles-ko",
+      "window": "new"
+    },
+    {
+      "key": "Rpf6Ak",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "즐겨찾기한 게임",
+      "change": "new_analysis",
+      "cluster": "profile-widget-game-stats",
+      "window": "new"
+    },
+    {
+      "key": "kv8ULD",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "모바일에서는 위젯 편집 기능을 아직 사용할 수 없어요. 웹이나 데스크톱 앱을 사용해 보세요!",
+      "change": "new_analysis",
+      "cluster": "profile-widget-mobile-ko",
+      "window": "new"
+    },
+    {
+      "key": "AE4yja",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "어이쿠, 이런. 설정된 알림이 없네요.",
+      "change": "new_analysis",
+      "cluster": "reminders",
+      "window": "new"
+    },
+    {
+      "key": "a6gcZ/",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "알림 제거하기",
+      "change": "new_analysis",
+      "cluster": "reminders",
+      "window": "new"
+    },
+    {
+      "key": "fRSRc0",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "잊지 말고 확인할 수 있도록 중요한 메시지에 알림을 설정하세요. 메시지를 우클릭하면 나중에 다시 알림을 설정할 수 있어요.",
+      "change": "new_analysis",
+      "cluster": "reminders",
+      "window": "new"
+    },
+    {
+      "key": "iBFuNE",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "잊지 말고 확인할 수 있도록 중요한 메시지에 알림을 설정하세요. 메시지를 길게 누르면 나중에 다시 알림을 설정할 수 있어요.",
+      "change": "new_analysis",
+      "cluster": "reminders",
+      "window": "new"
+    },
+    {
+      "key": "yBmFPA",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "기한이 지난 알림 {count}개",
+      "change": "new_analysis",
+      "cluster": "reminders",
+      "window": "new"
+    },
+    {
+      "key": "1RD2jW",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "이 방법을 여는 중 문제가 발생했습니다.",
+      "change": "new_analysis",
+      "cluster": "verification-method-errors-ko",
+      "window": "new"
+    },
+    {
+      "key": "Bkmk4Y",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "인증 방법을 불러오는 중 문제가 발생했습니다. 다시 시도해 주세요.",
+      "change": "new_analysis",
+      "cluster": "verification-method-errors-ko",
+      "window": "new"
+    },
+    {
+      "key": "b7VAIk",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "이 인증 절차는 아직 구현되지 않았습니다.",
+      "change": "new_analysis",
+      "cluster": "verification-method-errors-ko",
+      "window": "new"
+    },
+    {
+      "key": "uQle7a",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "음성 서버 대기 중",
+      "change": "new_analysis",
+      "cluster": "voice-server-ko",
+      "window": "new"
     }
   ],
   "deferred": [
@@ -5851,22 +6024,6 @@
       "next_check_hint": "Promote only if a future exact consumer or named feature gives the label standalone search value."
     },
     {
-      "key": "ZzcwNk",
-      "lang": "en",
-      "value": "Empties Favorites and restores its first-run state.",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "Rechecked against the current localization, nearby same-timestamp strings, experiments, APIs, and reports. It remains unselected after the 80-string cap prioritized stronger search-intent clusters.",
-      "next_check_hint": "Recheck in the next run, prioritizing concrete errors, billing states, safety labels, and paired Korean/English feature copy."
-    },
-    {
-      "key": "YkET6R",
-      "lang": "en",
-      "value": "Reset Favorites",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "Rechecked against the current localization, nearby same-timestamp strings, experiments, APIs, and reports. It remains unselected after the 80-string cap prioritized stronger search-intent clusters.",
-      "next_check_hint": "Recheck in the next run, prioritizing concrete errors, billing states, safety labels, and paired Korean/English feature copy."
-    },
-    {
       "key": "8Q+k1s",
       "lang": "en",
       "value": "{label}, character count, {remainingCharacters, plural, one {# character} other {# characters}} remaining",
@@ -5945,133 +6102,2722 @@
       "reason": "deleted_without_current_consumer",
       "checked_context": "Rechecked against current localization and the new window; this historical deletion does not establish a currently visible surface that needs visitor guidance.",
       "next_check_hint": "Recheck only if the label returns or a replacement flow explicitly refers back to it."
+    },
+    {
+      "key": "w1o+75",
+      "lang": "ko",
+      "status": "modified",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "가장 중요한 메시지를 나만 볼 수 있는 즐겨찾기에 추가하세요. 메시지를 길게 누르면 저장할 수 있어요.",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "SvSwga",
+      "lang": "ko",
+      "status": "modified",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "월간 구독 전용",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "SFUhDi",
+      "lang": "ko",
+      "status": "modified",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "월별",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "NaRCXT",
+      "lang": "ko",
+      "status": "modified",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "가장 중요한 메시지를 나만 볼 수 있는 즐겨찾기에 추가하세요. 메시지를 우클릭하면 저장할 수 있어요.",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "9Cx+xL",
+      "lang": "ko",
+      "status": "modified",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "/gif + 아무 단어나 입력하여 해당 주제의 GIF를 찾아보세요!",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "zYVcjp",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "작게",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "vfYN5b",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "내 메시지가 {count}회에 도달했어요",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "uZ4F2O",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "결과가 업데이트되었어요.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "tYuPp+",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "없음",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "sec4g7",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "emojiHookHook 이모지로 내 파일 {count}개에 반응했어요",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "sadaeG",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "입력란 삭제",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "sa6Q0q",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "크게",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "rDjKru",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "새 배지: {badge_name}",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "r/EUap",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "게임 {count} 개",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "qbzGwh",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "새 배지: {badge_name}, {tier_name}",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "pnm8NC",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "emojiHookHook 이모지로 내 스티커에 반응했어요",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "mZddSK",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "차단 추가",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "lT4Cq2",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "크게",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "k8zZFd",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "설명 추가",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "k6YnQO",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "emojiHookHook 이모지로 내 음성 메시지에 반응했어요",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "jlz/q6",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "vCPU",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "jbrHpT",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "Nitro로 부스트를 {discount}개 더 받을 수 있어요",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "i5lFSU",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "플레이어",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "hIXtcT",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "이 포스트는 보관된 상태예요.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "g2jVww",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "차단 해제",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "fQqXGl",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "레이아웃",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "c0oFDw",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "자동 완성 결과에 게임 표시하기",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "XSfwGL",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "{name} 활동",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "WvkbtB",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "텍스트",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "Umew/z",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "emojiHookHook 이모지로 내 동영상에 반응했어요",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "Ujlm+F",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "중간",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "UNRyki",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "emojiHookHook 이모지로 내 첨부 파일 {count}개에 반응했어요",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "UGbET9",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "다운그레이드",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "TXNjGW",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "emojiHookHook 이모지로 내 파일에 반응했어요",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "TNamrx",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "제목 추가",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "RmVM19",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "{percentageOff}% 할인",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "R/JN4b",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "텍스트",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "QBFUMO",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "이 업그레이드는 일할 계산되며 즉시 적용돼요.",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "P/bwx9",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "emojiHookHook 이모지로 내 오디오 파일에 반응했어요",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "NfZxrD",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "내 메시지, 반응 {count}회 도달:",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "MmcIbA",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "이 다운그레이드는 다음 갱신 시 적용돼요.",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "LGX80j",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "중간",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "KqCDvK",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "제목 추가",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "I7mNcA",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "emojiHookHook 이모지로 내 이미지에 반응했어요",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "I143Ml",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "플랜 선택하기",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "Hs14K3",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "설명 추가",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "HYpETY",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "Nitro 멤버십에는 부스트 {boostCount}개가 포함되어 있어요. 서버에 필요할 때마다 Nitro 할인가로 더 추가할 수 있어요.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "F5W36W",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "나만의 게임 서버 시작하기",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "DLedT1",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "플랜 변경하기",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "9oleCI",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "색상",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "96UEzi",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "이 스레드는 보관된 상태예요.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "8xg9ZQ",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "emojiHookHook 이모지로 내 전달된 메시지에 반응했어요",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "8Q+k1s",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "{label}, 글자 수, {remainingCharacters}자 남음",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "8DaKO6",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "두 번 탭하면 활동과 상호작용할 수 있어요. 두 손가락을 문지르는 제스처로 종료할 수 있어요",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "7bPRjd",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "포함됨",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "6AKZvg",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "{gameName} 게임 서버",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "5z1yII",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "Nitro 할인",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "4eAE08",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "크기",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "42Skzz",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "작게",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "3oS3Jq",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "emojiHookHook 이모지로 내 GIF에 반응했어요",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "04IVMq",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "서버 허브",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "+aRmAc",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "다른 게임 서버 시작하기",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "+W8gb+",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-30T07:28:22.103159+00:00",
+      "value": "Collabs",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "Ztl9ht",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-29T02:17:58Z",
+      "value": "Press and hold any channel or DM to add it to Favorites. It's that easy.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "vN/KQ9",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-29T02:17:58Z",
+      "value": "Check it out",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "kxQJ7q",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-29T02:17:58Z",
+      "value": "Add top channels and DMs here for quick access.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "qJUI2v",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-29T00:57:34.323217+00:00",
+      "value": "채널이나 DM을 마우스 오른쪽 버튼으로 클릭하여 항상 손이 닿는 곳에 두세요.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "A3ZjbM",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-29T00:57:34.323217+00:00",
+      "value": "Discord Nitro로 즐겨찾기에 추가하기",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "0nZZEk",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-29T00:57:34.323217+00:00",
+      "value": "Nitro 구독하기",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "0lHa0Z",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-29T00:57:34.323217+00:00",
+      "value": "즐겨찾기에 추가하기",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "/x2jT7",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-29T00:57:34.323217+00:00",
+      "value": "즐겨 찾는 채널과 DM을 여기에 추가하여 빠르게 액세스하세요. Nitro에서만 가능합니다.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "A3ZjbM",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-29T00:51:18Z",
+      "value": "Favorite this with Nitro",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "qJUI2v",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-29T00:51:18Z",
+      "value": "Right-click any channel or DM so they're always within reach.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "0lHa0Z",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-29T00:51:18Z",
+      "value": "Add to Favorites",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "0nZZEk",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-29T00:51:18Z",
+      "value": "Get Nitro",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "/x2jT7",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-29T00:51:18Z",
+      "value": "Add top channels and DMs here for quick access. Only with Nitro.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "Ztl9ht",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T00:51:18Z",
+      "value": "Press and hold any channel or DM to add it to Favorites. It's that easy.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "vN/KQ9",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T00:51:18Z",
+      "value": "Check it out",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "kxQJ7q",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-29T00:51:18Z",
+      "value": "Add top channels and DMs here for quick access.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "KFSA3M",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:56:51Z",
+      "value": "Downgrades {date}",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "7Fdrf8",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:31:37Z",
+      "value": "Assistant finished",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "IHCafX",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:31:37Z",
+      "value": "Plan proposal was empty",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "wjWm+/",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:31:37Z",
+      "value": "Connection lost",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "Z8Eo8I",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:31:37Z",
+      "value": "Agent reply was empty",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "yg36OD",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "App icon",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "yLw6Hg",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "App",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "x+sqTG",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Healthcheck passed.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "wcXX8Z",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Deploying preview…",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "wJR7Dy",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Open the preview server",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "wJB+A3",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Preferred server",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "w0V0e+",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Thought for {duration}",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "vzw6TV",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Good Vibegrations — working…",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "ui2IQ2",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Building",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "uAMVJ4",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Ship it",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "u9UpIx",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Project name",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "tqKZCi",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Couldn’t delete the app. Try again.",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "tPH0L7",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Add to Server",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "sz8yAj",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Healthchecking…",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "sPSPIs",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "App",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "s/ZOdr",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Good Vibegrations",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "s+ylXP",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Running build script…",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "rEQlMx",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Bundling worker…",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "qnmuac",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Add your bot to a server, then pick the channel that hosts its app preview. Star the server you build against. Publish to push your latest build live.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "psMGvL",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Your Vibegrations",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "pb94Ix",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Publish to Discord",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "ovEV9p",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Build an Activity in the chat. Once your project has an app, it runs here.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "onCPw6",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "My vibegration",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "oNz6CB",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Nothing yet. Anything your app writes with",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "oMDaqr",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Last edited {time}",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "nv6pUM",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Working…",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "nn/LnK",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Preview Servers",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "l7+3Cp",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Couldn’t load your vibegrations",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "kxgA0e",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "App Preview",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "kvcg+H",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Production published",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "kILb+R",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Cache hit rate",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "jN6gfK",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "project",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "jImIeK",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Select a project on the left, or create a new one to start building.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "j3hBoA",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Error: {message}",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "ikAiBJ",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Vibegration settings",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "ieqTtP",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Bot permissions",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "hk4jJr",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Orchestrator",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "hOcVAj",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Build complete.",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "h6H4+U",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Planned {count} command(s)",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "h/telp",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Logs",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "fpqCQD",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "preview server",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "fYHrcD",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Nothing to ship yet",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "fNP6Cd",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Publish failed",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "ebUKvD",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Set as preferred server",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "cqbvos",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Delete project",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "c2Hoc+",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "server",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "bs+vW4",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Danger zone",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "blwjBG",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "New vibegration",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "bTjP+Y",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "App preview (local worker)",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "ahRdoJ",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Write a message…",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "ZwMXxL",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "No vibe channel",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "ZokHVz",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Delete {name}?",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "ZZBGJk",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Select a {serverNoun}",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "ZYlNAm",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Add to a Preview Server",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "Z6F624",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "App Name",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "Yvyw1H",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Uploading build artifacts…",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "YnAFtT",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Creations are private until you ship them",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "Xmvb23",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Magic Builder",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "XS0kOx",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Thinking",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "WxL0ot",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Build complete",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "ViaTTs",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Create your first vibegration",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "VZuRug",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Installing npm dependencies…",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "V8EI91",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Settings for {name}",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "TU9IGR",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Describe your idea...",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "TIbJ5p",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Close the activity you have running to preview this app.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "T8bq8a",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Name",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "SJUldG",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "No preview server set",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "R9aduM",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Codegen",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "QtdNbb",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Waiting for WS ({connState})…",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "QSyAeh",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "will appear here.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "QDGuNS",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Thinking...",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "OPr66w",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Message",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "NmF939",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "This tears down the bot connection, removes the project's R2 workspace, drops its database, and unregisters its slash commands. This cannot be undone.",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "NkPaHG",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Couldn’t update the app name. Try again.",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "MeLWCr",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Couldn’t load the preview",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "MKjK9r",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Published to Discord",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "MHvjVv",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Another activity is running",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "LxcxOn",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Add to a Server",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "LcuTXC",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Project title",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "KV+ICm",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Delete App",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "KLyB8Y",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Changes",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "KKkp5Y",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "create failed",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "KD/8I2",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "New",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "K7TkAL",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Thinking…",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "Jj8Ftb",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Yes, build it.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "IN/HRP",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Something went wrong loading your vibegrations.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "I2hgEB",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "A project name is required.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "HOR2G6",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "unknown",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "H/1a4G",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "The bot is missing some of its requested permissions here. Re-add it to grant them.",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "GnEJ3o",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "This project may have been deleted or is no longer available.",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "GYoWRk",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Build it",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "GY6B0N",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Loading project…",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "FUWbq1",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Healthcheck failed: {message}",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "F2dRba",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Project unavailable",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "DsbhJh",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "A separate test bot for trying changes without touching production. Add it to a server, then pick the channel that hosts its app preview. Star the server you build against.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "Cn9qix",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Privileged intents",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "C0t6bp",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Assistant is thinking",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "BrIO8n",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Missing permissions",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "Bo5fE3",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Your Creations",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "AWQ2ZV",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Session usage details",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "9yoLWZ",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Session rune usage",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "9G3ZmA",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Preparing build…",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "8KOCsL",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Needs Manage Channels",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "7SZZvj",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "{runes} runes used across {turns} turn(s)",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "78YNh7",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Preview ready.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "6xTawd",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "No preview yet.",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "6L9Vwt",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Build failed: {message}",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "4hUJBy",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Permanently delete this app and workspace",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "4PFO2p",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "{runes} runes used",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "42EdIV",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Retry",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "2tYpRK",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "What do you wanna create today?",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "2spNBg",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Open in preview server",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "22GHMt",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Send message",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "1tpgZj",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Name your project to get started.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "1RCbQT",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Something went wrong launching the app. Try again from the builder.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "0ce6LB",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "Planning your app…",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "+jR47e",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:38:29.521838+00:00",
+      "value": "This app isn’t in any servers yet.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "Vm2OFQ",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "Available Seat",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "C+LGlh",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "Side group",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "IE3e0y",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "Rafters",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "ytIYuY",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "Gaming PC",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "p7JgFM",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "Duo seat",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "wjBOG8",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "Couch",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "lkzfot",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "Backroom",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "Qt29nt",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "standing spot",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "5ZigwU",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "middle right",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "WMBV4i",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "middle left",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "yG+xS0",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "middle",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "YpJ7QS",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "front",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "iVfA9i",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "far right",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "lQKxC5",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "far left",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "wxkoLF",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "back",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "LFdLjz",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "{seatType}, {position}",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "crFI7e",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "{seatType}, seat {number}",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "X84itm",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "{seatLabel}, available seat",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "bz/ik0",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T19:00:15Z",
+      "value": "Jump to Conversation",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "Xla/TL",
+      "lang": "ko",
+      "status": "modified",
+      "timestamp": "2026-07-28T19:32:22.403570+00:00",
+      "value": "만료되기 전에 {boostCount}개의 부스트를 {days}일 이내에 추가해서 활성 상태를 유지하세요.",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "hY8Ft1",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-28T19:32:22.403570+00:00",
+      "value": "수령 가능한 혜택",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "dCou7i",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-28T19:32:22.403570+00:00",
+      "value": "이 아이템은 방문할 때마다 무작위 애니메이션을 표시합니다.",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "ckguyq",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-28T19:32:22.403570+00:00",
+      "value": "가격: Orbs {orbAmount}개({discountPercentage}% 할인 적용 후)",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "cNtuKF",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-28T19:32:22.403570+00:00",
+      "value": "아이템이 혜택 적용 대상입니다. 혜택: {offerName}",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "QfcKZ5",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-28T19:32:22.403570+00:00",
+      "value": "기존 Orbs {orbAmount}개",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "95pCSf",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-28T19:32:22.403570+00:00",
+      "value": "멤버 목록의 이름표 미리 보기: {a11y_text}",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "+drfVi",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-07-28T19:32:22.403570+00:00",
+      "value": "다이내믹",
+      "reason": "current_translation_or_copy_not_selected",
+      "checked_context": "같은 키의 이전 언어 또는 문구에 근거 기반 설명이 있지만, 이번 80행 한도에서는 더 직접적인 오류·기능·상태 문구를 우선했습니다.",
+      "next_check_hint": "현재 행이 계속 유지되거나 언어별 지원 필요가 커지는 다음 실행에서 승격합니다."
+    },
+    {
+      "key": "bz/ik0",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T18:59:33.894808+00:00",
+      "value": "Jump to Conversation",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "//c2Xn",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T18:33:58Z",
+      "value": "Activity has ended",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
+      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+    },
+    {
+      "key": "q/yMTa",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:56:42.382572+00:00",
+      "value": "뒤집기",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "hi+F96",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:56:42.382572+00:00",
+      "value": "{category} 카오모지 옵션 {number}",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "gQsrOG",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:56:42.382572+00:00",
+      "value": "신남",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "ZUaZLp",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:56:42.382572+00:00",
+      "value": "혼란스러움",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "X4O8dY",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:56:42.382572+00:00",
+      "value": "멋짐",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "UisscN",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:56:42.382572+00:00",
+      "value": "장식용",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "Tj0FXM",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:56:42.382572+00:00",
+      "value": "행복함",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "SwOaV2",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:56:42.382572+00:00",
+      "value": "음악",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "GrrYHn",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:56:42.382572+00:00",
+      "value": "손 흔들기",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "GUrGRo",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:56:42.382572+00:00",
+      "value": "화남",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "4nnQWB",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:56:42.382572+00:00",
+      "value": "사랑",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "2pR2JI",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:56:42.382572+00:00",
+      "value": "카오모지",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "/jZYwz",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:56:42.382572+00:00",
+      "value": "귀여움",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "/9vZ+t",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:56:42.382572+00:00",
+      "value": "슬픔",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "hi+F96",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:50:32Z",
+      "value": "{category} kaomoji option {number}",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "2pR2JI",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:50:32Z",
+      "value": "Kaomoji",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "GrrYHn",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:50:32Z",
+      "value": "Wave",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "/9vZ+t",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:50:32Z",
+      "value": "Sad",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "SwOaV2",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:50:32Z",
+      "value": "Music",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "4nnQWB",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:50:32Z",
+      "value": "Love",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "Tj0FXM",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:50:32Z",
+      "value": "Happy",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "q/yMTa",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:50:32Z",
+      "value": "Flip",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "gQsrOG",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:50:32Z",
+      "value": "Excited",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "UisscN",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:50:32Z",
+      "value": "Decorative",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "/jZYwz",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:50:32Z",
+      "value": "Cute",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "X4O8dY",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:50:32Z",
+      "value": "Cool",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "ZUaZLp",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:50:32Z",
+      "value": "Confused",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "GUrGRo",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-07-28T17:50:32Z",
+      "value": "Angry",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "현재 localization과 같은 시점의 대체 문구를 다시 확인했지만, 이 삭제 기록만으로 현재 보이는 기능이나 기능 자체의 제거를 확정할 수 없습니다.",
+      "next_check_hint": "정확한 키가 다시 나타나거나 현재 화면 소비자가 이 과거 문구를 다시 참조할 때 재검토합니다."
+    },
+    {
+      "key": "WvkbtB",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Text",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "42Skzz",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Small",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "tYuPp+",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "None",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "Ujlm+F",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Medium",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "lT4Cq2",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Large",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "zYVcjp",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Small",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "LGX80j",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Medium",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "sa6Q0q",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Large",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "4eAE08",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Size",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "R/JN4b",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Text",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+    },
+    {
+      "key": "9oleCI",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-07-28T17:22:17Z",
+      "value": "Color",
+      "reason": "low_context_label",
+      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
+      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
     }
   ],
   "search_signals": {
     "search_console_used": false,
-    "public_google_used": true,
-    "queries": [
-      "site:discord.com \"MW4\" \"Nitro Rewards\"",
-      "site:support.discord.com \"Call of Duty\" \"MW4\" Nitro",
-      "site:callofduty.com \"MW4\" early access beta Discord Nitro",
-      "\"Your free Shop item is ready for you\" Discord Nitro"
-    ],
-    "notes": "Public titles and snippets were secondary signals only. Current localization, bundle consumers, experiments, APIs, and reports remained authoritative. No Search Console data was used.",
-    "results": [
-      {
-        "query": "site:callofduty.com \"MW4\" early access beta Discord Nitro",
-        "result": "official_product_beta_context_only",
-        "title": "Call of Duty: Modern Warfare 4 Beta | Open Beta Early Access",
-        "url": "https://www.callofduty.com/uk/en/modernwarfare4/beta?path=beta",
-        "limitation": "Confirms the MW4 beta and code redemption, not a Discord or Nitro offer."
-      },
-      {
-        "query": "site:discord.com \"MW4\" \"Nitro Rewards\"",
-        "result": "no_relevant_official_discord_result",
-        "title": null,
-        "url": null
-      },
-      {
-        "query": "\"Your free Shop item is ready for you\" Discord Nitro",
-        "result": "no_relevant_public_result",
-        "title": null,
-        "url": null
-      }
-    ]
+    "public_google_used": false,
+    "queries": [],
+    "notes": "Search Console was not used. Public Google search was unnecessary because current localization, exact Canary consumers, experiments, APIs, and prior reports supplied sufficient evidence. Public search snippets remain secondary signals.",
+    "results": []
   },
   "validations": {
-    "status": "passed",
-    "completed_at": "2026-07-28T09:19:28.752Z",
+    "status": "pending",
+    "completed_at": null,
     "checks": [
       {
-        "name": "python3 -m json.tool data/web/meta.json",
+        "name": "prepare-time source/web core parity",
         "result": "passed"
       },
       {
-        "name": "python3 -m json.tool data/web/strings.ko.json",
+        "name": "80-row bounded selection with paired analysis fields",
         "result": "passed"
       },
       {
-        "name": "python3 -m json.tool data/web/strings.en.json",
-        "result": "passed"
-      },
-      {
-        "name": "python3 -m json.tool data/latest_changes.json",
-        "result": "passed"
-      },
-      {
-        "name": "python3 -m json.tool data/reports/string-context/latest.json",
-        "result": "passed"
-      },
-      {
-        "name": "python3 -m json.tool data/reports/string-context/2026-07-28.json",
-        "result": "passed"
-      },
-      {
-        "name": "python3 -m json.tool data/history.json",
-        "result": "passed"
-      },
-      {
-        "name": "131 source rows imported without core payload changes",
-        "result": "passed"
-      },
-      {
-        "name": "80 selected analysis-row changes",
-        "result": "passed"
-      },
-      {
-        "name": "history/source/web full-row and annotation parity",
-        "result": "passed"
-      },
-      {
-        "name": "80-row paired required-field and English-language checks",
-        "result": "passed"
-      },
-      {
-        "name": "analysis-only tracked web comparison",
-        "result": "passed"
-      },
-      {
-        "name": "scoped private-path, token, SEO, and overclaim scan",
-        "result": "passed"
-      },
-      {
-        "name": "report JSON/Markdown pointer parity",
-        "result": "passed"
-      },
-      {
-        "name": "compact tracked web JSON",
-        "result": "passed"
-      },
-      {
-        "name": "python3 scripts/security_scan.py --root . .",
-        "result": "passed"
-      },
-      {
-        "name": "python3 -m unittest discover -s tests -p 'test_*.py'",
-        "result": "passed"
-      },
-      {
-        "name": "./scripts/check_security.sh (private runner)",
-        "result": "passed"
-      },
-      {
-        "name": "git diff --check",
-        "result": "passed"
-      },
-      {
-        "name": "data commit pushed to origin/main",
+        "name": "latest_changes string payload empty; string_context omitted",
         "result": "passed"
       }
     ]
   },
-  "commits": [
-    {
-      "hash": "267cf502",
-      "full_hash": "267cf50277808eb64cdd817ce712c259618eac2a",
-      "message": "Add July 28 string context interpretations",
-      "pushed": true,
-      "pushed_at": "2026-07-28T09:19:28.752Z"
-    }
-  ]
+  "commits": []
 }
