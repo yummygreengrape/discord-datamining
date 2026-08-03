@@ -1,1047 +1,525 @@
 {
-  "generated_at": "2026-08-01T09:12:57.625Z",
+  "generated_at": "2026-08-03T09:19:00.464Z",
   "period": {
-    "start": "2026-07-30T14:58:18Z",
-    "end": "2026-08-01T06:47:40.798496+00:00",
-    "source_cutoff": "2026-07-30T07:28:22.103159+00:00",
-    "timezone_note": "Run date is 2026-08-01 KST. The ignored public history snapshot was 10 rows behind the current source and was synchronized before annotation. 11 prior deferred entries were superseded by analyzed current rows."
+    "start": "2026-08-01T06:47:40.798496+00:00",
+    "end": "2026-08-03T05:10:43Z",
+    "source_cutoff": "2026-08-01T06:47:40.798496+00:00",
+    "timezone_note": "Run date is 2026-08-03 KST. Private history and tracked web strings contained 18 new rows; the ignored public history snapshot was synchronized only after publication. Sixteen prior deferred rows were promoted using current Living Room evidence."
   },
-  "build_hash": "df6526438f716e196f36c4aa57781c3462616550",
+  "build_hash": "c7628f19231227502ccb9758539ff92125eec16a",
   "counts": {
-    "clusters": 8,
-    "annotated_strings": 80,
-    "newly_annotated_strings": 80,
+    "clusters": 6,
+    "annotated_strings": 33,
+    "newly_annotated_strings": 33,
     "refreshed_analysis_strings": 0,
-    "annotated_file_rows": 160,
-    "deferred": 1056,
-    "new_history_rows_after_cutoff": 366,
-    "new_window_annotated_strings": 80,
-    "carry_forward_annotated_strings": 0,
-    "promoted_deferred_strings": 11,
+    "annotated_file_rows": 66,
+    "deferred": 1041,
+    "new_history_rows_after_cutoff": 18,
+    "new_window_annotated_strings": 17,
+    "carry_forward_annotated_strings": 16,
+    "promoted_deferred_strings": 16,
     "restored_public_annotations": 0,
-    "latest_changes_string_context_keys": 5,
-    "history_rows_updated": 80,
-    "history_rows_imported_after_cutoff": 10,
+    "latest_changes_string_context_keys": 0,
+    "history_rows_updated": 33,
+    "history_rows_imported_after_cutoff": 18,
     "history_build_header_synchronized": true,
-    "web_en_rows_updated": 75,
-    "web_ko_rows_updated": 5,
-    "carry_forward_deferred": 770,
-    "new_window_deferred": 286,
-    "total_annotated_history_rows_after_run": 690,
-    "total_unique_annotated_identities_after_run": 652,
-    "selected_unique_identity_count": 63
+    "web_en_rows_updated": 33,
+    "web_ko_rows_updated": 0,
+    "carry_forward_deferred": 1040,
+    "new_window_deferred": 1,
+    "total_annotated_history_rows_after_run": 723,
+    "total_unique_annotated_identities_after_run": 679,
+    "selected_unique_identity_count": 27
   },
   "clusters": [
     {
-      "id": "group-dm-cleanup",
-      "title": "Inactive Group DM bulk cleanup",
+      "id": "living-room-overview",
+      "title": "Living Room identity and room overview",
       "keys": [
-        "+HM0x2",
-        "2Cgdhl",
-        "FCwJId",
-        "FLgBG/",
-        "FrCK4r",
-        "NLTGck",
-        "RQbtb8",
-        "SHTZTm",
-        "VHmOpK",
-        "YBjUwi",
-        "mKxGpP"
+        "/l5Wn+",
+        "3xb4VY",
+        "xn1EI9",
+        "y33CVg"
       ],
       "intent_type": "feature_or_setting_explanation",
       "confidence": "high",
       "related_terms": [
-        "Clean Up Inactive Group DMs",
-        "Leave Group DMs Silently",
-        "Select All",
-        "Oldest",
-        "Newest",
-        "Sort Group DMs",
-        "USER_CHANNELS_BULK_LEAVE"
+        "Guild Rooms",
+        "Living Room",
+        "People here",
+        "open spots",
+        "objects",
+        "Choose a Room"
       ],
-      "source_context": "같은 변경 묶음에 `Clean Up Inactive Group DMs`, 최대 1,000개·약 6개월 기준, 무알림 나가기, rate-limit과 실패 문구가 추가됐고 최신 리포트는 bulk-leave API를 함께 확인했습니다.",
-      "summary": "약 6개월 동안 활동이 없는 그룹 DM을 정렬·선택해 최대 1,000개까지 알림 없이 한꺼번에 나가는 정리 기능의 문구입니다.",
-      "summary_en": "Copy for sorting and selecting Group DMs inactive for about six months, then leaving up to 1,000 of them without notifying participants.",
-      "annotated_count": 38
+      "source_context": "현재 Living Room locale 묶음은 방 번호와 사람·빈 자리·오브젝트 수를 함께 표시하며, 현재 Canary의 `2026-06_guild_rooms`는 Guild Rooms와 room variants 비교안을 유지합니다.",
+      "summary": "Discord의 실험적 Guild Rooms 음성 공간에서 Living Room 이름과 사람·빈 자리·오브젝트 수를 보여 주는 문구입니다.",
+      "summary_en": "Copy that names a Living Room and summarizes people, open spots, and objects in Discord's experimental Guild Rooms voice space.",
+      "annotated_count": 7
     },
     {
-      "id": "audio-device-suggestions",
-      "title": "Audio input and output device suggestions",
+      "id": "living-room-seat-selection",
+      "title": "Living Room seat selection and labels",
       "keys": [
-        "1l/LhA",
-        "Jat8cd",
-        "RJttRt",
-        "SupmjL",
-        "VLKyL8",
-        "xYe9fZ"
+        "4bL+KW",
+        "F9DcvR",
+        "LFdLjz",
+        "Qt29nt",
+        "crFI7e",
+        "p7JgFM"
       ],
-      "intent_type": "voice_video_or_device_issue",
+      "intent_type": "feature_or_setting_explanation",
+      "confidence": "high",
+      "related_terms": [
+        "Open seats",
+        "Duo seat",
+        "standing spot",
+        "seat number",
+        "seat position",
+        "Guild Rooms"
+      ],
+      "source_context": "현재 locale은 `Open seats, choose one to sit`, 자리 유형·번호·위치, 착석한 사용자 설명을 같은 Living Room 묶음에 두며, Guild Rooms consumer는 방 연결과 사용자 위치 상태를 처리합니다.",
+      "summary": "Guild Rooms의 Living Room에서 빈 자리를 고르고 자리 유형·번호·위치와 착석한 사용자를 읽어 주는 좌석 문구입니다.",
+      "summary_en": "Seat copy for choosing an open position and describing seat type, number, location, and seated users in a Guild Rooms Living Room.",
+      "annotated_count": 7
+    },
+    {
+      "id": "living-room-seat-blocks",
+      "title": "Living Room full, taken, and unavailable states",
+      "keys": [
+        "FlAboG",
+        "c/OmBC",
+        "gSS3O/"
+      ],
+      "intent_type": "error_or_blocked_action",
+      "confidence": "high",
+      "related_terms": [
+        "room is full",
+        "seat is taken",
+        "Living Room unavailable",
+        "open seats",
+        "Guild Rooms"
+      ],
+      "source_context": "같은 현재 Living Room 묶음에 빈 자리 선택, 방 인원·빈 자리 수, `This seat is taken`, 방 가득 참, 일시적 사용 불가 문구가 함께 있습니다.",
+      "summary": "Living Room의 자리가 이미 사용 중이거나 방이 가득 찼거나 현재 방을 사용할 수 없어 착석·입장이 막힌 상태를 설명합니다.",
+      "summary_en": "Messages explaining that a Living Room seat is occupied, the room is full, or the room is currently unavailable, blocking seating or entry.",
+      "annotated_count": 3
+    },
+    {
+      "id": "living-room-afk",
+      "title": "Living Room AFK presence",
+      "keys": [
+        "Iq4IWe",
+        "kEnnV1"
+      ],
+      "intent_type": "feature_or_setting_explanation",
+      "confidence": "high",
+      "related_terms": [
+        "AFK",
+        "seat label",
+        "Living Room",
+        "People here",
+        "Guild Rooms"
+      ],
+      "source_context": "현재 locale은 `AFK`와 `{username}, at {seatLabel}, is AFK`를 Living Room의 사람·자리·오브젝트 설명과 같은 묶음에 둡니다.",
+      "summary": "Living Room 안에서 특정 좌석의 참가자가 자리를 비운 상태임을 표시하거나 읽어 주는 문구입니다.",
+      "summary_en": "Copy that marks or reads a seated participant as away inside Living Room.",
+      "annotated_count": 2
+    },
+    {
+      "id": "living-room-props-and-look",
+      "title": "Living Room props and appearance customization",
+      "keys": [
+        "/4AL9E",
+        "GZrfhf",
+        "LTAf2V",
+        "ViDycn",
+        "WLBG6w",
+        "WsrDmY",
+        "m5tldI",
+        "x38hbr"
+      ],
+      "intent_type": "feature_or_setting_explanation",
       "confidence": "medium",
       "related_terms": [
-        "Switch input",
-        "Switch output",
-        "Switch input + output",
-        "Dismiss device suggestion",
-        "Don't switch",
-        "2026-07-unobtrusive-device-suggestions"
+        "Customize your look",
+        "Controller",
+        "Book",
+        "Laptop",
+        "Blanket",
+        "Living Room"
       ],
-      "source_context": "현재 문자열과 최신 리포트의 `2026-07-unobtrusive-device-suggestions` 소비자 근거가 switch, dismiss, ignore 동작을 같은 DeviceDetectedPanel에 연결합니다.",
-      "summary": "Discord가 새 마이크나 스피커를 감지했을 때 입력·출력 장치를 바꿀지 묻는 음성 장치 제안 문구입니다.",
-      "summary_en": "A Discord voice prompt asking whether to switch input, output, or both after a new microphone or speaker is detected.",
-      "annotated_count": 12
-    },
-    {
-      "id": "conjuring-errors",
-      "title": "Conjuring project, preview, and publish errors",
-      "keys": [
-        "1RCbQT",
-        "6L9Vwt",
-        "GnEJ3o",
-        "IHCafX",
-        "IN/HRP",
-        "MeLWCr",
-        "fNP6Cd",
-        "wjWm+/"
-      ],
-      "intent_type": "error_or_blocked_action",
-      "confidence": "high",
-      "related_terms": [
-        "Your Conjurings",
-        "Conjure it",
-        "preview wouldn't load",
-        "Couldn't ship it",
-        "reconnecting",
-        "project unavailable"
-      ],
-      "source_context": "현재 `2026-07-vibegrations-guild` 소비자와 최신 리포트는 Manage Channels·Manage Guild 조건의 앱 빌더가 Conjuring 용어로 바뀌었고 동일 창에 구체적 오류 상태가 추가됐음을 확인합니다.",
-      "summary": "Discord의 Conjuring 앱 제작 흐름에서 계획·연결·미리보기·빌드·게시가 완료되지 않았음을 알리는 오류 문구입니다.",
-      "summary_en": "Error copy for unfinished planning, connection, preview, build, or publish steps in Discord's Conjuring app-builder flow.",
+      "source_context": "현재 locale은 `Customize your look`을 컨트롤러·책·노트북·담요와 함께 있는 사용자 설명 바로 옆에 두며, 이 문구는 기존 `Set your status`에서 변경되었습니다.",
+      "summary": "Living Room에서 사용자의 모습 또는 좌석 연출을 바꾸고, 컨트롤러·책·노트북·담요와 함께 보이는 상태를 설명하는 문구입니다.",
+      "summary_en": "Copy for customizing a user's Living Room presentation and describing them with props such as a controller, book, laptop, or blanket.",
       "annotated_count": 8
     },
     {
-      "id": "conjuring-publish-permissions",
-      "title": "Conjuring preview and publish permission review",
+      "id": "living-room-notes-and-objects",
+      "title": "Living Room notes and room objects",
       "keys": [
-        "+UouPe",
-        "5gU57O",
-        "CRfE/E",
-        "DYwf2n",
-        "E0QD++",
-        "Rtlv25",
-        "WWj3pN",
-        "nDQB/b"
-      ],
-      "intent_type": "server_or_permission_notice",
-      "confidence": "high",
-      "related_terms": [
-        "Review permissions",
-        "Review new permissions",
-        "Cannot publish",
-        "Nothing to publish yet",
-        "preview project",
-        "Publish"
-      ],
-      "source_context": "현재 문자열은 Review permissions, preview 차단, publish 차단과 게시 성공을 한 묶음으로 추가했고, `2026-07-vibegrations-guild` 근거는 이를 서버 권한이 필요한 앱 제작 흐름에 연결합니다.",
-      "summary": "Conjuring으로 만든 서버 앱을 미리보기·게시하기 전에 새 권한을 검토하고 승인해야 한다는 안내입니다.",
-      "summary_en": "A notice that newly requested permissions must be reviewed before a Conjuring project can be previewed or published.",
-      "annotated_count": 8
-    },
-    {
-      "id": "age-selfie-privacy",
-      "title": "Age verification selfie and on-device biometric notice",
-      "keys": [
-        "fm7qBC",
-        "rgXXcW"
-      ],
-      "intent_type": "account_or_safety_notice",
-      "confidence": "high",
-      "related_terms": [
-        "Take a selfie",
-        "biometric data",
-        "processed locally",
-        "age verification",
-        "VERIFY_AGE_V2",
-        "AGE_SIGNAL_CHALLENGE"
-      ],
-      "source_context": "같은 변경 창에서 셀피 문구와 개인정보 설명이 수정됐고, 최신 리포트는 VERIFY_AGE_V2·AGE_SIGNAL·AGE_SIGNAL_CHALLENGE 경로를 함께 확인했습니다.",
-      "summary": "Discord 연령 확인에서 셀피를 선택할 수 있고, 화면상 안내는 생체 정보가 기기 안에서 처리되어 기기를 떠나지 않는다고 설명합니다.",
-      "summary_en": "An age-verification selfie option whose on-screen notice says biometric data is processed locally and does not leave the device.",
-      "annotated_count": 2
-    },
-    {
-      "id": "clips-gallery-widget",
-      "title": "Clips Gallery profile widget",
-      "keys": [
-        "7AVpta",
-        "FEcbkU",
-        "RFRuwZ",
-        "rI0i0a",
-        "xcLXWy",
-        "zrtAwA"
+        "JYlbK5",
+        "w5Latp",
+        "zzZaRe"
       ],
       "intent_type": "feature_or_setting_explanation",
       "confidence": "high",
       "related_terms": [
-        "Add Clips Gallery Widget",
-        "Add Clip",
-        "Uploading clip",
-        "Show clip",
-        "Profile Widgets",
-        "gameplay clips"
+        "Objects in the room",
+        "Notes",
+        "Note from",
+        "Living Room Note",
+        "Plant Actions",
+        "Guild Rooms"
       ],
-      "source_context": "현재 Canary localization이 Add Clips Gallery Widget, Add Clip, Uploading clip, Show clip과 게임 클립 제한을 기존 Profile Widgets 묶음 안에 직접 배치합니다.",
-      "summary": "Discord 프로필의 Clips Gallery 위젯에 게임 클립을 추가하고 순서를 정해 보여 주는 기능 문구입니다.",
-      "summary_en": "Copy for adding gameplay clips to a Clips Gallery widget and arranging what the widget shows on a Discord profile.",
+      "source_context": "현재 locale은 `Objects in the room`, `Notes`, `Note from {userName}`, 식물 문구를 같은 Living Room 묶음에 두며, 현재 Canary room state는 note와 plant object 유형을 구분합니다.",
+      "summary": "Living Room 안에 배치된 오브젝트와 다른 사용자가 남긴 노트를 분류하고 표시하는 문구입니다.",
+      "summary_en": "Copy that groups room objects and labels notes left by other users inside Living Room.",
       "annotated_count": 6
-    },
-    {
-      "id": "profile-widget-image-error",
-      "title": "Profile Widget image upload failure",
-      "keys": [
-        "F4Neqh"
-      ],
-      "intent_type": "error_or_blocked_action",
-      "confidence": "high",
-      "related_terms": [
-        "Image upload failed",
-        "Add Image",
-        "Remove Image",
-        "Profile Widgets",
-        "profile editing"
-      ],
-      "source_context": "현재 Canary localization이 Image upload failed를 Add Image, Remove Image, Profile Widgets 편집 라벨과 같은 묶음에 둡니다.",
-      "summary": "Discord Profile Widgets 편집기에서 이미지 블록 업로드가 완료되지 않았다는 오류입니다.",
-      "summary_en": "An error indicating that an image block did not upload in the Discord Profile Widgets editor.",
-      "annotated_count": 2
-    },
-    {
-      "id": "server-hub-panels",
-      "title": "Server Hub panels and save state",
-      "keys": [
-        "HmFYc5",
-        "IuT87w",
-        "L8Xfoo",
-        "N8nJ+T"
-      ],
-      "intent_type": "feature_or_setting_explanation",
-      "confidence": "high",
-      "related_terms": [
-        "Server Hub",
-        "Add Panel",
-        "Add Panels",
-        "drag and drop",
-        "Guild Space",
-        "save changes"
-      ],
-      "source_context": "현재 문자열이 Server Hub와 Add Panel을 직접 연결하고, `2026-06_guild_spaces` 실험 및 space/widget API가 서버 관리 허브 표면을 확인합니다.",
-      "summary": "Server Hub 페이지에 패널을 추가하고 드래그해 배치하는 편집 화면과 저장 실패 문구입니다.",
-      "summary_en": "Copy for adding panels to a Server Hub page, arranging them by drag and drop, and reporting a save failure.",
-      "annotated_count": 4
     }
   ],
   "annotated_strings": [
     {
-      "key": "1RCbQT",
+      "key": "LTAf2V",
       "lang": "en",
       "status": "modified",
-      "timestamp": "2026-07-30T21:45:52Z",
-      "value": "Something went wrong opening it. Try again from the chat.",
+      "timestamp": "2026-08-03T05:10:43Z",
+      "value": "Customize your look",
       "change": "new_analysis",
-      "cluster": "conjuring-errors",
+      "cluster": "living-room-props-and-look",
       "window": "new"
     },
     {
-      "key": "6L9Vwt",
+      "key": "/l5Wn+",
       "lang": "en",
       "status": "modified",
-      "timestamp": "2026-07-30T21:45:52Z",
-      "value": "That didn’t quite come together.",
+      "timestamp": "2026-08-03T05:10:43Z",
+      "value": "{seatedCount, plural, one {# person} other {# people}} here, {openSeatCount, plural, one {# open spot} other {# open spots}}, {objectCount, plural, one {# object} other {# objects}}",
       "change": "new_analysis",
-      "cluster": "conjuring-errors",
+      "cluster": "living-room-overview",
       "window": "new"
     },
     {
-      "key": "GnEJ3o",
+      "key": "4bL+KW",
       "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-07-30T21:45:52Z",
-      "value": "It may have been dispelled, or it’s no longer yours to open.",
-      "change": "new_analysis",
-      "cluster": "conjuring-errors",
-      "window": "new"
-    },
-    {
-      "key": "IHCafX",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-07-30T21:45:52Z",
-      "value": "My plan came out blank. Ask me again?",
-      "change": "new_analysis",
-      "cluster": "conjuring-errors",
-      "window": "new"
-    },
-    {
-      "key": "IN/HRP",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-07-30T21:45:52Z",
-      "value": "We couldn’t reach your conjurings.",
-      "change": "new_analysis",
-      "cluster": "conjuring-errors",
-      "window": "new"
-    },
-    {
-      "key": "MeLWCr",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-07-30T21:45:52Z",
-      "value": "The preview wouldn’t load",
-      "change": "new_analysis",
-      "cluster": "conjuring-errors",
-      "window": "new"
-    },
-    {
-      "key": "fNP6Cd",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-07-30T21:45:52Z",
-      "value": "Couldn’t ship it. Try again.",
-      "change": "new_analysis",
-      "cluster": "conjuring-errors",
-      "window": "new"
-    },
-    {
-      "key": "wjWm+/",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-07-30T21:45:52Z",
-      "value": "We lost the thread. Reconnecting…",
-      "change": "new_analysis",
-      "cluster": "conjuring-errors",
-      "window": "new"
-    },
-    {
-      "key": "1l/LhA",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T00:19:11Z",
-      "value": "Discord recommends switching audio input to **{vendorName} {modelName}**.",
-      "change": "new_analysis",
-      "cluster": "audio-device-suggestions",
-      "window": "new"
-    },
-    {
-      "key": "1l/LhA",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T00:19:11Z",
-      "value": "Discord recommends switching audio input to **{vendorName} {modelName}**.",
-      "change": "new_analysis",
-      "cluster": "audio-device-suggestions",
-      "window": "new"
-    },
-    {
-      "key": "Jat8cd",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T00:19:11Z",
-      "value": "Switch output",
-      "change": "new_analysis",
-      "cluster": "audio-device-suggestions",
-      "window": "new"
-    },
-    {
-      "key": "Jat8cd",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T00:19:11Z",
-      "value": "Switch output",
-      "change": "new_analysis",
-      "cluster": "audio-device-suggestions",
-      "window": "new"
-    },
-    {
-      "key": "RJttRt",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T00:19:11Z",
-      "value": "Switch input + output",
-      "change": "new_analysis",
-      "cluster": "audio-device-suggestions",
-      "window": "new"
-    },
-    {
-      "key": "RJttRt",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T00:19:11Z",
-      "value": "Switch input + output",
-      "change": "new_analysis",
-      "cluster": "audio-device-suggestions",
-      "window": "new"
-    },
-    {
-      "key": "SupmjL",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T00:19:11Z",
-      "value": "Discord recommends switching audio output to **{vendorName} {modelName}**.",
-      "change": "new_analysis",
-      "cluster": "audio-device-suggestions",
-      "window": "new"
-    },
-    {
-      "key": "SupmjL",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T00:19:11Z",
-      "value": "Discord recommends switching audio output to **{vendorName} {modelName}**.",
-      "change": "new_analysis",
-      "cluster": "audio-device-suggestions",
-      "window": "new"
-    },
-    {
-      "key": "VLKyL8",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T00:19:11Z",
-      "value": "Switch input",
-      "change": "new_analysis",
-      "cluster": "audio-device-suggestions",
-      "window": "new"
-    },
-    {
-      "key": "VLKyL8",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T00:19:11Z",
-      "value": "Switch input",
-      "change": "new_analysis",
-      "cluster": "audio-device-suggestions",
-      "window": "new"
-    },
-    {
-      "key": "xYe9fZ",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T00:19:11Z",
-      "value": "Discord recommends switching audio to **{vendorName} {modelName}**.",
-      "change": "new_analysis",
-      "cluster": "audio-device-suggestions",
-      "window": "new"
-    },
-    {
-      "key": "xYe9fZ",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T00:19:11Z",
-      "value": "Discord recommends switching audio to **{vendorName} {modelName}**.",
-      "change": "new_analysis",
-      "cluster": "audio-device-suggestions",
-      "window": "new"
-    },
-    {
-      "key": "HmFYc5",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T01:25:43Z",
-      "value": "Your changes couldn't be saved. Try again.",
-      "change": "new_analysis",
-      "cluster": "server-hub-panels",
-      "window": "new"
-    },
-    {
-      "key": "fm7qBC",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-07-31T02:15:08Z",
-      "value": "Fastest option. Your biometric data is processed locally and never leaves your device.",
-      "change": "new_analysis",
-      "cluster": "age-selfie-privacy",
-      "window": "new"
-    },
-    {
-      "key": "rgXXcW",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-07-31T02:15:08Z",
-      "value": "Take a selfie",
-      "change": "new_analysis",
-      "cluster": "age-selfie-privacy",
-      "window": "new"
-    },
-    {
-      "key": "IuT87w",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T04:49:08Z",
-      "value": "Add Panel",
-      "change": "new_analysis",
-      "cluster": "server-hub-panels",
-      "window": "new"
-    },
-    {
-      "key": "L8Xfoo",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T04:49:08Z",
-      "value": "Add Panels",
-      "change": "new_analysis",
-      "cluster": "server-hub-panels",
-      "window": "new"
-    },
-    {
-      "key": "N8nJ+T",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T04:49:08Z",
-      "value": "Click the panel you want to add to your Server Hub page, and then drag and drop them around.",
-      "change": "new_analysis",
-      "cluster": "server-hub-panels",
-      "window": "new"
-    },
-    {
-      "key": "+UouPe",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T18:02:58Z",
-      "value": "Nothing to publish yet",
-      "change": "new_analysis",
-      "cluster": "conjuring-publish-permissions",
-      "window": "new"
-    },
-    {
-      "key": "5gU57O",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T18:02:58Z",
-      "value": "Publish",
-      "change": "new_analysis",
-      "cluster": "conjuring-publish-permissions",
-      "window": "new"
-    },
-    {
-      "key": "CRfE/E",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T18:02:58Z",
-      "value": "Review permissions",
-      "change": "new_analysis",
-      "cluster": "conjuring-publish-permissions",
-      "window": "new"
-    },
-    {
-      "key": "DYwf2n",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T18:02:58Z",
-      "value": "Review new permissions",
-      "change": "new_analysis",
-      "cluster": "conjuring-publish-permissions",
-      "window": "new"
-    },
-    {
-      "key": "E0QD++",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T18:02:58Z",
-      "value": "Describe your idea and preview it first",
-      "change": "new_analysis",
-      "cluster": "conjuring-publish-permissions",
-      "window": "new"
-    },
-    {
-      "key": "Rtlv25",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T18:02:58Z",
-      "value": "Cannot publish without reviewing permissions",
-      "change": "new_analysis",
-      "cluster": "conjuring-publish-permissions",
-      "window": "new"
-    },
-    {
-      "key": "WWj3pN",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T18:02:58Z",
-      "value": "You need to accept the new permissions to preview your project.",
-      "change": "new_analysis",
-      "cluster": "conjuring-publish-permissions",
-      "window": "new"
-    },
-    {
-      "key": "nDQB/b",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T18:02:58Z",
-      "value": "Please accept permissions before publishing",
-      "change": "new_analysis",
-      "cluster": "conjuring-publish-permissions",
-      "window": "new"
-    },
-    {
-      "key": "F4Neqh",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T20:48:42.869909+00:00",
-      "value": "Image upload failed.",
-      "change": "new_analysis",
-      "cluster": "profile-widget-image-error",
-      "window": "new"
-    },
-    {
-      "key": "F4Neqh",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T20:49:18Z",
-      "value": "Image upload failed.",
-      "change": "new_analysis",
-      "cluster": "profile-widget-image-error",
-      "window": "new"
-    },
-    {
-      "key": "+HM0x2",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "Couldn't leave those Group DMs. Please try again.",
-      "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
-    },
-    {
-      "key": "+HM0x2",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "Couldn't leave those Group DMs. Please try again.",
-      "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
-    },
-    {
-      "key": "2Cgdhl",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "Leave up to 1,000 Group DMs at once without notifying anyone. Only Group DMs inactive for ~6 months are shown.",
-      "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
-    },
-    {
-      "key": "2Cgdhl",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "Leave up to 1,000 Group DMs at once without notifying anyone. Only Group DMs inactive for ~6 months are shown.",
-      "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
-    },
-    {
-      "key": "FCwJId",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "More",
-      "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
-    },
-    {
-      "key": "FCwJId",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "More",
-      "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
-    },
-    {
-      "key": "FLgBG/",
-      "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "Sort",
+      "timestamp": "2026-08-03T05:10:43Z",
+      "value": "{username}, at {seatLabel}",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
+      "cluster": "living-room-seat-selection",
       "window": "new"
     },
     {
-      "key": "FLgBG/",
+      "key": "gSS3O/",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "Sort",
+      "timestamp": "2026-08-03T05:10:43Z",
+      "value": "Living Room is unavailable right now.",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
+      "cluster": "living-room-seat-blocks",
       "window": "new"
     },
     {
-      "key": "FrCK4r",
+      "key": "FlAboG",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "Clean Up Inactive Group DMs",
+      "timestamp": "2026-08-03T05:10:43Z",
+      "value": "This seat is taken.",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
+      "cluster": "living-room-seat-blocks",
       "window": "new"
     },
     {
-      "key": "FrCK4r",
+      "key": "m5tldI",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "Clean Up Inactive Group DMs",
+      "timestamp": "2026-08-03T05:10:43Z",
+      "value": "{username}, at {seatLabel}, with a laptop",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
+      "cluster": "living-room-props-and-look",
       "window": "new"
     },
     {
-      "key": "NLTGck",
+      "key": "ViDycn",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "Oldest",
+      "timestamp": "2026-08-03T05:10:43Z",
+      "value": "Laptop",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
+      "cluster": "living-room-props-and-look",
       "window": "new"
     },
     {
-      "key": "NLTGck",
+      "key": "GZrfhf",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "Oldest",
+      "timestamp": "2026-08-03T05:10:43Z",
+      "value": "{username}, at {seatLabel}, with a controller",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
+      "cluster": "living-room-props-and-look",
       "window": "new"
     },
     {
-      "key": "RQbtb8",
+      "key": "/4AL9E",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "Clean up Group DMs…",
+      "timestamp": "2026-08-03T05:10:43Z",
+      "value": "Controller",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
+      "cluster": "living-room-props-and-look",
       "window": "new"
     },
     {
-      "key": "RQbtb8",
+      "key": "WLBG6w",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "Clean up Group DMs…",
+      "timestamp": "2026-08-03T05:10:43Z",
+      "value": "{username}, at {seatLabel}, with a book",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
+      "cluster": "living-room-props-and-look",
       "window": "new"
     },
     {
-      "key": "SHTZTm",
+      "key": "WsrDmY",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "You’re cleaning up Group DMs too quickly. Try again in {seconds, plural, one {# second} other {# seconds}}.",
+      "timestamp": "2026-08-03T05:10:43Z",
+      "value": "Book",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
+      "cluster": "living-room-props-and-look",
       "window": "new"
     },
     {
-      "key": "SHTZTm",
+      "key": "x38hbr",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "You’re cleaning up Group DMs too quickly. Try again in {seconds, plural, one {# second} other {# seconds}}.",
+      "timestamp": "2026-08-03T05:10:43Z",
+      "value": "{username}, at {seatLabel}, with a blanket",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
+      "cluster": "living-room-props-and-look",
       "window": "new"
     },
     {
-      "key": "VHmOpK",
+      "key": "Iq4IWe",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "Newest",
+      "timestamp": "2026-08-03T05:10:43Z",
+      "value": "{username}, at {seatLabel}, is AFK",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
+      "cluster": "living-room-afk",
       "window": "new"
     },
     {
-      "key": "VHmOpK",
+      "key": "kEnnV1",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "Newest",
+      "timestamp": "2026-08-03T05:10:43Z",
+      "value": "AFK",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
+      "cluster": "living-room-afk",
       "window": "new"
     },
     {
-      "key": "YBjUwi",
+      "key": "3xb4VY",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "Leave Group DMs Silently",
+      "timestamp": "2026-08-03T05:10:43Z",
+      "value": "Living Room {number}",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
+      "cluster": "living-room-overview",
       "window": "new"
     },
     {
-      "key": "YBjUwi",
+      "key": "y33CVg",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "Leave Group DMs Silently",
+      "timestamp": "2026-08-03T05:10:43Z",
+      "value": "Living Room",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
+      "cluster": "living-room-overview",
       "window": "new"
     },
     {
-      "key": "mKxGpP",
+      "key": "c/OmBC",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "Select All",
+      "timestamp": "2026-08-03T05:10:43Z",
+      "value": "The room is full right now. Stick around, a seat might free up soon.",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
+      "cluster": "living-room-seat-blocks",
       "window": "new"
     },
     {
-      "key": "mKxGpP",
+      "key": "xn1EI9",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:04:56Z",
-      "value": "Select All",
+      "timestamp": "2026-07-30T18:04:50Z",
+      "value": "People here",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
-    },
-    {
-      "key": "+HM0x2",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T22:12:35.836474+00:00",
-      "value": "Couldn't leave those Group DMs. Please try again.",
-      "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
-    },
-    {
-      "key": "2Cgdhl",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-31T22:12:35.836474+00:00",
-      "value": "Leave up to 1,000 Group DMs at once without notifying anyone. Only Group DMs inactive for ~6 months are shown.",
-      "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
+      "cluster": "living-room-overview",
+      "window": "carry_forward"
     },
     {
-      "key": "FCwJId",
+      "key": "/l5Wn+",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:12:35.836474+00:00",
-      "value": "More",
+      "timestamp": "2026-07-30T18:04:50Z",
+      "value": "{seatedCount, plural, one {# person} other {# people}} seated, {openSeatCount, plural, one {# open seat} other {# open seats}}, {objectCount, plural, one {# object} other {# objects}}",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
+      "cluster": "living-room-overview",
+      "window": "carry_forward"
     },
     {
-      "key": "FLgBG/",
+      "key": "F9DcvR",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:12:35.836474+00:00",
-      "value": "Sort",
+      "timestamp": "2026-07-30T18:04:50Z",
+      "value": "Open seats, choose one to sit",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
+      "cluster": "living-room-seat-selection",
+      "window": "carry_forward"
     },
     {
-      "key": "FrCK4r",
+      "key": "JYlbK5",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:12:35.836474+00:00",
-      "value": "Clean Up Inactive Group DMs",
+      "timestamp": "2026-07-30T18:04:50Z",
+      "value": "Objects in the room",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
+      "cluster": "living-room-notes-and-objects",
+      "window": "carry_forward"
     },
     {
-      "key": "NLTGck",
+      "key": "w5Latp",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:12:35.836474+00:00",
-      "value": "Oldest",
+      "timestamp": "2026-07-30T18:04:50Z",
+      "value": "Note from {userName}",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
+      "cluster": "living-room-notes-and-objects",
+      "window": "carry_forward"
     },
     {
-      "key": "RQbtb8",
+      "key": "zzZaRe",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:12:35.836474+00:00",
-      "value": "Clean up Group DMs…",
+      "timestamp": "2026-07-30T18:04:50Z",
+      "value": "Notes",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
+      "cluster": "living-room-notes-and-objects",
+      "window": "carry_forward"
     },
     {
-      "key": "SHTZTm",
+      "key": "xn1EI9",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:12:35.836474+00:00",
-      "value": "You’re cleaning up Group DMs too quickly. Try again in {seconds}.",
+      "timestamp": "2026-07-30T18:04:50Z",
+      "value": "People here",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
+      "cluster": "living-room-overview",
+      "window": "carry_forward"
     },
     {
-      "key": "VHmOpK",
+      "key": "/l5Wn+",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:12:35.836474+00:00",
-      "value": "Newest",
+      "timestamp": "2026-07-30T18:04:50Z",
+      "value": "{seatedCount, plural, one {# person} other {# people}} seated, {openSeatCount, plural, one {# open seat} other {# open seats}}, {objectCount, plural, one {# object} other {# objects}}",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
+      "cluster": "living-room-overview",
+      "window": "carry_forward"
     },
     {
-      "key": "YBjUwi",
+      "key": "F9DcvR",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:12:35.836474+00:00",
-      "value": "Leave Group DMs Silently",
+      "timestamp": "2026-07-30T18:04:50Z",
+      "value": "Open seats, choose one to sit",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
+      "cluster": "living-room-seat-selection",
+      "window": "carry_forward"
     },
     {
-      "key": "mKxGpP",
+      "key": "JYlbK5",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-31T22:12:35.836474+00:00",
-      "value": "Select All",
+      "timestamp": "2026-07-30T18:04:50Z",
+      "value": "Objects in the room",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
+      "cluster": "living-room-notes-and-objects",
+      "window": "carry_forward"
     },
     {
-      "key": "7AVpta",
+      "key": "w5Latp",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-01T01:20:36.261936+00:00",
-      "value": "Add Clips Gallery Widget",
+      "timestamp": "2026-07-30T18:04:50Z",
+      "value": "Note from {userName}",
       "change": "new_analysis",
-      "cluster": "clips-gallery-widget",
-      "window": "new"
+      "cluster": "living-room-notes-and-objects",
+      "window": "carry_forward"
     },
     {
-      "key": "FEcbkU",
+      "key": "zzZaRe",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-01T04:15:40Z",
-      "value": "Add up to {maxClips, plural, one {# clip} other {# clips}} to show off your gameplays! This widget won’t show up on your profile until you add at least 1 clip.",
+      "timestamp": "2026-07-30T18:04:50Z",
+      "value": "Notes",
       "change": "new_analysis",
-      "cluster": "clips-gallery-widget",
-      "window": "new"
+      "cluster": "living-room-notes-and-objects",
+      "window": "carry_forward"
     },
     {
-      "key": "RFRuwZ",
+      "key": "p7JgFM",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-01T05:51:19Z",
-      "value": "Uploading clip",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "Duo seat",
       "change": "new_analysis",
-      "cluster": "clips-gallery-widget",
-      "window": "new"
+      "cluster": "living-room-seat-selection",
+      "window": "carry_forward"
     },
     {
-      "key": "rI0i0a",
+      "key": "Qt29nt",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-01T05:51:19Z",
-      "value": "Add Clip",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "standing spot",
       "change": "new_analysis",
-      "cluster": "clips-gallery-widget",
-      "window": "new"
+      "cluster": "living-room-seat-selection",
+      "window": "carry_forward"
     },
     {
-      "key": "xcLXWy",
+      "key": "LFdLjz",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-01T05:51:19Z",
-      "value": "Only clips from a game can be uploaded.",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "{seatType}, {position}",
       "change": "new_analysis",
-      "cluster": "clips-gallery-widget",
-      "window": "new"
+      "cluster": "living-room-seat-selection",
+      "window": "carry_forward"
     },
     {
-      "key": "zrtAwA",
+      "key": "crFI7e",
       "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-01T05:51:19Z",
-      "value": "Show clip {clipNumber}",
-      "change": "new_analysis",
-      "cluster": "clips-gallery-widget",
-      "window": "new"
-    },
-    {
-      "key": "FCwJId",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-01T06:47:40.798496+00:00",
-      "value": "기타",
-      "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
-    },
-    {
-      "key": "FLgBG/",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-01T06:47:40.798496+00:00",
-      "value": "정렬",
-      "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
-    },
-    {
-      "key": "NLTGck",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-01T06:47:40.798496+00:00",
-      "value": "오래된 순",
-      "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
-    },
-    {
-      "key": "VHmOpK",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-01T06:47:40.798496+00:00",
-      "value": "최신",
-      "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
-    },
-    {
-      "key": "mKxGpP",
-      "lang": "ko",
       "status": "added",
-      "timestamp": "2026-08-01T06:47:40.798496+00:00",
-      "value": "모두 선택",
+      "timestamp": "2026-07-28T21:15:28Z",
+      "value": "{seatType}, seat {number}",
       "change": "new_analysis",
-      "cluster": "group-dm-cleanup",
-      "window": "new"
+      "cluster": "living-room-seat-selection",
+      "window": "carry_forward"
     }
   ],
   "deferred": [
+    {
+      "key": "4KcB5R",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T05:10:43Z",
+      "value": "Living Room",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The exact Living Room key was deleted, but a separate current Living Room key was added in the same window. This deletion does not establish feature removal or rollback.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains why the key was replaced."
+    },
     {
       "key": "XhROZk",
       "lang": "ko",
@@ -1095,8 +573,8 @@
       "lang": "en",
       "value": "Duck",
       "reason": "low_context_label",
-      "checked_context": "Rechecked local rows and reports; still not tied to a concrete Living Room, sound, avatar, or activity interaction. Rechecked against the current Canary localization on 2026-07-16; no stronger standalone product meaning was confirmed. Rechecked against the 2026-07-18 current strings, public data, and current bundle; no stronger exact-key product meaning was confirmed. Current localization still places Duck in the Living Room string group, but no exact interaction, status meaning, or rendering consumer was confirmed on 2026-07-20. Rechecked against the 2026-07-22 current strings, experiments, reports, and localization; no stronger exact-key meaning was confirmed. Rechecked on 2026-07-24 with an exact-key scan across the current bundle plus current localization and experiment groups; no additional screen-specific evidence justified promotion in this bounded run. Rechecked on 2026-07-28: current localization still places Duck inside the Living Room group, but no exact object interaction, status, or user action was confirmed.",
-      "next_check_hint": "Recheck if a Living Room consumer exposes Duck as an interactive object, sound, avatar, or activity."
+      "checked_context": "Rechecked on 2026-08-03 against the current Living Room locale, room object counts, and the Guild Rooms consumer. Duck still is not mapped to a confirmed interaction, status, or selectable prop.",
+      "next_check_hint": "Recheck when a current consumer maps this exact key to a selectable Living Room object or action."
     },
     {
       "key": "c2GSIl",
@@ -7848,9 +7326,9 @@
       "status": "added",
       "timestamp": "2026-07-28T21:15:28Z",
       "value": "Side group",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
-      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+      "reason": "low_context_label",
+      "checked_context": "Rechecked on 2026-08-03 against the current Living Room locale and `2026-06_guild_rooms`. The exact key remains an unlabeled room, seat, prop, or positional subtype, so its standalone visitor meaning is still not confirmed.",
+      "next_check_hint": "Recheck when a current screen consumer maps this exact key to a named room variant, seat type, prop, or control."
     },
     {
       "key": "IE3e0y",
@@ -7859,8 +7337,8 @@
       "timestamp": "2026-07-28T21:15:28Z",
       "value": "Rafters",
       "reason": "low_context_label",
-      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
-      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+      "checked_context": "Rechecked on 2026-08-03 against the current Living Room locale and `2026-06_guild_rooms`. The exact key remains an unlabeled room, seat, prop, or positional subtype, so its standalone visitor meaning is still not confirmed.",
+      "next_check_hint": "Recheck when a current screen consumer maps this exact key to a named room variant, seat type, prop, or control."
     },
     {
       "key": "ytIYuY",
@@ -7868,19 +7346,9 @@
       "status": "added",
       "timestamp": "2026-07-28T21:15:28Z",
       "value": "Gaming PC",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
-      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
-    },
-    {
-      "key": "p7JgFM",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-28T21:15:28Z",
-      "value": "Duo seat",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
-      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+      "reason": "low_context_label",
+      "checked_context": "Rechecked on 2026-08-03 against the current Living Room locale and `2026-06_guild_rooms`. The exact key remains an unlabeled room, seat, prop, or positional subtype, so its standalone visitor meaning is still not confirmed.",
+      "next_check_hint": "Recheck when a current screen consumer maps this exact key to a named room variant, seat type, prop, or control."
     },
     {
       "key": "wjBOG8",
@@ -7889,8 +7357,8 @@
       "timestamp": "2026-07-28T21:15:28Z",
       "value": "Couch",
       "reason": "low_context_label",
-      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
-      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+      "checked_context": "Rechecked on 2026-08-03 against the current Living Room locale and `2026-06_guild_rooms`. The exact key remains an unlabeled room, seat, prop, or positional subtype, so its standalone visitor meaning is still not confirmed.",
+      "next_check_hint": "Recheck when a current screen consumer maps this exact key to a named room variant, seat type, prop, or control."
     },
     {
       "key": "lkzfot",
@@ -7899,18 +7367,8 @@
       "timestamp": "2026-07-28T21:15:28Z",
       "value": "Backroom",
       "reason": "low_context_label",
-      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
-      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
-    },
-    {
-      "key": "Qt29nt",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-28T21:15:28Z",
-      "value": "standing spot",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
-      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+      "checked_context": "Rechecked on 2026-08-03 against the current Living Room locale and `2026-06_guild_rooms`. The exact key remains an unlabeled room, seat, prop, or positional subtype, so its standalone visitor meaning is still not confirmed.",
+      "next_check_hint": "Recheck when a current screen consumer maps this exact key to a named room variant, seat type, prop, or control."
     },
     {
       "key": "5ZigwU",
@@ -7918,9 +7376,9 @@
       "status": "added",
       "timestamp": "2026-07-28T21:15:28Z",
       "value": "middle right",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
-      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+      "reason": "low_context_label",
+      "checked_context": "Rechecked on 2026-08-03 against the current Living Room locale and `2026-06_guild_rooms`. The exact key remains an unlabeled room, seat, prop, or positional subtype, so its standalone visitor meaning is still not confirmed.",
+      "next_check_hint": "Recheck when a current screen consumer maps this exact key to a named room variant, seat type, prop, or control."
     },
     {
       "key": "WMBV4i",
@@ -7928,9 +7386,9 @@
       "status": "added",
       "timestamp": "2026-07-28T21:15:28Z",
       "value": "middle left",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
-      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+      "reason": "low_context_label",
+      "checked_context": "Rechecked on 2026-08-03 against the current Living Room locale and `2026-06_guild_rooms`. The exact key remains an unlabeled room, seat, prop, or positional subtype, so its standalone visitor meaning is still not confirmed.",
+      "next_check_hint": "Recheck when a current screen consumer maps this exact key to a named room variant, seat type, prop, or control."
     },
     {
       "key": "yG+xS0",
@@ -7939,8 +7397,8 @@
       "timestamp": "2026-07-28T21:15:28Z",
       "value": "middle",
       "reason": "low_context_label",
-      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
-      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+      "checked_context": "Rechecked on 2026-08-03 against the current Living Room locale and `2026-06_guild_rooms`. The exact key remains an unlabeled room, seat, prop, or positional subtype, so its standalone visitor meaning is still not confirmed.",
+      "next_check_hint": "Recheck when a current screen consumer maps this exact key to a named room variant, seat type, prop, or control."
     },
     {
       "key": "YpJ7QS",
@@ -7949,8 +7407,8 @@
       "timestamp": "2026-07-28T21:15:28Z",
       "value": "front",
       "reason": "low_context_label",
-      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
-      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
+      "checked_context": "Rechecked on 2026-08-03 against the current Living Room locale and `2026-06_guild_rooms`. The exact key remains an unlabeled room, seat, prop, or positional subtype, so its standalone visitor meaning is still not confirmed.",
+      "next_check_hint": "Recheck when a current screen consumer maps this exact key to a named room variant, seat type, prop, or control."
     },
     {
       "key": "iVfA9i",
@@ -7958,9 +7416,9 @@
       "status": "added",
       "timestamp": "2026-07-28T21:15:28Z",
       "value": "far right",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
-      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+      "reason": "low_context_label",
+      "checked_context": "Rechecked on 2026-08-03 against the current Living Room locale and `2026-06_guild_rooms`. The exact key remains an unlabeled room, seat, prop, or positional subtype, so its standalone visitor meaning is still not confirmed.",
+      "next_check_hint": "Recheck when a current screen consumer maps this exact key to a named room variant, seat type, prop, or control."
     },
     {
       "key": "lQKxC5",
@@ -7968,9 +7426,9 @@
       "status": "added",
       "timestamp": "2026-07-28T21:15:28Z",
       "value": "far left",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
-      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+      "reason": "low_context_label",
+      "checked_context": "Rechecked on 2026-08-03 against the current Living Room locale and `2026-06_guild_rooms`. The exact key remains an unlabeled room, seat, prop, or positional subtype, so its standalone visitor meaning is still not confirmed.",
+      "next_check_hint": "Recheck when a current screen consumer maps this exact key to a named room variant, seat type, prop, or control."
     },
     {
       "key": "wxkoLF",
@@ -7979,28 +7437,8 @@
       "timestamp": "2026-07-28T21:15:28Z",
       "value": "back",
       "reason": "low_context_label",
-      "checked_context": "현재 문자열 묶음은 확인했지만 이 짧은 라벨만으로는 독립적인 검색 의도와 정확한 Discord 상호작용을 모두 설명하기에 근거가 부족합니다.",
-      "next_check_hint": "같은 키의 현재 소비자나 더 구체적인 한·영 동반 문구가 확인되면 다시 검토합니다."
-    },
-    {
-      "key": "LFdLjz",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-28T21:15:28Z",
-      "value": "{seatType}, {position}",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
-      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
-    },
-    {
-      "key": "crFI7e",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-28T21:15:28Z",
-      "value": "{seatType}, seat {number}",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "현재 localization, 같은 timestamp 묶음, 관련 실험과 클라이언트 소비자를 검토했지만, 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
-      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
+      "checked_context": "Rechecked on 2026-08-03 against the current Living Room locale and `2026-06_guild_rooms`. The exact key remains an unlabeled room, seat, prop, or positional subtype, so its standalone visitor meaning is still not confirmed.",
+      "next_check_hint": "Recheck when a current screen consumer maps this exact key to a named room variant, seat type, prop, or control."
     },
     {
       "key": "X84itm",
@@ -10933,66 +10371,6 @@
       "next_check_hint": "동일 key의 현재 문자열이나 동작 consumer가 다시 확인되면 재검토합니다."
     },
     {
-      "key": "xn1EI9",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "People here",
-      "reason": "low_context_label",
-      "checked_context": "짧은 라벨만으로는 Discord 고유 화면과 검색 의도가 충분히 구체적이지 않았습니다.",
-      "next_check_hint": "동일 시점 문자열 묶음이나 현재 consumer가 구체적 화면을 확인할 때 재검토합니다."
-    },
-    {
-      "key": "/l5Wn+",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "{seatedCount, plural, one {# person} other {# people}} seated, {openSeatCount, plural, one {# open seat} other {# open seats}}, {objectCount, plural, one {# object} other {# objects}}",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "현재 localization과 같은 시점의 보조 근거를 검토했지만 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
-      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
-    },
-    {
-      "key": "F9DcvR",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "Open seats, choose one to sit",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "현재 localization과 같은 시점의 보조 근거를 검토했지만 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
-      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
-    },
-    {
-      "key": "JYlbK5",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "Objects in the room",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "현재 localization과 같은 시점의 보조 근거를 검토했지만 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
-      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
-    },
-    {
-      "key": "w5Latp",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "Note from {userName}",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "현재 localization과 같은 시점의 보조 근거를 검토했지만 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
-      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
-    },
-    {
-      "key": "zzZaRe",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "Notes",
-      "reason": "low_context_label",
-      "checked_context": "짧은 라벨만으로는 Discord 고유 화면과 검색 의도가 충분히 구체적이지 않았습니다.",
-      "next_check_hint": "동일 시점 문자열 묶음이나 현재 consumer가 구체적 화면을 확인할 때 재검토합니다."
-    },
-    {
       "key": "u/juX1",
       "lang": "en",
       "status": "added",
@@ -11081,66 +10459,6 @@
       "reason": "deleted_without_current_consumer",
       "checked_context": "삭제 문자열은 기능 출시·롤백·제거 여부를 단독으로 증명하지 않으므로 현재 UI 설명으로 승격하지 않았습니다.",
       "next_check_hint": "동일 key의 현재 문자열이나 동작 consumer가 다시 확인되면 재검토합니다."
-    },
-    {
-      "key": "xn1EI9",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "People here",
-      "reason": "low_context_label",
-      "checked_context": "짧은 라벨만으로는 Discord 고유 화면과 검색 의도가 충분히 구체적이지 않았습니다.",
-      "next_check_hint": "동일 시점 문자열 묶음이나 현재 consumer가 구체적 화면을 확인할 때 재검토합니다."
-    },
-    {
-      "key": "/l5Wn+",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "{seatedCount, plural, one {# person} other {# people}} seated, {openSeatCount, plural, one {# open seat} other {# open seats}}, {objectCount, plural, one {# object} other {# objects}}",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "현재 localization과 같은 시점의 보조 근거를 검토했지만 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
-      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
-    },
-    {
-      "key": "F9DcvR",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "Open seats, choose one to sit",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "현재 localization과 같은 시점의 보조 근거를 검토했지만 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
-      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
-    },
-    {
-      "key": "JYlbK5",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "Objects in the room",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "현재 localization과 같은 시점의 보조 근거를 검토했지만 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
-      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
-    },
-    {
-      "key": "w5Latp",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "Note from {userName}",
-      "reason": "new_window_not_selected_within_run_cap",
-      "checked_context": "현재 localization과 같은 시점의 보조 근거를 검토했지만 이번 80행 한도에서는 검색 의도와 대응 가치가 더 높은 클러스터를 우선했습니다.",
-      "next_check_hint": "다음 실행에서 오류·결제·안전·권한 상태와 구체적인 기능 라벨을 우선해 다시 검토합니다."
-    },
-    {
-      "key": "zzZaRe",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "Notes",
-      "reason": "low_context_label",
-      "checked_context": "짧은 라벨만으로는 Discord 고유 화면과 검색 의도가 충분히 구체적이지 않았습니다.",
-      "next_check_hint": "동일 시점 문자열 묶음이나 현재 consumer가 구체적 화면을 확인할 때 재검토합니다."
     },
     {
       "key": "A3ZjbM",
@@ -11377,12 +10695,12 @@
     "search_console_used": false,
     "public_google_used": false,
     "queries": [],
-    "notes": "Search Console was not used. Public Google search was unnecessary because current localization, APIs, experiments, and the latest evidence-backed report supplied sufficient context. Public search snippets remain secondary signals.",
+    "notes": "Search Console was not used. Public Google search was unnecessary because the current locale, the current Guild Rooms consumer, experiment details, and prior reports supplied sufficient context. Public search snippets remain secondary signals.",
     "results": []
   },
   "validations": {
     "status": "passed",
-    "completed_at": "2026-08-01T09:17:45.532Z",
+    "completed_at": "2026-08-03T09:19:00.464Z",
     "checks": [
       {
         "name": "python3 -m json.tool data/web/meta.json",
@@ -11405,35 +10723,31 @@
         "result": "passed"
       },
       {
-        "name": "python3 -m json.tool data/reports/string-context/2026-08-01.json",
+        "name": "python3 -m json.tool data/reports/string-context/2026-08-03.json",
         "result": "passed"
       },
       {
-        "name": "python3 -m json.tool data/history.json",
+        "name": "prepared private history JSON validation",
         "result": "passed"
       },
       {
-        "name": "10 source rows imported without core payload changes",
+        "name": "18 source rows imported after the prior cutoff without core payload changes",
         "result": "passed"
       },
       {
-        "name": "80 selected analysis-row changes",
+        "name": "33 selected analysis-only row changes",
         "result": "passed"
       },
       {
-        "name": "history/source/web full-row and annotation parity",
+        "name": "prepared history/source/web full-row and annotation parity",
         "result": "passed"
       },
       {
-        "name": "80-row paired required-field and English-language checks",
+        "name": "33-row paired required-field and English-language checks",
         "result": "passed"
       },
       {
-        "name": "analysis-only tracked web comparison",
-        "result": "passed"
-      },
-      {
-        "name": "latest string_context limited to current payload keys",
+        "name": "latest string_context absent because current payload string maps are empty",
         "result": "passed"
       },
       {
@@ -11453,30 +10767,22 @@
         "result": "passed"
       },
       {
-        "name": "python3 -m unittest discover -s tests -p 'test_*.py'",
+        "name": "python3 -m unittest discover -s tests -p test_*.py",
         "result": "passed"
       },
       {
-        "name": "./scripts/check_security.sh (private runner)",
+        "name": "./scripts/check_security.sh (private runner through scanner and tests)",
+        "result": "component checks passed; wrapper stopped at the sandboxed pip-audit environment upgrade"
+      },
+      {
+        "name": "python3 -m pip_audit --strict -r requirements.txt (network-enabled rerun)",
         "result": "passed"
       },
       {
         "name": "git diff --check",
         "result": "passed"
-      },
-      {
-        "name": "data commit pushed to origin/main",
-        "result": "passed"
       }
     ]
   },
-  "commits": [
-    {
-      "hash": "837f9bc7",
-      "full_hash": "837f9bc774a7ac7e12a90ada3bb421abbf108032",
-      "message": "Add August 1 string context interpretations",
-      "pushed": true,
-      "pushed_at": "2026-08-01T09:17:40.962Z"
-    }
-  ]
+  "commits": []
 }
