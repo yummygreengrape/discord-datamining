@@ -1,512 +1,1097 @@
 {
-  "generated_at": "2026-08-03T09:20:50.597Z",
+  "generated_at": "2026-08-05T09:20:05.807Z",
   "period": {
-    "start": "2026-08-01T06:47:40.798496+00:00",
-    "end": "2026-08-03T05:10:43Z",
-    "source_cutoff": "2026-08-01T06:47:40.798496+00:00",
-    "timezone_note": "Run date is 2026-08-03 KST. Private history and tracked web strings contained 18 new rows; the ignored public history snapshot was synchronized only after publication. Sixteen prior deferred rows were promoted using current Living Room evidence."
+    "start": "2026-08-03T05:10:43Z",
+    "end": "2026-08-04T22:55:07Z",
+    "source_cutoff": "2026-08-03T05:10:43Z",
+    "timezone_note": "Run date is 2026-08-05 KST. Private history and tracked web strings contained 179 rows after the prior cutoff. Eighty added or modified rows were selected at the run cap; deletion-only evidence was not treated as rollout, rollback, or removal."
   },
-  "build_hash": "c7628f19231227502ccb9758539ff92125eec16a",
+  "build_hash": "d0e6870ff283dc7ea2a7e49303588e53ea73a3c5",
   "counts": {
-    "clusters": 6,
-    "annotated_strings": 33,
-    "newly_annotated_strings": 33,
+    "clusters": 10,
+    "annotated_strings": 80,
+    "newly_annotated_strings": 80,
     "refreshed_analysis_strings": 0,
-    "annotated_file_rows": 66,
-    "deferred": 1041,
-    "new_history_rows_after_cutoff": 18,
-    "new_window_annotated_strings": 17,
-    "carry_forward_annotated_strings": 16,
-    "promoted_deferred_strings": 16,
+    "annotated_file_rows": 160,
+    "deferred": 1140,
+    "new_history_rows_after_cutoff": 179,
+    "new_window_annotated_strings": 80,
+    "carry_forward_annotated_strings": 0,
+    "promoted_deferred_strings": 0,
     "restored_public_annotations": 0,
     "latest_changes_string_context_keys": 0,
-    "history_rows_updated": 33,
-    "history_rows_imported_after_cutoff": 18,
+    "history_rows_updated": 80,
+    "history_rows_imported_after_cutoff": 0,
     "history_build_header_synchronized": true,
-    "web_en_rows_updated": 33,
-    "web_ko_rows_updated": 0,
-    "carry_forward_deferred": 1040,
-    "new_window_deferred": 1,
-    "total_annotated_history_rows_after_run": 723,
-    "total_unique_annotated_identities_after_run": 679,
-    "selected_unique_identity_count": 27
+    "web_en_rows_updated": 49,
+    "web_ko_rows_updated": 31,
+    "selected_added_rows": 75,
+    "selected_modified_rows": 5,
+    "carry_forward_deferred": 1041,
+    "new_window_deferred": 99,
+    "total_annotated_history_rows_after_run": 803,
+    "total_unique_annotated_identities_after_run": 759,
+    "selected_unique_identity_count": 80
   },
   "clusters": [
     {
-      "id": "living-room-overview",
-      "title": "Living Room identity and room overview",
+      "id": "projects-create-privacy",
+      "title": "Projects/Create naming and pre-publish privacy",
       "keys": [
-        "/l5Wn+",
-        "3xb4VY",
-        "xn1EI9",
-        "y33CVg"
+        "Bo5fE3",
+        "Xmvb23",
+        "YnAFtT"
       ],
       "intent_type": "feature_or_setting_explanation",
       "confidence": "high",
       "related_terms": [
-        "Guild Rooms",
-        "Living Room",
-        "People here",
-        "open spots",
-        "objects",
-        "Choose a Room"
+        "Your Projects",
+        "Create",
+        "Your Conjurings",
+        "Magic Builder",
+        "publish",
+        "app project"
       ],
-      "source_context": "현재 Living Room locale 묶음은 방 번호와 사람·빈 자리·오브젝트 수를 함께 표시하며, 현재 Canary의 `2026-06_guild_rooms`는 Guild Rooms와 room variants 비교안을 유지합니다.",
-      "summary": "Discord의 실험적 Guild Rooms 음성 공간에서 Living Room 이름과 사람·빈 자리·오브젝트 수를 보여 주는 문구입니다.",
-      "summary_en": "Copy that names a Living Room and summarizes people, open spots, and objects in Discord's experimental Guild Rooms voice space.",
-      "annotated_count": 7
-    },
-    {
-      "id": "living-room-seat-selection",
-      "title": "Living Room seat selection and labels",
-      "keys": [
-        "4bL+KW",
-        "F9DcvR",
-        "LFdLjz",
-        "Qt29nt",
-        "crFI7e",
-        "p7JgFM"
-      ],
-      "intent_type": "feature_or_setting_explanation",
-      "confidence": "high",
-      "related_terms": [
-        "Open seats",
-        "Duo seat",
-        "standing spot",
-        "seat number",
-        "seat position",
-        "Guild Rooms"
-      ],
-      "source_context": "현재 locale은 `Open seats, choose one to sit`, 자리 유형·번호·위치, 착석한 사용자 설명을 같은 Living Room 묶음에 두며, Guild Rooms consumer는 방 연결과 사용자 위치 상태를 처리합니다.",
-      "summary": "Guild Rooms의 Living Room에서 빈 자리를 고르고 자리 유형·번호·위치와 착석한 사용자를 읽어 주는 좌석 문구입니다.",
-      "summary_en": "Seat copy for choosing an open position and describing seat type, number, location, and seated users in a Guild Rooms Living Room.",
-      "annotated_count": 7
-    },
-    {
-      "id": "living-room-seat-blocks",
-      "title": "Living Room full, taken, and unavailable states",
-      "keys": [
-        "FlAboG",
-        "c/OmBC",
-        "gSS3O/"
-      ],
-      "intent_type": "error_or_blocked_action",
-      "confidence": "high",
-      "related_terms": [
-        "room is full",
-        "seat is taken",
-        "Living Room unavailable",
-        "open seats",
-        "Guild Rooms"
-      ],
-      "source_context": "같은 현재 Living Room 묶음에 빈 자리 선택, 방 인원·빈 자리 수, `This seat is taken`, 방 가득 참, 일시적 사용 불가 문구가 함께 있습니다.",
-      "summary": "Living Room의 자리가 이미 사용 중이거나 방이 가득 찼거나 현재 방을 사용할 수 없어 착석·입장이 막힌 상태를 설명합니다.",
-      "summary_en": "Messages explaining that a Living Room seat is occupied, the room is full, or the room is currently unavailable, blocking seating or entry.",
+      "source_context": "같은 시점에 Your Conjurings→Your Projects, Magic Builder→Create, 게시 전 비공개 안내가 함께 수정됐고 현재 앱 제작 consumer도 유지됩니다.",
+      "summary": "Discord의 앱 제작 화면이 기존 Conjurings·Magic Builder 표현을 Projects·Create로 바꾸고, 게시 전 프로젝트는 비공개라고 안내하는 문구입니다.",
+      "summary_en": "Copy that renames Discord's app-building surface from Conjurings and Magic Builder to Projects and Create, while stating that projects stay private before publication.",
       "annotated_count": 3
     },
     {
-      "id": "living-room-afk",
-      "title": "Living Room AFK presence",
+      "id": "message-bookmark-creation",
+      "title": "Message bookmark creation",
       "keys": [
-        "Iq4IWe",
-        "kEnnV1"
+        "5TSj/g",
+        "legvTg"
       ],
       "intent_type": "feature_or_setting_explanation",
       "confidence": "high",
       "related_terms": [
-        "AFK",
-        "seat label",
-        "Living Room",
-        "People here",
-        "Guild Rooms"
+        "Bookmark Message",
+        "Bookmarks",
+        "right-click",
+        "long press",
+        "for your eyes only",
+        "saved message"
       ],
-      "source_context": "현재 locale은 `AFK`와 `{username}, at {seatLabel}, is AFK`를 Living Room의 사람·자리·오브젝트 설명과 같은 묶음에 둡니다.",
-      "summary": "Living Room 안에서 특정 좌석의 참가자가 자리를 비운 상태임을 표시하거나 읽어 주는 문구입니다.",
-      "summary_en": "Copy that marks or reads a seated participant as away inside Living Room.",
+      "source_context": "현재 문자열은 Right-click any message, Long press any message, Bookmark Message, for your eyes only를 같은 saved-message 흐름에 둡니다.",
+      "summary": "Discord 메시지를 우클릭하거나 길게 눌러 북마크로 저장하고, 나만 볼 수 있는 목록에서 다시 찾는 방법을 설명하는 안내입니다.",
+      "summary_en": "Guidance for right-clicking or long-pressing a Discord message to save it as a bookmark and find it later in a private list.",
       "annotated_count": 2
     },
     {
-      "id": "living-room-props-and-look",
-      "title": "Living Room props and appearance customization",
+      "id": "message-bookmark-capacity",
+      "title": "Message bookmark capacity and Nitro limit",
       "keys": [
-        "/4AL9E",
-        "GZrfhf",
-        "LTAf2V",
-        "ViDycn",
-        "WLBG6w",
-        "WsrDmY",
-        "m5tldI",
-        "x38hbr"
+        "0hoV2D",
+        "5VsCaT",
+        "FNFCVJ",
+        "Oxm3Sq",
+        "o5OLyw",
+        "sgXqR1"
+      ],
+      "intent_type": "billing_or_subscription_issue",
+      "confidence": "high",
+      "related_terms": [
+        "Bookmark limit reached",
+        "Nitro",
+        "delete a bookmark",
+        "Get up to",
+        "saved messages",
+        "premiumMax"
+      ],
+      "source_context": "현재 locale과 saved-message consumer는 Bookmark limit reached, delete a bookmark, Get up to, Nitro 한도 문구를 함께 사용합니다.",
+      "summary": "Discord 메시지 북마크 한도에 도달했을 때 기본 한도와 Nitro의 더 큰 한도, 기존 북마크 삭제 선택지를 안내하는 문구입니다.",
+      "summary_en": "Copy shown when Discord's message-bookmark capacity is reached, explaining the current limit, a larger Nitro limit, and the option to delete an existing bookmark.",
+      "annotated_count": 6
+    },
+    {
+      "id": "message-reminder-creation",
+      "title": "Message reminder creation",
+      "keys": [
+        "5Iw19e",
+        "E+qms7",
+        "YI4UjI"
+      ],
+      "intent_type": "feature_or_setting_explanation",
+      "confidence": "high",
+      "related_terms": [
+        "Reminders",
+        "set a reminder",
+        "right-click",
+        "long press",
+        "follow-up",
+        "nudge"
+      ],
+      "source_context": "현재 문자열은 Right-click/Long press any message, set a reminder, follow-up, We'll nudge you here when it's due를 같은 흐름에 둡니다.",
+      "summary": "Discord 메시지를 우클릭하거나 길게 눌러 나중에 다시 확인할 리마인더를 만들고, 기한이 되면 알려 주는 흐름을 설명하는 문구입니다.",
+      "summary_en": "Guidance for right-clicking or long-pressing a Discord message to create a reminder and receive a nudge when it is due.",
+      "annotated_count": 3
+    },
+    {
+      "id": "message-reminder-capacity",
+      "title": "Message reminder capacity and Nitro limit",
+      "keys": [
+        "E+mhMh",
+        "IwWQgO",
+        "MYFohD",
+        "NRF0Wh",
+        "W+ZaoS",
+        "cpj9o/"
+      ],
+      "intent_type": "billing_or_subscription_issue",
+      "confidence": "high",
+      "related_terms": [
+        "Reminder limit reached",
+        "Nitro",
+        "delete a reminder",
+        "Get up to",
+        "premiumMax",
+        "reminders"
+      ],
+      "source_context": "현재 locale과 saved-message consumer는 Reminder limit reached, delete a reminder, Get up to, Nitro 한도 문구를 함께 사용합니다.",
+      "summary": "Discord 메시지 리마인더 한도에 도달했을 때 기본 한도와 Nitro의 더 큰 한도, 기존 리마인더 삭제 선택지를 안내하는 문구입니다.",
+      "summary_en": "Copy shown when Discord's message-reminder capacity is reached, explaining the current limit, a larger Nitro limit, and the option to delete an existing reminder.",
+      "annotated_count": 6
+    },
+    {
+      "id": "mw4-nitro-reward",
+      "title": "Call of Duty: MW4 Nitro reward flow",
+      "keys": [
+        "+FvISQ",
+        "6rwUm2",
+        "6vVfeK",
+        "9Rq7t1",
+        "CtaLon",
+        "Dkm10r",
+        "F0b4Z8",
+        "IcD/7p",
+        "LHAkT9",
+        "QzRqcq",
+        "RDdDov",
+        "RuZS+B",
+        "YJsqDS",
+        "fcopjf",
+        "fxF0Jz",
+        "g7iyvR",
+        "hausFi",
+        "hworR+",
+        "ieA3V0",
+        "kL6q6w",
+        "lbyFG+",
+        "mHRW3e",
+        "niUDET",
+        "nsmhS2",
+        "sB5V0c"
+      ],
+      "intent_type": "quest_or_reward_status",
+      "confidence": "high",
+      "related_terms": [
+        "Call of Duty: MW4",
+        "Nitro Rewards",
+        "Early Access Beta",
+        "Claim Reward",
+        "Redeem",
+        "one-time code",
+        "EXPIRED",
+        "blueprint"
+      ],
+      "source_context": "같은 시점의 25개 영어·25개 한국어 문구가 Get Nitro, Unlock, Claim Reward, Redeem, validDates, ENDS SOON, EXPIRED, 청사진 보상을 묶고, 현재 Nitro 탭 marketing consumer가 해당 보상 카드로 연결됩니다.",
+      "summary": "Discord Nitro 보상 화면에서 Call of Duty: MW4 얼리 액세스 베타 코드의 잠금 해제·수령·등록·종료 상태와 출시 후 청사진 보상을 안내하는 문구입니다.",
+      "summary_en": "Copy for a Call of Duty: MW4 reward in Discord Nitro, covering Early Access Beta code unlock, claim, redemption, end states, and a launch blueprint reward.",
+      "annotated_count": 50
+    },
+    {
+      "id": "shop-collabs-and-offers",
+      "title": "Shop collaborations and eligible offers",
+      "keys": [
+        "+W8gb+",
+        "302tKP",
+        "7EGhnE",
+        "TLso50",
+        "TxoTTj",
+        "pxocaf"
       ],
       "intent_type": "feature_or_setting_explanation",
       "confidence": "medium",
       "related_terms": [
-        "Customize your look",
-        "Controller",
-        "Book",
-        "Laptop",
-        "Blanket",
-        "Living Room"
+        "Collabs",
+        "콜라보",
+        "Offer Eligible",
+        "이용 가능한 혜택",
+        "혜택 사용하기",
+        "아이템 받기",
+        "직접 구매하기"
       ],
-      "source_context": "현재 locale은 `Customize your look`을 컨트롤러·책·노트북·담요와 함께 있는 사용자 설명 바로 옆에 두며, 이 문구는 기존 `Set your status`에서 변경되었습니다.",
-      "summary": "Living Room에서 사용자의 모습 또는 좌석 연출을 바꾸고, 컨트롤러·책·노트북·담요와 함께 보이는 상태를 설명하는 문구입니다.",
-      "summary_en": "Copy for customizing a user's Living Room presentation and describing them with props such as a controller, book, laptop, or blanket.",
-      "annotated_count": 8
+      "source_context": "현재 한국어 locale은 콜라보 ({count}), 이용 가능한 혜택 ({count}), 혜택 사용하기, 아이템 받기, 직접 구매하기를 함께 두지만 정확한 실험·필터 consumer 연결은 아직 확인되지 않았습니다.",
+      "summary": "Discord Shop에서 협업 항목과 이용 가능한 혜택을 묶어 보여 주고, 혜택 사용·아이템 받기·직접 구매 동작을 구분하는 한국어 문구입니다.",
+      "summary_en": "Korean Discord Shop copy for grouping collaboration items and eligible offers while distinguishing redeem, claim-item, and direct-purchase actions.",
+      "annotated_count": 6
     },
     {
-      "id": "living-room-notes-and-objects",
-      "title": "Living Room notes and room objects",
+      "id": "upload-size-nitro-limit",
+      "title": "Upload file-size limit and Nitro option",
       "keys": [
-        "JYlbK5",
-        "w5Latp",
-        "zzZaRe"
+        "+R2TzS"
+      ],
+      "intent_type": "error_or_blocked_action",
+      "confidence": "high",
+      "related_terms": [
+        "max file size",
+        "upload",
+        "Discord Nitro",
+        "premiumMaxSize",
+        "file too large",
+        "upload limit"
+      ],
+      "source_context": "현재 upload preflight와 크기 초과 오류 consumer가 같은 유효 한도를 사용하고, 새 문구는 현재 최대 크기와 Nitro 최대 크기를 함께 표시합니다.",
+      "summary": "업로드할 파일이 현재 최대 크기를 넘었을 때 계정의 한도와 Discord Nitro에서 가능한 더 큰 한도를 함께 알려 주는 오류 문구입니다.",
+      "summary_en": "An upload error that shows the account's current maximum file size and the larger limit Discord presents with Nitro.",
+      "annotated_count": 2
+    },
+    {
+      "id": "channel-dm-favorites",
+      "title": "Channel and DM Favorites mobile guidance",
+      "keys": [
+        "YoVmse"
       ],
       "intent_type": "feature_or_setting_explanation",
       "confidence": "high",
       "related_terms": [
-        "Objects in the room",
-        "Notes",
-        "Note from",
-        "Living Room Note",
-        "Plant Actions",
-        "Guild Rooms"
+        "Favorites",
+        "channel",
+        "DM",
+        "press and hold",
+        "quick access",
+        "Add to Favorites"
       ],
-      "source_context": "현재 locale은 `Objects in the room`, `Notes`, `Note from {userName}`, 식물 문구를 같은 Living Room 묶음에 두며, 현재 Canary room state는 note와 plant object 유형을 구분합니다.",
-      "summary": "Living Room 안에 배치된 오브젝트와 다른 사용자가 남긴 노트를 분류하고 표시하는 문구입니다.",
-      "summary_en": "Copy that groups room objects and labels notes left by other users inside Living Room.",
-      "annotated_count": 6
+      "source_context": "현재 Favorites locale은 Press and hold any channel or DM, Add to Favorites, quick access, Reset Favorites를 같은 기능 묶음에 둡니다.",
+      "summary": "모바일 Discord에서 채널이나 DM을 길게 눌러 Favorites에 추가하고 빠르게 다시 여는 방법을 안내하는 문구입니다.",
+      "summary_en": "Mobile Discord guidance for long-pressing a channel or DM, adding it to Favorites, and reopening it quickly.",
+      "annotated_count": 1
+    },
+    {
+      "id": "silent-message-label",
+      "title": "Silent message label",
+      "keys": [
+        "t0MA8g"
+      ],
+      "intent_type": "feature_or_setting_explanation",
+      "confidence": "medium",
+      "related_terms": [
+        "Silent message",
+        "Message Actions",
+        "Message",
+        "Official message",
+        "Forward",
+        "Reply"
+      ],
+      "source_context": "현재 locale은 Silent message를 Message, Official message, Message Actions, Forward, Reply와 가까운 메시지 묶음에 두며, 연결된 설명 문구는 아직 확인되지 않았습니다.",
+      "summary": "Discord의 메시지 작업 영역에 추가된 Silent message 라벨로, 일반 메시지와 구분되는 조용한 메시지 상태 또는 동작을 가리키는 것으로 보입니다.",
+      "summary_en": "A Silent message label added to Discord's message-action area, apparently naming a quieter message state or action distinct from a regular message.",
+      "annotated_count": 1
     }
   ],
   "annotated_strings": [
     {
-      "key": "LTAf2V",
+      "key": "t0MA8g",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T09:48:40Z",
+      "value": "Silent message",
+      "change": "new_analysis",
+      "cluster": "silent-message-label",
+      "window": "new"
+    },
+    {
+      "key": "Bo5fE3",
       "lang": "en",
       "status": "modified",
-      "timestamp": "2026-08-03T05:10:43Z",
-      "value": "Customize your look",
+      "timestamp": "2026-08-03T16:38:26.257660+00:00",
+      "value": "Your Projects",
       "change": "new_analysis",
-      "cluster": "living-room-props-and-look",
+      "cluster": "projects-create-privacy",
       "window": "new"
     },
     {
-      "key": "/l5Wn+",
+      "key": "Xmvb23",
       "lang": "en",
       "status": "modified",
-      "timestamp": "2026-08-03T05:10:43Z",
-      "value": "{seatedCount, plural, one {# person} other {# people}} here, {openSeatCount, plural, one {# open spot} other {# open spots}}, {objectCount, plural, one {# object} other {# objects}}",
+      "timestamp": "2026-08-03T16:38:26.257660+00:00",
+      "value": "Create",
       "change": "new_analysis",
-      "cluster": "living-room-overview",
+      "cluster": "projects-create-privacy",
       "window": "new"
     },
     {
-      "key": "4bL+KW",
+      "key": "YnAFtT",
       "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-03T05:10:43Z",
-      "value": "{username}, at {seatLabel}",
+      "status": "modified",
+      "timestamp": "2026-08-03T16:38:26.257660+00:00",
+      "value": "Projects are private until you publish them",
       "change": "new_analysis",
-      "cluster": "living-room-seat-selection",
+      "cluster": "projects-create-privacy",
       "window": "new"
     },
     {
-      "key": "gSS3O/",
+      "key": "5Iw19e",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-03T05:10:43Z",
-      "value": "Living Room is unavailable right now.",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Stay organized, never forget a follow-up",
       "change": "new_analysis",
-      "cluster": "living-room-seat-blocks",
+      "cluster": "message-reminder-creation",
       "window": "new"
     },
     {
-      "key": "FlAboG",
+      "key": "5TSj/g",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-03T05:10:43Z",
-      "value": "This seat is taken.",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Long press any message and tap **{itemName}**. Find it here, for your eyes only.",
       "change": "new_analysis",
-      "cluster": "living-room-seat-blocks",
+      "cluster": "message-bookmark-creation",
       "window": "new"
     },
     {
-      "key": "m5tldI",
+      "key": "5VsCaT",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-03T05:10:43Z",
-      "value": "{username}, at {seatLabel}, with a laptop",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Bookmark limit reached. Get {nitroTierName} for {premiumMax, number} bookmarks.",
       "change": "new_analysis",
-      "cluster": "living-room-props-and-look",
+      "cluster": "message-bookmark-capacity",
       "window": "new"
     },
     {
-      "key": "ViDycn",
+      "key": "E+mhMh",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-03T05:10:43Z",
-      "value": "Laptop",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Reminder limit reached. Get {nitroTierName} for {premiumMax, number} reminders.",
       "change": "new_analysis",
-      "cluster": "living-room-props-and-look",
+      "cluster": "message-reminder-capacity",
       "window": "new"
     },
     {
-      "key": "GZrfhf",
+      "key": "E+qms7",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-03T05:10:43Z",
-      "value": "{username}, at {seatLabel}, with a controller",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Right-click any message and pick **{itemName}**. We'll nudge you here when it's due.",
       "change": "new_analysis",
-      "cluster": "living-room-props-and-look",
+      "cluster": "message-reminder-creation",
       "window": "new"
     },
     {
-      "key": "/4AL9E",
+      "key": "FNFCVJ",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-03T05:10:43Z",
-      "value": "Controller",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Bookmark limit reached. Get [{nitroTierName}]({onClick}) for {premiumMax, number} bookmarks.",
       "change": "new_analysis",
-      "cluster": "living-room-props-and-look",
+      "cluster": "message-bookmark-capacity",
       "window": "new"
     },
     {
-      "key": "WLBG6w",
+      "key": "IwWQgO",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-03T05:10:43Z",
-      "value": "{username}, at {seatLabel}, with a book",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Nitro raises your reminder limit from {max, number} to {premiumMax, number}. You can also delete a reminder to make room.",
       "change": "new_analysis",
-      "cluster": "living-room-props-and-look",
+      "cluster": "message-reminder-capacity",
       "window": "new"
     },
     {
-      "key": "WsrDmY",
+      "key": "MYFohD",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-03T05:10:43Z",
-      "value": "Book",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Reminder limit reached. Get [{nitroTierName}]({onClick}) for {premiumMax, number} reminders.",
       "change": "new_analysis",
-      "cluster": "living-room-props-and-look",
+      "cluster": "message-reminder-capacity",
       "window": "new"
     },
     {
-      "key": "x38hbr",
+      "key": "NRF0Wh",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-03T05:10:43Z",
-      "value": "{username}, at {seatLabel}, with a blanket",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Nitro raises your reminder limit from {max, number} to {premiumMax, number}. You can also [delete a reminder]({onClick}) to make room.",
       "change": "new_analysis",
-      "cluster": "living-room-props-and-look",
+      "cluster": "message-reminder-capacity",
       "window": "new"
     },
     {
-      "key": "Iq4IWe",
+      "key": "Oxm3Sq",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-03T05:10:43Z",
-      "value": "{username}, at {seatLabel}, is AFK",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Get up to {premiumMax, number} bookmarks",
       "change": "new_analysis",
-      "cluster": "living-room-afk",
+      "cluster": "message-bookmark-capacity",
       "window": "new"
     },
     {
-      "key": "kEnnV1",
+      "key": "YI4UjI",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-03T05:10:43Z",
-      "value": "AFK",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Long press any message and tap **{itemName}**. We'll nudge you here when it's due.",
       "change": "new_analysis",
-      "cluster": "living-room-afk",
+      "cluster": "message-reminder-creation",
       "window": "new"
     },
     {
-      "key": "3xb4VY",
+      "key": "cpj9o/",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-03T05:10:43Z",
-      "value": "Living Room {number}",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Get up to {premiumMax, number} reminders",
       "change": "new_analysis",
-      "cluster": "living-room-overview",
+      "cluster": "message-reminder-capacity",
       "window": "new"
     },
     {
-      "key": "y33CVg",
+      "key": "legvTg",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-03T05:10:43Z",
-      "value": "Living Room",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Right-click any message and pick **{itemName}**. Find it here, for your eyes only.",
       "change": "new_analysis",
-      "cluster": "living-room-overview",
+      "cluster": "message-bookmark-creation",
       "window": "new"
     },
     {
-      "key": "c/OmBC",
+      "key": "o5OLyw",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-03T05:10:43Z",
-      "value": "The room is full right now. Stick around, a seat might free up soon.",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Nitro raises your bookmark limit from {max, number} to {premiumMax, number}. You can also [delete a bookmark]({onClick}) to make room.",
       "change": "new_analysis",
-      "cluster": "living-room-seat-blocks",
+      "cluster": "message-bookmark-capacity",
       "window": "new"
     },
     {
-      "key": "xn1EI9",
+      "key": "sgXqR1",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "People here",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Nitro raises your bookmark limit from {max, number} to {premiumMax, number}. You can also delete a bookmark to make room.",
       "change": "new_analysis",
-      "cluster": "living-room-overview",
-      "window": "carry_forward"
+      "cluster": "message-bookmark-capacity",
+      "window": "new"
     },
     {
-      "key": "/l5Wn+",
+      "key": "+FvISQ",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "{seatedCount, plural, one {# person} other {# people}} seated, {openSeatCount, plural, one {# open seat} other {# open seats}}, {objectCount, plural, one {# object} other {# objects}}",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Nitro Rewards gets you into the MW4 Early Access Beta.",
       "change": "new_analysis",
-      "cluster": "living-room-overview",
-      "window": "carry_forward"
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
     },
     {
-      "key": "F9DcvR",
+      "key": "6rwUm2",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "Open seats, choose one to sit",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Redeem",
       "change": "new_analysis",
-      "cluster": "living-room-seat-selection",
-      "window": "carry_forward"
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
     },
     {
-      "key": "JYlbK5",
+      "key": "6vVfeK",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "Objects in the room",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Early Access to MW4",
       "change": "new_analysis",
-      "cluster": "living-room-notes-and-objects",
-      "window": "carry_forward"
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
     },
     {
-      "key": "w5Latp",
+      "key": "9Rq7t1",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "Note from {userName}",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Take me there",
       "change": "new_analysis",
-      "cluster": "living-room-notes-and-objects",
-      "window": "carry_forward"
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
     },
     {
-      "key": "zzZaRe",
+      "key": "CtaLon",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "Notes",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "ENDS SOON",
       "change": "new_analysis",
-      "cluster": "living-room-notes-and-objects",
-      "window": "carry_forward"
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
     },
     {
-      "key": "xn1EI9",
+      "key": "Dkm10r",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "People here",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Your next Nitro Reward",
       "change": "new_analysis",
-      "cluster": "living-room-overview",
-      "window": "carry_forward"
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
     },
     {
-      "key": "/l5Wn+",
+      "key": "F0b4Z8",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "{seatedCount, plural, one {# person} other {# people}} seated, {openSeatCount, plural, one {# open seat} other {# open seats}}, {objectCount, plural, one {# object} other {# objects}}",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Play MW4 early",
       "change": "new_analysis",
-      "cluster": "living-room-overview",
-      "window": "carry_forward"
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
     },
     {
-      "key": "F9DcvR",
+      "key": "IcD/7p",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "Open seats, choose one to sit",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Early Access has ended",
       "change": "new_analysis",
-      "cluster": "living-room-seat-selection",
-      "window": "carry_forward"
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
     },
     {
-      "key": "JYlbK5",
+      "key": "LHAkT9",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "Objects in the room",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Get an exclusive Call of Duty: MW4 blueprint when the game launches.",
       "change": "new_analysis",
-      "cluster": "living-room-notes-and-objects",
-      "window": "carry_forward"
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
     },
     {
-      "key": "w5Latp",
+      "key": "QzRqcq",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "Note from {userName}",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Play MW4 early with Nitro",
       "change": "new_analysis",
-      "cluster": "living-room-notes-and-objects",
-      "window": "carry_forward"
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
     },
     {
-      "key": "zzZaRe",
+      "key": "RDdDov",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-30T18:04:50Z",
-      "value": "Notes",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Play MW4 early",
       "change": "new_analysis",
-      "cluster": "living-room-notes-and-objects",
-      "window": "carry_forward"
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
     },
     {
-      "key": "p7JgFM",
+      "key": "RuZS+B",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-28T21:15:28Z",
-      "value": "Duo seat",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Get Call of Duty: MW4 Beta Early Access, available {validDates}.",
       "change": "new_analysis",
-      "cluster": "living-room-seat-selection",
-      "window": "carry_forward"
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
     },
     {
-      "key": "Qt29nt",
+      "key": "YJsqDS",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-28T21:15:28Z",
-      "value": "standing spot",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Call of Duty: MW4 Reward",
       "change": "new_analysis",
-      "cluster": "living-room-seat-selection",
-      "window": "carry_forward"
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
     },
     {
-      "key": "LFdLjz",
+      "key": "fcopjf",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-28T21:15:28Z",
-      "value": "{seatType}, {position}",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Unlock Reward",
       "change": "new_analysis",
-      "cluster": "living-room-seat-selection",
-      "window": "carry_forward"
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
     },
     {
-      "key": "crFI7e",
+      "key": "fxF0Jz",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-07-28T21:15:28Z",
-      "value": "{seatType}, seat {number}",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "EXPIRED",
       "change": "new_analysis",
-      "cluster": "living-room-seat-selection",
-      "window": "carry_forward"
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "g7iyvR",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "ENDS {date}",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "hausFi",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Stay tuned for more exclusive rewards for Call of Duty: MW4, available {date}.",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "hworR+",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Redeem your code to play the Call of Duty: MW4 Early Access Beta {validDates}.",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "ieA3V0",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "One-time code reward. [Terms apply.]({termsUrl})",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "kL6q6w",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Claim your code for the Call of Duty: MW4 Early Access Beta.",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "lbyFG+",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Unlock",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "mHRW3e",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Get Nitro",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "niUDET",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Claim Reward",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "nsmhS2",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Redeem your Early Access Beta code. Early Access ends {date}.",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "sB5V0c",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Play the Call of Duty: MW4 Beta early",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "+FvISQ",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Nitro 보상으로 MW4 얼리 액세스 베타에 참여할 수 있어요.",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "6rwUm2",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "적용하기",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "6vVfeK",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "MW4 얼리 액세스",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "9Rq7t1",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "거기로 갈래요",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "CtaLon",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "곧 종료 예정",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "Dkm10r",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "다음 Discord Nitro 보상",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "F0b4Z8",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "MW4 미리 플레이하기",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "IcD/7p",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "얼리 액세스가 종료되었어요",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "LHAkT9",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "게임 출시 시 한정판 Call of Duty: MW4 청사진을 받으세요.",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "QzRqcq",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Nitro로 MW4를 먼저 플레이하세요",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "RDdDov",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "MW4 미리 플레이하기",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "RuZS+B",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "{validDates}부터 이용 가능한 Call of Duty: MW4 베타 얼리 액세스에 참여하세요.",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "YJsqDS",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Call of Duty: MW4 보상",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "fcopjf",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "보상 잠금 해제",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "fxF0Jz",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "만료됨",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "g7iyvR",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "{date}에 종료",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "hausFi",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "{date}부터 제공되는 다양한 Call of Duty: MW4 전용 보상을 기대해 주세요.",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "hworR+",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "코드를 등록하여 {validDates}에 Call of Duty: MW4 얼리 액세스 베타를 플레이하세요.",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "ieA3V0",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "일회성 코드 보상입니다. [약관이 적용됩니다.]({termsUrl})",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "kL6q6w",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Call of Duty: MW4 얼리 액세스 베타 코드를 받으세요.",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "lbyFG+",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "잠금 해제",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "mHRW3e",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Nitro 구독하기",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "niUDET",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "보상 받기",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "nsmhS2",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "얼리 액세스 베타 코드를 사용하세요. 얼리 액세스는 {date}에 종료돼요.",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "sB5V0c",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "Call of Duty: MW4 베타 미리 플레이하기",
+      "change": "new_analysis",
+      "cluster": "mw4-nitro-reward",
+      "window": "new"
+    },
+    {
+      "key": "+W8gb+",
+      "lang": "ko",
+      "status": "modified",
+      "timestamp": "2026-08-03T21:21:16.961078+00:00",
+      "value": "협업",
+      "change": "new_analysis",
+      "cluster": "shop-collabs-and-offers",
+      "window": "new"
+    },
+    {
+      "key": "302tKP",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T21:21:16.961078+00:00",
+      "value": "아이템 받기",
+      "change": "new_analysis",
+      "cluster": "shop-collabs-and-offers",
+      "window": "new"
+    },
+    {
+      "key": "7EGhnE",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T21:21:16.961078+00:00",
+      "value": "혜택 사용하기",
+      "change": "new_analysis",
+      "cluster": "shop-collabs-and-offers",
+      "window": "new"
+    },
+    {
+      "key": "TLso50",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T21:21:16.961078+00:00",
+      "value": "이용 가능한 혜택 ({count})",
+      "change": "new_analysis",
+      "cluster": "shop-collabs-and-offers",
+      "window": "new"
+    },
+    {
+      "key": "TxoTTj",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T21:21:16.961078+00:00",
+      "value": "콜라보 ({count})",
+      "change": "new_analysis",
+      "cluster": "shop-collabs-and-offers",
+      "window": "new"
+    },
+    {
+      "key": "pxocaf",
+      "lang": "ko",
+      "status": "modified",
+      "timestamp": "2026-08-03T21:21:16.961078+00:00",
+      "value": "직접 구매하기",
+      "change": "new_analysis",
+      "cluster": "shop-collabs-and-offers",
+      "window": "new"
+    },
+    {
+      "key": "+R2TzS",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:31:48.819737+00:00",
+      "value": "The max file size is {maxSize}. Upgrade to Discord Nitro to upload files up to {premiumMaxSize}.",
+      "change": "new_analysis",
+      "cluster": "upload-size-nitro-limit",
+      "window": "new"
+    },
+    {
+      "key": "+R2TzS",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:32:13Z",
+      "value": "The max file size is {maxSize}. Upgrade to Discord Nitro to upload files up to {premiumMaxSize}.",
+      "change": "new_analysis",
+      "cluster": "upload-size-nitro-limit",
+      "window": "new"
+    },
+    {
+      "key": "0hoV2D",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-04T21:10:18Z",
+      "value": "Save even more messages with {nitroTierName}.",
+      "change": "new_analysis",
+      "cluster": "message-bookmark-capacity",
+      "window": "new"
+    },
+    {
+      "key": "W+ZaoS",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-04T21:10:18Z",
+      "value": "Create even more reminders with {nitroTierName}.",
+      "change": "new_analysis",
+      "cluster": "message-reminder-capacity",
+      "window": "new"
+    },
+    {
+      "key": "YoVmse",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-04T22:55:07Z",
+      "value": "Press and hold any channel or DM and add to your Favorites for quick access.",
+      "change": "new_analysis",
+      "cluster": "channel-dm-favorites",
+      "window": "new"
     }
   ],
   "deferred": [
@@ -10689,112 +11274,1018 @@
       "reason": "deleted_without_current_consumer",
       "checked_context": "삭제 문자열은 기능 출시·롤백·제거 여부를 단독으로 증명하지 않으므로 현재 UI 설명으로 승격하지 않았습니다.",
       "next_check_hint": "동일 key의 현재 문자열이나 동작 consumer가 다시 확인되면 재검토합니다."
+    },
+    {
+      "key": "5qtVhX",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T14:43:48Z",
+      "value": "Join as $[](usernameHook)",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "BRSnEj",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T14:43:48Z",
+      "value": "Server Preview · Join to message & react",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "ExUb5O",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T14:43:48Z",
+      "value": "Server preview",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "I1yHxc",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T14:43:48Z",
+      "value": "You previewed this server, join so you can come back easily.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "JS8qVx",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T14:43:48Z",
+      "value": "Preview",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "KNhFgD",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T14:43:48Z",
+      "value": "Server Preview",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "fTtTTp",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T14:43:48Z",
+      "value": "When you join you can message, react, and pick which channels notify you. Leave anytime.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "iZFfTN",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T14:43:48Z",
+      "value": "Join to Chat",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "us0bE8",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T14:43:48Z",
+      "value": "Join for full access",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "5qtVhX",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-03T14:45:48.929184+00:00",
+      "value": "usernameHookHook(으)로 참가하기",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "BRSnEj",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-03T14:45:48.929184+00:00",
+      "value": "서버 미리 보기 · 메시지를 보내고 반응을 남기려면 참가하세요",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "ExUb5O",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-03T14:45:48.929184+00:00",
+      "value": "서버 미리 보기",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "I1yHxc",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-03T14:45:48.929184+00:00",
+      "value": "이 서버를 미리 보았어요. 나중에 쉽게 다시 방문할 수 있도록 참가하세요.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "JS8qVx",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-03T14:45:48.929184+00:00",
+      "value": "미리 보기",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "KNhFgD",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-03T14:45:48.929184+00:00",
+      "value": "서버 미리 보기",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "fTtTTp",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-03T14:45:48.929184+00:00",
+      "value": "참가하면 메시지를 보내고, 반응을 남기고, 알림을 받을 채널을 선택할 수 있어요. 언제든지 떠날 수 있어요.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "iZFfTN",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-03T14:45:48.929184+00:00",
+      "value": "채팅에 참가하기",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "us0bE8",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-03T14:45:48.929184+00:00",
+      "value": "참가하여 전체 액세스 받기",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "sPSPIs",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:38:26.257660+00:00",
+      "value": "App",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "63EVpI",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "wait, did you see this",
+      "reason": "sample_copy_not_selected",
+      "checked_context": "The row reads like example message content used by bookmark or reminder onboarding rather than a standalone Discord feature, status, error, or action.",
+      "next_check_hint": "Promote only if a current renderer proves that the exact text carries a user-facing state beyond illustrative content."
+    },
+    {
+      "key": "93WOd1",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Collect your favorite memories",
+      "reason": "isolated_surface_not_selected_within_run_cap",
+      "checked_context": "The label points to a plausible share, typing, or saved-message surface, but the current run cap favored clusters with clearer actions, limits, reward states, or modified terminology.",
+      "next_check_hint": "Recheck nearby locale and a concrete current consumer in the next sparse run."
+    },
+    {
+      "key": "FOR_LATER_EMPTY_ALL_BODY_NATIVE",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Bookmark your most important messages, for your eyes only. Long press on a message to save it.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "FOR_LATER_EMPTY_ALL_BODY_WEB",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Bookmark your most important messages, for your eyes only. Right-click a message to save it.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "FOR_LATER_EMPTY_ALL_TITLE",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Womp womp, you have no bookmarks.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "FOR_LATER_EMPTY_REMINDERS_BODY_NATIVE",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Set a reminder on an important message so you never forget to follow up. Long press on a message to set a reminder for later.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "FOR_LATER_EMPTY_REMINDERS_BODY_WEB",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Set a reminder on an important message so you never forget to follow up. Right-click a message to set a reminder for later.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "FOR_LATER_EMPTY_REMINDERS_TITLE",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Womp womp, you have no reminders.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "KT/TDX",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "the setlist for tonight looks unreal",
+      "reason": "sample_copy_not_selected",
+      "checked_context": "The row reads like example message content used by bookmark or reminder onboarding rather than a standalone Discord feature, status, error, or action.",
+      "next_check_hint": "Promote only if a current renderer proves that the exact text carries a user-facing state beyond illustrative content."
+    },
+    {
+      "key": "h+KPxy",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T16:51:51Z",
+      "value": "Concert tickets go on sale Friday at 10am!",
+      "reason": "sample_copy_not_selected",
+      "checked_context": "The row reads like example message content used by bookmark or reminder onboarding rather than a standalone Discord feature, status, error, or action.",
+      "next_check_hint": "Promote only if a current renderer proves that the exact text carries a user-facing state beyond illustrative content."
+    },
+    {
+      "key": "AE4yja",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:59:35.068307+00:00",
+      "value": "Womp womp, you have no reminders.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "NaRCXT",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:59:35.068307+00:00",
+      "value": "Bookmark your most important messages, for your eyes only. Right-click a message to save it.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "erEf2g",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:59:35.068307+00:00",
+      "value": "Womp womp, you have no bookmarks.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "fRSRc0",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:59:35.068307+00:00",
+      "value": "Set a reminder on an important message so you never forget to follow up. Right-click a message to set a reminder for later.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "iBFuNE",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:59:35.068307+00:00",
+      "value": "Set a reminder on an important message so you never forget to follow up. Long press on a message to set a reminder for later.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "w1o+75",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:59:35.068307+00:00",
+      "value": "Bookmark your most important messages, for your eyes only. Long press on a message to save it.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "AE4yja",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:59:35.068307+00:00",
+      "value": "어이쿠, 이런. 설정된 알림이 없네요.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "NaRCXT",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:59:35.068307+00:00",
+      "value": "가장 중요한 메시지를 나만 볼 수 있는 즐겨찾기에 추가하세요. 메시지를 우클릭하면 저장할 수 있어요.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "erEf2g",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:59:35.068307+00:00",
+      "value": "이런, 이런. 즐겨찾기가 없네요.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "fRSRc0",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:59:35.068307+00:00",
+      "value": "잊지 말고 확인할 수 있도록 중요한 메시지에 알림을 설정하세요. 메시지를 우클릭하면 나중에 다시 알림을 설정할 수 있어요.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "iBFuNE",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:59:35.068307+00:00",
+      "value": "잊지 말고 확인할 수 있도록 중요한 메시지에 알림을 설정하세요. 메시지를 길게 누르면 나중에 다시 알림을 설정할 수 있어요.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "w1o+75",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-03T16:59:35.068307+00:00",
+      "value": "가장 중요한 메시지를 나만 볼 수 있는 즐겨찾기에 추가하세요. 메시지를 길게 누르면 저장할 수 있어요.",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "20lfHk",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "REWARD",
+      "reason": "generic_reward_label_not_selected_within_cap",
+      "checked_context": "The paired MW4 reward cluster is concrete, but the standalone REWARD label is generic and the 80-row cap prioritized the more informative claim, redemption, date, and status copy.",
+      "next_check_hint": "Promote with the same MW4 cluster only if a later run has capacity or this exact label gains a distinct state or action."
+    },
+    {
+      "key": "20lfHk",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-03T19:55:49.274990+00:00",
+      "value": "보상",
+      "reason": "generic_reward_label_not_selected_within_cap",
+      "checked_context": "The paired MW4 reward cluster is concrete, but the standalone REWARD label is generic and the 80-row cap prioritized the more informative claim, redemption, date, and status copy.",
+      "next_check_hint": "Promote with the same MW4 cluster only if a later run has capacity or this exact label gains a distinct state or action."
+    },
+    {
+      "key": "91lTRe",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T20:17:33Z",
+      "value": "{name}'s custom status",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "The repeated accessibility strings confirm a custom-status profile-card surface, but the 80-row cap was reached by stronger action, error, reward, and modified-copy clusters.",
+      "next_check_hint": "Recheck the custom-status expand/collapse and profile-card descriptions in the next run."
+    },
+    {
+      "key": "91lTRe",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T20:17:33Z",
+      "value": "{name}'s custom status",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "The repeated accessibility strings confirm a custom-status profile-card surface, but the 80-row cap was reached by stronger action, error, reward, and modified-copy clusters.",
+      "next_check_hint": "Recheck the custom-status expand/collapse and profile-card descriptions in the next run."
+    },
+    {
+      "key": "SMkS7x",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T20:17:33Z",
+      "value": "A profile card with your avatar, username, and a thought bubble displaying your status: {emoji} {text}",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "The repeated accessibility strings confirm a custom-status profile-card surface, but the 80-row cap was reached by stronger action, error, reward, and modified-copy clusters.",
+      "next_check_hint": "Recheck the custom-status expand/collapse and profile-card descriptions in the next run."
+    },
+    {
+      "key": "SMkS7x",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T20:17:33Z",
+      "value": "A profile card with your avatar, username, and a thought bubble displaying your status: {emoji} {text}",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "The repeated accessibility strings confirm a custom-status profile-card surface, but the 80-row cap was reached by stronger action, error, reward, and modified-copy clusters.",
+      "next_check_hint": "Recheck the custom-status expand/collapse and profile-card descriptions in the next run."
+    },
+    {
+      "key": "SlKMnR",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T20:17:33Z",
+      "value": "Your custom status",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "The repeated accessibility strings confirm a custom-status profile-card surface, but the 80-row cap was reached by stronger action, error, reward, and modified-copy clusters.",
+      "next_check_hint": "Recheck the custom-status expand/collapse and profile-card descriptions in the next run."
+    },
+    {
+      "key": "SlKMnR",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T20:17:33Z",
+      "value": "Your custom status",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "The repeated accessibility strings confirm a custom-status profile-card surface, but the 80-row cap was reached by stronger action, error, reward, and modified-copy clusters.",
+      "next_check_hint": "Recheck the custom-status expand/collapse and profile-card descriptions in the next run."
+    },
+    {
+      "key": "fFaN1b",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T20:17:33Z",
+      "value": "Collapse custom status",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "The repeated accessibility strings confirm a custom-status profile-card surface, but the 80-row cap was reached by stronger action, error, reward, and modified-copy clusters.",
+      "next_check_hint": "Recheck the custom-status expand/collapse and profile-card descriptions in the next run."
+    },
+    {
+      "key": "fFaN1b",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T20:17:33Z",
+      "value": "Collapse custom status",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "The repeated accessibility strings confirm a custom-status profile-card surface, but the 80-row cap was reached by stronger action, error, reward, and modified-copy clusters.",
+      "next_check_hint": "Recheck the custom-status expand/collapse and profile-card descriptions in the next run."
+    },
+    {
+      "key": "xPkLPy",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T20:17:33Z",
+      "value": "Expand custom status",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "The repeated accessibility strings confirm a custom-status profile-card surface, but the 80-row cap was reached by stronger action, error, reward, and modified-copy clusters.",
+      "next_check_hint": "Recheck the custom-status expand/collapse and profile-card descriptions in the next run."
+    },
+    {
+      "key": "xPkLPy",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T20:17:33Z",
+      "value": "Expand custom status",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "The repeated accessibility strings confirm a custom-status profile-card surface, but the 80-row cap was reached by stronger action, error, reward, and modified-copy clusters.",
+      "next_check_hint": "Recheck the custom-status expand/collapse and profile-card descriptions in the next run."
+    },
+    {
+      "key": "91lTRe",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T20:27:15.745081+00:00",
+      "value": "{name}'s custom status",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "The repeated accessibility strings confirm a custom-status profile-card surface, but the 80-row cap was reached by stronger action, error, reward, and modified-copy clusters.",
+      "next_check_hint": "Recheck the custom-status expand/collapse and profile-card descriptions in the next run."
+    },
+    {
+      "key": "SMkS7x",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T20:27:15.745081+00:00",
+      "value": "A profile card with your avatar, username, and a thought bubble displaying your status: {emoji} {text}",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "The repeated accessibility strings confirm a custom-status profile-card surface, but the 80-row cap was reached by stronger action, error, reward, and modified-copy clusters.",
+      "next_check_hint": "Recheck the custom-status expand/collapse and profile-card descriptions in the next run."
+    },
+    {
+      "key": "SlKMnR",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T20:27:15.745081+00:00",
+      "value": "Your custom status",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "The repeated accessibility strings confirm a custom-status profile-card surface, but the 80-row cap was reached by stronger action, error, reward, and modified-copy clusters.",
+      "next_check_hint": "Recheck the custom-status expand/collapse and profile-card descriptions in the next run."
+    },
+    {
+      "key": "fFaN1b",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T20:27:15.745081+00:00",
+      "value": "Collapse custom status",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "The repeated accessibility strings confirm a custom-status profile-card surface, but the 80-row cap was reached by stronger action, error, reward, and modified-copy clusters.",
+      "next_check_hint": "Recheck the custom-status expand/collapse and profile-card descriptions in the next run."
+    },
+    {
+      "key": "xPkLPy",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T20:27:15.745081+00:00",
+      "value": "Expand custom status",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "The repeated accessibility strings confirm a custom-status profile-card surface, but the 80-row cap was reached by stronger action, error, reward, and modified-copy clusters.",
+      "next_check_hint": "Recheck the custom-status expand/collapse and profile-card descriptions in the next run."
+    },
+    {
+      "key": "1PvTpO",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:02:56Z",
+      "value": "Change Primary Color",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "1SrATP",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:02:56Z",
+      "value": "Try out profile banner image",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "3XtTTE",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:02:56Z",
+      "value": "Try out display names style",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "4Y84j2",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:02:56Z",
+      "value": "Try out accent theme color",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "8Q9iXo",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:02:56Z",
+      "value": "Earth with Wumpus's face, orbited by colorful Discord characters, gaming gear, and a satellite with Discord's logo",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "Dt3ZUr",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:02:56Z",
+      "value": "Animated Avatar",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "W86r+Q",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:02:56Z",
+      "value": "Change Banner Image",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "bwRnYf",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:02:56Z",
+      "value": "Wumpus types on a laptop from bed as sunlight streams through the window",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "emZXBr",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:02:56Z",
+      "value": "Winged Wumpus cubes and pink Mallow heads fly through a pulsing, starry galaxy",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "kRMJ1v",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:02:56Z",
+      "value": "Change Banner Color",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "kzUdSh",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:02:56Z",
+      "value": "Currently set to: {value}",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "lsjENp",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:02:56Z",
+      "value": "Change Display Name Style",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "nP3V/U",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:02:56Z",
+      "value": "Try out animated avatar",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "r7ygQP",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T21:02:56Z",
+      "value": "Change Theme",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "sm2nAq",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:02:56Z",
+      "value": "Try out primary theme color",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "stG76C",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:02:56Z",
+      "value": "Change Accent Color",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "y6WngK",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:02:56Z",
+      "value": "A geometric fox pilots a futuristic vehicle under neon pink lighting",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "1PvTpO",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:10:28.809901+00:00",
+      "value": "Change Primary Color",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "1SrATP",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:10:28.809901+00:00",
+      "value": "Try out profile banner image",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "3XtTTE",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:10:28.809901+00:00",
+      "value": "Try out display names style",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "4Y84j2",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:10:28.809901+00:00",
+      "value": "Try out accent theme color",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "8Q9iXo",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:10:28.809901+00:00",
+      "value": "Earth with Wumpus's face, orbited by colorful Discord characters, gaming gear, and a satellite with Discord's logo",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "Dt3ZUr",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:10:28.809901+00:00",
+      "value": "Animated Avatar",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "W86r+Q",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:10:28.809901+00:00",
+      "value": "Change Banner Image",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "bwRnYf",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:10:28.809901+00:00",
+      "value": "Wumpus types on a laptop from bed as sunlight streams through the window",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "emZXBr",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:10:28.809901+00:00",
+      "value": "Winged Wumpus cubes and pink Mallow heads fly through a pulsing, starry galaxy",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "kRMJ1v",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:10:28.809901+00:00",
+      "value": "Change Banner Color",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "kzUdSh",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:10:28.809901+00:00",
+      "value": "Currently set to: {value}",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "lsjENp",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:10:28.809901+00:00",
+      "value": "Change Display Name Style",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "nP3V/U",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:10:28.809901+00:00",
+      "value": "Try out animated avatar",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "r7ygQP",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-03T21:10:28.809901+00:00",
+      "value": "Change Theme",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "sm2nAq",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:10:28.809901+00:00",
+      "value": "Try out primary theme color",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "stG76C",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:10:28.809901+00:00",
+      "value": "Change Accent Color",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "y6WngK",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-03T21:10:28.809901+00:00",
+      "value": "A geometric fox pilots a futuristic vehicle under neon pink lighting",
+      "reason": "new_window_not_selected_within_run_cap",
+      "checked_context": "Current profile strings make animated-avatar, banner, color, and display-name previews concrete, but the 80-row cap prioritized modified labels and higher-impact reward, limit, and saved-message guidance.",
+      "next_check_hint": "Prioritize the profile try-out and current-value cluster in the next sparse or carry-forward run."
+    },
+    {
+      "key": "r7ygQP",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-03T21:10:28.809901+00:00",
+      "value": "테마 변경",
+      "reason": "deleted_without_current_consumer",
+      "checked_context": "The row is deletion history only. Even when the earlier surface is understandable, deletion does not establish rollout, rollback, replacement, or broad feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer explains the replacement or removal state."
+    },
+    {
+      "key": "DwTQE5",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-04T01:42:15Z",
+      "value": "Preparing to share…",
+      "reason": "isolated_surface_not_selected_within_run_cap",
+      "checked_context": "The label points to a plausible share, typing, or saved-message surface, but the current run cap favored clusters with clearer actions, limits, reward states, or modified terminology.",
+      "next_check_hint": "Recheck nearby locale and a concrete current consumer in the next sparse run."
+    },
+    {
+      "key": "1l30oB",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-04T02:09:30Z",
+      "value": "Add Personal Widget",
+      "reason": "needs_experiment_linkage_and_run_capacity",
+      "checked_context": "Personal Widget strings and a current clip-upload path confirm a visible surface, but the exact three-treatment experiment consumer remains unresolved and the 80-row cap was reached.",
+      "next_check_hint": "Trace the add/view widget renderer to the exact experiment and then annotate the Personal Widget cluster."
+    },
+    {
+      "key": "xIJpoK",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-04T02:09:30Z",
+      "value": "Create your own custom widget with Nitro",
+      "reason": "needs_experiment_linkage_and_run_capacity",
+      "checked_context": "Personal Widget strings and a current clip-upload path confirm a visible surface, but the exact three-treatment experiment consumer remains unresolved and the 80-row cap was reached.",
+      "next_check_hint": "Trace the add/view widget renderer to the exact experiment and then annotate the Personal Widget cluster."
+    },
+    {
+      "key": "TYPING_INDICATOR",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-04T18:36:43.796620+00:00",
+      "value": "Typing Indicator",
+      "reason": "isolated_surface_not_selected_within_run_cap",
+      "checked_context": "The label points to a plausible share, typing, or saved-message surface, but the current run cap favored clusters with clearer actions, limits, reward states, or modified terminology.",
+      "next_check_hint": "Recheck nearby locale and a concrete current consumer in the next sparse run."
+    },
+    {
+      "key": "8L/eYB",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-04T20:52:08Z",
+      "value": "View Widget",
+      "reason": "needs_experiment_linkage_and_run_capacity",
+      "checked_context": "Personal Widget strings and a current clip-upload path confirm a visible surface, but the exact three-treatment experiment consumer remains unresolved and the 80-row cap was reached.",
+      "next_check_hint": "Trace the add/view widget renderer to the exact experiment and then annotate the Personal Widget cluster."
+    },
+    {
+      "key": "diasud",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-04T20:52:08Z",
+      "value": "Playing…",
+      "reason": "needs_experiment_linkage_and_run_capacity",
+      "checked_context": "Personal Widget strings and a current clip-upload path confirm a visible surface, but the exact three-treatment experiment consumer remains unresolved and the 80-row cap was reached.",
+      "next_check_hint": "Trace the add/view widget renderer to the exact experiment and then annotate the Personal Widget cluster."
     }
   ],
   "search_signals": {
     "search_console_used": false,
     "public_google_used": false,
     "queries": [],
-    "notes": "Search Console was not used. Public Google search was unnecessary because the current locale, the current Guild Rooms consumer, experiment details, and prior reports supplied sufficient context. Public search snippets remain secondary signals.",
+    "notes": "Search Console was not used. Public Google search was unnecessary because current localization, current UI consumers, experiment details, and the evidence-backed 2026-08-05 weekly report supplied sufficient context. Public search snippets remain secondary signals.",
     "results": []
   },
   "validations": {
-    "status": "passed",
-    "completed_at": "2026-08-03T09:19:00.464Z",
+    "status": "pending",
+    "completed_at": null,
     "checks": [
       {
-        "name": "python3 -m json.tool data/web/meta.json",
+        "name": "private-runner fixed-path candidate scan and install",
         "result": "passed"
       },
       {
-        "name": "python3 -m json.tool data/web/strings.ko.json",
-        "result": "passed"
-      },
-      {
-        "name": "python3 -m json.tool data/web/strings.en.json",
-        "result": "passed"
-      },
-      {
-        "name": "python3 -m json.tool data/latest_changes.json",
-        "result": "passed"
-      },
-      {
-        "name": "python3 -m json.tool data/reports/string-context/latest.json",
-        "result": "passed"
-      },
-      {
-        "name": "python3 -m json.tool data/reports/string-context/2026-08-03.json",
-        "result": "passed"
-      },
-      {
-        "name": "prepared private history JSON validation",
-        "result": "passed"
-      },
-      {
-        "name": "18 source rows imported after the prior cutoff without core payload changes",
-        "result": "passed"
-      },
-      {
-        "name": "33 selected analysis-only row changes",
-        "result": "passed"
-      },
-      {
-        "name": "prepared history/source/web full-row and annotation parity",
-        "result": "passed"
-      },
-      {
-        "name": "33-row paired required-field and English-language checks",
-        "result": "passed"
-      },
-      {
-        "name": "latest string_context absent because current payload string maps are empty",
-        "result": "passed"
-      },
-      {
-        "name": "scoped private-path, token, SEO, and overclaim scan",
-        "result": "passed"
-      },
-      {
-        "name": "report JSON/Markdown pointer parity",
-        "result": "passed"
-      },
-      {
-        "name": "compact tracked web JSON",
-        "result": "passed"
-      },
-      {
-        "name": "python3 scripts/security_scan.py --root . .",
-        "result": "passed"
-      },
-      {
-        "name": "python3 -m unittest discover -s tests -p test_*.py",
-        "result": "passed"
-      },
-      {
-        "name": "./scripts/check_security.sh (private runner through scanner and tests)",
-        "result": "component checks passed; wrapper stopped at the sandboxed pip-audit environment upgrade"
-      },
-      {
-        "name": "python3 -m pip_audit --strict -r requirements.txt (network-enabled rerun)",
-        "result": "passed"
-      },
-      {
-        "name": "git diff --check",
-        "result": "passed"
-      },
-      {
-        "name": "data commit pushed to origin/main",
-        "result": "passed"
+        "name": "remaining publication and repository checks",
+        "result": "pending"
       }
     ]
   },
-  "commits": [
-    {
-      "hash": "536a677d",
-      "full_hash": "536a677d75a7f5becd19886362b57af1babaf186",
-      "message": "Add August 3 string context interpretations",
-      "pushed": true,
-      "pushed_at": "2026-08-03T09:20:45.205Z"
-    }
-  ]
+  "commits": []
 }
