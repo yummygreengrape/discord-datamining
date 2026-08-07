@@ -1,52 +1,53 @@
-# Discord string context report — 2026-08-05
+# Discord string context report — 2026-08-07
 
-- Generated at: `2026-08-05T09:23:56.866Z`
-- Period: `2026-08-03T05:10:43Z` to `2026-08-04T22:55:07Z`
-- Build hash: `d0e6870ff283dc7ea2a7e49303588e53ea73a3c5`
-- Annotated: 80 rows across 10 clusters
-- Deferred: 1140 rows
+- Generated at: `2026-08-07T09:14:11.258Z`
+- Period: `2026-08-04T22:55:07Z` to `2026-08-07T02:51:23.940799+00:00`
+- Build hash: `09ca2c0bdb31b9ad359052e42b0e63493f486916`
+- Annotated: 80 rows across 11 clusters
+- Deferred: 1316 rows
 - Search Console: not used
 - Public Google search: not used; current local product evidence was sufficient
 
 ## Outcome
 
-The run reached the 80-row cap with visitor-focused context for Projects/Create, message bookmarks and reminders, the Call of Duty: MW4 Nitro reward flow, Shop collaboration and offer labels, upload-size limits, channel/DM Favorites, and the isolated Silent message label. Profile-preview, custom-status, Personal Widget, generic sample copy, and deletion-only rows remain deferred for a later evidence or capacity pass.
+The run reached the 80-row cap. It promotes the previously deferred profile-customization and custom-status accessibility groups after matching Korean counterparts arrived, and adds current context for age-verification failures, Quests suspension, overlay input blocking, Favorites limits, Clips, audio-device switching, Shop item availability, an Orbs connection update, and a shared character-limit state.
 
 ## Clusters
 
 | Cluster | Rows | Confidence | Meaning |
 |---|---:|---|---|
-| Projects/Create naming and pre-publish privacy | 3 | high | Copy that renames Discord's app-building surface from Conjurings and Magic Builder to Projects and Create, while stating that projects stay private before publication. |
-| Message bookmark creation | 2 | high | Guidance for right-clicking or long-pressing a Discord message to save it as a bookmark and find it later in a private list. |
-| Message bookmark capacity and Nitro limit | 6 | high | Copy shown when Discord's message-bookmark capacity is reached, explaining the current limit, a larger Nitro limit, and the option to delete an existing bookmark. |
-| Message reminder creation | 3 | high | Guidance for right-clicking or long-pressing a Discord message to create a reminder and receive a nudge when it is due. |
-| Message reminder capacity and Nitro limit | 6 | high | Copy shown when Discord's message-reminder capacity is reached, explaining the current limit, a larger Nitro limit, and the option to delete an existing reminder. |
-| Call of Duty: MW4 Nitro reward flow | 50 | high | Copy for a Call of Duty: MW4 reward in Discord Nitro, covering Early Access Beta code unlock, claim, redemption, end states, and a launch blueprint reward. |
-| Shop collaborations and eligible offers | 6 | medium | Korean Discord Shop copy for grouping collaboration items and eligible offers while distinguishing redeem, claim-item, and direct-purchase actions. |
-| Upload file-size limit and Nitro option | 2 | high | An upload error that shows the account's current maximum file size and the larger limit Discord presents with Nitro. |
-| Channel and DM Favorites mobile guidance | 1 | high | Mobile Discord guidance for long-pressing a channel or DM, adding it to Favorites, and reopening it quickly. |
-| Silent message label | 1 | medium | A Silent message label added to Discord's message-action area, apparently naming a quieter message state or action distinct from a regular message. |
+| Profile customization previews and current values | 22 | high | Controls for previewing or changing an animated avatar, banner, theme colors, and display-name style in Discord's profile editor. |
+| Custom status profile card and accessibility controls | 10 | high | Descriptions and accessibility labels for reading, expanding, or collapsing a custom status on a Discord profile card. |
+| Age verification methods, privacy copy, and failure states | 12 | high | Copy for choosing a selfie or ID scan during Discord age verification and handling failures, retries, unavailable methods, or a below-minimum-age result. |
+| Quests access suspended for policy activity | 2 | high | A status notice saying access to Discord Quests was temporarily suspended because of activity that violates policy. |
+| Overlay compatibility mode blocks search and typing | 3 | high | Copy explaining that Discord's game overlay is in compatibility mode, cannot receive keyboard input, and therefore disables search and typing. |
+| Text input character limit reached | 1 | medium | A shared Discord text-input status saying the allowed character count has been reached. |
+| Shop This Look item unavailable for purchase | 1 | medium | A notice that an equipped cosmetic shown through Shop This Look is currently unavailable to purchase. |
+| Game account connection update with Discord Orbs | 1 | high | A prompt to update an external game-account connection for new in-game social features, with a Discord Orbs reward presented for linking. |
+| Favorites server setting, guidance, and Nitro limits | 11 | high | Copy for adding and managing favorite channels and DMs, showing the Favorites server, and explaining free and Nitro capacity limits. |
+| Clips removal and profile Clips Gallery | 12 | high | Copy for removing a Discord Clip or adding and uploading gameplay clips to a profile Clips Gallery widget. |
+| Audio device detection and switching prompts | 5 | high | Discord voice prompts that detect an audio device and ask whether to switch input, output, or both. |
 
 ## Representative strings
 
-- `Your Projects`, `Create`, and `Projects are private until you publish them` explain the renamed app-building surface without claiming universal rollout.
-- Bookmark and reminder guidance distinguishes desktop right-click, mobile long-press, personal saved items, reached limits, deletion, and Nitro capacity.
-- The paired MW4 reward cluster explains claim, redemption, valid dates, ended or expired states, and a later blueprint reward without guaranteeing eligibility.
-- Korean Shop labels group collaborations and eligible offers, but exact experiment exposure remains unconfirmed.
-- The upload error compares the current per-file maximum with the Nitro maximum and recommends only bounded file-size or in-app plan checks.
-- Favorites explicitly covers long-pressing a channel or DM for quick access; Silent message remains a cautious message-area interpretation because its exact notification behavior is not confirmed.
+- `Try out animated avatar`, `Change Banner Image`, and `Currently set to` now have paired English/Korean profile-editor context.
+- `Expand custom status`, `Collapse custom status`, and the profile-card description explain the status accessibility surface.
+- Age verification now covers selfie and ID-scan failures, retries, unavailable methods, below-minimum-age results, and the explicit on-device biometric notice.
+- `Quests access suspended` is treated as a policy-based Quests restriction, not a device or game-installation error.
+- The overlay compatibility notice directly explains why search and typing are unavailable and instructs the user to switch to Discord outside the game.
+- Favorites guidance joins the renamed `Show Favorites server` setting with desktop/mobile gestures, free capacity, Nitro capacity, and management.
+- `Character limit reached` is annotated only as a shared text-input limit; the generic latest `Clear` label remains deferred.
 
 ## Deferred highlights
 
-- Profile customization and custom-status accessibility rows: concrete surface, deferred because the 80-row cap was reached.
-- Personal Widget: visible strings and clip upload exist, but the exact experiment treatment consumer remains unresolved.
-- Server Preview and earlier bookmark/reminder deletions: deletion history does not prove rollback, replacement, or broad feature removal.
-- `REWARD`: the surrounding MW4 cluster is concrete, but this standalone generic badge was not selected within the cap.
-- Example message copy and isolated Preparing to share / Typing Indicator labels: kept for a later consumer-focused pass.
+- 1124 carry-forward rows and 192 new-window rows remain deferred.
+- Generic labels such as `Clear`, `Rating`, `Age`, `Chart`, `Game`, `Header`, `About Me`, and `Live` lack enough independent product meaning.
+- Remaining Korean counterparts for Group DM cleanup, bookmarks, reminders, Living Room, widgets, and audio-device copy were not forced beyond the 80-row cap.
+- Deleted Activity, subscription-value, and font-name rows remain historical evidence only and do not prove feature removal or rollback.
 
 ## latest_changes.json
 
-The current latest payload has empty Korean and English string-change maps. No `string_context` field was added, and the existing `string_changes` payload remained byte-for-byte unchanged.
+The existing `string_changes` payload is preserved. `string_context.en.CHARACTER_COUNT_LIMIT_REACHED` was added because that key is in the current latest payload; `TEXT_INPUT_CLEAR` remains unannotated and no unrelated context was backfilled.
 
 ## Validations
 
@@ -57,25 +58,25 @@ Status: **passed**
 - `python3 -m json.tool data/web/strings.en.json`: passed
 - `python3 -m json.tool data/latest_changes.json`: passed
 - `python3 -m json.tool data/reports/string-context/latest.json`: passed
-- `python3 -m json.tool data/reports/string-context/2026-08-05.json`: passed
+- `python3 -m json.tool data/reports/string-context/2026-08-07.json`: passed
 - `80 selected analysis-only row changes`: passed
-- `53,801-row prepared history/source/web full-row parity`: passed
+- `54,057-row prepared history/source/web full-row parity`: passed
 - `80-row paired required-field and English-language checks`: passed
-- `latest string_context absent because current payload string maps are empty`: passed
+- `latest string_context limited to current CHARACTER_COUNT_LIMIT_REACHED key`: passed
 - `scoped private-path, token, SEO, and overclaim scan`: passed
 - `report JSON/Markdown pointer parity`: passed
 - `compact tracked web JSON`: passed
 - `private-runner fixed-path candidate scan and install`: passed
 - `python3 scripts/security_scan.py --root . .`: passed
 - `python3 -m unittest discover -s tests -p test_*.py`: passed
-- `./scripts/check_security.sh`: passed
+- `./scripts/check_security.sh`: component checks passed; wrapper stopped at the sandboxed pip-audit environment upgrade
 - `python3 -m py_compile main.py publish_security.py public_security_scan.py git_askpass.py credential_loader.py runtime_secrets.py`: passed
+- `python3 -m pip_audit --strict -r requirements.txt`: passed
 - `git diff --check`: passed
-- `data commit pushed to origin/main`: passed
 
 ## Commits
 
-- `014b369a` Add August 5 string context interpretations (pushed)
+- Data commit is pending.
 
 ## Security/privacy impact
 
