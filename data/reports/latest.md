@@ -1,19 +1,19 @@
-# Discord 데이터마이닝 주간 리포트 — 2026-08-05
+# Discord 데이터마이닝 주간 리포트 — 2026-08-08
 
 ## 처리 기간과 빌드
 
-- 처리 기간: `2026-08-01T04:17:31Z` ~ `2026-08-05T04:13:55Z`
-- build_hash: `5c4bc184b890390dd26244becef39234ec252a8e`
-- 근거 번들: `canary/web.dd10995c95a24481.js`
-- 입력 기준: ignored `data/history.json`을 우선 확인하고 paired extraction history 및 tracked `data/web/*`와 대조했습니다. 빠진 실험 10행과 문자열 174행을 동기화했으며, `latest_changes.json`의 빈 change 배열은 보조 신호로만 사용했습니다.
+- 처리 기간: `2026-08-05T04:13:55Z` ~ `2026-08-08T04:12:08Z`
+- build_hash: `81bc864b8fcd44bd9102faba180a4fd63a755ffc`
+- 근거 번들: `canary/web.9ecda3d1a691fd4a.js`
+- 입력 기준: ignored `data/history.json`을 우선 확인하고 private extraction history 및 tracked `data/web/*`와 대조했습니다. 빠진 실험 1행과 문자열 17행을 동기화했으며, `latest_changes.json`은 현재 빌드 확인을 위한 보조 신호로만 사용했습니다.
 
 ## 핵심 요약
 
-- 실험 10행 / 10개 ID, API 2행, 문자열 206행(201개 고유 행)을 검토했습니다.
-- 새 해석은 3행, 삭제 맥락 보존은 2행, 근거 보류는 3행, 보존 맥락 없는 삭제는 2행입니다.
-- Nitro 탭의 Call of Duty: MW4 보상 안내 2개와 웹 개별 파일 최소 20MB 한도 실험을 새로 해석했습니다.
-- raw 갱신으로 사라진 근거 있는 해석 12행을 이전 게시본과 현재 소비 경로를 대조해 복구했습니다. 북마크·리마인더 v2와 서버 앱 제작 실험 설명도 최신 문자열에 맞춰 보강했습니다.
-- 이전 unresolved 40건을 먼저 재검색했습니다. 삭제된 wishlist 문구 후보 1건을 제거하고 새 후보 3건을 더해 42건을 이월합니다.
+- 실험 10행 / 9개 ID, API 0행, 문자열 273행(253개 고유 행)을 검토했습니다.
+- 새 해석은 1행, 삭제 맥락 보존은 4행, 근거 보류는 2행, 보존 맥락 없는 삭제는 3행입니다.
+- 데스크톱 맞춤법 검사기가 여러 언어 사전을 함께 쓰는 실험을 실제 소비 경로 근거로 새로 해석했습니다.
+- 기존 42개 unresolved를 먼저 재검색했고, plan-selection UI redesign과 gift Shop upsell 후보 2개를 추가해 44개를 이월합니다.
+- 기존 147개 Codex 해석 행은 raw 갱신 뒤에도 유지됐으며, 현재 5개 행을 추가해 history/web parity 기준 152개가 됩니다.
 
 ## 실험 전수 분석 결과
 
@@ -21,83 +21,60 @@
 
 | ID | 시각 | 상태 | 판단 | 근거 |
 |---|---|---|---|---|
-| `2026-07-call-of-duty-3pp-non-sub-marketing` | `2026-08-03T19:51:19Z` | added | interpreted | the Nitro tab reads the config for non-subscribers and adds a New badge, popover, signup action, and MW4 reward deep link |
-| `2026-07-call-of-duty-3pp-marketing` | `2026-08-03T19:51:19Z` | added | interpreted | the Nitro tab reads the config for subscribers and adds a reward badge, popover, and MW4 reward deep link |
-| `2026-08-kestrel-ga` | `2026-08-03T21:31:48.819737+00:00` | added | interpreted | web upload preflight and oversized-file errors read the config and use a minimum 20 MB per-file limit |
+| `2026-05-electron-multilang-spellcheck` | `2026-08-07T00:38:19Z` | added | interpreted | the desktop spellchecker reads the config and switches between single-language detection and a supported multi-dictionary setup |
 
-### strengthened / deleted context
+### deleted context preserved
 
 | ID | 시각 | 상태 | 판단 | 근거 |
 |---|---|---|---|---|
-| `2026-05-mobile-lurker-server-preview` | `2026-08-03T14:43:48Z` | deleted | deleted_preserved_context | prior behavior-linked server-preview retention context is preserved on the deletion row |
-| `2026-05-game-mentions-v2` | `2026-08-03T17:44:16Z` | deleted | deleted_preserved_context | prior behavior-linked game-mention autocomplete context is preserved on deletion |
+| `2026-06-nitro-basic-card-color` | `2026-08-05T18:28:56Z` | deleted | deleted_preserved_context | prior behavior-linked Nitro Basic card styling context is preserved on the deletion row |
+| `2026-06-nitro-gifting-price-copy-tweaks` | `2026-08-06T20:31:16Z` | deleted | deleted_preserved_context | prior behavior-linked Nitro gift price and duration context is preserved on the deletion row |
+| `2026-06-annual-plan-checkout-copy` | `2026-08-06T22:55:31Z` | deleted | deleted_preserved_context | prior behavior-linked annual-plan savings-copy context is preserved on the deletion row |
+| `2026-06-soundboard-picker-height` | `2026-08-07T22:42:26Z` | deleted | deleted_preserved_context | prior behavior-linked standalone Soundboard height context is preserved on the deletion row |
 
 ### unresolved
 
 | ID | 시각 | 상태 | 판단 | 근거 |
 |---|---|---|---|---|
-| `2026-07-game-mentions-v2-mobile` | `2026-08-03T17:44:16Z` | added | unresolved_needs_evidence | the exact registration is present but its config result is not assigned or read |
-| `2026-07-personal-widget` | `2026-08-03T19:19:03Z` | added | unresolved_needs_evidence | profile-widget UI, strings, and clip upload are visible, but none is linked to the three experiment variants |
-| `2026-07-clips-editor-text-track` | `2026-08-03T22:01:29Z` | added | unresolved_needs_evidence | no exact registration, config consumer, text-track editor component, or linked string was found |
+| `2026-07-plan-select-ui-redesign` | `2026-08-05T21:09:21Z` | added | unresolved_needs_evidence | no exact experiment registration or plan-selection variant consumer was found in the current bundle |
+| `2026-08-hide-gift-shop-upsell` | `2026-08-06T19:38:51Z` | added | unresolved_needs_evidence | no exact experiment registration or consumer links this row to a hidden gifting Shop upsell |
 
 ### skipped / deletion-only
 
 | ID | 시각 | 상태 | 판단 | 근거 |
 |---|---|---|---|---|
-| `2026-06-remove-wishlist-dm-sidebar-side-copy` | `2026-08-04T15:57:40Z` | deleted | deletion_only_no_context | the previously unresolved row was deleted without a prior evidence-backed interpretation or current consumer |
-| `2026-05-expiring-boosts` | `2026-08-04T16:11:48Z` | deleted | deletion_only_no_context | deleted without a prior evidence-backed interpretation or a current exact consumer |
+| `2025-10-emoji-search-ranking-tweaks` | `2026-08-06T22:03:02Z` | deleted | deletion_only_no_context | ranking flags are present in archived raw config, but no prior evidence-backed interpretation or current consumer was available to preserve |
+| `2026-05-frictionless-gdms` | `2026-08-06T22:41:23Z` | deleted | deletion_only_no_context | the reference deletion row has no prior evidence-backed interpretation or current exact consumer |
+| `2026-05-frictionless-gdms` | `2026-08-06T22:50:53.182437+00:00` | deleted | deletion_only_no_context | the raw-detail deletion row has an enabled flag but no prior evidence-backed interpretation or current exact consumer |
 
 ## 중요한 실험 상세 해석
 
-### Nitro 구독자용 MW4 보상 안내 (`2026-07-call-of-duty-3pp-marketing`)
+### 데스크톱 다국어 맞춤법 검사 (`2026-05-electron-multilang-spellcheck`)
 
-Nitro 탭에 보상 배지와 팝오버를 띄우고 MW4 얼리 액세스 코드 카드로 이동시킵니다.
+기본 상태의 단일 언어 감지와 비교해, 앱 언어와 기기 언어에서 지원되는 여러 맞춤법 사전을 동시에 적용합니다.
 
-- 근거: The subscriber marketing helper is read by NitroTabButton and adds COD_3PP_POPOVER plus a reward deep link.
-- 확인 위치: COD_3PP_POPOVER, REWARD, Claim Reward, CALL_OF_DUTY_3PP_CARD_ID
-
-### Nitro 미구독자용 MW4 가입 안내 (`2026-07-call-of-duty-3pp-non-sub-marketing`)
-
-Nitro 탭의 새 기능 배지와 팝오버에서 Nitro 가입을 거쳐 MW4 보상 카드로 연결합니다.
-
-- 근거: The non-subscriber helper is read by NitroTabButton and connects Get Nitro to the same reward destination.
-- 확인 위치: New badge, Get Nitro, MW4 Early Access Beta, CALL_OF_DUTY_3PP_CARD_ID
-
-### 웹 개별 파일 최소 20MB 한도 (`2026-08-kestrel-ga`)
-
-기존 한도가 더 작을 때 웹의 개별 파일 허용 크기를 20MB로 계산하고 오류 안내도 같은 값을 사용합니다.
-
-- 근거: Upload preflight and visible errors both read the GA config and preserve any existing limit above 20 MB.
-- 확인 위치: 20 MB threshold, filesExceedUploadLimits, FILE_SIZE_LIMIT_EXCEEDED, max file size
-
-### 북마크·리마인더 안내 보강 (`2026-07-message-bookmarks-v2`)
-
-데스크톱·모바일 생성 방법, 빈 목록, 계정 한도와 Nitro 확장 안내를 기존 기능 설명에 반영했습니다.
-
-- 근거: Current consumers still read the v2 config, while the new strings make creation and capacity behavior explicit.
-- 확인 위치: Right-click any message, Long press any message, Bookmark limit reached, Reminder limit reached
-
-### 앱 제작 화면 명칭 갱신 (`2026-07-vibegrations-guild`)
-
-기존 제작·미리보기·게시 흐름은 유지하면서 사용자 표시 이름을 Projects와 Create 중심으로 바꿨습니다.
-
-- 근거: The permission-gated consumer remains active and current strings replace Conjurings and Magic Builder terminology.
-- 확인 위치: Your Projects, Create, private until you publish, Manage Channels and Manage Guild
+- 근거: The desktop spellchecker constructor reads enableElectronMultilangSpellcheck and calls setSpellCheckerLanguages for the enabled treatment.
+- 확인 위치: isElectronMultilangSpellcheckEnabled, navigator.languages, setSpellCheckerLanguages, single-locale fallback
 
 ## 실험에서 나타나지 않는 변화
 
 | 영역 | 제품 변화 | 근거와 확신도 |
 |---|---|---|
-| 프로필 위젯과 게임 클립 | 프로필 위젯에 게임에서 만든 클립을 올리는 전용 업로드 경로와 진행 상태가 추가됐고, 개인 위젯을 추가하거나 Nitro로 직접 만드는 진입점도 나타났습니다. | The new widget clip-upload endpoint is consumed by the widget action, while strings add Add Clip, Uploading clip, game-only validation, Add Personal Widget, and View Widget. (high) |
-| Living Room 좌석과 상태 | Living Room 화면이 좌석 수, 빈자리, 방 안의 물건 수를 안내하고 각 사용자의 자리·AFK·컨트롤러·노트북·책·담요 상태를 표시하는 문구를 갖췄습니다. | A coherent string cluster names numbered rooms, occupied seats, full or unavailable rooms, open spots, objects, and per-user seat accessories. (high) |
-| 메시지 북마크·리마인더 안내 | 우클릭·길게 누르기로 북마크와 리마인더를 만드는 방법, 빈 목록, 한도 초과, Nitro에서 늘어나는 저장 수를 설명하는 안내가 대폭 보강됐습니다. | New desktop and mobile onboarding, empty-state replacements, limit errors, deletion guidance, and Nitro capacity copy align with the existing saved-message consumers. (high) |
-| Call of Duty: MW4 Nitro 보상 | Nitro Home에 MW4 얼리 액세스 베타 코드의 잠금 해제·수령·등록·만료와 출시 후 청사진 보상을 안내하는 영어·한국어 흐름이 추가됐습니다. | A paired bilingual cluster covers subscriber and acquisition copy, one-time codes, valid dates, redemption, expiration, and a launch reward. (high) |
-| 앱 제작 화면의 Projects·Create 표현 | 앱 제작 화면이 ‘Your Conjurings’를 ‘Your Projects’로, ‘Magic Builder’를 ‘Create’로 바꾸고 프로젝트는 게시 전까지 비공개라고 안내합니다. | Three modified strings and one deleted App label simplify the user-facing name without evidence that the underlying build and publish flow was removed. (high) |
-| 프로필 꾸미기 미리보기 | 애니메이션 아바타, 배너 이미지·색상, 기본색·강조색, 표시 이름 스타일을 실제 적용 전에 시험하고 현재 값을 확인하는 문구가 추가됐습니다. | The profile customization cluster contains paired try-out and change actions plus current-value and accessibility descriptions. (high) |
-| Shop 협업·혜택 필터 | 한국어 Shop 문구에 협업 항목 수, 이용 가능한 혜택 수, 혜택 사용, 아이템 받기, 직접 구매 동작이 추가되거나 자연스럽게 다듬어졌습니다. | Korean strings add Collabs and Offer Eligible counters plus redeem and claim actions, while Buy for myself becomes Buy directly. (high) |
-| 웹 파일 업로드 한도 안내 | 파일이 너무 클 때 현재 최대 크기와 Nitro에서 가능한 더 큰 크기를 함께 알려 주는 문구가 추가됐습니다. | The current upload preflight and error modal share the effective per-file limit, and the new string presents both current and premium maxima. (high) |
-| 채널·DM Favorites 모바일 안내 | 채널이나 DM을 길게 눌러 Favorites에 추가하고 빠르게 다시 여는 모바일 안내가 추가됐습니다. | The string explicitly names the long-press action, both channel and DM targets, and the quick-access result. (high) |
-| 분리된 메시지·공유 설정 단서 | Silent message, Preparing to share, Typing Indicator라는 새 문구가 각각 나타났습니다. 현재 변경만으로 정확한 조작 위치나 기본 동작까지는 확인되지 않았습니다. | These are isolated labels rather than a connected flow, so the report records the surfaces without inferring behavior. (medium) |
+| Living Room 공간·좌석·물건 | Living Room이 Left/Right Lounge와 Loft 같은 공간 이름, 창가·의자·방석 같은 자리, 식물·책·노트북 같은 물건, 자리 점유와 사용자 상태를 더 구체적으로 표시합니다. | A coherent bilingual cluster covers room selection, numbered rooms, occupied or full states, seat positions, objects, notes, and per-user activities. (high) |
+| 프로필 위젯 배치와 게임 통계 | 프로필의 위젯을 메인·사이드 열에서 재정렬하거나 제거하고, 게임 플레이·게임 통계·개인 위젯을 추가하는 편집 흐름이 확장됐습니다. | New labels describe main and side column positions, reorder/remove actions, widget categories, games being played, game statistics, and personal widget creation. (high) |
+| Clips 갤러리와 편집 | 프로필 Clips Gallery에 게임 클립을 추가·삭제·업로드하는 흐름에 제목 편집, 텍스트 또는 이미지 추가, 타임라인 댓글 같은 편집 단서가 더해졌습니다. | Current strings cover Add/Remove Clip, game-only upload, Edit clip title, Add a title, Add text or an image, Text settings, and Timeline comment. (high) |
+| 비활성 그룹 DM 정리 | 약 6개월간 비활성인 그룹 DM을 한 번에 최대 1,000개까지 조용히 나가고, 진행 중·속도 제한·실패·완료 상태를 안내하는 정리 흐름이 나타났습니다. | Korean strings form a full cleanup flow with eligibility, bulk selection, silent leaving, progress, prior-job waiting, rate limits, and per-GDM failure. (high) |
+| Favorites와 리마인더 한도 | 채널·DM Favorites와 메시지 리마인더의 추가 방법, 사용량, 무료 한도, Nitro 확장 한도, 공간 확보 방법을 설명하는 안내가 보강됐습니다. | Desktop and mobile gestures, management actions, limit meters, limit errors, deletion guidance, and Nitro capacity copy appear together. (high) |
+| 연령 확인 실패·재시도·개인정보 안내 | 셀카나 신분증으로 나이를 확인하지 못했을 때 재시도하는 상태, 최소 연령 미달 결과, 셀카 생체 데이터가 기기에서 처리된다는 안내가 추가됐습니다. | The age-verification cluster explicitly covers selfie and ID failure, retry, unavailable methods, minimum-age results, and on-device biometric processing. (high) |
+| 프로필 꾸미기·상태·배지 접근성 | 움직이는 아바타, 배너, 테마 색상, 별명 스타일을 미리 보고 현재 값을 확인하는 기능과 사용자 지정 상태 펼치기·접기, 배지 숨기기·순서 변경 라벨이 보강됐습니다. | Paired profile-editor strings and accessibility labels cover preview controls, current values, custom-status expansion, and badge organization. (high) |
+| 오디오 장치 전환 제안 | Discord가 새 오디오 장치를 감지해 입력, 출력 또는 둘 다 바꿀지 묻고 권장 장치와 전환 거부 선택을 함께 보여 줍니다. | The Korean device prompt cluster names vendor/model suggestions, input-only, output-only, combined switching, ignore, and do-not-switch actions. (high) |
+| 게임 오버레이 입력 제한 | 게임 오버레이가 호환 모드라 키보드 입력을 받을 수 없을 때 검색과 메시지 입력을 막고 게임 밖 Discord로 전환하라고 안내합니다. | Three same-time strings connect compatibility mode, unavailable search, unavailable typing, and the outside-the-game fallback. (high) |
+| Quests 정책 제한 | 정책을 위반한 활동 때문에 Discord Quests 접근이 일시 중단됐음을 알리는 제목과 설명이 추가됐습니다. | The notice explicitly names temporary Quest access suspension and policy-violating activity. (high) |
+| Shop 구매 가능 상태와 연간 가격 문구 | 친구가 장착한 아이템이 현재 구매 불가임을 알리는 상태가 추가됐고, 연간 플랜의 ‘몇 개월 절약’·‘최고의 가성비’ 문구는 삭제됐습니다. 삭제만으로 결제 화면 제거를 뜻하지는 않습니다. | Item Unavailable for Purchase appears beside Shop This Look context, while annual-plan savings labels were deleted in both languages. (high) |
+| 게임 선택·평가 정보 | 게임 검색과 선택, 플레이 중인 게임, 별점·평가 수, 차트·연령 같은 게임 정보 라벨이 추가됐습니다. 현재 변경만으로 하나의 확정된 화면 구조까지는 연결되지 않습니다. | Strings cover Select a game, Games being played, a star-rating accessibility label, Rating, Chart, and Age, but no single route or component was confirmed for the whole cluster. (medium) |
+| Soundboard 데스크톱 소개 | 음성 채널에서 모두가 들을 수 있는 소리를 재생한다는 Soundboard 소개 문구가 한국어에 추가됐습니다. 기존 NUX 실험과의 직접 연결은 아직 확인되지 않았습니다. | The localized introduction confirms a visible Soundboard onboarding surface, but the current bundle still lacks an exact experiment linkage. (medium) |
+| 활동·외부 앱 권한과 화면 공유 라벨 | 채널 스레드에서 활동이나 외부 앱 사용을 허용하는 권한 문구와 Live·화면 공유 상태 라벨이 추가됐습니다. 동시에 기존 ‘다른 활동 실행 중’ 문구는 삭제됐지만 기능 제거로 단정할 수 없습니다. | Permission copy, Live count, Sharing Screen, and deletion-only activity-conflict strings are related product signals without a confirmed single experiment. (medium) |
+| 공통 텍스트 입력 상태 | 텍스트 입력란의 지우기 동작과 문자 수 한도 도달 상태가 공통 UI 라벨로 추가됐습니다. 어느 특정 작성 화면에 먼저 적용되는지는 확인되지 않았습니다. | TEXT_INPUT_CLEAR and CHARACTER_COUNT_LIMIT_REACHED arrive as shared component keys rather than a route-specific flow. (medium) |
 
 ## unresolved 후보와 다음 확인 포인트
 
@@ -122,7 +99,7 @@ Nitro 탭의 새 기능 배지와 팝오버에서 Nitro 가입을 거쳐 MW4 보
 | `2026-07-smag-wishlist-recommendations-dismiss-threshold` | wishlist routes and a new direct-to-gifting row are present, but no exact id or dismissal-threshold consumer was found | Recheck wishlist recommendation modules for a dismissal counter or threshold config consumer. |
 | `2026-07-smag-wishlist-nitro-first-slot` | wishlist routes and a new direct-to-gifting row are present, but no exact id or Nitro-first-slot consumer was found | Search current wishlist recommendation rendering for a Nitro-first-slot config read or visible placement consumer. |
 | `2026-07-smag-dm-sidebar-nitro-recommendation` | wishlist routes and a new direct-to-gifting row are present, but no exact id or DM-sidebar Nitro recommendation consumer was found | Look for a DM sidebar recommendation component that reads this experiment or a matching config export. |
-| `2026-07-shop-this-look` | the current bundle exposes a Shop this Look marketing dismissible-content marker and Shop copy, but no exact experiment id or config consumer links that surface to this row | Trace the Shop this Look dismissible content to an exact experiment read before adding public analysis. |
+| `2026-07-shop-this-look` | Shop This Look and an item-unavailable purchase state are visible, but no exact experiment id or config consumer links that surface to this row | Trace the Shop this Look dismissible content to an exact experiment read before adding public analysis. |
 | `2026-07-quest-bar-secondary-cta` | showPlayInstantlyLabel remains defined, but the experiment is not exported to or read by a Quest bar component | Find a Quest bar component that reads the exported experiment before writing user-facing analysis. |
 | `2026-07-bounties-vertical-scroll` | vertical-scroll and auto-scroll settings remain registered, but the returned experiment object is not assigned or consumed | Find a Quest or Bounties component that reads the experiment result before writing public analysis. |
 | `2026-07-collectibles-promotion-endpoint-reference` | new Korean Collabs, Offer Eligible, redeem, and item-claim copy strengthens the Shop offer surface, but no exact experiment or endpoint consumer links it to this row | Trace the Shop offer-filter and redemption code to an exact experiment or endpoint reference before adding public analysis. |
@@ -134,35 +111,34 @@ Nitro 탭의 새 기능 배지와 팝오버에서 Nitro 가입을 거쳐 MW4 보
 | `2026-07-powerups-coachmark-scroll-close` | Powerups coachmark code exists, but no exact experiment match or scroll-close consumer links that behavior to this row | Trace the visible Powerups coachmark close handler and confirm that scrolling reads this experiment before writing public analysis. |
 | `2026-07-collectibles-collabs-filter` | Collabs, Collabs counts, and Offer Eligible counts confirm a Shop filter surface, but no exact experiment id or filter consumer was found | Trace the Shop filter rendering and confirm an exact experiment read before adding public analysis. |
 | `2026-05-quest-home-tile-redesign` | the current definition exports layout and clickable-tile options, but none of the current import sites reads the exported aD experiment object | Find a Quest Home tile or layout component that reads the exported experiment object before writing public analysis. |
-| `2026-06-hero-shelf-ad-tile` | the row suggests a visible advertising tile, but no exact experiment id, shelf component, route, or treatment consumer was found | Find a rendered shelf or advertising card that reads this experiment before writing public analysis. |
 | `2026-07-nitro-home-header-followup` | Nitro Home and free Shop-item strings changed, but no exact experiment id or header variant consumer was found | Trace the Nitro Home header component and confirm how Variant 0 and Variant 1 change the visible header. |
+| `2026-06-hero-shelf-ad-tile` | the row suggests a visible advertising tile, but no exact experiment id, shelf component, route, or treatment consumer was found | Find a rendered shelf or advertising card that reads this experiment before writing public analysis. |
 | `2026-07-gdop-discovery` | no exact experiment id, config consumer, route, or visible discovery component was found | Find an exact experiment registration or discovery component that distinguishes Variant 0 from Variant 1. |
 | `2026-07-social-layer-storefront-spend-orbs-banner-copy` | time-limited Nitro and Orbs item copy confirms a storefront banner surface, but no exact experiment id or variant consumer links that copy to this row | Trace the social-layer storefront banner renderer to an exact experiment read and compare the two copy variants. |
 | `2026-07-call-of-duty-3pp-expired` | the exact experiment is now registered beside the Call of Duty marketing configs, and expiry strings exist, but its returned config is not assigned, exported, or read by the visible reward card | Find an expired-state component that directly reads this experiment before adding public analysis. |
 | `2026-07-cod-3pp` | the exact experiment now exports a config helper, but no current caller uses that base helper; only the two sibling marketing experiments are read by the Nitro tab | Find a Call of Duty provider or reward entrypoint that calls the base experiment helper before writing public analysis. |
 | `2026-07-wishlist-show-owned-items-last` | wishlist and gifting surfaces exist, but no exact experiment id or owned-item sorting consumer was found | Find the wishlist item sorter and confirm that it reads this experiment before moving owned items to the end. |
-| `2026-08-soundboard-desktop-nux` | the current bundle exposes a SOUNDBOARD_DESKTOP_NUX dismissible-content marker and introduction copy, but no exact experiment id or config read ties its exposure to this row | Trace the Soundboard NUX renderer to an exact experiment read before adding public analysis. |
+| `2026-08-soundboard-desktop-nux` | the current strings now include the desktop Soundboard introduction in Korean, but no exact experiment id or config read ties the NUX exposure to this row | Trace the Soundboard NUX renderer to an exact experiment read before adding public analysis. |
 | `2026-07-game-mentions-v2-mobile` | the exact mobile experiment is registered with enabled, showNewTag, and combineMentionAutocomplete settings, but the returned config is not assigned or read by a mobile autocomplete surface | Find the mobile game-mention autocomplete component that reads this experiment before writing public analysis. |
-| `2026-07-personal-widget` | Add Personal Widget, custom-status, and widget clip-upload flows confirm a visible profile-widget surface, but no exact experiment id or variant consumer links its three treatments | Trace the personal-widget add button or renderer to an exact experiment read and map all three variants. |
-| `2026-07-clips-editor-text-track` | no exact experiment id, config object, text-track editor consumer, or linked user-facing string was found in the current bundle | Find a Clips editor text or caption track component tied to this experiment before writing public analysis. |
+| `2026-07-personal-widget` | personal-widget, game-stat, clip, and column-reordering UI are visible, but no exact experiment id or variant consumer links its three treatments | Trace the personal-widget add button or renderer to an exact experiment read and map all three variants. |
+| `2026-07-clips-editor-text-track` | Clips now has title and text-or-image editing copy, but no exact experiment id, config object, or text-track consumer links those controls to this row | Find a Clips editor text or caption track component tied to this experiment before writing public analysis. |
+| `2026-07-plan-select-ui-redesign` | Nitro plan-selection and checkout surfaces exist, but the current Canary bundle has no exact experiment id or variant consumer for this redesign row | Find a plan-selection screen that reads this experiment and compare Variant 0 with Variant 1 before writing public analysis. |
+| `2026-08-hide-gift-shop-upsell` | gift and Shop purchase surfaces exist, but the current Canary bundle has no exact experiment id or consumer that hides a gift-Shop upsell | Trace the gifting checkout or Shop upsell renderer to an exact experiment read before describing what is hidden. |
 
 ## 검증 및 커밋/푸시 결과
 
 - JSON 유효성: passed
-- 리포트 구조·수량 검증: passed
-- history/public 실험 해석 일치: passed (147 rows)
-- 한·영 해석 쌍 검증: passed
-- unresolved 필드 검증: passed (42 candidates)
-- 금지 fallback 문구 검색: passed
-- tracked 공개 경로 내용 검사: passed
-- 리포트 포인터 일치: passed
+- 리포트 계약: passed
+- history/public 해석 parity: passed (152 rows)
+- 한국어/영어 해석 쌍: passed
+- unresolved 필수 필드: passed (44 candidates)
+- 금지 fallback 문구: passed
+- tracked public content 검사: passed (2 reviewed allowlisted product-metadata findings)
+- 리포트 최신 포인터 일치: passed
 - 저장소 테스트: passed (12 tests)
 - git diff 검사: passed
-- 커밋/푸시: passed (`7a19d2c0374c` pushed to `origin/main`; final metadata recorded by follow-up commit)
-- 비고: JSON and report contracts, 147-row history/public interpretation parity, bilingual pairing and English purity, unresolved fields, fallback phrases, tracked publication-path content checks, report pointers, 12 repository tests, and git diff checks passed. The full-checkout scan only reports intentionally ignored local data/history.json and pre-existing .DS_Store files; none is staged or published. No parser or application code changed.
+- 커밋/푸시: pending publication
 
 ## Security/privacy impact
 
-- 신뢰 경계, 수집·전송·보존·삭제 경로는 바뀌지 않았습니다.
-- 공개 변경은 Discord 제품 메타데이터 해석과 집계 리포트뿐이며 개인 데이터, 자격 증명, private runner state를 추가하지 않았습니다.
-- 스키마 변경은 없고, 로컬 `data/history.json`은 계속 ignore되어 공개 커밋에 포함되지 않습니다.
+신뢰 경계, 수집 목적, 공개 필드, 외부 수신자, 보존기간, 삭제 경로, 백업 방식, 접근권한, 스키마는 바뀌지 않았습니다. 이미 공개된 Discord 제품 메타데이터의 해석과 집계 리포트만 추가하며 개인정보, 원본 메시지, 사용자 식별자, 자격증명, 비공개 러너 상태는 게시하지 않습니다.
