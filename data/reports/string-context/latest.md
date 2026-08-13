@@ -1,80 +1,79 @@
-# Discord string context report — 2026-08-10
+# Discord string context report — 2026-08-13
 
-- Generated at: `2026-08-10T09:20:41.171Z`
-- Period: `2026-08-07T18:30:13Z` to `2026-08-08T00:52:29Z`
-- Build hash: `1e277e76015b3d3437ff83b04f644f31505e4a50`
-- Annotated: 71 rows across 7 clusters
-- Deferred: 1262 rows
+- Generated at: 2026-08-13T09:11:50.762Z
+- Period: 2026-08-10T17:31:20.909327+00:00 to 2026-08-12T22:44:18.608165+00:00
+- Build hash: 500c65c0267c0ecfa8a22ca061557af695ba372f
+- Annotated: 80 rows across 9 clusters
+- Deferred: 1477 rows
 - Search Console: not used
-- Public Google search: not used; current local product evidence was sufficient
+- Public Google search: not used; current public product evidence was sufficient
 
 ## Outcome
 
-This run annotates 15 of 17 new history rows and promotes 56 evidence-backed carry-forward rows. New context covers Profile Widget board reordering, Voice History game activity, Clips Gallery titles, and Living Room seat/area labels. The carry-forward pass completes concrete Korean and English coverage for inactive Group DM cleanup, Korean message-reminder guidance and limits, and Korean Living Room selection and seat states.
+This run annotates 80 of 295 new history rows. The visitor-focused explanations cover Custom Typing Indicators, scheduled messages, Auto Clips settings and game events, profile badges, You Bar animation, Personal Widgets, Server Hub publication, and Family Center disconnect confirmations.
 
 ## Clusters
 
 | Cluster | Rows | Confidence | Meaning |
 |---|---:|---|---|
-| Profile Widget board columns, reordering, and removal | 6 | high | Management and accessibility labels for reading main/side-column positions and reordering or removing profile widgets. |
-| Voice History games played | 1 | high | A game-activity section within recent Voice History for an active voice channel. |
-| Clips Gallery title editing | 2 | high | Controls for adding or editing a gameplay clip's display title in a profile Clips Gallery. |
-| Living Room seat and area labels | 6 | high | Short location labels distinguishing seat types and areas inside Discord Living Room. |
-| Inactive Group DM cleanup progress, empty states, and results | 32 | high | The inactive Group DM cleanup flow for sorting and silently leaving conversations, with progress, empty, rate-limit, and result states. |
-| Message reminder guidance and capacity in Korean | 8 | high | Korean copy explaining how to set Discord message reminders and handle free/Nitro capacity limits. |
-| Living Room selection and seat states in Korean | 16 | high | Korean copy for Living Room selection, open seats, seat positions, people, and room objects. |
+| You Bar Nameplate and Avatar Decoration animation controls | 5 | high | Settings that control Nameplate and Avatar Decoration animation separately in the You Bar. |
+| Profile badge hiding and Nitro reordering | 6 | high | Profile controls for hiding public badges and, with Nitro, reordering them. |
+| Scheduled message composition, list, and send time | 10 | high | Guidance for scheduling a message for a chosen time and opening the list of scheduled messages. |
+| Nitro Custom Typing Indicator text, emoji, and animation | 29 | high | A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation. |
+| Family Center connection removal and activity access | 2 | high | Family Center confirmation copy for notifications and loss of Discord activity access when a connection is removed. |
+| Auto Clips enablement and gaming-moment capture | 6 | high | Settings and discovery copy for enabling Clips with Auto Clips or enabling Auto Clips separately to capture gaming moments. |
+| Auto Clips kill, bomb, assist, death, and Ace events | 13 | high | Event labels such as Kill, Multikill, bomb actions, Assist, Death, and Ace used to categorize gaming moments for Auto Clips. |
+| Server Hub draft and published visibility | 2 | high | Publish-state notices explaining whether a Server Hub page is an admin-only draft or visible to everyone in the server. |
+| Nitro Personal Widget creation coachmark | 7 | medium | Coachmark copy inviting someone to design a custom Personal Widget for their profile with Nitro. |
 
 ## Representative strings
 
-- `Reorder {widgetName}`, main/side-column position labels, and end-of-column markers now explain the Profile Widgets board management and accessibility surface.
-- `Games being played` is tied to recent Voice History for an active voice channel, not every game currently running on Discord.
-- `Add a title` and `Edit clip title` are identified as Clips Gallery display-title controls, not video-editing actions.
-- `Left Lounge`, `Right Lounge`, `Loft`, `window seat`, `floor cushion`, and `chair` are explained as Living Room locations.
-- The inactive Group DM cleanup cluster now covers sorting, empty states, an in-progress batch, rate limiting, completion counts, and silent batch leave in both languages.
-- Korean message-reminder copy carries forward the existing evidence for right-click/long-press creation, free and Nitro limits, deleting old reminders, and retry guidance.
+- Customize your typing indicator and choices such as is yapping now explain the Nitro text, emoji, and animation surface.
+- Schedule a message to send later, Open scheduled messages, and scheduling-time copy describe the compose-to-delivery flow.
+- Enable Clips & Auto Clips and gameplay labels such as Multikill, Bomb Defused, and Ace explain Auto Clips settings and event categories.
+- Customize your badges is tied to hiding public badges and Nitro badge reordering.
+- You Bar controls distinguish Nameplate and Avatar Decoration animation and explain reduced-motion overrides.
+- Server Hub draft and published notices distinguish admin-only and server-wide visibility.
+- Family Center disconnect revisions explain notification and activity-access consequences.
 
 ## Deferred highlights
 
-- 1260 carry-forward rows and 2 new-window rows remain deferred.
-- `Add text or an image` remains unresolved because its exact current consumer was not confirmed.
-- The formatted star-rating announcement remains deferred because the current rating surface is not established by the available product evidence.
-- The two placeholder-only Group DM rows whose entire value is `{count}` remain low-context extraction fragments.
-- Deleted rows continue to be treated as history only; they do not prove rollout, rollback, replacement, or removal.
+- 1262 prior rows and 215 new-window rows remain deferred.
+- Age, Rating, Trailer, Screenshot, count-only placeholders, and generic controls lack enough standalone product context in this bounded run.
+- The AI model-settings cluster is coherent, but its exact Discord app or bot surface is not confirmed.
+- The game-server hosting offer still lacks a confirmed Shop placement and provider.
+- Submit a developer appeal lacks a confirmed policy scope and submission route.
+- Deletion rows remain history only and do not prove rollout, rollback, replacement, or removal.
 
 ## latest_changes.json
 
-The current `string_changes` maps are empty. The existing payload was preserved exactly and no unrelated `string_context` was backfilled.
+The current string_changes maps are empty. The existing payload was preserved byte-for-byte and no unrelated string_context was added.
 
 ## Validations
 
-Status: **passed**
+Status: passed_pre_publish
 
-- `python3 -m json.tool data/web/meta.json`: passed
-- `python3 -m json.tool data/web/strings.ko.json`: passed
-- `python3 -m json.tool data/web/strings.en.json`: passed
-- `python3 -m json.tool data/latest_changes.json`: passed
-- `python3 -m json.tool data/reports/string-context/latest.json`: passed
-- `python3 -m json.tool data/reports/string-context/2026-08-10.json`: passed
-- `71 selected analysis-only row changes`: passed
-- `54,074-row prepared history/source/web full-row parity`: passed
-- `71-row paired required-field and English-language checks`: passed
-- `latest string_context unchanged because the current string_changes payload is empty`: passed
-- `scoped private-path, credential, SEO, and overclaim scan`: passed
-- `report JSON/Markdown pointer parity`: passed
-- `compact tracked web JSON`: passed
-- `private-runner fixed-path candidate scan and install`: passed
-- `python3 scripts/security_scan.py --root . .`: passed
-- `python3 -m unittest discover -s tests -p test_*.py`: passed
-- `./scripts/check_security.sh`: component checks passed; wrapper stopped at the sandboxed pip-audit environment upgrade
-- `python3 -m py_compile main.py publish_security.py public_security_scan.py git_askpass.py credential_loader.py runtime_secrets.py`: passed
-- `python3 -m pip_audit --strict -r requirements.txt`: passed
-- `git diff --check`: passed
-- `data commit pushed to origin/main`: passed
+- required JSON parsing: passed
+- 80 selected analysis-only row changes: passed
+- 54,369-row source/history/web full parity: passed
+- paired Korean and English required fields: passed
+- English-language purity: passed
+- scoped private-path, credential, SEO, and overclaim scan: passed
+- unchanged empty latest string payload: passed
+- dated/latest report pointer parity: passed
+- compact tracked web JSON: passed
+- private-runner fixed-path candidate scan and staged digest attestation: passed
+- public security scan: passed
+- public unit tests: passed
+- private security tests and Python syntax checks: passed
+- dependency audit: passed
+- git diff checks: passed
+- clean post-push branch parity: pending
 
 ## Commits
 
-- `44d167b6` Add August 10 string context interpretations (pushed)
+- Pending publication
 
 ## Security/privacy impact
 
-No trust boundary, collection purpose, field set, recipient, retention period, deletion path, backup behavior, or access control changed. The update adds interpretation only to already-public Discord product metadata and does not include raw messages, user identifiers, credentials, private runner state, or private implementation logic.
+No trust boundary, collection purpose, field set, recipient, retention period, deletion path, backup behavior, or access control changed. This run adds interpretation only to already-public Discord product metadata and does not publish messages, user identifiers, credentials, private runner state, or private implementation logic.
