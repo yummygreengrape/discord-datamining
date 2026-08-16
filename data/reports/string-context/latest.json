@@ -1,1090 +1,1085 @@
 {
-  "generated_at": "2026-08-13T09:15:55.366Z",
+  "generated_at": "2026-08-16T00:12:07.828977Z",
   "period": {
-    "start": "2026-08-10T17:31:20.909327+00:00",
-    "end": "2026-08-12T22:44:18.608165+00:00",
-    "source_cutoff": "2026-08-08T00:52:29Z",
-    "timezone_note": "Run date is 2026-08-13 KST. The primary source contains 295 rows after the previous cutoff; 80 were selected and 215 were deferred in this bounded run."
+    "start": "2026-08-13T19:40:08Z",
+    "end": "2026-08-14T23:23:30.276914+00:00",
+    "source_cutoff": "2026-08-12T22:44:18.608165+00:00",
+    "timezone_note": "Run date is 2026-08-16 KST. The primary source contains 175 rows after the previous cutoff; 80 were selected and 95 were deferred in this bounded run."
   },
-  "build_hash": "500c65c0267c0ecfa8a22ca061557af695ba372f",
+  "build_hash": "2473b2cab1adb8e098f0b169091aa2bea762f4e2",
   "counts": {
-    "clusters": 9,
+    "clusters": 10,
     "annotated_strings": 80,
     "newly_annotated_strings": 80,
     "refreshed_analysis_strings": 0,
     "annotated_file_rows": 160,
-    "deferred": 1477,
-    "new_history_rows_after_cutoff": 295,
+    "deferred": 1572,
+    "new_history_rows_after_cutoff": 175,
     "new_window_annotated_strings": 80,
     "carry_forward_annotated_strings": 0,
     "promoted_deferred_strings": 0,
     "restored_public_annotations": 0,
     "latest_changes_string_context_keys": 0,
     "history_rows_updated": 80,
-    "history_rows_imported_after_cutoff": 46,
-    "history_build_header_synchronized": true,
-    "web_en_rows_updated": 75,
-    "web_ko_rows_updated": 5,
-    "selected_added_rows": 69,
-    "selected_modified_rows": 11,
-    "carry_forward_deferred": 1262,
-    "new_window_deferred": 215,
-    "total_annotated_history_rows_after_run": 1034,
-    "total_unique_annotated_identities_after_run": 976,
-    "selected_unique_identity_count": 80
+    "history_rows_imported_after_cutoff": 0,
+    "history_build_header_synchronized": false,
+    "web_en_rows_updated": 59,
+    "web_ko_rows_updated": 21,
+    "selected_added_rows": 75,
+    "selected_modified_rows": 5,
+    "carry_forward_deferred": 1477,
+    "new_window_deferred": 95,
+    "total_annotated_history_rows_after_run": 1159,
+    "total_unique_annotated_identities_after_run": 1084,
+    "selected_unique_identity_count": 66
   },
   "clusters": [
     {
-      "id": "you-bar-animation-controls",
-      "title": "You Bar Nameplate and Avatar Decoration animation controls",
+      "id": "sponsored-content-preferences",
+      "title": "Sponsored Content topics and preference controls",
       "keys": [
-        "34XN2f",
-        "EEms8K",
-        "Loi61N",
-        "SZC/D5",
-        "c7VVKU"
+        "B9PPxE",
+        "OkmBx0",
+        "XUj46U",
+        "Y9ZOp8",
+        "foQaI1",
+        "i8WB+Y",
+        "pmIitA",
+        "tLA5Ft",
+        "yyhs9L",
+        "z/MfaY",
+        "MANAGE_SPONSORED_CONTENT",
+        "SPONSORED_CONTENT_PREFERENCES"
       ],
       "intent_type": "feature_or_setting_explanation",
       "confidence": "high",
       "related_terms": [
-        "You Bar",
-        "Nameplate",
-        "Avatar Decoration",
-        "animation",
-        "reduced motion"
+        "Sponsored Content",
+        "Ad Policy",
+        "Topics",
+        "Real Money Gaming",
+        "content preferences"
       ],
-      "source_context": "같은 시점에 두 장식의 개별 토글과 모션 감소 설정의 우선 적용 안내가 함께 추가되었습니다.",
-      "summary": "You Bar에서 네임플레이트와 아바타 장식의 움직임을 각각 켜거나 끄는 설정 문구입니다.",
-      "summary_en": "Settings that control Nameplate and Avatar Decoration animation separately in the You Bar.",
-      "annotated_count": 5
+      "source_context": "같은 시점의 문자열에 Sponsored Content Preferences, Topics, 표시·숨김 상태, Real Money Gaming, 광고 정책 안내가 함께 추가되었습니다.",
+      "summary": "Discord에서 Sponsored Content의 주제별 표시 여부와 개인화 환경설정을 관리하는 화면 문구입니다.",
+      "summary_en": "Labels for managing Sponsored Content personalization and whether content associated with particular topics is shown.",
+      "annotated_count": 22
     },
     {
-      "id": "profile-badge-customization",
-      "title": "Profile badge hiding and Nitro reordering",
+      "id": "brazil-media-region-restriction",
+      "title": "Brazil regional video and screen-share restriction",
       "keys": [
+        "OkWAc/",
+        "UoW002"
+      ],
+      "intent_type": "voice_video_or_device_issue",
+      "confidence": "high",
+      "related_terms": [
+        "screen sharing",
+        "video",
+        "Brazil",
+        "regional restriction",
+        "government order"
+      ],
+      "source_context": "같은 두 key가 ‘지역에서 지원되지 않음’에서 ‘브라질 정부 명령으로 비활성화됨’으로 수정되었습니다.",
+      "summary": "브라질 지역에서 정부 명령 때문에 Discord 비디오 또는 화면 공유가 비활성화됐다고 알리는 문구입니다.",
+      "summary_en": "A notice that Discord video or screen sharing is disabled in the region because of a Brazilian government order.",
+      "annotated_count": 6
+    },
+    {
+      "id": "performance-trace-capture",
+      "title": "30-second performance trace capture for support",
+      "keys": [
+        "JEHHJ1",
+        "OuGtH8",
+        "bm1WjO",
+        "gpCRFS",
+        "o6Qr6n",
+        "qGRW8d"
+      ],
+      "intent_type": "feature_or_setting_explanation",
+      "confidence": "high",
+      "related_terms": [
+        "Capture Performance Trace",
+        "30 seconds",
+        "Downloads folder",
+        "support ticket",
+        "performance data"
+      ],
+      "source_context": "같은 시점에 캡처 시작, 30초 안내, 진행 상태, Downloads 저장 완료, 지원 티켓 첨부 설명이 함께 추가되었습니다.",
+      "summary": "Discord가 30초 동안 성능 정보를 기록해 Downloads 폴더에 지원용 파일로 저장하는 진단 기능의 문구입니다.",
+      "summary_en": "Copy for a diagnostic feature that records 30 seconds of Discord performance information and saves a support file to Downloads.",
+      "annotated_count": 12
+    },
+    {
+      "id": "age-restricted-server-verification",
+      "title": "Age-restricted server confirmation and age verification",
+      "keys": [
+        "/YEoH2",
+        "LL8k/n",
+        "XCszCi",
+        "dta2JM",
+        "40UKek",
+        "9F2y52",
+        "Ae/g7X",
+        "eVjNWp",
+        "s+qGhK",
+        "vVwFCK",
+        "XBGt7g"
+      ],
+      "intent_type": "account_or_safety_notice",
+      "confidence": "high",
+      "related_terms": [
+        "Age-Restricted Server",
+        "Confirm Age",
+        "selfie",
+        "ID scan",
+        "minimum age"
+      ],
+      "source_context": "같은 창에 Age-Restricted Server, Confirm Age, 지역 연령 그룹, 셀카·신분증 실패와 최소 연령 결과 문구가 함께 확인됩니다.",
+      "summary": "지역 연령 제한 서버에 참여하기 전 나이를 다시 확인하거나, 셀카·신분증 스캔 결과를 안내하는 Discord 연령 확인 문구입니다.",
+      "summary_en": "Discord age-check copy for reconfirming eligibility before joining a regionally age-restricted server and reporting selfie or ID-scan results.",
+      "annotated_count": 13
+    },
+    {
+      "id": "profile-badge-reordering",
+      "title": "Profile badge customization, Nitro reordering, and position feedback",
+      "keys": [
+        "WvuuHt",
+        "JrOki0",
+        "21W3EN",
+        "qPHr0x",
         "9JoKQb",
-        "Fp+l7E",
         "IDh31t",
-        "QVHyhK",
-        "TPp3Mq",
         "p82vky"
       ],
       "intent_type": "feature_or_setting_explanation",
       "confidence": "high",
       "related_terms": [
         "profile badges",
-        "hide badges",
-        "badge order",
+        "Reorder badges",
         "Nitro",
-        "public profile"
+        "badge position",
+        "drag to reorder"
       ],
-      "source_context": "같은 변경 묶음에 배지 숨기기, Nitro 순서 변경, 빈 상태와 사용자 배지 설정 API가 함께 확인됩니다.",
-      "summary": "Discord 프로필에 공개할 배지를 숨기고, Nitro 이용 시 배지 순서를 바꾸는 프로필 설정입니다.",
-      "summary_en": "Profile controls for hiding public badges and, with Nitro, reordering them.",
-      "annotated_count": 6
+      "source_context": "같은 시점에 Reorder badges with Nitro, Drag to reorder your badges, 배지 현재 위치와 이동 완료 안내가 함께 추가되었습니다.",
+      "summary": "프로필 배지를 숨기거나 Nitro로 순서를 바꾸고, 드래그 이동 결과를 읽어 주는 Discord 배지 설정 문구입니다.",
+      "summary_en": "Discord profile-badge controls for hiding badges, reordering them with Nitro, and announcing drag-and-drop position changes.",
+      "annotated_count": 7
     },
     {
-      "id": "scheduled-message-compose-and-status",
-      "title": "Scheduled message composition, list, and send time",
+      "id": "gift-purchase-orbs-reward",
+      "title": "5,000 Orbs reward for a gift purchase",
       "keys": [
-        "C/j9NE",
-        "FAn5lu",
-        "MQcRX/",
-        "WPXiIk",
-        "Xw97sv",
-        "ZN3tIx",
-        "ZXE1s4",
-        "h+Imbu"
+        "P+DDLh",
+        "dOZh6X",
+        "ZME/HA",
+        "aMeOMj"
+      ],
+      "intent_type": "quest_or_reward_status",
+      "confidence": "high",
+      "related_terms": [
+        "5,000 Orbs",
+        "gift purchase",
+        "Shop",
+        "reward unlocked",
+        "Discord Orbs"
+      ],
+      "source_context": "같은 시점에 Get 5,000 Orbs, gift purchase 완료 조건, You unlocked 5,000 Orbs, Shop 사용 안내가 함께 추가되었습니다.",
+      "summary": "특정 선물 구매를 완료하면 5,000 Orbs를 받고 Discord Shop에서 사용할 수 있다고 안내하는 보상 문구입니다.",
+      "summary_en": "Reward copy stating that completing a gift purchase grants 5,000 Orbs that can be spent in the Discord Shop.",
+      "annotated_count": 4
+    },
+    {
+      "id": "rich-presence-invite-banner",
+      "title": "Rich Presence Invite to Play banner",
+      "keys": [
+        "DrmvNT",
+        "fXM+J7",
+        "gFwvLa"
       ],
       "intent_type": "feature_or_setting_explanation",
       "confidence": "high",
       "related_terms": [
-        "scheduled messages",
-        "Schedule Message",
-        "send time",
-        "edit message",
-        "message composer"
+        "Invite to Play",
+        "Rich Presence",
+        "channel composer",
+        "game activity",
+        "join invite"
       ],
-      "source_context": "같은 시점의 문자열이 작성, 더하기 버튼, 예약 동작, 목록 열기, 편집과 시각 상태를 한 흐름으로 설명합니다.",
-      "summary": "메시지를 지금 보내지 않고 지정한 시각에 전송하도록 예약하고, 예약 목록을 여는 기능의 안내입니다.",
-      "summary_en": "Guidance for scheduling a message for a chosen time and opening the list of scheduled messages.",
-      "annotated_count": 10
+      "source_context": "같은 시점의 공개 실험은 ChannelTextAreaBars 소비 화면, 활동 이름, Invite to Play 동작과 배너 닫기 안내를 함께 확인합니다.",
+      "summary": "함께 플레이할 수 있는 게임 활동이 있을 때 채널 입력창 위에서 참여 초대를 보내도록 안내하는 배너 문구입니다.",
+      "summary_en": "Banner copy for sending a game-join invite above the channel composer when a joinable Rich Presence activity is available.",
+      "annotated_count": 3
     },
     {
-      "id": "custom-typing-indicator",
-      "title": "Nitro Custom Typing Indicator text, emoji, and animation",
+      "id": "living-room-remember-last-view",
+      "title": "Living Room remember-last-view preference",
       "keys": [
-        "3hOLod",
-        "6Cdy4a",
-        "6NP6ic",
-        "8t5EiI",
-        "AoBaEw",
-        "E5VRaj",
-        "EgekTm",
-        "Eq5jIA",
-        "F7RLTP",
-        "L5aWEN",
-        "M282uk",
-        "N8cWE8",
-        "O0Pe85",
-        "SZ0/Qu",
-        "TswY68",
-        "VVBcIQ",
-        "gyL/ce",
-        "hrl2cG",
-        "k6c2yP",
-        "kh4K4F",
-        "lEsZ+N",
-        "lSBp2M",
-        "m9AeqG",
-        "myNZDT",
-        "q+qHax",
-        "qGaH/9",
-        "uGxDiu",
-        "xmxdPC",
-        "yezU3E"
+        "+vMoL1",
+        "qYzpsI"
       ],
       "intent_type": "feature_or_setting_explanation",
       "confidence": "high",
       "related_terms": [
-        "Custom Typing Indicator",
-        "is yapping",
-        "emoji slots",
-        "Wave",
-        "Ring",
-        "Pulse",
-        "Nitro"
+        "Living Room",
+        "Grid",
+        "Remember my last view",
+        "voice channel",
+        "beta"
       ],
-      "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-      "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-      "summary_en": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-      "annotated_count": 29
+      "source_context": "같은 시점에 설정 라벨과 Living Room·Grid 복원 동작, Living Room 베타 안내가 함께 추가되었습니다.",
+      "summary": "음성 채널에 다시 들어갈 때 Living Room이나 Grid 중 마지막으로 보던 화면을 다시 여는 설정입니다.",
+      "summary_en": "A setting that reopens the last-used Living Room or Grid view when joining a voice channel again.",
+      "annotated_count": 4
     },
     {
-      "id": "family-center-disconnect",
-      "title": "Family Center connection removal and activity access",
+      "id": "quest-access-suspension-ko",
+      "title": "Korean Quest access suspension notice",
       "keys": [
-        "PlrZal",
-        "XyRW4c"
+        "I27WXW",
+        "WfwodX"
       ],
-      "intent_type": "account_or_safety_notice",
+      "intent_type": "quest_or_reward_status",
       "confidence": "high",
       "related_terms": [
-        "Family Center",
-        "disconnect",
-        "guardian",
-        "teen",
-        "activity information",
-        "notification"
+        "Quest access suspended",
+        "policy violation",
+        "temporary suspension",
+        "Discord Quests",
+        "account notice"
       ],
-      "source_context": "같은 키의 기존 영문·한국어 연결 해제 안내와 이번 한국어 수정이 알림과 양방향 활동 정보 접근 취소를 구분합니다.",
-      "summary": "Family Center에서 연결을 끊을 때 상대방 알림과 Discord 활동 정보 접근 취소를 확인하는 문구입니다.",
-      "summary_en": "Family Center confirmation copy for notifications and loss of Discord activity access when a connection is removed.",
+      "source_context": "동일한 두 key의 기존 영어 설명과 이번 한국어 제목·본문이 모두 정책 활동에 따른 일시적 Quests 접근 정지를 가리킵니다.",
+      "summary": "정책을 위반하는 활동 때문에 Discord Quests 접근이 일시 정지됐다고 알리는 한국어 상태 문구입니다.",
+      "summary_en": "Korean status copy stating that access to Discord Quests was temporarily suspended because of activity that violated policy.",
       "annotated_count": 2
     },
     {
-      "id": "auto-clips-settings",
-      "title": "Auto Clips enablement and gaming-moment capture",
+      "id": "favorites-ko-localization",
+      "title": "Korean Favorites management and Nitro limits",
       "keys": [
-        "6AXirz",
-        "DpZqVj",
-        "GqojUr",
-        "oaIXoz",
-        "owG+AO",
-        "peZtJo"
+        "hINqUs",
+        "D7S0Zo",
+        "LyZZLX",
+        "Z3Hdr5",
+        "PprSsy",
+        "Hevebj",
+        "OT1NK5"
       ],
       "intent_type": "feature_or_setting_explanation",
       "confidence": "high",
       "related_terms": [
-        "Auto Clips",
-        "Clips",
-        "automatic capture",
-        "gaming moments",
-        "Clips settings",
-        "Learn more"
+        "Favorites",
+        "Add to Favorites",
+        "Manage Favorites",
+        "channels and DMs",
+        "Nitro limit"
       ],
-      "source_context": "같은 처리 창에 새 활성화·소개 문구와 킬·폭탄·Ace 같은 게임 이벤트 라벨이 함께 추가되었습니다.",
-      "summary": "Clips와 Auto Clips를 함께 또는 별도로 켜고 주요 게임 순간을 자동으로 캡처하는 설정과 안내 문구입니다.",
-      "summary_en": "Settings and discovery copy for enabling Clips with Auto Clips or enabling Auto Clips separately to capture gaming moments.",
-      "annotated_count": 6
-    },
-    {
-      "id": "auto-clips-game-events",
-      "title": "Auto Clips kill, bomb, assist, death, and Ace events",
-      "keys": [
-        "3U5H62",
-        "CWgKMS",
-        "Ce0ZBI",
-        "IptBJr",
-        "b0i6PM",
-        "bdMG43",
-        "ejnmIP",
-        "mnZiTO",
-        "qhZmhU",
-        "tAXn5v"
-      ],
-      "intent_type": "feature_or_setting_explanation",
-      "confidence": "high",
-      "related_terms": [
-        "Auto Clips",
-        "Kill",
-        "Multikill",
-        "Bomb Plant",
-        "Bomb Defused",
-        "Assist",
-        "Ace"
-      ],
-      "source_context": "열 개의 영문 게임 이벤트와 세 개의 한국어 대응 라벨이 새 Auto Clips 설정 문구와 같은 처리 창에서 확인됩니다.",
-      "summary": "Auto Clips가 게임 장면을 구분할 때 사용하는 킬, 멀티킬, 폭탄 설치·해제, 도움, 죽음과 Ace 같은 이벤트 라벨입니다.",
-      "summary_en": "Event labels such as Kill, Multikill, bomb actions, Assist, Death, and Ace used to categorize gaming moments for Auto Clips.",
-      "annotated_count": 13
-    },
-    {
-      "id": "server-hub-publish-state",
-      "title": "Server Hub draft and published visibility",
-      "keys": [
-        "Z2z85q",
-        "pDzipI"
-      ],
-      "intent_type": "server_or_permission_notice",
-      "confidence": "high",
-      "related_terms": [
-        "Server Hub",
-        "Guild Space",
-        "draft",
-        "publish",
-        "server admin",
-        "visibility"
-      ],
-      "source_context": "같은 주간 변경에서 Server Hub 초안·게시 문구와 Guild Space 설정 근거가 함께 확인되었습니다.",
-      "summary": "Server Hub 페이지가 관리자 전용 초안인지, 서버 전체에 공개된 상태인지 알려 주는 게시 상태 문구입니다.",
-      "summary_en": "Publish-state notices explaining whether a Server Hub page is an admin-only draft or visible to everyone in the server.",
-      "annotated_count": 2
-    },
-    {
-      "id": "personal-widget-coachmark",
-      "title": "Nitro Personal Widget creation coachmark",
-      "keys": [
-        "IS+QTV",
-        "KKGxNt",
-        "RCy7Px",
-        "eGAirq"
-      ],
-      "intent_type": "feature_or_setting_explanation",
-      "confidence": "medium",
-      "related_terms": [
-        "Personal Widget",
-        "custom widget",
-        "Create Your Own",
-        "Try it Out",
-        "Nitro",
-        "profile popout"
-      ],
-      "source_context": "같은 시점의 네 가지 만들기 문구와 현재 Personal Widget 코치마크 실험 근거가 프로필 안내 흐름을 함께 가리킵니다.",
-      "summary": "자기 프로필에서 Nitro로 개인용 사용자 지정 위젯을 만들어 보도록 안내하는 코치마크 문구입니다.",
-      "summary_en": "Coachmark copy inviting someone to design a custom Personal Widget for their profile with Nitro.",
+      "source_context": "이번 한국어 현지화에는 우클릭·길게 누르기 추가 방법, Favorites 관리, 서버 표시, 무료·Nitro 개수 안내가 함께 들어왔습니다.",
+      "summary": "채널과 DM을 Favorites에 추가·관리하고 무료 한도와 Nitro의 더 큰 한도를 안내하는 한국어 문구입니다.",
+      "summary_en": "Korean copy for adding channels and DMs to Favorites, managing the list, and explaining free versus Nitro limits.",
       "annotated_count": 7
     }
   ],
   "annotated_strings": [
     {
-      "key": "MQcRX/",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-08-12T22:44:18.608165+00:00",
-      "value": "Scheduling message for {timestamp} at {timestamp}",
-      "change": "new_analysis",
-      "cluster": "scheduled-message-compose-and-status",
-      "window": "new_window"
-    },
-    {
-      "key": "ZN3tIx",
+      "key": "/YEoH2",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-12T22:44:18.608165+00:00",
-      "value": "Scheduling for {timestamp} at {timestamp}",
+      "timestamp": "2026-08-13T19:40:08Z",
+      "value": "This server is age-restricted in your region. We determined you're in a restricted age group. If we made a mistake, you can reconfirm.",
       "change": "new_analysis",
-      "cluster": "scheduled-message-compose-and-status",
+      "cluster": "age-restricted-server-verification",
       "window": "new_window"
     },
     {
-      "key": "TPp3Mq",
+      "key": "LL8k/n",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-12T21:00:27.179564+00:00",
-      "value": "Toggles whether this badge appears on your profile",
+      "timestamp": "2026-08-13T19:40:08Z",
+      "value": "Age-Restricted Server",
       "change": "new_analysis",
-      "cluster": "profile-badge-customization",
+      "cluster": "age-restricted-server-verification",
       "window": "new_window"
     },
     {
-      "key": "QVHyhK",
+      "key": "XCszCi",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-12T21:00:27.179564+00:00",
-      "value": "You don't have any badges you can hide yet.",
+      "timestamp": "2026-08-13T19:40:08Z",
+      "value": "Confirm Age",
       "change": "new_analysis",
-      "cluster": "profile-badge-customization",
+      "cluster": "age-restricted-server-verification",
       "window": "new_window"
     },
     {
-      "key": "Fp+l7E",
+      "key": "dta2JM",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-12T21:00:27.179564+00:00",
-      "value": "Hide any badges you don't want to appear publicly",
+      "timestamp": "2026-08-13T19:40:08Z",
+      "value": "This server is age-restricted in your region. Do you want to confirm your age to join?",
       "change": "new_analysis",
-      "cluster": "profile-badge-customization",
+      "cluster": "age-restricted-server-verification",
       "window": "new_window"
     },
     {
-      "key": "6AXirz",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-08-12T03:54:10Z",
-      "value": "Discord has automatically clipped some of these for you.",
-      "change": "new_analysis",
-      "cluster": "auto-clips-settings",
-      "window": "new_window"
-    },
-    {
-      "key": "oaIXoz",
+      "key": "WvuuHt",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-12T03:46:06Z",
-      "value": "Enable Clips & Auto Clips",
+      "timestamp": "2026-08-13T19:47:13Z",
+      "value": "Drag to reorder your badges",
       "change": "new_analysis",
-      "cluster": "auto-clips-settings",
+      "cluster": "profile-badge-reordering",
       "window": "new_window"
     },
     {
-      "key": "DpZqVj",
+      "key": "P+DDLh",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-12T03:46:06Z",
-      "value": "Enable Auto Clips",
+      "timestamp": "2026-08-13T20:23:39Z",
+      "value": "Get 5,000 Orbs",
       "change": "new_analysis",
-      "cluster": "auto-clips-settings",
+      "cluster": "gift-purchase-orbs-reward",
       "window": "new_window"
     },
     {
-      "key": "GqojUr",
+      "key": "dOZh6X",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-12T03:46:06Z",
-      "value": "Automatically capture key gaming moments. [Learn more]({learnMoreLink})",
+      "timestamp": "2026-08-13T20:23:39Z",
+      "value": "When you complete this gift purchase",
       "change": "new_analysis",
-      "cluster": "auto-clips-settings",
+      "cluster": "gift-purchase-orbs-reward",
       "window": "new_window"
     },
     {
-      "key": "owG+AO",
+      "key": "JrOki0",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-12T03:46:06Z",
-      "value": "Auto Clips is here",
+      "timestamp": "2026-08-13T20:38:47Z",
+      "value": "Reorder badges with Nitro",
       "change": "new_analysis",
-      "cluster": "auto-clips-settings",
+      "cluster": "profile-badge-reordering",
       "window": "new_window"
     },
     {
-      "key": "peZtJo",
+      "key": "+vMoL1",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-12T03:46:06Z",
-      "value": "Automatically capture gaming moments with Auto Clips.",
+      "timestamp": "2026-08-13T20:49:54Z",
+      "value": "When you join a voice channel, you'll land on your last view, either Living Room or Grid, instead of always Living Room. Living Room is a beta feature.",
       "change": "new_analysis",
-      "cluster": "auto-clips-settings",
+      "cluster": "living-room-remember-last-view",
       "window": "new_window"
     },
     {
-      "key": "eGAirq",
+      "key": "+vMoL1",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-11T21:45:11Z",
-      "value": "Create Your Own",
+      "timestamp": "2026-08-13T20:49:54Z",
+      "value": "When you join a voice channel, you'll land on your last view, either Living Room or Grid, instead of always Living Room. Living Room is a beta feature.",
       "change": "new_analysis",
-      "cluster": "personal-widget-coachmark",
+      "cluster": "living-room-remember-last-view",
       "window": "new_window"
     },
     {
-      "key": "KKGxNt",
+      "key": "qYzpsI",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-11T21:20:54Z",
-      "value": "New! Design your own widget with Nitro",
+      "timestamp": "2026-08-13T20:49:54Z",
+      "value": "Remember my last view",
       "change": "new_analysis",
-      "cluster": "personal-widget-coachmark",
+      "cluster": "living-room-remember-last-view",
       "window": "new_window"
     },
     {
-      "key": "RCy7Px",
+      "key": "qYzpsI",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-11T21:20:54Z",
-      "value": "Try it Out",
+      "timestamp": "2026-08-13T20:49:54Z",
+      "value": "Remember my last view",
       "change": "new_analysis",
-      "cluster": "personal-widget-coachmark",
+      "cluster": "living-room-remember-last-view",
       "window": "new_window"
     },
     {
-      "key": "IS+QTV",
+      "key": "ZME/HA",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-11T21:20:54Z",
-      "value": "Create your own custom widget with Nitro",
+      "timestamp": "2026-08-14T00:16:47Z",
+      "value": "You unlocked 5,000 Orbs.",
       "change": "new_analysis",
-      "cluster": "personal-widget-coachmark",
+      "cluster": "gift-purchase-orbs-reward",
       "window": "new_window"
     },
     {
-      "key": "RCy7Px",
+      "key": "aMeOMj",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-11T21:20:21.460544+00:00",
-      "value": "Try it Out",
+      "timestamp": "2026-08-14T00:16:47Z",
+      "value": "You can spend them in the Shop!",
       "change": "new_analysis",
-      "cluster": "personal-widget-coachmark",
+      "cluster": "gift-purchase-orbs-reward",
       "window": "new_window"
     },
     {
-      "key": "KKGxNt",
+      "key": "OkWAc/",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-11T21:20:21.460544+00:00",
-      "value": "New! Design your own widget with Nitro",
+      "timestamp": "2026-08-14T00:43:01Z",
+      "value": "Screen sharing is not supported in your region.",
       "change": "new_analysis",
-      "cluster": "personal-widget-coachmark",
+      "cluster": "brazil-media-region-restriction",
       "window": "new_window"
     },
     {
-      "key": "IS+QTV",
+      "key": "UoW002",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-11T21:20:21.460544+00:00",
-      "value": "Create your own custom widget with Nitro",
+      "timestamp": "2026-08-14T00:43:01Z",
+      "value": "Video is not supported in your region.",
       "change": "new_analysis",
-      "cluster": "personal-widget-coachmark",
+      "cluster": "brazil-media-region-restriction",
       "window": "new_window"
     },
     {
-      "key": "XyRW4c",
-      "lang": "ko",
-      "status": "modified",
-      "timestamp": "2026-08-11T19:34:32.233268+00:00",
-      "value": "{username} 님과 연결을 해제하면 상대방에게 연결이 해제되었다는 알림이 전송됩니다. 또한 회원님의 Discord 활동 정보에 대한 해당 사용자의 액세스 권한도 취소됩니다.",
-      "change": "new_analysis",
-      "cluster": "family-center-disconnect",
-      "window": "new_window"
-    },
-    {
-      "key": "PlrZal",
-      "lang": "ko",
-      "status": "modified",
-      "timestamp": "2026-08-11T19:34:32.233268+00:00",
-      "value": "{username} 님과 연결을 해제하면 상대방에게 연결이 해제되었다는 알림이 전송됩니다. 또한 해당 사용자의 Discord 활동 정보에 대한 회원님의 액세스 권한도 취소됩니다.",
-      "change": "new_analysis",
-      "cluster": "family-center-disconnect",
-      "window": "new_window"
-    },
-    {
-      "key": "mnZiTO",
+      "key": "40UKek",
       "lang": "ko",
       "status": "added",
-      "timestamp": "2026-08-11T19:34:32.233268+00:00",
-      "value": "멀티킬",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "신분증 스캔으로 나이를 확인하지 못했습니다. 다시 시도할까요?",
       "change": "new_analysis",
-      "cluster": "auto-clips-game-events",
+      "cluster": "age-restricted-server-verification",
       "window": "new_window"
     },
     {
-      "key": "ejnmIP",
+      "key": "9F2y52",
       "lang": "ko",
       "status": "added",
-      "timestamp": "2026-08-11T19:34:32.233268+00:00",
-      "value": "죽음",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "셀카로 나이를 확인하지 못했습니다. 다시 시도할까요?",
       "change": "new_analysis",
-      "cluster": "auto-clips-game-events",
-      "window": "new_window"
-    },
-    {
-      "key": "3U5H62",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-11T19:34:32.233268+00:00",
-      "value": "킬",
-      "change": "new_analysis",
-      "cluster": "auto-clips-game-events",
-      "window": "new_window"
-    },
-    {
-      "key": "pDzipI",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-11T00:48:20Z",
-      "value": "Server Hub published. Everyone in the server can see it now.",
-      "change": "new_analysis",
-      "cluster": "server-hub-publish-state",
-      "window": "new_window"
-    },
-    {
-      "key": "Z2z85q",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-11T00:48:20Z",
-      "value": "This page is a draft. Only server admins can see it until it's published.",
-      "change": "new_analysis",
-      "cluster": "server-hub-publish-state",
-      "window": "new_window"
-    },
-    {
-      "key": "E5VRaj",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "is yapping...",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "lSBp2M",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "Add emojis and swap \"is typing...\" to something that feels more you.",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "6NP6ic",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "Check It Out",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "k6c2yP",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "When you're typing, others will see this instead of the default typing indicator. [Learn More]({helpCenterUrl}).",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "uGxDiu",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "Say something before you say anything",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "TswY68",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "Check It Out",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "yezU3E",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "Add emojis and swap out \"is typing...\" for something that's a little more you. New with Nitro.",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "hrl2cG",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "Dismiss typing text picker",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "m9AeqG",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "**{name}** is yapping...",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "SZ0/Qu",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "**{name}** is venting...",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "xmxdPC",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "is venting...",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "N8cWE8",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "**{name}** is oversharing...",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "qGaH/9",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "is oversharing...",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "kh4K4F",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "**{name}** is typing...",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "6Cdy4a",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "is typing...",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "3hOLod",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "**{name}** is daydreaming...",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "F7RLTP",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "is daydreaming...",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "L5aWEN",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "**{name}** is barking...",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "M282uk",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "is barking...",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "AoBaEw",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "**{name}** is babbling...",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "myNZDT",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "is babbling...",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "Eq5jIA",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "Customize your typing indicator",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "VVBcIQ",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "Change your typing indicator",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "lEsZ+N",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "Emoji {slot} of {total}: {emojiName}",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "O0Pe85",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "Emoji {slot} of {total}: empty",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "8t5EiI",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "Wave",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "q+qHax",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "Dismiss animation picker",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "EgekTm",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "Ring",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "gyL/ce",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T23:09:32Z",
-      "value": "Pulse",
-      "change": "new_analysis",
-      "cluster": "custom-typing-indicator",
-      "window": "new_window"
-    },
-    {
-      "key": "h+Imbu",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T22:42:16Z",
-      "value": "Open scheduled messages",
-      "change": "new_analysis",
-      "cluster": "scheduled-message-compose-and-status",
-      "window": "new_window"
-    },
-    {
-      "key": "C/j9NE",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T22:42:16Z",
-      "value": "Send it at the perfect moment",
-      "change": "new_analysis",
-      "cluster": "scheduled-message-compose-and-status",
-      "window": "new_window"
-    },
-    {
-      "key": "FAn5lu",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T22:42:16Z",
-      "value": "Draft your message then click the plus button and pick **Schedule Message** to choose when to send. We'll handle the rest.",
-      "change": "new_analysis",
-      "cluster": "scheduled-message-compose-and-status",
-      "window": "new_window"
-    },
-    {
-      "key": "h+Imbu",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T22:35:26.100140+00:00",
-      "value": "Open scheduled messages",
-      "change": "new_analysis",
-      "cluster": "scheduled-message-compose-and-status",
-      "window": "new_window"
-    },
-    {
-      "key": "C/j9NE",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T22:35:26.100140+00:00",
-      "value": "Send it at the perfect moment",
-      "change": "new_analysis",
-      "cluster": "scheduled-message-compose-and-status",
-      "window": "new_window"
-    },
-    {
-      "key": "ZXE1s4",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T21:11:14.110953+00:00",
-      "value": "Edit message",
-      "change": "new_analysis",
-      "cluster": "scheduled-message-compose-and-status",
-      "window": "new_window"
-    },
-    {
-      "key": "Xw97sv",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T21:11:14.110953+00:00",
-      "value": "Schedule a message to send later",
-      "change": "new_analysis",
-      "cluster": "scheduled-message-compose-and-status",
-      "window": "new_window"
-    },
-    {
-      "key": "WPXiIk",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-10T21:11:14.110953+00:00",
-      "value": "The message to send",
-      "change": "new_analysis",
-      "cluster": "scheduled-message-compose-and-status",
+      "cluster": "age-restricted-server-verification",
       "window": "new_window"
     },
     {
       "key": "9JoKQb",
-      "lang": "en",
+      "lang": "ko",
       "status": "added",
-      "timestamp": "2026-08-10T20:54:11Z",
-      "value": "Customize your badges",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "배지 사용자 지정",
       "change": "new_analysis",
-      "cluster": "profile-badge-customization",
+      "cluster": "profile-badge-reordering",
+      "window": "new_window"
+    },
+    {
+      "key": "Ae/g7X",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "셀카로 나이를 확인하지 못했습니다.",
+      "change": "new_analysis",
+      "cluster": "age-restricted-server-verification",
+      "window": "new_window"
+    },
+    {
+      "key": "D7S0Zo",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "무료 즐겨찾기는 {count}개로 제한돼요. Nitro를 구독하고 채널과 다이렉트 메시지를 최대 {maxCount}개까지 추가해 보세요.",
+      "change": "new_analysis",
+      "cluster": "favorites-ko-localization",
+      "window": "new_window"
+    },
+    {
+      "key": "Hevebj",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "즐겨찾기에 {name} 추가",
+      "change": "new_analysis",
+      "cluster": "favorites-ko-localization",
+      "window": "new_window"
+    },
+    {
+      "key": "I27WXW",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "당사 정책을 위반하는 활동으로 인해 퀘스트 액세스가 일시적으로 정지되었어요.",
+      "change": "new_analysis",
+      "cluster": "quest-access-suspension-ko",
       "window": "new_window"
     },
     {
       "key": "IDh31t",
-      "lang": "en",
+      "lang": "ko",
       "status": "added",
-      "timestamp": "2026-08-10T20:54:11Z",
-      "value": "You can now hide badges on your profile! Get Nitro to reorder them.",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "이제 프로필에서 배지를 숨길 수 있어요! Nitro를 구독하여 순서도 마음대로 조정하세요.",
       "change": "new_analysis",
-      "cluster": "profile-badge-customization",
+      "cluster": "profile-badge-reordering",
+      "window": "new_window"
+    },
+    {
+      "key": "LyZZLX",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "채널이나 다이렉트 메시지를 마우스 오른쪽 버튼으로 클릭하고 [즐겨찾기에 추가]({onClick})하여 빠르게 액세스하세요.",
+      "change": "new_analysis",
+      "cluster": "favorites-ko-localization",
+      "window": "new_window"
+    },
+    {
+      "key": "OT1NK5",
+      "lang": "ko",
+      "status": "modified",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "즐겨찾기 서버 표시",
+      "change": "new_analysis",
+      "cluster": "favorites-ko-localization",
+      "window": "new_window"
+    },
+    {
+      "key": "PprSsy",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "즐겨찾기 관리",
+      "change": "new_analysis",
+      "cluster": "favorites-ko-localization",
+      "window": "new_window"
+    },
+    {
+      "key": "WfwodX",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "퀘스트 액세스 정지",
+      "change": "new_analysis",
+      "cluster": "quest-access-suspension-ko",
+      "window": "new_window"
+    },
+    {
+      "key": "XBGt7g",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "회원님이 Discord의 최소 연령 기준에 미달하는 것으로 확인되었습니다.",
+      "change": "new_analysis",
+      "cluster": "age-restricted-server-verification",
+      "window": "new_window"
+    },
+    {
+      "key": "Z3Hdr5",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "채널이나 다이렉트 메시지를 길게 누르고 [즐겨찾기에 추가]({onClick})하여 빠르게 액세스하세요.",
+      "change": "new_analysis",
+      "cluster": "favorites-ko-localization",
+      "window": "new_window"
+    },
+    {
+      "key": "eVjNWp",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "신분증 스캔으로 계속하기",
+      "change": "new_analysis",
+      "cluster": "age-restricted-server-verification",
+      "window": "new_window"
+    },
+    {
+      "key": "hINqUs",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "즐겨찾기가 더 필요하신가요?",
+      "change": "new_analysis",
+      "cluster": "favorites-ko-localization",
       "window": "new_window"
     },
     {
       "key": "p82vky",
-      "lang": "en",
+      "lang": "ko",
       "status": "added",
-      "timestamp": "2026-08-10T20:54:11Z",
-      "value": "You can now hide badges on your profile. Plus, reorder them as a Nitro perk!",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "이제 프로필에서 배지를 숨길 수 있어요. 또한, Nitro 특전으로 배지 순서도 바꿀 수 있어요!",
       "change": "new_analysis",
-      "cluster": "profile-badge-customization",
+      "cluster": "profile-badge-reordering",
       "window": "new_window"
     },
     {
-      "key": "Ce0ZBI",
-      "lang": "en",
+      "key": "s+qGhK",
+      "lang": "ko",
       "status": "added",
-      "timestamp": "2026-08-10T17:57:38Z",
-      "value": "Round Winning Kill",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "신분증 스캔 준비 중…",
       "change": "new_analysis",
-      "cluster": "auto-clips-game-events",
+      "cluster": "age-restricted-server-verification",
       "window": "new_window"
     },
     {
-      "key": "mnZiTO",
-      "lang": "en",
+      "key": "vVwFCK",
+      "lang": "ko",
       "status": "added",
-      "timestamp": "2026-08-10T17:57:38Z",
-      "value": "Multikill",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "이 방법은 더 이상 사용할 수 없습니다.",
       "change": "new_analysis",
-      "cluster": "auto-clips-game-events",
+      "cluster": "age-restricted-server-verification",
       "window": "new_window"
     },
     {
-      "key": "3U5H62",
+      "key": "DrmvNT",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-10T17:57:38Z",
-      "value": "Kill",
+      "timestamp": "2026-08-14T14:52:15Z",
+      "value": "Invite others in this channel to play {activityName}",
       "change": "new_analysis",
-      "cluster": "auto-clips-game-events",
+      "cluster": "rich-presence-invite-banner",
       "window": "new_window"
     },
     {
-      "key": "b0i6PM",
+      "key": "fXM+J7",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-10T17:57:38Z",
-      "value": "Game Winning Kill",
+      "timestamp": "2026-08-14T14:52:15Z",
+      "value": "Invite to Play",
       "change": "new_analysis",
-      "cluster": "auto-clips-game-events",
+      "cluster": "rich-presence-invite-banner",
       "window": "new_window"
     },
     {
-      "key": "ejnmIP",
+      "key": "gFwvLa",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-10T17:57:38Z",
-      "value": "Death",
+      "timestamp": "2026-08-14T14:52:15Z",
+      "value": "Invite others to play by clicking + in the chat box.",
       "change": "new_analysis",
-      "cluster": "auto-clips-game-events",
+      "cluster": "rich-presence-invite-banner",
       "window": "new_window"
     },
     {
-      "key": "bdMG43",
+      "key": "JEHHJ1",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-10T17:57:38Z",
-      "value": "Bomb Plant",
+      "timestamp": "2026-08-14T18:40:16Z",
+      "value": "Discord will capture performance information for 30 seconds and save it to your Downloads folder.",
       "change": "new_analysis",
-      "cluster": "auto-clips-game-events",
+      "cluster": "performance-trace-capture",
       "window": "new_window"
     },
     {
-      "key": "tAXn5v",
+      "key": "OuGtH8",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-10T17:57:38Z",
-      "value": "Bomb Exploded",
+      "timestamp": "2026-08-14T18:40:16Z",
+      "value": "Record 30 seconds of performance data and save it to a file you can attach to a support ticket.",
       "change": "new_analysis",
-      "cluster": "auto-clips-game-events",
+      "cluster": "performance-trace-capture",
       "window": "new_window"
     },
     {
-      "key": "IptBJr",
+      "key": "bm1WjO",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-10T17:57:38Z",
-      "value": "Bomb Defused",
+      "timestamp": "2026-08-14T18:40:16Z",
+      "value": "Capture",
       "change": "new_analysis",
-      "cluster": "auto-clips-game-events",
+      "cluster": "performance-trace-capture",
       "window": "new_window"
     },
     {
-      "key": "qhZmhU",
+      "key": "gpCRFS",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-10T17:57:38Z",
-      "value": "Assist",
+      "timestamp": "2026-08-14T18:40:16Z",
+      "value": "Saved performance trace to your Downloads folder",
       "change": "new_analysis",
-      "cluster": "auto-clips-game-events",
+      "cluster": "performance-trace-capture",
       "window": "new_window"
     },
     {
-      "key": "CWgKMS",
+      "key": "o6Qr6n",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-10T17:57:38Z",
-      "value": "Ace",
+      "timestamp": "2026-08-14T18:40:16Z",
+      "value": "Capture Performance Trace",
       "change": "new_analysis",
-      "cluster": "auto-clips-game-events",
+      "cluster": "performance-trace-capture",
       "window": "new_window"
     },
     {
-      "key": "c7VVKU",
+      "key": "qGRW8d",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-10T17:31:20.909327+00:00",
-      "value": "Control whether your Nameplate and Avatar Decoration animate in the You Bar.",
+      "timestamp": "2026-08-14T18:40:16Z",
+      "value": "Capturing performance data…",
       "change": "new_analysis",
-      "cluster": "you-bar-animation-controls",
+      "cluster": "performance-trace-capture",
       "window": "new_window"
     },
     {
-      "key": "SZC/D5",
+      "key": "JEHHJ1",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-10T17:31:20.909327+00:00",
-      "value": "Control whether your Nameplate and Avatar Decoration animate in the You Bar. These are currently overridden by your reduced motion preferences.",
+      "timestamp": "2026-08-14T18:46:51.562389+00:00",
+      "value": "Discord will capture performance information for 30 seconds and save it to your Downloads folder.",
       "change": "new_analysis",
-      "cluster": "you-bar-animation-controls",
+      "cluster": "performance-trace-capture",
       "window": "new_window"
     },
     {
-      "key": "Loi61N",
+      "key": "OuGtH8",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-10T17:31:20.909327+00:00",
-      "value": "You Bar",
+      "timestamp": "2026-08-14T18:46:51.562389+00:00",
+      "value": "Record 30 seconds of performance data and save it to a file you can attach to a support ticket.",
       "change": "new_analysis",
-      "cluster": "you-bar-animation-controls",
+      "cluster": "performance-trace-capture",
       "window": "new_window"
     },
     {
-      "key": "EEms8K",
+      "key": "bm1WjO",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-10T17:31:20.909327+00:00",
-      "value": "Animate my Nameplate",
+      "timestamp": "2026-08-14T18:46:51.562389+00:00",
+      "value": "Capture",
       "change": "new_analysis",
-      "cluster": "you-bar-animation-controls",
+      "cluster": "performance-trace-capture",
       "window": "new_window"
     },
     {
-      "key": "34XN2f",
+      "key": "gpCRFS",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-10T17:31:20.909327+00:00",
-      "value": "Animate my Avatar Decoration",
+      "timestamp": "2026-08-14T18:46:51.562389+00:00",
+      "value": "Saved performance trace to your Downloads folder",
       "change": "new_analysis",
-      "cluster": "you-bar-animation-controls",
+      "cluster": "performance-trace-capture",
+      "window": "new_window"
+    },
+    {
+      "key": "o6Qr6n",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T18:46:51.562389+00:00",
+      "value": "Capture Performance Trace",
+      "change": "new_analysis",
+      "cluster": "performance-trace-capture",
+      "window": "new_window"
+    },
+    {
+      "key": "qGRW8d",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T18:46:51.562389+00:00",
+      "value": "Capturing performance data…",
+      "change": "new_analysis",
+      "cluster": "performance-trace-capture",
+      "window": "new_window"
+    },
+    {
+      "key": "B9PPxE",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "This content is currently being hidden.",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "B9PPxE",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "This content is currently being hidden.",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "OkmBx0",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "Topics",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "OkmBx0",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "Topics",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "XUj46U",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "Sponsored Content",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "XUj46U",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "Sponsored Content",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "Y9ZOp8",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "This content is currently being shown.",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "Y9ZOp8",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "This content is currently being shown.",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "foQaI1",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "Manage Sponsored Content",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "foQaI1",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "Manage Sponsored Content",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "i8WB+Y",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "Sponsored Content Preferences",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "i8WB+Y",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "Sponsored Content Preferences",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "pmIitA",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "Real Money Gaming",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "pmIitA",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "Real Money Gaming",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "tLA5Ft",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "Manage how we personalize Sponsored Content and control the ad topics you see.",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "tLA5Ft",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "Manage how we personalize Sponsored Content and control the ad topics you see.",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "yyhs9L",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "Manage Sponsored Content",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "yyhs9L",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "Manage Sponsored Content",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "z/MfaY",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "Discord allows you to control seeing Sponsored Content associated with certain topics. If you hide a topic below, then you will see no Sponsored Content from the topic. Discord’s Ad Policy will control certain content you see regardless of these selections. [Learn more]({helpdeskArticle})",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "z/MfaY",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:37:46Z",
+      "value": "Discord allows you to control seeing Sponsored Content associated with certain topics. If you hide a topic below, then you will see no Sponsored Content from the topic. Discord’s Ad Policy will control certain content you see regardless of these selections. [Learn more]({helpdeskArticle})",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "MANAGE_SPONSORED_CONTENT",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:46:09.509511+00:00",
+      "value": "Manage Sponsored Content",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "SPONSORED_CONTENT_PREFERENCES",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T21:46:09.509511+00:00",
+      "value": "Sponsored Content Preferences",
+      "change": "new_analysis",
+      "cluster": "sponsored-content-preferences",
+      "window": "new_window"
+    },
+    {
+      "key": "OkWAc/",
+      "lang": "en",
+      "status": "modified",
+      "timestamp": "2026-08-14T21:53:55Z",
+      "value": "Screen sharing is currently disabled in your region due to a Brazilian government order.",
+      "change": "new_analysis",
+      "cluster": "brazil-media-region-restriction",
+      "window": "new_window"
+    },
+    {
+      "key": "OkWAc/",
+      "lang": "en",
+      "status": "modified",
+      "timestamp": "2026-08-14T21:53:55Z",
+      "value": "Screen sharing is currently disabled in your region due to a Brazilian government order.",
+      "change": "new_analysis",
+      "cluster": "brazil-media-region-restriction",
+      "window": "new_window"
+    },
+    {
+      "key": "UoW002",
+      "lang": "en",
+      "status": "modified",
+      "timestamp": "2026-08-14T21:53:55Z",
+      "value": "Video is currently disabled in your region due to a Brazilian government order.",
+      "change": "new_analysis",
+      "cluster": "brazil-media-region-restriction",
+      "window": "new_window"
+    },
+    {
+      "key": "UoW002",
+      "lang": "en",
+      "status": "modified",
+      "timestamp": "2026-08-14T21:53:55Z",
+      "value": "Video is currently disabled in your region due to a Brazilian government order.",
+      "change": "new_analysis",
+      "cluster": "brazil-media-region-restriction",
+      "window": "new_window"
+    },
+    {
+      "key": "21W3EN",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T22:51:26Z",
+      "value": "Badge {position}, {badgeName}",
+      "change": "new_analysis",
+      "cluster": "profile-badge-reordering",
+      "window": "new_window"
+    },
+    {
+      "key": "qPHr0x",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T22:51:26Z",
+      "value": "Badge moved, from position {from} to position {to}",
+      "change": "new_analysis",
+      "cluster": "profile-badge-reordering",
+      "window": "new_window"
+    },
+    {
+      "key": "LL8k/n",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T23:23:30.276914+00:00",
+      "value": "연령 제한 서버",
+      "change": "new_analysis",
+      "cluster": "age-restricted-server-verification",
+      "window": "new_window"
+    },
+    {
+      "key": "XCszCi",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T23:23:30.276914+00:00",
+      "value": "나이 확인",
+      "change": "new_analysis",
+      "cluster": "age-restricted-server-verification",
       "window": "new_window"
     }
   ],
@@ -15628,93 +15623,987 @@
       "reason": "deleted_history_only",
       "checked_context": "This row records a deletion event. A deletion alone does not prove feature removal, rollback, or replacement.",
       "next_check_hint": "Recheck only if the exact key returns or a current product surface explains the transition."
+    },
+    {
+      "key": "B5gWPk",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T20:19:06Z",
+      "value": "Capture Region",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "gUn10I",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T20:19:06Z",
+      "value": "Attach Files",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "9MOgRI",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T20:19:06Z",
+      "value": "Capture a region of the app",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "ydkvBR",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T20:19:06Z",
+      "value": "Drag to capture a piece of your app. ESC to cancel.",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "4DQd7d",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T20:19:06Z",
+      "value": "I couldn’t get a screenshot of that. Try again?",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "GwEHvn",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T20:19:06Z",
+      "value": "This one didn’t make it through. Remove it and try again.",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "OBr7WW",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T20:19:06Z",
+      "value": "{name} — no longer available",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "DlX57a",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T20:19:06Z",
+      "value": "I can only carry {count} files at a time.",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "cI7t94",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T20:19:06Z",
+      "value": "This one is too big to bring along.",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "3HWvgk",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T20:19:06Z",
+      "value": "Remove attachment",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "QUFLUq",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T20:19:06Z",
+      "value": "Open {name}",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "gV5YcR",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T20:19:06Z",
+      "value": "Download {name}",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "t+GPi4",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T18:01:57Z",
+      "value": "Next Stream",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "t+GPi4",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T18:01:57Z",
+      "value": "Next Stream",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "sFN1/M",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T17:11:24Z",
+      "value": "Share Profile",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "sFN1/M",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T17:11:06.582997+00:00",
+      "value": "Share Profile",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "TYPING_USERS",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T14:57:30.632784+00:00",
+      "value": "TypingUsers",
+      "reason": "internal_component_label",
+      "checked_context": "The value is an internal component-style label, not visitor-facing Discord product copy with independent search intent.",
+      "next_check_hint": "Recheck only if a user-visible label or error is emitted from this exact key."
+    },
+    {
+      "key": "CHANNEL_TEXT_AREA_BARS",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T14:57:30.632784+00:00",
+      "value": "ChannelTextAreaBars",
+      "reason": "internal_component_label",
+      "checked_context": "The value is an internal component-style label, not visitor-facing Discord product copy with independent search intent.",
+      "next_check_hint": "Recheck only if a user-visible label or error is emitted from this exact key."
+    },
+    {
+      "key": "CunK+J",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T08:58:40Z",
+      "value": "Remove banner",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "EN+0gW",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T08:58:40Z",
+      "value": "Edit Banner",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "zyPNb3",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "클립 제거됨",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "xLrkpg",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "창가 자리",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "x/ERbV",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "차트",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "wKy7MA",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "초대 링크가 있어요",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "u7LUkR",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "남은 시간: {userName}",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "tAXn5v",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "폭탄이 폭발",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "srNlJw",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "크루가 모여 스쿼드를 구성하고, 클립을 공유하며, 전략을 논의할 수 있는 본거지예요.",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "raDC7V",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "서버는 친구들과 함께 어울리는 공간이에요. 나만의 서버를 만들고 대화를 시작해 보세요.",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "qhZmhU",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "어시스트",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "qMj+2W",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "{userName} 님 참가 완료",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "oHWnLy",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "추천 채널",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "nPRAZX",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "{userName} 님이 {seatLabel}(으)로 이동했어요",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "lWDPcO",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "스크린샷",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "hOnBrr",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "{count}개 라이브",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "fjSaAm",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "헤더",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "f8kllL",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "직접 만들기",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "diasud",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "플레이 중...",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "crRMpG",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "플레이 중인 게임",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "c7VVKU",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "사용자 바에서 이름표와 아바타 장식에 애니메이션 효과를 사용할지 여부를 설정해요.",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "bdMG43",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "폭탄 설치",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "b0i6PM",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "게임 승리 킬",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "abaDI+",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "나와 친구들을 위한 공간",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "ZcyFYa",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "Nitro 미리보기가 종료됐어요",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "YymRft",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "구매할 수 없는 아이템이에요",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "WaL+LA",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "왼쪽 라운지",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "W+ZaoS",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "{nitroTierName} 구독으로 더 많은 알림을 만드세요.",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "UzA4FM",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "오른쪽 라운지",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "ScXySs",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "친목 도모용",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "SZC/D5",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "사용자 바에서 이름표와 아바타 장식에 애니메이션 효과를 줄지 여부를 설정해요. 현재 동작 줄이기 환경설정이 우선 적용되어 이 설정은 무시돼요.",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "S+mgl0",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "처리 중",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "R5crQF",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "내 아이콘",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "PDnM11",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "클립 제목 편집",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "Loi61N",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "사용자 바",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "KNhFgD",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "서버 미리 보기",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "KA1U4B",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "검색을 사용할 수 없어요",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "IptBJr",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "폭탄 해제 완료",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "IS+QTV",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "Nitro로 나만의 사용자 지정 위젯 만들기",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "F3dWTe",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "추천 채널 닫기",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "F+MTAZ",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "게임용",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "EEms8K",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "내 이름표에 애니메이션 추가",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "E/jYGS",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "로프트",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "DSCqxM",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "나와 지인들을 위한 비공개 아지트예요. 특별한 주제가 없어도 괜찮아요.",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "Ce0ZBI",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "라운드 승리 킬",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "CWgKMS",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "에이스",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "CScWZe",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "의자",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "8s37XL",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "방석",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "8L/eYB",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "위젯 보기",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "5oGAp/",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "열정을 공유하고 뜻이 맞는 사람들과 함께 성장할 수 있는 공간이에요.",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "4k2gSf",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "Nitro 구독하기",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "34XN2f",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "내 아바타 장식에 애니메이션 추가",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "2Ll0vk",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "화면 공유",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "0hoV2D",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "{nitroTierName} 구독으로 더 많은 메시지를 저장하세요.",
+      "reason": "existing_context_localization_pending",
+      "checked_context": "The key has an evidence-backed interpretation on an earlier language or timestamp row, but this localization row was outside the bounded selection.",
+      "next_check_hint": "Promote the localized row in the next run if the current consumer and translated meaning still match."
+    },
+    {
+      "key": "0Ka6B5",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "취미용",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "/0p2sz",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-14T01:15:24.984374+00:00",
+      "value": "{label}, 별점 {maxRating}점 만점 중 {rating}, 평가 {ratingCount}건",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "MxXgrL",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T01:10:14Z",
+      "value": "Animate GIF",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "lXCMda",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-13T23:23:18Z",
+      "value": "Edit Hub",
+      "reason": "deleted_history_only",
+      "checked_context": "This row records a deletion event. A deletion alone does not prove feature removal, rollback, or replacement.",
+      "next_check_hint": "Recheck only if the exact key returns or a current product surface explains the transition."
+    },
+    {
+      "key": "0Z9/o9",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-13T23:56:35Z",
+      "value": "**{name}** is meowing...",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "EfxyQI",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-13T23:56:35Z",
+      "value": "is meowing...",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "hpAg80",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-13T23:23:18Z",
+      "value": "{panelCount, plural, one {# panel active} other {# panels active}}",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "KcOpCm",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-13T23:23:18Z",
+      "value": "Edit Server Hub",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "0Z9/o9",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-13T23:56:35Z",
+      "value": "**{name}** is meowing...",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "EfxyQI",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-13T23:56:35Z",
+      "value": "is meowing...",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "lXCMda",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-13T23:29:40.646062+00:00",
+      "value": "허브 편집",
+      "reason": "deleted_history_only",
+      "checked_context": "This row records a deletion event. A deletion alone does not prove feature removal, rollback, or replacement.",
+      "next_check_hint": "Recheck only if the exact key returns or a current product surface explains the transition."
+    },
+    {
+      "key": "HmFYc5",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-13T23:29:40.646062+00:00",
+      "value": "변경 사항을 저장할 수 없습니다. 다시 시도해 주세요.",
+      "reason": "deleted_history_only",
+      "checked_context": "This row records a deletion event. A deletion alone does not prove feature removal, rollback, or replacement.",
+      "next_check_hint": "Recheck only if the exact key returns or a current product surface explains the transition."
+    },
+    {
+      "key": "lXCMda",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-13T23:23:18Z",
+      "value": "Edit Hub",
+      "reason": "deleted_history_only",
+      "checked_context": "This row records a deletion event. A deletion alone does not prove feature removal, rollback, or replacement.",
+      "next_check_hint": "Recheck only if the exact key returns or a current product surface explains the transition."
+    },
+    {
+      "key": "HmFYc5",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-13T23:29:40.646062+00:00",
+      "value": "Your changes couldn't be saved. Try again.",
+      "reason": "deleted_history_only",
+      "checked_context": "This row records a deletion event. A deletion alone does not prove feature removal, rollback, or replacement.",
+      "next_check_hint": "Recheck only if the exact key returns or a current product surface explains the transition."
+    },
+    {
+      "key": "hpAg80",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-13T23:23:18Z",
+      "value": "{panelCount, plural, one {# panel active} other {# panels active}}",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "KcOpCm",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-13T23:23:18Z",
+      "value": "Edit Server Hub",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "SU2mY/",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-13T22:02:32Z",
+      "value": "Relaunch **{name}** to send messages.",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "WnnzG7",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-13T21:18:09Z",
+      "value": "Select number of gifts",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "WnnzG7",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-13T21:18:09Z",
+      "value": "Select number of gifts",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "WnnzG7",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-13T20:49:54Z",
+      "value": "Select number of gifts",
+      "reason": "bounded_run_limit",
+      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
+      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
+    },
+    {
+      "key": "hZobvN",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-13T19:53:22Z",
+      "value": "Watch stream from {username}",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "0Ka6B5",
+      "lang": "en",
+      "status": "modified",
+      "timestamp": "2026-08-13T18:45:41Z",
+      "value": "For hobbies",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
+    },
+    {
+      "key": "0Ka6B5",
+      "lang": "en",
+      "status": "modified",
+      "timestamp": "2026-08-13T19:05:49.638939+00:00",
+      "value": "For hobbies",
+      "reason": "low_context_label",
+      "checked_context": "The row is generic, descriptive, placeholder-heavy, or lacks enough standalone Discord-specific meaning in this bounded run.",
+      "next_check_hint": "Recheck if paired strings, an experiment, or a current UI consumer identifies a concrete product surface."
     }
   ],
   "search_signals": {
     "search_console_used": false,
     "public_google_used": false,
     "queries": [],
-    "notes": "Search Console was not used. Public Google search was unnecessary because current paired strings, APIs, experiments, and the latest public weekly report supplied sufficient product context. Public search snippets remain secondary signals.",
+    "notes": "Search Console was not used. Public Google search was unnecessary because current paired strings, current experiments, current Canary consumers, and the latest public weekly report supplied sufficient product context. Public search snippets remain secondary signals.",
     "results": []
   },
   "validations": {
-    "status": "passed",
-    "completed_at": "2026-08-13T09:15:55.366Z",
+    "status": "prepared",
+    "completed_at": null,
     "checks": [
-      {
-        "name": "required JSON parsing",
-        "result": "passed"
-      },
       {
         "name": "80 selected analysis-only row changes",
         "result": "passed"
       },
       {
-        "name": "54,369-row source/history/web full parity",
+        "name": "54,544-row prepared-source/web core parity",
         "result": "passed"
       },
       {
-        "name": "paired Korean and English required fields",
+        "name": "private-runner fixed-path candidate scan and attestation",
         "result": "passed"
       },
       {
-        "name": "English-language purity",
-        "result": "passed"
-      },
-      {
-        "name": "scoped private-path, credential, SEO, and overclaim scan",
-        "result": "passed"
-      },
-      {
-        "name": "unchanged empty latest string payload",
-        "result": "passed"
-      },
-      {
-        "name": "dated/latest report pointer parity",
-        "result": "passed"
-      },
-      {
-        "name": "compact tracked web JSON",
-        "result": "passed"
-      },
-      {
-        "name": "private-runner fixed-path candidate scan and staged digest attestation",
-        "result": "passed"
-      },
-      {
-        "name": "public security scan",
-        "result": "passed"
-      },
-      {
-        "name": "public unit tests",
-        "result": "passed"
-      },
-      {
-        "name": "private security tests and Python syntax checks",
-        "result": "passed"
-      },
-      {
-        "name": "dependency audit",
-        "result": "passed"
-      },
-      {
-        "name": "git diff checks",
-        "result": "passed"
-      },
-      {
-        "name": "clean post-push branch parity",
-        "result": "passed"
+        "name": "remaining release checks",
+        "result": "pending"
       }
     ]
   },
-  "commits": [
-    {
-      "hash": "a2eb5da9",
-      "full_hash": "a2eb5da9d515ccd89ae387151801a2b82245cb20",
-      "message": "Add August 13 string context interpretations",
-      "pushed": true,
-      "pushed_at": "2026-08-13T09:15:55.366Z"
-    }
-  ],
+  "commits": [],
   "security_privacy_impact": "No trust boundary, collection purpose, field set, recipient, retention period, deletion path, backup behavior, or access control changed. This run adds interpretation only to already-public Discord product metadata and does not publish messages, user identifiers, credentials, private runner state, or private implementation logic."
 }
