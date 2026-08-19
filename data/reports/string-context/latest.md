@@ -1,49 +1,49 @@
-# Discord string context report — 2026-08-16
+# Discord string context report — 2026-08-19
 
-- Generated at: 2026-08-16T00:12:07.828977Z
-- Period: 2026-08-13T18:45:41Z to 2026-08-14T23:23:30.276914+00:00
-- Build hash: 2473b2cab1adb8e098f0b169091aa2bea762f4e2
-- Annotated: 80 rows across 10 clusters
-- Deferred: 1572 rows
+- Generated at: 2026-08-19T00:13:28.881209Z
+- Period: 2026-08-16T03:05:35Z to 2026-08-18T23:03:56Z
+- Build hash: 200bec0c552d4e992bf4fe2a97b7ed464a3fc58b
+- Annotated: 80 rows across 11 clusters
+- Deferred: 1634 rows
 - Search Console: not used
 - Public Google search: not used; current public product evidence was sufficient
 
 ## Outcome
 
-This run annotates 80 of 175 new history rows. The visitor-focused explanations cover Sponsored Content preferences, Brazil regional media restrictions, performance tracing, age verification, profile badges, a gift-purchase Orbs reward, Invite to Play, Living Room view memory, Quest suspension, and Korean Favorites guidance.
+This run annotates 80 of 142 new history rows. The explanations cover app-project next-step prompts, import and export, Channel Tabs, app forking, queued or interrupted work, Compacting, passkey sign-in, guardian app-store access locks, and locked-form external-app credentials.
 
 ## Clusters
 
 | Cluster | Rows | Confidence | Meaning |
 |---|---:|---|---|
-| Sponsored Content topics and preference controls | 22 | high | Labels for managing Sponsored Content personalization and whether content associated with particular topics is shown. |
-| Brazil regional video and screen-share restriction | 6 | high | A notice that Discord video or screen sharing is disabled in the region because of a Brazilian government order. |
-| 30-second performance trace capture for support | 12 | high | Copy for a diagnostic feature that records 30 seconds of Discord performance information and saves a support file to Downloads. |
-| Age-restricted server confirmation and age verification | 13 | high | Discord age-check copy for reconfirming eligibility before joining a regionally age-restricted server and reporting selfie or ID-scan results. |
-| Profile badge customization, Nitro reordering, and position feedback | 7 | high | Discord profile-badge controls for hiding badges, reordering them with Nitro, and announcing drag-and-drop position changes. |
-| 5,000 Orbs reward for a gift purchase | 4 | high | Reward copy stating that completing a gift purchase grants 5,000 Orbs that can be spent in the Discord Shop. |
-| Rich Presence Invite to Play banner | 3 | high | Banner copy for sending a game-join invite above the channel composer when a joinable Rich Presence activity is available. |
-| Living Room remember-last-view preference | 4 | high | A setting that reopens the last-used Living Room or Grid view when joining a voice channel again. |
-| Korean Quest access suspension notice | 2 | high | Korean status copy stating that access to Discord Quests was temporarily suspended because of activity that violated policy. |
-| Korean Favorites management and Nitro limits | 7 | high | Korean copy for adding channels and DMs to Favorites, managing the list, and explaining free versus Nitro limits. |
+| App-project next-step suggestions | 5 | high | Buttons that suggest a next request or idea inside Discord's app-project creation conversation. |
+| App-project import, size limits, and replacement | 19 | high | Copy for importing an archive into a Discord app project, replacing current files, and reporting size or import failures. |
+| App-project export and downloadable copy | 5 | high | Copy for packaging a Discord app project and producing a downloadable copy. |
+| Channel Tabs navigation and pinning | 8 | high | Navigation copy for opening Discord channels in tabs and creating, pinning, unpinning, or closing those tabs. |
+| Fork App project copying | 5 | high | Copy for making a new Discord app project from an existing app through Fork App. |
+| Adding or interrupting app-project work | 6 | high | Status and controls for adding a new request to ongoing Discord app-project work or interrupting that work. |
+| Compacting app-project conversation context | 2 | medium | A status that likely means Discord is condensing app-project conversation context so the work can continue. |
+| Passkey sign-in option | 3 | high | An alternative on Discord's sign-in screen for using a registered passkey instead of the password flow. |
+| Guardian app-store parental-control lock | 12 | high | An account-access notice saying a guardian disabled Discord through Apple or Google Play parental controls. |
+| External-app credentials for an app project | 13 | high | Setup copy for connecting a Discord app project to an external platform with a client ID, secret, and redirect URLs through a separate locked form. |
+| App credential save success and failure | 2 | high | Result copy saying external-platform credentials for a Discord app project were saved or need to be checked and retried. |
 
 ## Representative strings
 
-- Sponsored Content Preferences, Real Money Gaming, and topic shown/hidden states explain the topic-level personalization controls.
-- The Brazil notices now attribute disabled video and screen sharing to a Brazilian government order instead of generic regional non-support.
-- Capture Performance Trace records 30 seconds and saves a support file to Downloads.
-- Age-Restricted Server and Confirm Age connect regional eligibility with selfie or ID verification results.
-- Reorder badges with Nitro and badge-position announcements cover profile-badge ordering and accessibility feedback.
-- Get 5,000 Orbs ties a gift purchase to an unlocked Shop reward.
-- Invite to Play is tied to a joinable Rich Presence activity above the channel composer.
+- What could I do next?, Inspire me, and Ask for offer follow-up prompts for an app project.
+- Import, Replace, archive-size messages, and Export distinguish project file replacement from producing a downloadable copy.
+- Channel tabs adds new-tab, pin, unpin, close, and tab-action navigation labels.
+- Fork App makes a project copy and asks users to wait if the source app is still being worked on.
+- Account locked by guardian explicitly points to Apple or Google Play parental controls rather than a Discord policy violation.
+- The credential flow tells users to register redirect URLs and enter developer credentials only through the locked form, never the project chat.
 
 ## Deferred highlights
 
-- 1477 prior rows and 95 new-window rows remain deferred.
-- Share Profile, app-region capture and attachment flows, Server Hub editing, gift quantity, and banner editing were retained for the next bounded run.
-- ChannelTextAreaBars and TypingUsers are internal component-style labels without independent visitor search intent.
-- Generic server-template descriptions, standalone controls, placeholders, and deletion-only rows were not forced into public explanations.
-- Deletion rows remain history only and do not prove rollout, rollback, replacement, or removal.
+- 1572 prior rows and 62 new-window rows remain deferred.
+- Generic Close, Refresh, Done, Thinking, Screenshot, and count placeholders remain low-context even though the surrounding app-project surface is known.
+- A helper is at work, checklist/progress states, and other lower-priority builder statuses remain for the next bounded run.
+- APP_STORE_PARENTAL_REVOCATION remains an internal state identifier; the user-facing guardian lock and recovery copy was annotated instead.
+- Deletion records remain history only and do not prove rollout, rollback, replacement, or removal.
 
 ## latest_changes.json
 
@@ -51,29 +51,30 @@ The current string_changes maps are empty. The existing payload was preserved by
 
 ## Validations
 
-Status: passed
+Status: pending
 
-- required JSON parsing: passed
-- 80 selected analysis-only row changes: passed
-- 54,544-row source/history/web full parity: passed
-- paired Korean and English required fields: passed
-- English-language purity: passed
-- scoped private-path, credential, SEO, and overclaim scan: passed
-- unchanged empty latest string payload: passed
-- dated/latest report pointer parity: passed
-- compact tracked web JSON: passed
-- private-runner fixed-path candidate scan and staged digest attestation: passed
-- public security scan: passed
-- public unit tests: passed
-- private security tests and Python syntax checks: passed
-- dependency audit: passed
-- git diff checks: passed
-- clean post-push branch parity: passed
+- required JSON parsing: pending
+- 80 selected analysis-only row changes across 64 identities: pending
+- 54,686-row source/history/web full parity: pending
+- 142-row ignored-history synchronization: pending
+- paired Korean and English required fields: pending
+- English-language purity: pending
+- scoped private-path, credential-value, SEO, and overclaim scan: pending
+- unchanged empty latest string payload: pending
+- dated/latest report pointer parity: pending
+- compact tracked web JSON: pending
+- private-runner fixed-path candidate scan and staged digest attestation: pending
+- public security scan: pending
+- public unit tests: pending
+- private route, analysis, and security tests plus Python syntax checks: pending
+- dependency audit: pending
+- git diff checks: pending
+- clean post-push branch parity: pending
 
 ## Commits
 
-- a8be24be Add August 16 string context interpretations (pushed)
+- Pending validation and publish
 
 ## Security/privacy impact
 
-No trust boundary, collection purpose, field set, recipient, retention period, deletion path, backup behavior, or access control changed. This run adds interpretation only to already-public Discord product metadata and does not publish messages, user identifiers, credentials, private runner state, or private implementation logic.
+No trust boundary, collection purpose, field set, recipient, retention period, deletion path, backup behavior, or access control changed. This run adds interpretation only to already-public Discord product metadata. It publishes no credential values, messages, user identifiers, private runner state, or private implementation logic.
