@@ -1,20 +1,21 @@
-# Discord 데이터마이닝 주간 리포트 — 2026-08-15
+# Discord 데이터마이닝 주간 리포트 — 2026-08-19
 
 ## 처리 기간과 빌드
 
-- 처리 기간: `2026-08-12T04:01:50Z` ~ `2026-08-15T04:03:35Z`
-- build_hash: `3aa8b0664700d6ddf09e26247056d258d54225d9`
-- 근거 번들: `canary/web.24a25270ed756e7a.js`
-- 입력 기준: ignored data/history.json을 우선 확인하고 current private extraction history 및 tracked data/web/*와 대조했습니다. public history에 빠진 실험 26행과 문자열 175행을 동기화했으며, latest_changes.json은 현재 빌드 확인을 위한 보조 신호로만 사용했습니다.
+- 처리 기간: `2026-08-15T04:03:35Z` ~ `2026-08-19T04:08:23Z`
+- build_hash: `19e915218ee53029542e2198e707f599dd263028`
+- 근거 번들: `canary/web.6351311810ab5efb.js`
+- 입력 기준: history.json을 우선 확인하고 current private extraction history 및 tracked data/web/*와 대조했습니다. public history에 빠진 문자열 12행을 동기화했으며, latest_changes.json은 현재 실험·API 배열이 비어 있어 빌드 확인용 보조 신호로만 사용했습니다.
 
 ## 핵심 요약
 
-- 실험 37행 / 30개 ID, API 0행, 문자열 221행(197개 고유 행)을 검토했습니다.
-- disposition은 interpreted 9행, strengthened_existing 5행, deleted_preserved_context 4행, unresolved_needs_evidence 2행, internal_or_low_value 1행, deletion_only_no_context 16행입니다.
-- 예약 메시지, 지역별 영상·화면 공유 제한, 게임 서버 호스팅 활동 패널, Rich Presence 초대 배너, 프로필 링크 미리보기, 첨부 이미지 해상도 최적화를 실제 소비 경로 근거로 해석했습니다.
-- 이전 unresolved의 2026-06-game-server-hosting-in-shop은 현재 활동 패널 소비를 확인해 승격했고, 삭제된 collectibles-promotion-endpoint-reference는 해석 없이 정리했습니다.
-- premium-gifting-gogo-promotion과 profile-embed-share-button은 각각 실제 호출부와 정확한 실험 연결이 부족해 새 unresolved로 남겼습니다.
-- raw 갱신 전 175개 Codex 해석이 모두 보존돼 별도 복구는 필요하지 않았고, 이번 반영 뒤 history/web parity 기준 해석은 194행입니다.
+- 실험 8행 / 5개 ID, API 2행(1개 URL), 문자열 154행(111개 고유 행)을 검토했습니다.
+- disposition은 interpreted 2행, strengthened_existing 4행, internal_or_low_value 1행, deletion_only_no_context 1행입니다.
+- 데스크톱 채널 탭과 Call of Duty: MW4 Nitro 보상 배너는 실제 저장소·공지·UI 소비 근거로 새 해석을 붙였습니다.
+- Nitro 맞춤 혜택 UI 실험 4행은 내부 축약 참조만 달라져 기존 사용자 해석을 현재 Nitro 탭 소비 근거로 보강했습니다.
+- 길드 목록 미디어 상태 실험은 동일 표시 데이터를 hook/store/shadow로 비교하는 내부 이전이라 public analysis를 넣지 않았습니다.
+- 이전 unresolved 42개를 모두 재검색했으며 승격·추가·제거 없이 유지했습니다.
+- 비실험 변화로 앱 제작 프로젝트 가져오기·내보내기, 작업 진행과 개입, 앱 복제, 안전한 자격증명 입력, 보호자 잠금, 커스텀 위젯 미리보기, 단계형 질문, 선물 프로모션 자격 확인을 묶어 정리했습니다.
 
 ## 실험 전수 분석 결과
 
@@ -22,155 +23,68 @@
 
 | ID | 시각 | 상태 | 판단 | 근거 |
 |---|---|---|---|---|
-| `2026-07-attachment-image-ladder` | `2026-08-14T18:57:36.913267+00:00` | modified | interpreted | ImageLoaderUtils now reads the config and applies a bounded resolution ladder to attachment requests |
-| `2026-08-rich-presence-invite-banner` | `2026-08-14T14:52:15Z` | added | interpreted | the channel composer reads showBanner and renders a send-invite banner for a joinable activity |
-| `2026-08-profile-embed-rendering` | `2026-08-14T12:56:24Z` | added | interpreted | message markup post-processing reads the experiment and removes duplicate raw profile links from link-only embed messages |
-| `2026-08-video-guard` | `2026-08-14T00:43:01Z` | added | interpreted | camera, screen-share, and connected-call paths read videoEnabled and use regional restriction UI when false |
-| `2026-08-scheduled-messages` | `2026-08-14T00:21:50Z` | added | interpreted | the composer and schedule command use the enabled gate and connect to create, fetch, update, and delete actions |
-| `2026-08-bounties-mobile-quest-bar` | `2026-08-13T15:09:44Z` | added | interpreted | QuestActionCreators reads the gate before admitting BOUNTY creatives from the Quest decision response |
-| `2026-08-gsh-subs-activity-bar` | `2026-08-12T20:54:24Z` | added | interpreted | the activity-panel hosting button reads the experiment to enable its coachmark and new-badge candidates |
-| `2026-08-gsh-subs-activity-bar` | `2026-08-12T20:48:19Z` | added | interpreted | the activity-panel hosting button reads the experiment to enable its coachmark and new-badge candidates |
-| `2026-06-minimal-detectable` | `2026-08-12T16:10:47Z` | added | interpreted | game and non-game detection fetchers read the experiment and switch to v1 list files |
+| `2026-07-desktop-channel-tabs` | `2026-08-17T21:46:36.515824+00:00` | added | interpreted | 실험 설정을 읽는 탭 저장소와 새 탭·고정·닫기 문자열 및 UI 소비가 함께 확인됩니다. |
+| `2026-08-call-of-duty-3pp-nagbar` | `2026-08-18T21:10:58Z` | added | interpreted | 공지 저장소와 실제 배너가 이 실험을 읽고 Nitro 상태별 문구·CTA를 선택합니다. |
 
 ### strengthened
 
 | ID | 시각 | 상태 | 판단 | 근거 |
 |---|---|---|---|---|
-| `2026-06-battlenet-social-sdk-migration` | `2026-08-14T21:15:13.899986+00:00` | modified | strengthened_existing | the current Battle.net app-account mapping still reads the same enabled migration gate |
-| `2026-06-battlenet-social-sdk-migration` | `2026-08-14T21:06:32Z` | modified | strengthened_existing | the current Battle.net app-account mapping still reads the same enabled migration gate |
-| `2026-08-scheduled-messages` | `2026-08-14T00:33:19.704187+00:00` | modified | strengthened_existing | the current route/action/store flow confirms creation, fetching, editing, and deletion while the modified row drops treatment labels |
-| `2026-07-expressive-modal-v2` | `2026-08-13T22:26:32.740905+00:00` | modified | strengthened_existing | the current age-verification entry point still reads the experiment and both variants now carry the same enabled value |
-| `2026-07-nvenc-reconstructed-frames` | `2026-08-12T22:42:18Z` | added | strengthened_existing | the current media setup again reads the experiment and appends the NVIDIA reconstructed-frames option |
-
-### deleted context preserved
-
-| ID | 시각 | 상태 | 판단 | 근거 |
-|---|---|---|---|---|
-| `2026-06_guild_rooms` | `2026-08-13T20:49:54Z` | deleted | deleted_preserved_context | prior behavior-linked Living Room and seat-flow context is preserved without inferring rollout or rollback |
-| `2026-06-pix-for-otp` | `2026-08-12T22:55:27Z` | deleted | deleted_preserved_context | prior behavior-linked Pix checkout context is preserved without inferring rollout or rollback |
-| `2026-08-gsh-subs-activity-bar` | `2026-08-12T20:52:22Z` | deleted | deleted_preserved_context | same-window behavior-linked hosting-promotion context is preserved without inferring rollout or rollback |
-| `2026-06-friendship-anniversary-backend-persistence` | `2026-08-12T17:09:12.825800+00:00` | deleted | deleted_preserved_context | prior behavior-linked cross-device dismissal synchronization context is preserved without inferring rollout or rollback |
+| `2026-06-ml-offer-creation-ui-upgrade` | `2026-08-17T06:36:26.311928+00:00` | modified | strengthened_existing | Nitro 탭 버튼이 배지 모양과 안내 표면을 계속 직접 읽으며, 이 행의 raw 변화는 내부 축약 참조만 바꿉니다. |
+| `2026-06-ml-offer-creation-ui-upgrade` | `2026-08-17T21:46:36.515824+00:00` | modified | strengthened_existing | Nitro 탭 버튼이 배지 모양과 안내 표면을 계속 직접 읽으며, 이 행의 raw 변화는 내부 축약 참조만 바꿉니다. |
+| `2026-06-ml-offer-creation-ui-upgrade` | `2026-08-18T03:43:42.854473+00:00` | modified | strengthened_existing | Nitro 탭 버튼이 배지 모양과 안내 표면을 계속 직접 읽으며, 이 행의 raw 변화는 내부 축약 참조만 바꿉니다. |
+| `2026-06-ml-offer-creation-ui-upgrade` | `2026-08-18T04:15:02.826391+00:00` | modified | strengthened_existing | Nitro 탭 버튼이 배지 모양과 안내 표면을 계속 직접 읽으며, 이 행의 raw 변화는 내부 축약 참조만 바꿉니다. |
 
 ### unresolved
 
 | ID | 시각 | 상태 | 판단 | 근거 |
 |---|---|---|---|---|
-| `2026-08-profile-embed-share-button` | `2026-08-14T17:11:24Z` | added | unresolved_needs_evidence | Share Profile copy and profile-send code exist, but no exact experiment id or config consumer links the button to this row |
-| `2026-08-premium-gifting-gogo-promotion` | `2026-08-13T22:36:53Z` | added | unresolved_needs_evidence | the experiment is read by an exported free-SKU-step helper, but no current module calls that helper |
+| — | — | — | 해당 없음 | 이번 처리 창에서 이 분류에 새로 들어간 실험 행이 없습니다. |
 
-### internal or low value
-
-| ID | 시각 | 상태 | 판단 | 근거 |
-|---|---|---|---|---|
-| `2026-02-client-heartbeat-skipped` | `2026-08-13T17:36:01Z` | added | internal_or_low_value | the row only controls skipped-heartbeat logging and disappeared again within minutes |
-
-### deletion-only
+### skipped
 
 | ID | 시각 | 상태 | 판단 | 근거 |
 |---|---|---|---|---|
-| `2026-04-profile-frame-gifting` | `2026-08-14T23:33:52Z` | deleted | deletion_only_no_context | no prior evidence-backed interpretation or current exact consumer was available |
-| `2026-07-collectibles-promotion-endpoint-reference` | `2026-08-14T22:04:01Z` | deleted | deletion_only_no_context | the prior unresolved row was deleted without ever gaining a behavior-linked consumer |
-| `2026-05-valorant-social-sdk-us--canada` | `2026-08-14T21:15:13.899986+00:00` | deleted | deletion_only_no_context | no prior evidence-backed interpretation or current exact experiment consumer was available |
-| `2026-05-valorant-social-sdk-all-regions` | `2026-08-14T21:15:13.899986+00:00` | deleted | deletion_only_no_context | no prior evidence-backed interpretation or current exact experiment consumer was available |
-| `2026-05-riot-social-sdk-migration-us--canada` | `2026-08-14T21:15:13.899986+00:00` | deleted | deletion_only_no_context | no prior evidence-backed interpretation or current exact experiment consumer was available |
-| `2026-05-riot-social-sdk-migration-all-regions` | `2026-08-14T21:15:13.899986+00:00` | deleted | deletion_only_no_context | no prior evidence-backed interpretation or current exact experiment consumer was available |
-| `2026-04-valorant-social-sdk` | `2026-08-14T21:15:13.899986+00:00` | deleted | deletion_only_no_context | no prior evidence-backed interpretation or current exact experiment consumer was available |
-| `2026-04-riot-social-sdk-migration` | `2026-08-14T21:15:13.899986+00:00` | deleted | deletion_only_no_context | no prior evidence-backed interpretation or current exact experiment consumer was available |
-| `2026-04-scheduled-messages-ui-backup` | `2026-08-14T00:21:50Z` | deleted | deletion_only_no_context | no prior evidence-backed interpretation or current exact consumer was available |
-| `2026-02-client-heartbeat-skipped` | `2026-08-13T17:39:04Z` | deleted | deletion_only_no_context | the telemetry-only row was deleted and has no supported user-facing context to preserve |
-| `2026-02-client-heartbeat-skipped` | `2026-08-13T17:30:58Z` | deleted | deletion_only_no_context | the telemetry-only row has no supported user-facing context to preserve |
-| `2026-02-client-heartbeat-skipped` | `2026-08-13T17:30:33.579364+00:00` | deleted | deletion_only_no_context | the raw config only concerns skipped-heartbeat logging and has no user-facing interpretation |
-| `2025-10-ad-request-behavior-experiment` | `2026-08-12T19:53:47Z` | deleted | deletion_only_no_context | no prior evidence-backed interpretation or current exact consumer was available |
-| `2026-05-user-settings-redesign-4d` | `2026-08-12T18:25:00Z` | deleted | deletion_only_no_context | no prior evidence-backed interpretation or current exact consumer was available |
-| `2025-10-friendship-anniversary-gifting` | `2026-08-12T17:57:45Z` | deleted | deletion_only_no_context | no prior evidence-backed interpretation or current exact consumer was available |
-| `2026-03-boosting-settings-refresh` | `2026-08-12T13:41:34Z` | deleted | deletion_only_no_context | no prior evidence-backed interpretation or current exact consumer was available |
+| `2026-07-mkl-zen-cpu-dispatch-override` | `2026-08-15T19:15:18Z` | deleted | deletion_only_no_context | 정확한 실험 ID가 현재 번들에서 사라졌고 CPU dispatch를 사용자 화면이나 행동에 연결하는 소비 위치가 확인되지 않았습니다. |
+| `2026-08-guilds-bar-media-state-store` | `2026-08-17T21:25:29.653265+00:00` | added | internal_or_low_value | 길드 목록의 같은 음성·영상·화면 공유 표시 상태를 hook 또는 store에서 읽거나 둘을 shadow 비교하는 내부 데이터 소스 이전입니다. |
 
 ## 중요한 실험 상세 해석
 
-### 예약 메시지 작성·관리 (`2026-08-scheduled-messages`)
+### 데스크톱 채널 탭 (`2026-07-desktop-channel-tabs`)
 
-메시지를 미래 시각에 보내도록 예약하고, 예약 내역을 수정하거나 삭제할 수 있게 하는 실험입니다.
+여러 채널과 일부 화면을 탭으로 열고, 탭을 고정·고정 해제·닫거나 탭별 이동 기록을 유지하는 데스크톱 탐색 방식입니다.
 
-- 근거: The composer gate, schedule command, store, and create/fetch/update/delete actions form a complete current consumer path.
-- 확인 단서: Schedule Message, future send time, edit, delete, attachments
+- 근거: 현재 탭 저장소가 실험을 직접 읽고 같은 시점의 새 탭·고정·닫기 문자열과 UI 동작이 연결됩니다.
+- 확인 단서: ChannelTabsStore, Open in New Tab, Pin Tab, Close Tab
 
-### 지역별 영상·화면 공유 제한 (`2026-08-video-guard`)
+### Call of Duty Nitro 보상 배너 (`2026-08-call-of-duty-3pp-nagbar`)
 
-지역 제한이 적용될 때 카메라와 화면 공유를 차단하고 이유를 안내하는 실험입니다.
+Call of Duty: MW4 얼리 액세스 기간을 상단 배너로 알리고, Nitro 가입 여부에 따라 보상 카드 또는 가입 흐름으로 보냅니다.
 
-- 근거: Camera, screen-share, and connected-call paths read videoEnabled; current copy names a Brazilian government order.
-- 확인 단서: videoEnabled=false, VideoGuardBannerManager, Brazilian government order
+- 근거: 공지 저장소의 실험 판정, Nitro 상태별 배너 문구, Nitro Home 보상 카드 이동이 한 흐름으로 확인됩니다.
+- 확인 단서: COD_3PP_NAGBAR, August 21–25, Nitro Home reward card
 
-### 활동 패널 게임 서버 호스팅 (`2026-06-game-server-hosting-in-shop`)
+### Nitro 맞춤 혜택 표시 (`2026-06-ml-offer-creation-ui-upgrade`)
 
-지원 게임을 실행 중일 때 활동 패널에서 해당 게임의 서버 호스팅 요금제를 열 수 있게 합니다.
+Nitro 탭의 맞춤 혜택 배지를 그라데이션·강조형·빛나는 모양으로 나누고 말풍선이나 도움말 노출을 비교합니다.
 
-- 근거: The current activity panel calls the experiment helper and opens the Game Servers Shop tab for the running game.
-- 확인 단서: activity-panel, Game Servers Shop, running game, personalization consent
-
-### 호스팅 버튼 홍보 배지 (`2026-08-gsh-subs-activity-bar`)
-
-게임 서버 호스팅 버튼에 새 배지와 요금제 안내 코치마크를 붙이는 실험입니다.
-
-- 근거: The activity-panel component passes the config as marketingEnabled for the hosted-server badge and coachmark.
-- 확인 단서: Host a {gameName} game server, View plans, marketingEnabled
-
-### 채팅창 게임 초대 배너 (`2026-08-rich-presence-invite-banner`)
-
-함께 플레이할 수 있는 활동이 있을 때 채팅 입력창 위에서 채널 초대를 바로 보냅니다.
-
-- 근거: The ChannelTextAreaBars consumer renders the activity name, invite action, and dismissal state.
-- 확인 단서: Invite to Play, ChannelTextAreaBars, sendActivityInvite
-
-### 프로필 링크 미리보기 정리 (`2026-08-profile-embed-rendering`)
-
-프로필 링크만 보낸 메시지에서 원본 URL을 중복 표시하지 않고 미리보기에 집중합니다.
-
-- 근거: Markup post-processing filters /users/:id link nodes only for profile-link-only messages.
-- 확인 단서: /users/:id, MarkupPostProcessors, profile embed
-
-### 첨부 이미지 해상도 최적화 (`2026-07-attachment-image-ladder`)
-
-화면 크기에 가까운 단계형 해상도를 골라 첨부 이미지 다운로드 크기를 줄이는 실험입니다.
-
-- 근거: ImageLoaderUtils reads maxUpscale and minSnapDownDpr before selecting an attachment image bucket.
-- 확인 단서: maxUpscale=1.1, minSnapDownDpr=2, 128-4096 ladder
-
-### Quest bar Bounty 표시 (`2026-08-bounties-mobile-quest-bar`)
-
-Quest 전달 응답의 Bounty 형식을 버리지 않고 Quest bar 상태로 전달합니다.
-
-- 근거: QuestActionCreators filters BOUNTY creatives on this config before dispatch.
-- 확인 단서: QUEST_FETCH_QUEST_TO_DELIVER, BOUNTY, Quest bar state
-
-### 새 게임·앱 감지 목록 (`2026-06-minimal-detectable`)
-
-실행 중인 게임과 비게임 앱을 인식할 때 새 v1 감지 목록을 사용합니다.
-
-- 근거: Both game and non-game fetchers switch to v1 list files; content differences remain unknown.
-- 확인 단서: games-v1.json, non-games-v1.json, activity detection
+- 근거: 네 수정 행의 내부 참조는 달라졌지만 현재 Nitro 탭 소비와 사용자 비교안의 의미는 유지됩니다.
+- 확인 단서: NitroTabButton, badgeStyle, surface
 
 ## 실험에서 나타나지 않는 변화
 
-- 이번 처리 창의 API endpoint 변경 행은 0개였습니다.
+- API endpoint 변경은 2행이지만 두 이름이 같은 여름 2026 선물 프로모션 eligibility URL을 가리킵니다.
 
 | 영역 | 제품 변화 | 근거와 확신도 |
 |---|---|---|
-| 프로필 배지 공개 범위·순서 | 프로필에 공개하고 싶지 않은 배지를 숨기고, Nitro로 배지 순서를 바꾸는 안내와 드래그·접근성 문구가 추가됐습니다. | A coherent badge cluster covers visibility toggles, drag reorder, Nitro gating, and screen-reader position changes. (high) |
-| 연령 제한 서버 확인 | 지역 연령 기준 때문에 서버 접근이 제한될 때 나이를 확인하거나 잘못된 판정을 다시 확인하는 흐름이 추가됐습니다. | New strings include Age-Restricted Server, Confirm Age, a pre-join prompt, and a reconfirmation path. (high) |
-| 브라질 영상·화면 공유 제한 안내 | 영상과 화면 공유가 브라질 정부 명령으로 제한된다는 구체적인 안내 문구가 추가됐습니다. | Generic regional-unavailable copy is replaced with explicit Brazilian government-order wording. (high) |
-| 예약 메시지 사용자 흐름 | 예약 날짜와 시각을 확인하는 문구가 다듬어졌고, 현재 클라이언트에는 작성·목록·수정·삭제 흐름이 함께 연결돼 있습니다. | Scheduling confirmation copy changed in the window while current actions cover the full lifecycle. (high) |
-| 게임 서버 호스팅 활동 패널 | 실행 중인 게임에서 호스팅 서버를 만들고 요금제를 보는 활동 패널 안내가 추가됐습니다. | Strings and current component code align on a hosted-server button, coachmark, and Shop destination. (high) |
-| Rich Presence 채널 초대 | 현재 채널 사람들을 게임에 초대하는 입력창 배너와 닫은 뒤 더하기 버튼을 안내하는 문구가 추가됐습니다. | The invite-banner component and three same-window strings describe one coherent flow. (high) |
-| 프로필 공유·미리보기 | Share Profile 동작과 프로필 링크 미리보기 정리가 함께 나타났습니다. 공유 버튼 실험의 정확한 노출 조건은 아직 확인되지 않았습니다. | Profile-send code and Share Profile copy are present, while only the separate rendering experiment has a confirmed config consumer. (medium) |
-| 후원 콘텐츠 주제 제어 | 후원 콘텐츠 개인화와 표시 주제를 관리하고 Real Money Gaming 같은 주제를 숨길 수 있는 설정 문구가 추가됐습니다. | A complete preference cluster includes shown/hidden states, topics, policy guidance, and management actions. (high) |
-| 앱 영역 캡처·파일 첨부 | 앱의 특정 영역을 캡처해 파일로 붙이고, 크기·개수·누락 오류를 처리하는 흐름이 문자열로 구체화됐습니다. | A same-time cluster covers Capture Region, Attach Files, downloads, unavailable files, and size/count failures. (high) |
-| 성능 추적 캡처 | 30초 동안 성능 정보를 기록해 Downloads 폴더에 저장하고 지원 문의에 첨부하는 진단 흐름이 추가됐습니다. | Six strings cover starting, progress, completion, duration, storage location, and support-ticket use. (high) |
-| 선물 구매 5,000 Orbs 보상 | 특정 선물 구매를 완료하면 5,000 Orbs를 받고 Shop에서 쓸 수 있다는 보상 안내가 추가됐습니다. | Purchase-condition, reward, unlock, and Shop-spend strings form one flow. (high) |
-| Living Room 보기 기억·상태 활동 | 음성 채널 재입장 시 Living Room 또는 Grid의 마지막 보기를 기억하는 설정과 사용자 메모·상태 활동 문구가 추가됐습니다. | Remember my last view appears with note, posture, and cleared-state activity strings. (high) |
-| Server Hub 패널 관리 | Server Hub 편집 명칭이 구체화되고 활성 패널 수를 보여 주는 문구가 추가됐습니다. | Edit Hub is replaced by Edit Server Hub and a panel-count label appears. (high) |
-| 채널 생성 감사 로그 | 미디어·포럼·공지 채널이 만들어졌을 때 생성자와 대상 채널을 표시하는 감사 로그 문구가 추가됐습니다. | Three parallel audit-log strings cover media, forum, and announcement channel creation. (high) |
-| 프로필 배너·GIF 편집 | 프로필 배너를 편집하거나 제거하고 GIF 애니메이션 여부를 고르는 편집 동작이 추가됐습니다. | Edit Banner, Remove banner, and Animate GIF arrive in the same profile-editing window. (medium) |
+| 앱 제작 프로젝트 가져오기·내보내기 | 앱 제작 작업 공간에서 프로젝트를 압축 파일로 가져오거나 내보내고, 현재 파일 교체·지원 형식·크기 제한·실패 재시도를 안내하는 흐름이 추가됐습니다. | 같은 시점의 문자열이 Import, Export, Replace, archive 형식, 최대 크기, 가져온 파일 수를 하나의 흐름으로 설명합니다. (high) |
+| 앱 제작 진행 상태와 작업 개입 | 도우미 작업의 진행·완료·중단 상태와 체크리스트를 펼쳐 보고, 실행 중 생각을 추가하거나 현재 작업을 중단할 수 있는 문구가 추가됐습니다. | helper state, checklist progress, interrupt, add-a-thought 문자열이 작업 수명주기 전체를 구성합니다. (high) |
+| 앱 복제 | 다른 앱을 복제해 새 작업으로 시작하고, 원본 앱이 아직 작업 중이면 완료 뒤 다시 시도하도록 안내하는 흐름이 추가됐습니다. | Fork App, 복제 실패, 작업 중 복제 차단, 복제된 앱을 설명하고 맞춤화하는 시작 문구가 함께 나타납니다. (high) |
+| 외부 앱 자격증명 보안 입력 | 외부 플랫폼의 client ID와 secret을 채팅에 붙이지 않고 잠긴 입력 폼과 보관소에 저장하며 redirect URL을 안내하는 연결 흐름이 추가됐습니다. | 키 필요, 안전한 추가, client ID/secret, redirect URL, 저장 성공·실패 문구가 한 세트입니다. (high) |
+| 보호자 앱스토어 잠금 안내 | Apple 또는 Google Play의 보호자 통제로 Discord 접근이 꺼진 계정을 정책 위반 정지와 구분하고, 보호자에게 복원을 요청하도록 안내하는 화면이 추가됐습니다. | guardian lock 사유, 정책 위반 아님, 복원 요청, 안내 보기 문구와 app_store_parental_revocation 상태가 함께 추가됐습니다. (high) |
+| 프로필 커스텀 위젯 미리보기 | 사용자가 커스텀 프로필 위젯을 설계하고 미리 볼 수 있으며 실제 저장·게시에는 Nitro가 필요하다는 안내가 추가됐습니다. | Preview Mode: Custom Widget과 Nitro 저장·게시 조건이 같은 시점에 나타납니다. (high) |
+| 단계형 질문과 다음 작업 제안 | 여러 질문을 앞뒤로 이동하며 추천 답이나 자유 입력을 고르고, 작업이 끝난 뒤 다음에 할 일을 제안받는 UI 문구가 추가됐습니다. | index/total, 이전 질문, recommended, 자유 답변, What's next, Inspire me 문자열이 단계형 상호작용을 구성합니다. (high) |
+| 여름 2026 선물 프로모션 자격 확인 | 선물 프로모션 대상 여부를 확인하는 사용자별 API 경로와 클라이언트 자격 확인 로직이 추가됐습니다. 현재 번들에서는 해당 helper의 실제 호출부가 확인되지 않았습니다. | 두 API 행이 같은 eligibility URL을 가리키고 번들에 요청 로직이 있으나, exact promotion helper는 여전히 호출되지 않습니다. (medium) |
 
 ## unresolved 후보와 다음 확인 포인트
 
@@ -196,7 +110,7 @@ Quest 전달 응답의 Bounty 형식을 버리지 않고 Quest bar 상태로 전
 | `2026-07-shop-this-look` | Shop This Look and an item-unavailable purchase state are visible, but no exact experiment id or config consumer links that surface to this row | Trace the Shop this Look dismissible content to an exact experiment read before adding public analysis. |
 | `2026-07-quest-bar-secondary-cta` | showPlayInstantlyLabel remains defined, but no Quest bar component reads the experiment | Find a Quest bar component that reads the exported experiment before writing user-facing analysis. |
 | `2026-07-bounties-vertical-scroll` | vertical-scroll and auto-scroll settings remain registered, but the returned experiment object is not assigned or consumed | Find a Quest or Bounties component that reads the experiment result before writing public analysis. |
-| `2026-06-wysiwyg-user-profile-premium-try-it-out` | new Personal Widget Try it Out copy confirms a profile upsell surface, but no exact id or config consumer links that separate flow to this experiment | Find the profile try-out renderer and confirm that it reads this experiment before writing public analysis. |
+| `2026-06-wysiwyg-user-profile-premium-try-it-out` | 새 Custom Widget 미리보기와 Nitro 저장·게시 문구가 프로필 upsell 표면을 더 분명히 하지만, 정확한 실험 ID나 config consumer가 이 화면에 연결되지 않았습니다. | 커스텀 위젯 미리보기 renderer가 이 실험을 직접 읽는지 확인한 뒤 public analysis를 작성하세요. |
 | `2026-03-boost-to-unlock-mobile-coachmark` | the mobile GuildPowerupsManager reads showCoachmark only to decide whether Powerups data should be fetched; no visible coachmark renderer is linked to the result | Trace the mobile Powerups coachmark renderer and confirm that the fetched data plus this experiment controls visible exposure before writing public analysis. |
 | `2026-07-wishlist-direct-to-gifting` | wishlist and gifting flows exist, but no exact experiment match or variant consumer links them to this row | Find a wishlist item or gifting action that reads this experiment and distinguishes Variant 1 from Variant 2 before writing public analysis. |
 | `2026-06-guild-profile-server-tag` | server-tag state and profile copy exist, but no exact experiment match or config consumer connects this row to the visible guild profile | Trace guild-profile tag rendering to an exact experiment read or matching exported helper before writing public analysis. |
@@ -207,8 +121,8 @@ Quest 전달 응답의 Bounty 형식을 버리지 않고 Quest bar 상태로 전
 | `2026-06-hero-shelf-ad-tile` | the row suggests a visible advertising tile, but no exact experiment id, shelf component, route, or treatment consumer was found | Find a rendered shelf or advertising card that reads this experiment before writing public analysis. |
 | `2026-07-gdop-discovery` | no exact experiment id, config consumer, route, or visible discovery component was found | Find an exact experiment registration or discovery component that distinguishes Variant 0 from Variant 1. |
 | `2026-07-social-layer-storefront-spend-orbs-banner-copy` | time-limited Nitro and Orbs item copy confirms a storefront banner surface, but no exact experiment id or variant consumer links that copy to this row | Trace the social-layer storefront banner renderer to an exact experiment read and compare the two copy variants. |
-| `2026-07-call-of-duty-3pp-expired` | the exact experiment exposes a useConfig helper, but the current Nitro tab calls only the two marketing helpers and no expired-state component calls this helper | Find an expired-state component that directly reads this experiment before adding public analysis. |
-| `2026-07-cod-3pp` | the exact experiment exposes a useConfig helper, but no current caller uses the base Call of Duty helper; only the two sibling marketing helpers are called by the Nitro tab | Find a Call of Duty provider or reward entrypoint that calls the base experiment helper before writing public analysis. |
+| `2026-07-call-of-duty-3pp-expired` | 새 Call of Duty nagbar는 nagbar 실험과 non-sub marketing gate를 직접 읽지만, expired helper는 현재 배너·보상 카드에서 호출되지 않습니다. | 만료 상태 화면이 expired helper를 직접 읽는 호출 경로를 찾은 뒤 public analysis를 작성하세요. |
+| `2026-07-cod-3pp` | 새 Call of Duty nagbar와 Nitro 탭은 nagbar 및 marketing helper를 사용하지만, base experiment helper를 호출하는 현재 소비 위치는 없습니다. | Call of Duty 보상 진입점이 base helper를 직접 읽는 경로를 찾은 뒤 public analysis를 작성하세요. |
 | `2026-07-wishlist-show-owned-items-last` | wishlist and gifting surfaces exist, but no exact experiment id or owned-item sorting consumer was found | Find the wishlist item sorter and confirm that it reads this experiment before moving owned items to the end. |
 | `2026-08-soundboard-desktop-nux` | the current strings now include the desktop Soundboard introduction in Korean, but no exact experiment id or config read ties the NUX exposure to this row | Trace the Soundboard NUX renderer to an exact experiment read before adding public analysis. |
 | `2026-07-game-mentions-v2-mobile` | the exact mobile experiment remains registration-only; its returned config is not assigned or read by the mobile autocomplete path | Find the mobile game-mention autocomplete component that reads this experiment before writing public analysis. |
@@ -216,26 +130,27 @@ Quest 전달 응답의 Bounty 형식을 버리지 않고 Quest bar 상태로 전
 | `2026-07-plan-select-ui-redesign` | yearly-switch copy was deleted in the same window, but no current exact experiment id or plan-selection variant consumer was found | Find a plan-selection screen that reads this experiment and compare Variant 0 with Variant 1 before writing public analysis. |
 | `2026-08-hide-gift-shop-upsell` | gift and Shop purchase surfaces remain present, but no current exact experiment id or consumer that hides the upsell was found | Trace the gifting checkout or Shop upsell renderer to an exact experiment read before describing what is hidden. |
 | `2026-07-custom-app-store-overlay` | the exact experiment is registered beside the app-store overlay feature gate, but its returned config is not assigned, exported, or read by a visible overlay surface | Find an overlay component that reads this exact experiment before describing how the custom app-store overlay differs from the existing feature gate. |
-| `2026-08-premium-gifting-gogo-promotion` | the exact experiment is read by an exported free-SKU-step helper, but no current module calls that helper; active imports use unrelated gradient and reminder helpers | Find a gifting checkout component that calls the free-SKU-step helper and confirm how the enabled path changes selection before writing public analysis. |
-| `2026-08-profile-embed-share-button` | Share Profile copy and app-directory profile sending code exist, but the exact experiment id and a config consumer are absent from the current bundle | Trace the Share Profile button renderer to an exact experiment read before describing its visibility or placement. |
+| `2026-08-premium-gifting-gogo-promotion` | 정확한 실험은 free-SKU 단계 helper에서 읽히고 새 eligibility endpoint와 요청 로직도 추가됐지만, 현재 번들에서 그 helper나 자격 확인 hook을 호출하는 화면은 없습니다. | 선물 결제 화면이 free-SKU helper 또는 새 eligibility hook을 호출하고 enabled 상태에서 단계가 어떻게 달라지는지 확인하세요. |
+| `2026-08-profile-embed-share-button` | 프로필 공유 copy와 전송 흐름은 남아 있지만 현재 번들에 정확한 실험 ID와 config consumer가 없습니다. | Share Profile 버튼 renderer가 정확한 실험을 읽는 경로를 찾은 뒤 노출 조건이나 배치를 설명하세요. |
 
 ## 검증 및 커밋/푸시 결과
 
 - json_validity: passed
 - report_shape: passed
-- history_public_parity: passed (194 rows)
+- history_public_parity: passed (200 Codex experiment rows)
 - paired_language_analysis: passed
 - unresolved_required_fields: passed (42 candidates)
 - forbidden_fallback_phrase_search: passed
-- tracked_public_content_check: passed (scoped public paths; reviewed product-metadata allowlist only)
+- tracked_public_content_check: passed (2 reviewed allowlisted product-metadata findings)
+- full_checkout_security_scan: reviewed (5 local-only findings: ignored data/history.json and three pre-existing .DS_Store files; none staged)
 - report_pointer_equality: passed
 - repository_tests: passed (12 tests)
 - git_diff_check: passed
-- notes: JSON and report contracts, 194-row history/public interpretation parity, bilingual pairing and English purity, 42 unresolved records, fallback phrases, report pointers, 12 repository tests, scoped public-path security scanning, and git diff checks passed. The required full-checkout scan reported only the intentionally ignored local data/history.json and pre-existing .DS_Store files; none is staged or published. No parser or application code changed.
-- data_commit: e66d998b44a6076322d3c8fea97a73dfc98b888c
-- report_publish_commit: recorded by this follow-up metadata commit
-- pushed: true
-- publish_status: passed (e66d998b44a6 pushed to origin/main; final metadata recorded by follow-up commit)
+- notes: JSON/report contracts, exact private/public/web parity, 200 paired Korean/English experiment interpretations, 42 unresolved records, fallback search, report pointers, 12 repository tests, scoped publication security scan, and git diff checks passed. The required full-checkout scan reported only ignored data/history.json and three pre-existing .DS_Store files; none is staged or published. No parser or application code changed.
+- data_commit: pending
+- report_publish_commit: pending
+- pushed: false
+- publish_status: pending
 
 ## Security/privacy impact
 
