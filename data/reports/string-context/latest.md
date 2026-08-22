@@ -1,49 +1,54 @@
-# Discord string context report — 2026-08-19
+# Discord string context report — 2026-08-22
 
-- Generated at: 2026-08-19T00:13:28.881209Z
-- Period: 2026-08-16T03:05:35Z to 2026-08-18T23:03:56Z
-- Build hash: 200bec0c552d4e992bf4fe2a97b7ed464a3fc58b
-- Annotated: 80 rows across 11 clusters
-- Deferred: 1634 rows
+- Generated at: 2026-08-22T00:17:34.955233Z
+- Period: 2026-08-19T00:27:58.300240+00:00 to 2026-08-22T00:00:39.895662+00:00
+- Build hash: 76e8f9a95ac216a0e744d44762d90a9d2fe3f0f5
+- Annotated: 80 rows across 15 clusters
+- Deferred: 1759 rows
 - Search Console: not used
 - Public Google search: not used; current public product evidence was sufficient
 
 ## Outcome
 
-This run annotates 80 of 142 new history rows. The explanations cover app-project next-step prompts, import and export, Channel Tabs, app forking, queued or interrupted work, Compacting, passkey sign-in, guardian app-store access locks, and locked-form external-app credentials.
+This run annotates 80 of 205 new history rows. The explanations cover Conjuring MCP external-tool links, app-project version restore and settings, shared projects, age confirmation, gift-purchase Orbs, Korean Channel Tabs and Auto Clips, Custom Widgets, model tuning, Group DM cleanup, regional video restrictions, and age-restricted server access.
 
 ## Clusters
 
 | Cluster | Rows | Confidence | Meaning |
 |---|---:|---|---|
-| App-project next-step suggestions | 5 | high | Buttons that suggest a next request or idea inside Discord's app-project creation conversation. |
-| App-project import, size limits, and replacement | 19 | high | Copy for importing an archive into a Discord app project, replacing current files, and reporting size or import failures. |
-| App-project export and downloadable copy | 5 | high | Copy for packaging a Discord app project and producing a downloadable copy. |
-| Channel Tabs navigation and pinning | 8 | high | Navigation copy for opening Discord channels in tabs and creating, pinning, unpinning, or closing those tabs. |
-| Fork App project copying | 5 | high | Copy for making a new Discord app project from an existing app through Fork App. |
-| Adding or interrupting app-project work | 6 | high | Status and controls for adding a new request to ongoing Discord app-project work or interrupting that work. |
-| Compacting app-project conversation context | 2 | medium | A status that likely means Discord is condensing app-project conversation context so the work can continue. |
-| Passkey sign-in option | 3 | high | An alternative on Discord's sign-in screen for using a registered passkey instead of the password flow. |
-| Guardian app-store parental-control lock | 12 | high | An account-access notice saying a guardian disabled Discord through Apple or Google Play parental controls. |
-| External-app credentials for an app project | 13 | high | Setup copy for connecting a Discord app project to an external platform with a client ID, secret, and redirect URLs through a separate locked form. |
-| App credential save success and failure | 2 | high | Result copy saying external-platform credentials for a Discord app project were saved or need to be checked and retried. |
+| Conjuring MCP external-tool link | 15 | high | Copy for the temporary app link and the renamed Conjuring MCP surface that connects a Discord app project to an external coding tool. |
+| App-project version history and restore | 12 | high | Version History copy for viewing saved Discord app-project versions and restoring one, including loading, confirmation, success, and failure states. |
+| Required app settings | 6 | high | App Settings copy that asks for project-specific configuration before a Discord app can run. |
+| App setting save and secret fields | 5 | high | Success, failure, and privacy copy for saving Discord app settings, including values marked as secret. |
+| Shared project visibility and editing | 5 | high | Copy for server-shared app projects, including separate shared lists, visibility controls, and Edit App. |
+| Age confirmation in another window | 6 | high | Discord age-group confirmation copy for age-restricted content and a verification flow continuing in another window. |
+| Orbs reward for a gift purchase | 5 | high | Purchase-offer copy offering an Orbs reward when the displayed Discord gift purchase is completed. |
+| Channel Tabs Korean navigation labels | 8 | high | Korean navigation labels for opening Discord channels in tabs and creating, pinning, unpinning, or closing those tabs. |
+| Auto Clips Korean settings and discovery | 6 | high | Korean settings and discovery copy for enabling Clips and Auto Clips and automatically capturing gaming moments. |
+| Custom Widget preview and name editor | 3 | high | Profile Custom Widget copy for designing and previewing a widget, naming it, and explaining that saving and publishing require Nitro. |
+| Tune models for app-project work | 1 | medium | A likely app-project setting label for adjusting model and thinking options in Discord's creation conversation. |
+| Inactive Group DM cleanup result | 1 | high | A Korean completion result showing how many inactive Group DMs Discord finished leaving. |
+| Conjure and follow-up project actions | 3 | high | Action labels for starting, confirming, and continuing Discord app-project work through the Conjure, Go for it, and What's next? controls. |
+| Brazil video and screen-share restriction | 2 | high | Korean policy notices saying Discord video or screen sharing is disabled in the current region under a Brazilian government order. |
+| Regional age-restricted server access | 2 | high | Korean notices requesting age confirmation before joining a regionally age-restricted Discord server or reporting a restricted-age result. |
 
 ## Representative strings
 
-- What could I do next?, Inspire me, and Ask for offer follow-up prompts for an app project.
-- Import, Replace, archive-size messages, and Export distinguish project file replacement from producing a downloadable copy.
-- Channel tabs adds new-tab, pin, unpin, close, and tab-action navigation labels.
-- Fork App makes a project copy and asks users to wait if the source app is still being worked on.
-- Account locked by guardian explicitly points to Apple or Google Play parental controls rather than a Discord policy violation.
-- The credential flow tells users to register redirect URLs and enter developer credentials only through the locked form, never the project chat.
+- Conjuring MCP replaces Build with your tools and includes a 24-hour external-tool app link plus refresh and retry states.
+- Version History explains that restoring an earlier app version keeps the current work in history and provides load and restore failure guidance.
+- App Settings distinguishes required configuration, secret-marked locked inputs, save results, and a rebuild before changes take effect.
+- Confirm your age group, regional age-restricted server notices, and Brazil video restrictions explain distinct account-safety and policy surfaces.
+- Gift checkout copy offers an Orbs reward for the displayed purchase, while Korean Channel Tabs and Auto Clips rows complete evidence-matched localizations.
+- Preview Mode: Custom Widget permits design and preview but says Nitro is required to save and publish.
 
 ## Deferred highlights
 
-- 1572 prior rows and 62 new-window rows remain deferred.
-- Generic Close, Refresh, Done, Thinking, Screenshot, and count placeholders remain low-context even though the surrounding app-project surface is known.
-- A helper is at work, checklist/progress states, and other lower-priority builder statuses remain for the next bounded run.
-- APP_STORE_PARENTAL_REVOCATION remains an internal state identifier; the user-facing guardian lock and recovery copy was annotated instead.
-- Deletion records remain history only and do not prove rollout, rollback, replacement, or removal.
+- 1634 prior rows and 125 new-window rows remain deferred.
+- Deleted rows remain history only and do not prove rollout, rollback, replacement, or removal.
+- Generic Back, Next, Refresh, Files, Photos, Bot, Settings, Secrets, Loading, Something else, and duration placeholders remain low-context unless a more specific consumer gives them independent search value.
+- Malformed localization-hook rows remain deferred until clean user-facing extraction values appear.
+- Game-server hosting and developer-appeal labels still lack a confirmed provider, purchase route, policy scope, or submission path.
+- Lower-priority app-builder task, question, upload, timing, and helper states plus remaining Korean localizations stay queued for a later bounded pass.
 
 ## latest_changes.json
 
@@ -54,15 +59,16 @@ The current string_changes maps are empty. The existing payload was preserved by
 Status: passed
 
 - required JSON parsing: passed
-- 80 selected analysis-only row changes across 64 identities: passed
-- 54,686-row source/history/web full parity: passed
-- 142-row ignored-history synchronization: passed
+- 80 selected analysis-only row changes across 78 identities: passed
+- 54,891-row source/web core parity before publish: passed
+- 54,891-row private/ignored/web full parity after synchronization: passed
+- 193-row ignored-history synchronization: passed
 - paired Korean and English required fields: passed
 - English-language purity: passed
 - scoped private-path, credential-value, SEO, and overclaim scan: passed
 - unchanged empty latest string payload: passed
 - dated/latest report pointer parity: passed
-- compact tracked web JSON: passed
+- compact tracked web JSON and four-space latest payload: passed
 - private-runner fixed-path candidate scan and staged digest attestation: passed
 - public security scan: passed
 - public unit tests: passed
@@ -73,7 +79,7 @@ Status: passed
 
 ## Commits
 
-- 485defbc Add August 19 string context interpretations (pushed)
+- db4024d8 Add August 22 string context interpretations (pushed)
 
 ## Security/privacy impact
 
