@@ -1,1212 +1,1243 @@
 {
-  "generated_at": "2026-08-22T00:24:06.593356Z",
+  "generated_at": "2026-08-25T00:18:28.245368Z",
   "period": {
-    "start": "2026-08-19T00:27:58.300240+00:00",
-    "end": "2026-08-22T00:00:39.895662+00:00",
-    "source_cutoff": "2026-08-18T23:03:56Z",
-    "timezone_note": "Run date is 2026-08-22 KST. The primary source contains 205 rows after the previous cutoff; 80 were selected and 125 were deferred in this bounded run. A concurrent Canary update advanced the final build without adding string rows, so the processing period and selection are unchanged."
+    "start": "2026-08-22T02:35:38Z",
+    "end": "2026-08-24T23:50:30Z",
+    "source_cutoff": "2026-08-22T00:00:39.895662+00:00",
+    "timezone_note": "Run date is 2026-08-25 KST. The primary source contains 85 rows after the previous cutoff; 68 new-window rows were selected, 17 were deferred, and 12 evidence-matched carry-forward rows were promoted within the 80-row cap."
   },
-  "build_hash": "e98d9d6192d91c05de994887b77b2c7890641fee",
+  "build_hash": "03e1f59d2cea931488f7bf524f8c36af956fe4b1",
   "counts": {
-    "clusters": 15,
+    "clusters": 17,
     "annotated_strings": 80,
     "newly_annotated_strings": 80,
     "refreshed_analysis_strings": 0,
     "annotated_file_rows": 160,
-    "deferred": 1759,
-    "new_history_rows_after_cutoff": 205,
-    "new_window_annotated_strings": 80,
-    "carry_forward_annotated_strings": 0,
-    "promoted_deferred_strings": 0,
+    "deferred": 1764,
+    "new_history_rows_after_cutoff": 85,
+    "new_window_annotated_strings": 68,
+    "carry_forward_annotated_strings": 12,
+    "promoted_deferred_strings": 12,
     "restored_public_annotations": 0,
-    "latest_changes_string_context_keys": 0,
+    "latest_changes_string_context_keys": 1,
     "history_rows_updated": 80,
-    "history_rows_imported_after_cutoff": 193,
+    "history_rows_imported_after_cutoff": 82,
     "history_build_header_synchronized": true,
-    "web_en_rows_updated": 59,
-    "web_ko_rows_updated": 21,
-    "selected_added_rows": 69,
-    "selected_modified_rows": 11,
+    "web_en_rows_updated": 70,
+    "web_ko_rows_updated": 10,
+    "selected_added_rows": 75,
+    "selected_modified_rows": 5,
     "selected_deleted_rows": 0,
-    "carry_forward_deferred": 1634,
-    "new_window_deferred": 125,
-    "total_annotated_history_rows_after_run": 1319,
-    "total_unique_annotated_identities_after_run": 1226,
-    "selected_unique_identity_count": 78
+    "carry_forward_deferred": 1747,
+    "new_window_deferred": 17,
+    "total_annotated_history_rows_after_run": 1399,
+    "total_unique_annotated_identities_after_run": 1299,
+    "selected_unique_identity_count": 73,
+    "selected_unique_key_count": 61
   },
   "clusters": [
     {
-      "id": "project-mcp-external-tool-link",
-      "title": "Conjuring MCP external-tool link",
+      "id": "profile-widget-editor",
+      "title": "Profile Widget image editing and discovery",
       "keys": [
-        "1Ew5/j",
-        "3qelzD",
-        "7xdKYd",
-        "DRgXyU",
-        "JeM47J",
-        "QJKw6N",
-        "bsDgiq",
-        "c3R8Tx",
-        "dZxnCn",
-        "jKNAzJ",
-        "lTtxBT",
-        "oWzC0r",
-        "xMOS+Z"
+        "KKGxNt",
+        "KOUwKV",
+        "RWkUzH",
+        "dh0LD5",
+        "je0LTI"
       ],
       "intent_type": "feature_or_setting_explanation",
       "confidence": "high",
       "related_terms": [
-        "Conjuring MCP",
-        "app link",
-        "external coding tool",
-        "Refresh link",
-        "24 hours",
-        "Your Projects"
+        "Profile Widgets",
+        "Personal Widget",
+        "Edit Image",
+        "Reposition Image",
+        "View Widget",
+        "Nitro"
       ],
-      "source_context": "현재 Canary 앱 제작 locale 묶음에 Conjuring MCP, Your app’s link, 24시간 유효 안내, 링크 새로고침 경고, 외부 도구 작업·미리보기·게시 설명과 오류 상태가 함께 있습니다.",
-      "summary": "Discord 앱 프로젝트를 외부 코딩 도구와 연결하는 임시 앱 링크와 ‘Conjuring MCP’ 영역의 문구입니다.",
-      "summary_en": "Copy for the temporary app link and the renamed Conjuring MCP surface that connects a Discord app project to an external coding tool.",
-      "annotated_count": 15
-    },
-    {
-      "id": "project-version-history-restore",
-      "title": "App-project version history and restore",
-      "keys": [
-        "+sRK16",
-        "TOmYPT",
-        "aFffp2",
-        "jAWwzi",
-        "k2JBj5",
-        "mSJn+K",
-        "pGFXZ0",
-        "q6iZ84",
-        "qOUOPE",
-        "u8g2Od"
-      ],
-      "intent_type": "error_or_blocked_action",
-      "confidence": "high",
-      "related_terms": [
-        "Version History",
-        "Restore",
-        "saved versions",
-        "restore failed",
-        "current work",
-        "Your Projects"
-      ],
-      "source_context": "현재 Canary의 동일 앱 제작 locale 묶음에 Version History, No saved versions yet, 로드 실패, Restore 확인, 현재 작업 보존, 진행·성공·실패 문구가 연속해서 확인됩니다.",
-      "summary": "Discord 앱 프로젝트의 저장된 버전을 열고 이전 버전으로 복원하는 Version History 흐름과 성공·실패 상태입니다.",
-      "summary_en": "Version History copy for viewing saved Discord app-project versions and restoring one, including loading, confirmation, success, and failure states.",
-      "annotated_count": 12
-    },
-    {
-      "id": "project-app-settings-required",
-      "title": "Required app settings",
-      "keys": [
-        "KO2xN+",
-        "URnN4B",
-        "V+DBhs",
-        "Z0KiSp",
-        "gTMvzD",
-        "wgDhiQ"
-      ],
-      "intent_type": "feature_or_setting_explanation",
-      "confidence": "high",
-      "related_terms": [
-        "App Settings",
-        "Settings needed",
-        "Open settings",
-        "Save settings",
-        "app project",
-        "rebuild"
-      ],
-      "source_context": "현재 Canary 앱 제작 locale 묶음에 Settings needed, 설정 선택 필요, App Settings, Open settings, 설정 없음, 저장 후 rebuild 안내가 함께 있습니다.",
-      "summary": "Discord 앱 프로젝트가 동작하기 전에 필요한 설정을 열고 선택하도록 안내하는 App Settings 문구입니다.",
-      "summary_en": "App Settings copy that asks for project-specific configuration before a Discord app can run.",
-      "annotated_count": 6
-    },
-    {
-      "id": "project-settings-secret-save",
-      "title": "App setting save and secret fields",
-      "keys": [
-        "Hl+eu7",
-        "Tuz9vw",
-        "gqJFu0",
-        "n02OEo",
-        "xPxvYa"
-      ],
-      "intent_type": "error_or_blocked_action",
-      "confidence": "high",
-      "related_terms": [
-        "Settings saved",
-        "Save settings",
-        "secret",
-        "locked vault",
-        "rebuild",
-        "try again"
-      ],
-      "source_context": "현재 Canary locale에 locked vault·chat 비노출 안내, Save settings, Settings saved, 저장 실패와 확인·재시도, rebuild 문구가 함께 있습니다.",
-      "summary": "Discord 앱 설정을 저장하고, secret으로 표시된 값을 별도 잠금 영역에서 다룬다고 안내하는 성공·실패 문구입니다.",
-      "summary_en": "Success, failure, and privacy copy for saving Discord app settings, including values marked as secret.",
+      "source_context": "현재 Canary의 같은 Profile Widgets locale 묶음에 이미지 추가·교체·재배치, View Widget, Personal Widget, Nitro 사용자 지정 안내가 함께 확인됩니다.",
+      "summary": "Discord 프로필 위젯에서 이미지를 바꾸거나 위치를 조정하고, 완성된 위젯을 보는 편집·발견 문구입니다.",
+      "summary_en": "Profile Widget copy for changing or repositioning an image, viewing the widget, and discovering custom widget design with Nitro.",
       "annotated_count": 5
     },
     {
-      "id": "shared-project-visibility",
-      "title": "Shared project visibility and editing",
+      "id": "app-project-tasks",
+      "title": "App-project task checklist label",
       "keys": [
-        "1KEhDu",
-        "Hn/5vP",
-        "NXfIfj",
-        "XC0HHn",
-        "jrCnUc"
-      ],
-      "intent_type": "server_or_permission_notice",
-      "confidence": "high",
-      "related_terms": [
-        "Your shared projects",
-        "Make public",
-        "Make private",
-        "Edit App",
-        "server",
-        "project visibility"
-      ],
-      "source_context": "현재 Canary 앱 제작 locale 묶음에 두 shared-project 목록, Make public, Make private, Edit App이 같은 시점에 추가되었습니다.",
-      "summary": "서버에서 공유받은 앱 프로젝트와 자신의 공유 프로젝트를 보고, 공개·비공개 상태를 바꾸거나 앱을 편집하는 문구입니다.",
-      "summary_en": "Copy for server-shared app projects, including separate shared lists, visibility controls, and Edit App.",
-      "annotated_count": 5
-    },
-    {
-      "id": "age-confirmation-window",
-      "title": "Age confirmation in another window",
-      "keys": [
-        "+Ft5ch",
-        "/kgWIg",
-        "MLPgsX",
-        "VcZF1q"
-      ],
-      "intent_type": "account_or_safety_notice",
-      "confidence": "high",
-      "related_terms": [
-        "Confirm your age group",
-        "adult 18+",
-        "age-restricted content",
-        "trusted providers",
-        "another window",
-        "verification method"
-      ],
-      "source_context": "같은 처리 창에 Confirm your age group, 성인(18+) 접근 설명, how to confirm·trusted providers 링크와 ‘다른 창에서 확인 중’ 안내가 함께 추가되었습니다.",
-      "summary": "연령 제한 콘텐츠와 설정에 접근하기 위한 연령대 확인을 다른 창에서 계속하도록 안내하는 Discord 문구입니다.",
-      "summary_en": "Discord age-group confirmation copy for age-restricted content and a verification flow continuing in another window.",
-      "annotated_count": 6
-    },
-    {
-      "id": "gift-purchase-orbs",
-      "title": "Orbs reward for a gift purchase",
-      "keys": [
-        "A/KOOc",
-        "Ev7DO6",
-        "P+DDLh",
-        "dOZh6X",
-        "vXqqUc"
-      ],
-      "intent_type": "quest_or_reward_status",
-      "confidence": "high",
-      "related_terms": [
-        "Orbs",
-        "5,000 Orbs",
-        "gift purchase",
-        "Get Orbs",
-        "Learn More",
-        "reward offer"
-      ],
-      "source_context": "같은 처리 창의 영어·한국어 문자열에 Get Orbs, 선물 구매 완료 조건, 5,000 Orbs와 Learn More가 함께 추가되었습니다.",
-      "summary": "Discord 선물 구매를 완료하면 Orbs 보상을 받을 수 있다고 표시하는 구매 보너스 문구입니다.",
-      "summary_en": "Purchase-offer copy offering an Orbs reward when the displayed Discord gift purchase is completed.",
-      "annotated_count": 5
-    },
-    {
-      "id": "channel-tabs-korean",
-      "title": "Channel Tabs Korean navigation labels",
-      "keys": [
-        "5Qo0S6",
-        "A/PzIa",
-        "Aiucjd",
-        "GR7NIF",
-        "In6PEK",
-        "LvKSA8",
-        "dd5Eyn",
-        "es0PkU"
-      ],
-      "intent_type": "empty_state_or_navigation",
-      "confidence": "high",
-      "related_terms": [
-        "Channel tabs",
-        "New Tab",
-        "Open in New Tab",
-        "Pin Tab",
-        "Unpin Tab",
-        "Tab actions"
-      ],
-      "source_context": "현재 한국어 locale에 영어 분석과 동일한 여덟 key의 채널 탭·열기·고정·해제·닫기 문구가 함께 추가되었습니다.",
-      "summary": "Discord 채널을 탭으로 열고 새 탭을 만들거나 탭을 고정·해제·닫는 Channel Tabs의 한국어 탐색 문구입니다.",
-      "summary_en": "Korean navigation labels for opening Discord channels in tabs and creating, pinning, unpinning, or closing those tabs.",
-      "annotated_count": 8
-    },
-    {
-      "id": "auto-clips-korean",
-      "title": "Auto Clips Korean settings and discovery",
-      "keys": [
-        "6AXirz",
-        "DpZqVj",
-        "GqojUr",
-        "oaIXoz",
-        "owG+AO",
-        "peZtJo"
+        "qCRC6c"
       ],
       "intent_type": "feature_or_setting_explanation",
       "confidence": "high",
       "related_terms": [
-        "Auto Clips",
-        "Clips",
-        "automatic capture",
-        "gaming moments",
-        "Clips settings",
-        "Learn more"
+        "Tasks",
+        "Checklist",
+        "Working on this now",
+        "Still to come",
+        "Done",
+        "Conjuring"
       ],
-      "source_context": "현재 한국어 locale에 기존 영어 분석과 같은 Auto Clips 활성화·소개 key들이 추가됐고, 자동 생성 클립 안내 한 건이 더 짧은 문장으로 수정되었습니다.",
-      "summary": "Clips와 Auto Clips를 함께 또는 별도로 켜고 게임 플레이 순간을 자동 캡처하는 기능의 한국어 설정·소개 문구입니다.",
-      "summary_en": "Korean settings and discovery copy for enabling Clips and Auto Clips and automatically capturing gaming moments.",
-      "annotated_count": 6
+      "source_context": "현재 Canary 앱 제작 locale에서 Tasks가 Checklist, 완료 수, Working on this now, Still to come과 나란히 확인됩니다.",
+      "summary": "Discord 앱 제작 대화에서 현재 작업과 남은 일을 묶어 보여 주는 Tasks 체크리스트 제목입니다.",
+      "summary_en": "The Tasks heading for the checklist of current and remaining work in a Discord app-building conversation.",
+      "annotated_count": 1
     },
     {
-      "id": "custom-widget-preview-editor",
-      "title": "Custom Widget preview and name editor",
+      "id": "app-project-compacting",
+      "title": "App-project conversation compacting",
       "keys": [
-        "55tM3t",
-        "WOPVdz",
-        "fjSaAm"
-      ],
-      "intent_type": "feature_or_setting_explanation",
-      "confidence": "high",
-      "related_terms": [
-        "Preview Mode: Custom Widget",
-        "Add Widget Name",
-        "Custom Widget",
-        "Nitro",
-        "save",
-        "publish"
-      ],
-      "source_context": "현재 프로필 위젯 locale에 Preview Mode: Custom Widget, Nitro 저장·게시 조건, Header→Add Widget Name 수정과 Add Header가 함께 확인됩니다.",
-      "summary": "Discord 프로필 Custom Widget을 설계·미리보기하고 위젯 이름을 지정하는 편집 문구이며, 실제 저장·게시에는 Nitro가 필요하다고 안내합니다.",
-      "summary_en": "Profile Custom Widget copy for designing and previewing a widget, naming it, and explaining that saving and publishing require Nitro.",
-      "annotated_count": 3
-    },
-    {
-      "id": "project-tune-models",
-      "title": "Tune models for app-project work",
-      "keys": [
-        "COVYeS"
+        "Tj6b30"
       ],
       "intent_type": "feature_or_setting_explanation",
       "confidence": "medium",
       "related_terms": [
-        "Tune models",
-        "Model settings",
-        "Model",
-        "Thinking effort",
-        "next message",
-        "app project"
+        "Compacting",
+        "app-project chat",
+        "conversation context",
+        "Tasks",
+        "Conjuring",
+        "Your Projects"
       ],
-      "source_context": "현재 Canary 앱 제작 locale에서 Model settings→Tune models 수정과 Model, Thinking effort, orchestrator·implementation 라벨, 다음 메시지 적용 안내가 함께 확인됩니다.",
-      "summary": "Discord 앱 제작 대화에서 model과 thinking 관련 옵션을 조정하는 Tune models 설정 라벨로 보입니다.",
-      "summary_en": "A likely app-project setting label for adjusting model and thinking options in Discord's creation conversation.",
+      "source_context": "현재 Canary 앱 제작 locale에 Compacting이 Tasks, Thinking, 세션 사용량 문구와 함께 있고, 별도 Export 묶음에는 Packaging 상태가 사용됩니다.",
+      "summary": "Discord 앱 제작 대화가 계속 작업할 수 있도록 이전 대화 맥락을 정리하는 중으로 보이는 Compacting 상태 문구입니다.",
+      "summary_en": "A status that likely means Discord is condensing app-project conversation context so the work can continue.",
       "annotated_count": 1
     },
     {
-      "id": "inactive-group-dm-result-korean",
-      "title": "Inactive Group DM cleanup result",
+      "id": "app-project-export-package",
+      "title": "App-project export packaging and errors",
       "keys": [
-        "b2r81u"
+        "G2GqyP",
+        "u9TapG",
+        "uB40Hz",
+        "wCq2jC"
+      ],
+      "intent_type": "error_or_blocked_action",
+      "confidence": "high",
+      "related_terms": [
+        "Export",
+        "Packaging",
+        "download",
+        "project copy",
+        "current work",
+        "try again"
+      ],
+      "source_context": "현재 Canary 앱 제작 locale에서 Export와 다운로드 사본 요청, 작업 완료 대기, 빈 앱 차단, Packaging 진행, 패키징 실패가 한 묶음으로 확인됩니다.",
+      "summary": "Discord 앱 프로젝트를 다운로드 가능한 사본으로 패키징하는 Export의 진행·차단·실패 문구입니다.",
+      "summary_en": "Progress, blocked-state, and failure copy for packaging a Discord app project into a downloadable Export.",
+      "annotated_count": 8
+    },
+    {
+      "id": "app-template-gallery",
+      "title": "Conjuring app templates and starter gallery",
+      "keys": [
+        "+aBXyx",
+        "+abXa8",
+        "/SUK82",
+        "3gSfUa",
+        "9D9L0S",
+        "BLDsiz",
+        "BTNdyX",
+        "ER1uQ4",
+        "FYK2xQ",
+        "OZYPMR",
+        "jK1PL5"
       ],
       "intent_type": "feature_or_setting_explanation",
       "confidence": "high",
       "related_terms": [
-        "Clean Up Inactive Group DMs",
-        "Leave Group DMs Silently",
-        "inactive",
-        "Group DM count",
-        "cleanup result"
+        "Build from scratch",
+        "Import a template",
+        "Collaborative Whiteboard",
+        "Feature Showcase",
+        "Conjuring",
+        "app template"
       ],
-      "source_context": "동일 key의 기존 영어·한국어 분석이 비활성 Group DM 정리 완료 수량과 연결되며, 현재 행은 한국어 ‘나감’을 ‘나갔습니다’로 수정했습니다.",
-      "summary": "비활성 그룹 DM 일괄 정리로 실제 나간 대화 수를 보여 주는 한국어 완료 결과입니다.",
-      "summary_en": "A Korean completion result showing how many inactive Group DMs Discord finished leaving.",
-      "annotated_count": 1
+      "source_context": "현재 Canary의 같은 Conjuring locale 묶음에 Build from scratch, Import a template, 템플릿 시작 문구와 Whiteboard·Feature Showcase 설명이 연속해서 확인됩니다.",
+      "summary": "Discord의 Conjuring 앱 제작을 빈 프로젝트나 예제 템플릿에서 시작하는 스타터 갤러리 문구입니다.",
+      "summary_en": "Starter-gallery copy for beginning a Discord Conjuring app from scratch or from an example template.",
+      "annotated_count": 22
     },
     {
-      "id": "project-conjure-actions",
-      "title": "Conjure and follow-up project actions",
+      "id": "conjuring-preview-control",
+      "title": "Conjuring app-preview control state",
       "keys": [
-        "DAvYsi",
-        "Jj8Ftb",
-        "Xmvb23"
+        "dIE9zO",
+        "ivvYHP"
       ],
       "intent_type": "feature_or_setting_explanation",
       "confidence": "high",
       "related_terms": [
-        "Conjure",
-        "Create",
-        "Go for it",
-        "What's next",
-        "Your Projects",
-        "app builder"
+        "Controlling",
+        "app preview",
+        "clicks paused",
+        "Conjuring",
+        "preview",
+        "current work"
       ],
-      "source_context": "현재 Canary 앱 제작 locale의 modified 행들이 Create→Conjure, Yes, conjure it.→Go for it, What’s next→What’s next?를 기록하며 주변 프로젝트 흐름은 유지됩니다.",
-      "summary": "Discord 앱 제작 화면의 생성·확인·다음 단계 동작을 Conjure, Go for it, What’s next?로 표시하는 버튼 문구입니다.",
-      "summary_en": "Action labels for starting, confirming, and continuing Discord app-project work through the Conjure, Go for it, and What's next? controls.",
+      "source_context": "현재 Canary Conjuring locale에서 Controlling…과 ‘Conjuring is controlling the app preview. Your clicks are paused.’가 같은 상태 묶음으로 확인됩니다.",
+      "summary": "Conjuring이 앱 미리보기를 직접 조작하는 동안 사용자의 클릭을 잠시 멈추는 제어 상태입니다.",
+      "summary_en": "A control state shown while Conjuring is operating the app preview and temporarily pauses the user's clicks.",
+      "annotated_count": 4
+    },
+    {
+      "id": "autocomplete-no-results",
+      "title": "Autocomplete no-results message",
+      "keys": [
+        "AUTOCOMPLETE_NO_RESULTS_BODY",
+        "AUTOCOMPLETE_NO_RESULTS_HEADER"
+      ],
+      "intent_type": "empty_state_or_navigation",
+      "confidence": "high",
+      "related_terms": [
+        "Nope!",
+        "Did you make a typo?",
+        "autocomplete",
+        "No results",
+        "search",
+        "suggestions"
+      ],
+      "source_context": "현재 Canary 공통 locale 정의에서 두 문구가 AUTOCOMPLETE_NO_RESULTS_HEADER와 AUTOCOMPLETE_NO_RESULTS_BODY로 함께 확인됩니다.",
+      "summary": "Discord 자동완성 목록에서 입력과 일치하는 제안이 없을 때 표시되는 빈 결과 문구입니다.",
+      "summary_en": "Empty-state copy shown when Discord autocomplete has no suggestion matching the current input.",
+      "annotated_count": 2
+    },
+    {
+      "id": "app-preview-background-pause",
+      "title": "Pause preview when Discord is unfocused",
+      "keys": [
+        "vpzyht"
+      ],
+      "intent_type": "feature_or_setting_explanation",
+      "confidence": "medium",
+      "related_terms": [
+        "Pause Preview",
+        "Discord focus",
+        "app preview",
+        "Conjuring",
+        "background",
+        "preview setting"
+      ],
+      "source_context": "현재 Canary locale에 Pause Preview When Discord Isn’t Focused가 Preview를 명시한 독립 설정 라벨로 추가됐고, 같은 빌드에 Conjuring preview 제어 문구가 있습니다.",
+      "summary": "Discord 창에 포커스가 없을 때 앱 미리보기 실행을 멈출지 정하는 설정 라벨입니다.",
+      "summary_en": "A setting label for pausing an app preview while the Discord window is not focused.",
+      "annotated_count": 1
+    },
+    {
+      "id": "profile-badge-management",
+      "title": "Profile badge visibility and ordering",
+      "keys": [
+        "21W3EN",
+        "Fp+l7E",
+        "JrOki0",
+        "PXIyjF",
+        "QVHyhK",
+        "TPp3Mq",
+        "VHaYM7",
+        "WvuuHt",
+        "eIHfGZ",
+        "fN2how",
+        "qPHr0x"
+      ],
+      "intent_type": "feature_or_setting_explanation",
+      "confidence": "high",
+      "related_terms": [
+        "Customize your badges",
+        "View Badges",
+        "hide badges",
+        "Reorder badges",
+        "Nitro",
+        "profile badges"
+      ],
+      "source_context": "같은 시점의 영어 문자열과 현재 badge-management 실험에 Customize your badges, View Badges, 공개 숨김, Nitro 재정렬, 위치 안내가 함께 확인되며 이전 보류 한국어 번역과 정확히 대응합니다.",
+      "summary": "Discord 프로필에 표시할 배지를 숨기거나 순서를 바꾸고 결과를 확인하는 배지 사용자 지정 문구입니다.",
+      "summary_en": "Profile badge customization copy for hiding badges, reordering them, and reviewing how they appear publicly.",
+      "annotated_count": 11
+    },
+    {
+      "id": "app-project-codevelopment",
+      "title": "Shared-project co-development controls",
+      "keys": [
+        "Hn/5vP",
+        "XC0HHn"
+      ],
+      "intent_type": "server_or_permission_notice",
+      "confidence": "high",
+      "related_terms": [
+        "Enable Co-development",
+        "Disable Co-development",
+        "shared projects",
+        "Edit App",
+        "server",
+        "project access"
+      ],
+      "source_context": "현재 Canary shared-project locale에서 기존 Make public/private key가 Enable/Disable Co-development로 수정됐고, Your shared projects와 Edit App 문구가 같은 표면에 있습니다.",
+      "summary": "Discord의 공유 앱 프로젝트에서 다른 사람과 함께 개발할 수 있는 상태를 켜거나 끄는 제어 문구입니다.",
+      "summary_en": "Controls for enabling or disabling co-development on a shared Discord app project.",
+      "annotated_count": 2
+    },
+    {
+      "id": "living-room-notes-seats",
+      "title": "Living Room notes and open-seat controls",
+      "keys": [
+        "F9DcvR",
+        "NBm6jz",
+        "NYm6Cb",
+        "bUGP71",
+        "sV/+Cu",
+        "xyO7AD"
+      ],
+      "intent_type": "empty_state_or_navigation",
+      "confidence": "high",
+      "related_terms": [
+        "Living Room",
+        "Leave a Note",
+        "Open seats",
+        "unoccupied",
+        "Press Enter",
+        "Note canceled"
+      ],
+      "source_context": "현재 Canary Living Room locale에 Open seats, unoccupied, Leave a Note, Placing note next to, Enter/Escape 배치 안내와 Note canceled가 함께 있습니다.",
+      "summary": "Discord Living Room에서 빈 좌석을 고르고 특정 물체 옆에 메모를 배치하는 탐색·접근성 문구입니다.",
+      "summary_en": "Navigation and accessibility copy for choosing an open Living Room seat and placing a note beside a target object.",
+      "annotated_count": 6
+    },
+    {
+      "id": "gift-purchase-free-rewards",
+      "title": "Free reward selection with a gift purchase",
+      "keys": [
+        "B2MCEq",
+        "UGXnmY"
+      ],
+      "intent_type": "quest_or_reward_status",
+      "confidence": "high",
+      "related_terms": [
+        "Choose your FREE reward",
+        "gift purchase",
+        "free decoration",
+        "Confirm Reward",
+        "selected",
+        "Shop Items"
+      ],
+      "source_context": "현재 Canary 선물 구매 locale에 FREE reward(s), 선택 수, Confirm Reward, Free reward selected, 선물 구매마다 무료 decoration 제공 설명이 함께 확인됩니다.",
+      "summary": "Discord 선물 구매와 함께 제공되는 무료 보상을 고르고 선택 개수를 확인하는 보상 선택 문구입니다.",
+      "summary_en": "Reward-selection copy for choosing free item rewards included with a Discord gift purchase and tracking the selected count.",
+      "annotated_count": 2
+    },
+    {
+      "id": "favorites-auto-add-threads",
+      "title": "Favorites Auto-Add Threads and capacity state",
+      "keys": [
+        "DIyQIF",
+        "WsUrMD",
+        "dW9Kov",
+        "g2vHYJ"
+      ],
+      "intent_type": "feature_or_setting_explanation",
+      "confidence": "high",
+      "related_terms": [
+        "Favorites",
+        "Auto-Add Threads",
+        "Auto-Added Threads",
+        "Favorites limit reached",
+        "Full",
+        "Nitro"
+      ],
+      "source_context": "현재 Canary Favorites locale JSON에 Auto-Add Threads, Auto-Added Threads 설명, Full, Favorites limit reached와 Nitro 잠금·한도 안내가 같은 묶음으로 확인됩니다.",
+      "summary": "참여한 스레드를 Favorites의 전용 카테고리에 자동으로 넣고, 즐겨찾기 한도 상태를 표시하는 설정 문구입니다.",
+      "summary_en": "Favorites settings copy for automatically placing joined threads in an Auto-Added Threads category and reporting capacity limits.",
+      "annotated_count": 4
+    },
+    {
+      "id": "app-project-remix",
+      "title": "App-project Remix and remix permission",
+      "keys": [
+        "EHMPvA",
+        "V+azw/",
+        "bTAItn",
+        "ekrwGo",
+        "so1WC7",
+        "vPI794"
+      ],
+      "intent_type": "feature_or_setting_explanation",
+      "confidence": "high",
+      "related_terms": [
+        "Remix App",
+        "Remix",
+        "Allow Remixing",
+        "app copy",
+        "current work",
+        "Conjuring"
+      ],
+      "source_context": "현재 Canary 앱 제작 locale에서 Remix, Remix App, remix 사본 설명, 작업 완료 대기, 실패 재시도, Allow Remixing이 함께 있고 이전 Fork 문구는 삭제 행으로 기록됐습니다.",
+      "summary": "기존 Discord 앱 프로젝트를 사본으로 만들어 자신만의 버전으로 수정하는 Remix와 허용 설정 문구입니다.",
+      "summary_en": "Copy for allowing Remixing and making a customizable project copy of an existing Discord app.",
+      "annotated_count": 6
+    },
+    {
+      "id": "profile-widget-clip-position",
+      "title": "Profile Widget clip position label",
+      "keys": [
+        "P9nKjJ"
+      ],
+      "intent_type": "feature_or_setting_explanation",
+      "confidence": "high",
+      "related_terms": [
+        "Clip",
+        "position number",
+        "Profile Widgets",
+        "Widget position",
+        "reorder",
+        "profile board"
+      ],
+      "source_context": "현재 Canary Profile Widgets locale에서 Clip {positionNumber}가 Widget/Game 위치 라벨과 관리·재정렬 안내 사이에 확인됩니다.",
+      "summary": "Discord 프로필 위젯 보드에서 여러 클립 중 현재 항목의 순번을 읽어 주는 위치 라벨입니다.",
+      "summary_en": "A position label that identifies which numbered Clip is being managed on the Discord Profile Widgets board.",
+      "annotated_count": 1
+    },
+    {
+      "id": "performance-trace-korean",
+      "title": "Korean performance trace support guidance",
+      "keys": [
+        "OuGtH8"
+      ],
+      "intent_type": "feature_or_setting_explanation",
+      "confidence": "high",
+      "related_terms": [
+        "성능 추적 캡처",
+        "30초",
+        "Downloads",
+        "지원 티켓",
+        "성능 데이터",
+        "진단"
+      ],
+      "source_context": "현재 한국어 Canary locale에 30초 기록, 성능 데이터 수집 중, 캡처 실패, Downloads 저장 완료와 지원 티켓 첨부 안내가 함께 있습니다.",
+      "summary": "Discord가 30초 동안 성능 정보를 기록해 지원 티켓에 첨부할 로컬 파일로 저장하는 진단 문구의 한국어 번역입니다.",
+      "summary_en": "Korean diagnostic copy for recording 30 seconds of Discord performance information into a local file for a support ticket.",
+      "annotated_count": 1
+    },
+    {
+      "id": "profile-share-action",
+      "title": "Profile sharing action",
+      "keys": [
+        "sFN1/M"
+      ],
+      "intent_type": "feature_or_setting_explanation",
+      "confidence": "medium",
+      "related_terms": [
+        "Share Profile",
+        "Preparing to share",
+        "Send to",
+        "Share with",
+        "profile",
+        "Discord share sheet"
+      ],
+      "source_context": "현재 Canary 영어·한국어 locale에서 같은 Share Profile key가 Preparing to share와 수신자 선택 문구 주변에 확인됩니다.",
+      "summary": "Discord 안에서 현재 사용자의 프로필을 다른 대상에게 공유하는 Share Profile 동작 라벨입니다.",
+      "summary_en": "An action label for sharing the current Discord profile with another destination or recipient.",
       "annotated_count": 3
-    },
-    {
-      "id": "brazil-video-restriction-korean",
-      "title": "Brazil video and screen-share restriction",
-      "keys": [
-        "OkWAc/",
-        "UoW002"
-      ],
-      "intent_type": "policy_or_terms_notice",
-      "confidence": "high",
-      "related_terms": [
-        "Brazil government order",
-        "video disabled",
-        "screen share disabled",
-        "regional restriction",
-        "voice call"
-      ],
-      "source_context": "같은 한국어 locale 업데이트에 브라질 정부 명령을 명시한 동영상 비활성화와 화면 공유 비활성화 문구가 함께 추가되었습니다.",
-      "summary": "브라질 정부 명령에 따라 현재 지역에서 Discord 동영상 또는 화면 공유가 비활성화됐다고 알리는 한국어 정책 문구입니다.",
-      "summary_en": "Korean policy notices saying Discord video or screen sharing is disabled in the current region under a Brazilian government order.",
-      "annotated_count": 2
-    },
-    {
-      "id": "regional-age-restricted-server-korean",
-      "title": "Regional age-restricted server access",
-      "keys": [
-        "/YEoH2",
-        "dta2JM"
-      ],
-      "intent_type": "account_or_safety_notice",
-      "confidence": "high",
-      "related_terms": [
-        "age-restricted server",
-        "confirm age",
-        "restricted age group",
-        "regional restriction",
-        "recheck"
-      ],
-      "source_context": "같은 한국어 locale에 ‘연령을 확인하고 참여’ 안내와 ‘제한 연령대로 확인됨·실수라면 다시 확인’ 결과 문구가 함께 추가되었습니다.",
-      "summary": "현재 지역에서 연령 제한이 적용되는 Discord 서버에 참여하기 전 연령 확인을 요청하거나, 제한 연령대로 확인된 결과를 알리는 한국어 문구입니다.",
-      "summary_en": "Korean notices requesting age confirmation before joining a regionally age-restricted Discord server or reporting a restricted-age result.",
-      "annotated_count": 2
     }
   ],
   "annotated_strings": [
     {
-      "key": "xMOS+Z",
+      "key": "KKGxNt",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-20T04:12:41.313564+00:00",
+      "value": "새로운 기능! Nitro로 나만의 위젯을 디자인해 보세요",
+      "change": "new_analysis",
+      "cluster": "profile-widget-editor",
+      "window": "carry_forward"
+    },
+    {
+      "key": "RWkUzH",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-22T02:35:38Z",
+      "value": "Edit Image",
+      "change": "new_analysis",
+      "cluster": "profile-widget-editor",
+      "window": "new_window"
+    },
+    {
+      "key": "dh0LD5",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-22T02:35:38Z",
+      "value": "Change Image",
+      "change": "new_analysis",
+      "cluster": "profile-widget-editor",
+      "window": "new_window"
+    },
+    {
+      "key": "je0LTI",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-22T02:35:38Z",
+      "value": "Reposition Image",
+      "change": "new_analysis",
+      "cluster": "profile-widget-editor",
+      "window": "new_window"
+    },
+    {
+      "key": "KOUwKV",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T19:56:13Z",
+      "value": "View Widget",
+      "change": "new_analysis",
+      "cluster": "profile-widget-editor",
+      "window": "new_window"
+    },
+    {
+      "key": "qCRC6c",
       "lang": "en",
       "status": "modified",
-      "timestamp": "2026-08-22T00:00:39.895662+00:00",
-      "value": "Conjuring MCP",
+      "timestamp": "2026-08-22T07:32:50Z",
+      "value": "Tasks",
       "change": "new_analysis",
-      "cluster": "project-mcp-external-tool-link",
+      "cluster": "app-project-tasks",
       "window": "new_window"
     },
     {
-      "key": "3qelzD",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-08-22T00:00:39.895662+00:00",
-      "value": "Conjuring MCP",
-      "change": "new_analysis",
-      "cluster": "project-mcp-external-tool-link",
-      "window": "new_window"
-    },
-    {
-      "key": "xMOS+Z",
+      "key": "Tj6b30",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-20T06:19:20.700045+00:00",
-      "value": "Build with your tools",
+      "timestamp": "2026-08-24T02:38:28Z",
+      "value": "Compacting",
       "change": "new_analysis",
-      "cluster": "project-mcp-external-tool-link",
+      "cluster": "app-project-compacting",
       "window": "new_window"
     },
     {
-      "key": "oWzC0r",
+      "key": "G2GqyP",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-20T06:19:20.700045+00:00",
-      "value": "Your current link stops working. Any tool you’ve already connected will need the new one.",
+      "timestamp": "2026-08-23T00:43:54Z",
+      "value": "Couldn’t package that one up. Try again.",
       "change": "new_analysis",
-      "cluster": "project-mcp-external-tool-link",
+      "cluster": "app-project-export-package",
       "window": "new_window"
     },
     {
-      "key": "lTtxBT",
+      "key": "G2GqyP",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-20T06:19:20.700045+00:00",
-      "value": "This link works for 24 hours. Refresh it whenever you need a new one.",
+      "timestamp": "2026-08-23T00:43:54Z",
+      "value": "Couldn’t package that one up. Try again.",
       "change": "new_analysis",
-      "cluster": "project-mcp-external-tool-link",
+      "cluster": "app-project-export-package",
       "window": "new_window"
     },
     {
-      "key": "jKNAzJ",
+      "key": "u9TapG",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-20T06:19:20.700045+00:00",
-      "value": "Refresh link?",
+      "timestamp": "2026-08-23T00:43:54Z",
+      "value": "Packaging {name} up — your download will start shortly.",
       "change": "new_analysis",
-      "cluster": "project-mcp-external-tool-link",
+      "cluster": "app-project-export-package",
       "window": "new_window"
     },
     {
-      "key": "dZxnCn",
+      "key": "u9TapG",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-20T06:19:20.700045+00:00",
-      "value": "Refresh",
+      "timestamp": "2026-08-23T00:43:54Z",
+      "value": "Packaging {name} up — your download will start shortly.",
       "change": "new_analysis",
-      "cluster": "project-mcp-external-tool-link",
+      "cluster": "app-project-export-package",
       "window": "new_window"
     },
     {
-      "key": "c3R8Tx",
+      "key": "uB40Hz",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-20T06:19:20.700045+00:00",
-      "value": "Conjuring your link…",
+      "timestamp": "2026-08-23T00:43:54Z",
+      "value": "This app is still being worked on. Let it finish, then export it.",
       "change": "new_analysis",
-      "cluster": "project-mcp-external-tool-link",
+      "cluster": "app-project-export-package",
       "window": "new_window"
     },
     {
-      "key": "bsDgiq",
+      "key": "uB40Hz",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-20T06:19:20.700045+00:00",
-      "value": "Refresh",
+      "timestamp": "2026-08-23T00:43:54Z",
+      "value": "This app is still being worked on. Let it finish, then export it.",
       "change": "new_analysis",
-      "cluster": "project-mcp-external-tool-link",
+      "cluster": "app-project-export-package",
       "window": "new_window"
     },
     {
-      "key": "QJKw6N",
+      "key": "wCq2jC",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-20T06:19:20.700045+00:00",
-      "value": "That didn’t come together. Try again in a moment.",
+      "timestamp": "2026-08-23T00:43:54Z",
+      "value": "There’s nothing in this app to take away yet. Ask for something first.",
       "change": "new_analysis",
-      "cluster": "project-mcp-external-tool-link",
+      "cluster": "app-project-export-package",
       "window": "new_window"
     },
     {
-      "key": "JeM47J",
+      "key": "wCq2jC",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-20T06:19:20.700045+00:00",
-      "value": "Your other tool is working here…",
+      "timestamp": "2026-08-23T00:43:54Z",
+      "value": "There’s nothing in this app to take away yet. Ask for something first.",
       "change": "new_analysis",
-      "cluster": "project-mcp-external-tool-link",
+      "cluster": "app-project-export-package",
       "window": "new_window"
     },
     {
-      "key": "DRgXyU",
+      "key": "3gSfUa",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-20T06:19:20.700045+00:00",
-      "value": "Your app’s link",
+      "timestamp": "2026-08-23T02:53:53Z",
+      "value": "A natural conversation bot",
       "change": "new_analysis",
-      "cluster": "project-mcp-external-tool-link",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "7xdKYd",
+      "key": "3gSfUa",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-20T06:19:20.700045+00:00",
-      "value": "Try again",
+      "timestamp": "2026-08-23T02:53:53Z",
+      "value": "A natural conversation bot",
       "change": "new_analysis",
-      "cluster": "project-mcp-external-tool-link",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "3qelzD",
+      "key": "+aBXyx",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-20T06:19:20.700045+00:00",
-      "value": "Build with your tools",
+      "timestamp": "2026-08-23T06:00:15.218041+00:00",
+      "value": "Describe what you want and we conjure it from nothing.",
       "change": "new_analysis",
-      "cluster": "project-mcp-external-tool-link",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "1Ew5/j",
+      "key": "+abXa8",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-20T06:19:20.700045+00:00",
-      "value": "Prefer to build in your own coding tool? Add this link to it and you can work on this app from there, then preview and ship it right back here.",
+      "timestamp": "2026-08-23T06:00:15.218041+00:00",
+      "value": "Collaborative Whiteboard",
       "change": "new_analysis",
-      "cluster": "project-mcp-external-tool-link",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "+sRK16",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-08-21T23:23:04Z",
-      "value": "Restore",
-      "change": "new_analysis",
-      "cluster": "project-version-history-restore",
-      "window": "new_window"
-    },
-    {
-      "key": "jAWwzi",
-      "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-08-21T23:23:04Z",
-      "value": "Version History",
-      "change": "new_analysis",
-      "cluster": "project-version-history-restore",
-      "window": "new_window"
-    },
-    {
-      "key": "aFffp2",
+      "key": "/SUK82",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T06:29:51Z",
-      "value": "Loading…",
+      "timestamp": "2026-08-23T06:00:15.218041+00:00",
+      "value": "Build from scratch",
       "change": "new_analysis",
-      "cluster": "project-version-history-restore",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "pGFXZ0",
+      "key": "9D9L0S",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T06:29:51Z",
-      "value": "Restoring your previous version…",
+      "timestamp": "2026-08-23T06:00:15.218041+00:00",
+      "value": "Can you import the {templateName} template",
       "change": "new_analysis",
-      "cluster": "project-version-history-restore",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "qOUOPE",
+      "key": "BLDsiz",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T06:29:51Z",
-      "value": "Restore this version?",
+      "timestamp": "2026-08-23T06:00:15.218041+00:00",
+      "value": "Feature Showcase",
       "change": "new_analysis",
-      "cluster": "project-version-history-restore",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "q6iZ84",
+      "key": "BTNdyX",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T06:29:51Z",
-      "value": "I couldn’t restore that version. Try again in a moment.",
+      "timestamp": "2026-08-23T06:00:15.218041+00:00",
+      "value": "Up and running in seconds",
       "change": "new_analysis",
-      "cluster": "project-version-history-restore",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "k2JBj5",
+      "key": "ER1uQ4",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T06:29:51Z",
-      "value": "Your app will return to this version. Your current work stays in version history.",
+      "timestamp": "2026-08-23T06:00:15.218041+00:00",
+      "value": "Start from the {name} template",
       "change": "new_analysis",
-      "cluster": "project-version-history-restore",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "u8g2Od",
+      "key": "FYK2xQ",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T06:29:51Z",
-      "value": "Your selected version is restored and ready to keep building.",
+      "timestamp": "2026-08-23T06:00:15.218041+00:00",
+      "value": "Import a template",
       "change": "new_analysis",
-      "cluster": "project-version-history-restore",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "+sRK16",
+      "key": "OZYPMR",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T06:29:51Z",
-      "value": "Restore this version",
+      "timestamp": "2026-08-23T06:00:15.218041+00:00",
+      "value": "A shared board your whole channel draws on together, live.",
       "change": "new_analysis",
-      "cluster": "project-version-history-restore",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "mSJn+K",
+      "key": "jK1PL5",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T06:29:51Z",
-      "value": "I couldn’t load version history. Try again in a moment.",
+      "timestamp": "2026-08-23T06:00:15.218041+00:00",
+      "value": "A tour of everything an app can do inside Discord — sign-in, sharing, menus, live voice and video, saved data.",
       "change": "new_analysis",
-      "cluster": "project-version-history-restore",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "TOmYPT",
+      "key": "+aBXyx",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T06:29:51Z",
-      "value": "No saved versions yet.",
+      "timestamp": "2026-08-23T06:00:17Z",
+      "value": "Describe what you want and we conjure it from nothing.",
       "change": "new_analysis",
-      "cluster": "project-version-history-restore",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "jAWwzi",
+      "key": "+abXa8",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T06:29:51Z",
-      "value": "Version history",
+      "timestamp": "2026-08-23T06:00:17Z",
+      "value": "Collaborative Whiteboard",
       "change": "new_analysis",
-      "cluster": "project-version-history-restore",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "Z0KiSp",
+      "key": "/SUK82",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T03:05:14Z",
-      "value": "App settings sections",
+      "timestamp": "2026-08-23T06:00:17Z",
+      "value": "Build from scratch",
       "change": "new_analysis",
-      "cluster": "project-app-settings-required",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "KO2xN+",
+      "key": "9D9L0S",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T03:05:14Z",
-      "value": "Open settings",
+      "timestamp": "2026-08-23T06:00:17Z",
+      "value": "Can you import the {templateName} template",
       "change": "new_analysis",
-      "cluster": "project-app-settings-required",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "gTMvzD",
+      "key": "BLDsiz",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T03:05:14Z",
-      "value": "App Settings",
+      "timestamp": "2026-08-23T06:00:17Z",
+      "value": "Feature Showcase",
       "change": "new_analysis",
-      "cluster": "project-app-settings-required",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "URnN4B",
+      "key": "BTNdyX",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T03:05:14Z",
-      "value": "This app doesn’t have any settings yet.",
+      "timestamp": "2026-08-23T06:00:17Z",
+      "value": "Up and running in seconds",
       "change": "new_analysis",
-      "cluster": "project-app-settings-required",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "wgDhiQ",
+      "key": "ER1uQ4",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T03:05:14Z",
-      "value": "Settings needed",
+      "timestamp": "2026-08-23T06:00:17Z",
+      "value": "Start from the {name} template",
       "change": "new_analysis",
-      "cluster": "project-app-settings-required",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "V+DBhs",
+      "key": "FYK2xQ",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T03:05:14Z",
-      "value": "This needs you to pick a few settings before it can do its thing.",
+      "timestamp": "2026-08-23T06:00:17Z",
+      "value": "Import a template",
       "change": "new_analysis",
-      "cluster": "project-app-settings-required",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "gqJFu0",
+      "key": "OZYPMR",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T03:05:14Z",
-      "value": "Settings saved",
+      "timestamp": "2026-08-23T06:00:17Z",
+      "value": "A shared board your whole channel draws on together, live.",
       "change": "new_analysis",
-      "cluster": "project-settings-secret-save",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "Hl+eu7",
+      "key": "jK1PL5",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T03:05:14Z",
-      "value": "Anything marked secret goes straight into a locked vault. It never appears in the chat, and I never see it.",
+      "timestamp": "2026-08-23T06:00:17Z",
+      "value": "A tour of everything an app can do inside Discord — sign-in, sharing, menus, live voice and video, saved data.",
       "change": "new_analysis",
-      "cluster": "project-settings-secret-save",
+      "cluster": "app-template-gallery",
       "window": "new_window"
     },
     {
-      "key": "n02OEo",
+      "key": "dIE9zO",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T03:05:14Z",
-      "value": "Those didn’t save. Check the values and try again.",
+      "timestamp": "2026-08-23T05:37:06Z",
+      "value": "Conjuring is controlling the app preview. Your clicks are paused.",
       "change": "new_analysis",
-      "cluster": "project-settings-secret-save",
+      "cluster": "conjuring-preview-control",
       "window": "new_window"
     },
     {
-      "key": "Tuz9vw",
+      "key": "dIE9zO",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T03:05:14Z",
-      "value": "Save settings",
+      "timestamp": "2026-08-23T05:37:06Z",
+      "value": "Conjuring is controlling the app preview. Your clicks are paused.",
       "change": "new_analysis",
-      "cluster": "project-settings-secret-save",
+      "cluster": "conjuring-preview-control",
       "window": "new_window"
     },
     {
-      "key": "xPxvYa",
+      "key": "ivvYHP",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T03:05:14Z",
-      "value": "Changes to this land after a quick rebuild — saving starts one.",
+      "timestamp": "2026-08-23T05:37:06Z",
+      "value": "Controlling…",
       "change": "new_analysis",
-      "cluster": "project-settings-secret-save",
+      "cluster": "conjuring-preview-control",
       "window": "new_window"
     },
     {
-      "key": "1KEhDu",
+      "key": "ivvYHP",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T04:24:51Z",
-      "value": "Projects shared with you in this server",
+      "timestamp": "2026-08-23T05:37:06Z",
+      "value": "Controlling…",
       "change": "new_analysis",
-      "cluster": "shared-project-visibility",
+      "cluster": "conjuring-preview-control",
       "window": "new_window"
     },
     {
-      "key": "jrCnUc",
+      "key": "AUTOCOMPLETE_NO_RESULTS_BODY",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-21T04:24:51Z",
-      "value": "Your shared projects",
+      "timestamp": "2026-08-24T14:29:54.978273+00:00",
+      "value": "Did you make a typo?",
       "change": "new_analysis",
-      "cluster": "shared-project-visibility",
+      "cluster": "autocomplete-no-results",
+      "window": "new_window"
+    },
+    {
+      "key": "AUTOCOMPLETE_NO_RESULTS_HEADER",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T14:29:54.978273+00:00",
+      "value": "Nope!",
+      "change": "new_analysis",
+      "cluster": "autocomplete-no-results",
+      "window": "new_window"
+    },
+    {
+      "key": "vpzyht",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T16:27:58Z",
+      "value": "Pause Preview When Discord Isn’t Focused",
+      "change": "new_analysis",
+      "cluster": "app-preview-background-pause",
+      "window": "new_window"
+    },
+    {
+      "key": "21W3EN",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-20T04:12:41.313564+00:00",
+      "value": "배지 {position}, {badgeName}",
+      "change": "new_analysis",
+      "cluster": "profile-badge-management",
+      "window": "carry_forward"
+    },
+    {
+      "key": "Fp+l7E",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-20T04:12:41.313564+00:00",
+      "value": "공개적으로 표시하고 싶지 않은 배지 숨기기",
+      "change": "new_analysis",
+      "cluster": "profile-badge-management",
+      "window": "carry_forward"
+    },
+    {
+      "key": "JrOki0",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-20T04:12:41.313564+00:00",
+      "value": "Nitro로 배지 순서 변경하기",
+      "change": "new_analysis",
+      "cluster": "profile-badge-management",
+      "window": "carry_forward"
+    },
+    {
+      "key": "QVHyhK",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-20T04:12:41.313564+00:00",
+      "value": "아직 숨길 수 있는 배지가 없습니다.",
+      "change": "new_analysis",
+      "cluster": "profile-badge-management",
+      "window": "carry_forward"
+    },
+    {
+      "key": "TPp3Mq",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-20T04:12:41.313564+00:00",
+      "value": "이 배지를 프로필에 표시할지 여부를 전환합니다",
+      "change": "new_analysis",
+      "cluster": "profile-badge-management",
+      "window": "carry_forward"
+    },
+    {
+      "key": "WvuuHt",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-20T04:12:41.313564+00:00",
+      "value": "드래그하여 배지 순서 변경하기",
+      "change": "new_analysis",
+      "cluster": "profile-badge-management",
+      "window": "carry_forward"
+    },
+    {
+      "key": "qPHr0x",
+      "lang": "ko",
+      "status": "added",
+      "timestamp": "2026-08-20T04:12:41.313564+00:00",
+      "value": "배지가 {from} 위치에서 {to} 위치로 이동했습니다",
+      "change": "new_analysis",
+      "cluster": "profile-badge-management",
+      "window": "carry_forward"
+    },
+    {
+      "key": "eIHfGZ",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T16:01:43Z",
+      "value": "{overflow_count, plural, one {# more badge} other {# more badges}}",
+      "change": "new_analysis",
+      "cluster": "profile-badge-management",
+      "window": "new_window"
+    },
+    {
+      "key": "PXIyjF",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T18:23:13.729277+00:00",
+      "value": "Customize your badges",
+      "change": "new_analysis",
+      "cluster": "profile-badge-management",
+      "window": "new_window"
+    },
+    {
+      "key": "VHaYM7",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T18:23:13.729277+00:00",
+      "value": "Hold and drag to reorder, and hide any badges you don't want to appear publicly.",
+      "change": "new_analysis",
+      "cluster": "profile-badge-management",
+      "window": "new_window"
+    },
+    {
+      "key": "fN2how",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T18:23:13.729277+00:00",
+      "value": "View Badges",
+      "change": "new_analysis",
+      "cluster": "profile-badge-management",
       "window": "new_window"
     },
     {
       "key": "Hn/5vP",
       "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-21T04:24:51Z",
-      "value": "Make public",
+      "status": "modified",
+      "timestamp": "2026-08-24T18:27:14Z",
+      "value": "Enable Co-development",
       "change": "new_analysis",
-      "cluster": "shared-project-visibility",
+      "cluster": "app-project-codevelopment",
       "window": "new_window"
     },
     {
       "key": "XC0HHn",
       "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-21T04:24:51Z",
-      "value": "Make private",
-      "change": "new_analysis",
-      "cluster": "shared-project-visibility",
-      "window": "new_window"
-    },
-    {
-      "key": "NXfIfj",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-21T04:24:51Z",
-      "value": "Edit App",
-      "change": "new_analysis",
-      "cluster": "shared-project-visibility",
-      "window": "new_window"
-    },
-    {
-      "key": "/kgWIg",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-21T17:49:12Z",
-      "value": "Confirm your age group",
-      "change": "new_analysis",
-      "cluster": "age-confirmation-window",
-      "window": "new_window"
-    },
-    {
-      "key": "+Ft5ch",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-21T17:49:12Z",
-      "value": "If confirmed as an adult (18+), you will have access to age-restricted content and settings. Need help? See [how to confirm]({handleOnHelpUrlHook}), or learn about our [trusted providers]({handleOnTrustedProvidersHook}).",
-      "change": "new_analysis",
-      "cluster": "age-confirmation-window",
-      "window": "new_window"
-    },
-    {
-      "key": "MLPgsX",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-19T12:36:15Z",
-      "value": "You’re confirming your age in another window",
-      "change": "new_analysis",
-      "cluster": "age-confirmation-window",
-      "window": "new_window"
-    },
-    {
-      "key": "VcZF1q",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-19T12:36:15Z",
-      "value": "Continue in the other window. If you would like to choose a different age confirmation method, close the window and return here.",
-      "change": "new_analysis",
-      "cluster": "age-confirmation-window",
-      "window": "new_window"
-    },
-    {
-      "key": "MLPgsX",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-19T12:36:15Z",
-      "value": "You’re confirming your age in another window",
-      "change": "new_analysis",
-      "cluster": "age-confirmation-window",
-      "window": "new_window"
-    },
-    {
-      "key": "VcZF1q",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-19T12:36:15Z",
-      "value": "Continue in the other window. If you would like to choose a different age confirmation method, close the window and return here.",
-      "change": "new_analysis",
-      "cluster": "age-confirmation-window",
-      "window": "new_window"
-    },
-    {
-      "key": "vXqqUc",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-20T16:48:02Z",
-      "value": "Get {orbCount, plural, one {# Orb} other {# Orbs}}",
-      "change": "new_analysis",
-      "cluster": "gift-purchase-orbs",
-      "window": "new_window"
-    },
-    {
-      "key": "Ev7DO6",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-20T16:48:02Z",
-      "value": "When you complete this gift purchase",
-      "change": "new_analysis",
-      "cluster": "gift-purchase-orbs",
-      "window": "new_window"
-    },
-    {
-      "key": "A/KOOc",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-20T16:20:45Z",
-      "value": "Get 5,000 Orbs when you complete this gift purchase. [Learn More]({learnMoreUrl})",
-      "change": "new_analysis",
-      "cluster": "gift-purchase-orbs",
-      "window": "new_window"
-    },
-    {
-      "key": "dOZh6X",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "이 선물 구매를 완료하면",
-      "change": "new_analysis",
-      "cluster": "gift-purchase-orbs",
-      "window": "new_window"
-    },
-    {
-      "key": "P+DDLh",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "5,000 Orbs 받기",
-      "change": "new_analysis",
-      "cluster": "gift-purchase-orbs",
-      "window": "new_window"
-    },
-    {
-      "key": "es0PkU",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "채널 탭",
-      "change": "new_analysis",
-      "cluster": "channel-tabs-korean",
-      "window": "new_window"
-    },
-    {
-      "key": "dd5Eyn",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "탭 액션",
-      "change": "new_analysis",
-      "cluster": "channel-tabs-korean",
-      "window": "new_window"
-    },
-    {
-      "key": "LvKSA8",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "탭 고정 해제",
-      "change": "new_analysis",
-      "cluster": "channel-tabs-korean",
-      "window": "new_window"
-    },
-    {
-      "key": "In6PEK",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "탭 닫기",
-      "change": "new_analysis",
-      "cluster": "channel-tabs-korean",
-      "window": "new_window"
-    },
-    {
-      "key": "GR7NIF",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "신규 탭",
-      "change": "new_analysis",
-      "cluster": "channel-tabs-korean",
-      "window": "new_window"
-    },
-    {
-      "key": "Aiucjd",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "탭 고정",
-      "change": "new_analysis",
-      "cluster": "channel-tabs-korean",
-      "window": "new_window"
-    },
-    {
-      "key": "A/PzIa",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "탭 닫기, {channelName}",
-      "change": "new_analysis",
-      "cluster": "channel-tabs-korean",
-      "window": "new_window"
-    },
-    {
-      "key": "5Qo0S6",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "새 탭에서 열기",
-      "change": "new_analysis",
-      "cluster": "channel-tabs-korean",
-      "window": "new_window"
-    },
-    {
-      "key": "6AXirz",
-      "lang": "ko",
       "status": "modified",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "Discord에서 일부 클립을 자동으로 생성했습니다.",
+      "timestamp": "2026-08-24T18:27:14Z",
+      "value": "Disable Co-development",
       "change": "new_analysis",
-      "cluster": "auto-clips-korean",
+      "cluster": "app-project-codevelopment",
       "window": "new_window"
     },
     {
-      "key": "peZtJo",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "자동 클립 기능을 사용하여 게임 플레이 순간을 자동으로 캡처하세요.",
-      "change": "new_analysis",
-      "cluster": "auto-clips-korean",
-      "window": "new_window"
-    },
-    {
-      "key": "owG+AO",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "자동 클립 기능 출시!",
-      "change": "new_analysis",
-      "cluster": "auto-clips-korean",
-      "window": "new_window"
-    },
-    {
-      "key": "oaIXoz",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "클립 및 자동 클립 활성화",
-      "change": "new_analysis",
-      "cluster": "auto-clips-korean",
-      "window": "new_window"
-    },
-    {
-      "key": "GqojUr",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "중요한 게임 플레이 순간을 자동으로 캡처해 보세요. [자세히 알아보기]({learnMoreLink})",
-      "change": "new_analysis",
-      "cluster": "auto-clips-korean",
-      "window": "new_window"
-    },
-    {
-      "key": "DpZqVj",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "자동 클립 활성화",
-      "change": "new_analysis",
-      "cluster": "auto-clips-korean",
-      "window": "new_window"
-    },
-    {
-      "key": "fjSaAm",
+      "key": "F9DcvR",
       "lang": "en",
       "status": "modified",
-      "timestamp": "2026-08-19T23:16:42Z",
-      "value": "Add Widget Name",
+      "timestamp": "2026-08-24T18:50:29Z",
+      "value": "Open seats",
       "change": "new_analysis",
-      "cluster": "custom-widget-preview-editor",
+      "cluster": "living-room-notes-seats",
       "window": "new_window"
     },
     {
-      "key": "WOPVdz",
+      "key": "NBm6jz",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-19T00:53:46Z",
-      "value": "Preview Mode: Custom Widget",
+      "timestamp": "2026-08-24T18:50:29Z",
+      "value": "Placing note next to {targetLabel}",
       "change": "new_analysis",
-      "cluster": "custom-widget-preview-editor",
+      "cluster": "living-room-notes-seats",
       "window": "new_window"
     },
     {
-      "key": "55tM3t",
+      "key": "NYm6Cb",
       "lang": "en",
       "status": "added",
-      "timestamp": "2026-08-19T00:53:46Z",
-      "value": "Design and preview your own custom widget. Get Nitro to actually save and publish it.",
+      "timestamp": "2026-08-24T18:50:29Z",
+      "value": "{seatLabel}, unoccupied",
       "change": "new_analysis",
-      "cluster": "custom-widget-preview-editor",
+      "cluster": "living-room-notes-seats",
       "window": "new_window"
     },
     {
-      "key": "COVYeS",
+      "key": "bUGP71",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T18:50:29Z",
+      "value": "Note canceled",
+      "change": "new_analysis",
+      "cluster": "living-room-notes-seats",
+      "window": "new_window"
+    },
+    {
+      "key": "sV/+Cu",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T18:50:29Z",
+      "value": "Open seats, choose one to sit",
+      "change": "new_analysis",
+      "cluster": "living-room-notes-seats",
+      "window": "new_window"
+    },
+    {
+      "key": "xyO7AD",
       "lang": "en",
       "status": "modified",
-      "timestamp": "2026-08-21T21:08:58Z",
-      "value": "Tune models",
+      "timestamp": "2026-08-24T18:50:29Z",
+      "value": "Press Enter to place your note here. Press Escape to cancel.",
       "change": "new_analysis",
-      "cluster": "project-tune-models",
+      "cluster": "living-room-notes-seats",
       "window": "new_window"
     },
     {
-      "key": "b2r81u",
-      "lang": "ko",
-      "status": "modified",
-      "timestamp": "2026-08-19T00:27:58.300240+00:00",
-      "value": "{count}개 그룹 DM에서 나갔습니다",
-      "change": "new_analysis",
-      "cluster": "inactive-group-dm-result-korean",
-      "window": "new_window"
-    },
-    {
-      "key": "Jj8Ftb",
+      "key": "B2MCEq",
       "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-08-21T22:17:33Z",
-      "value": "Go for it",
+      "status": "added",
+      "timestamp": "2026-08-24T21:53:22Z",
+      "value": "Choose your FREE reward(s)",
       "change": "new_analysis",
-      "cluster": "project-conjure-actions",
+      "cluster": "gift-purchase-free-rewards",
       "window": "new_window"
     },
     {
-      "key": "DAvYsi",
+      "key": "UGXnmY",
       "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-08-21T03:55:37Z",
-      "value": "What’s next?",
+      "status": "added",
+      "timestamp": "2026-08-24T21:53:22Z",
+      "value": "{rewardCount} of {maxRewardCount} selected",
       "change": "new_analysis",
-      "cluster": "project-conjure-actions",
+      "cluster": "gift-purchase-free-rewards",
       "window": "new_window"
     },
     {
-      "key": "Xmvb23",
+      "key": "DIyQIF",
       "lang": "en",
-      "status": "modified",
-      "timestamp": "2026-08-21T02:08:47Z",
-      "value": "Conjure",
+      "status": "added",
+      "timestamp": "2026-08-24T21:59:27Z",
+      "value": "Auto-Add Threads",
       "change": "new_analysis",
-      "cluster": "project-conjure-actions",
+      "cluster": "favorites-auto-add-threads",
       "window": "new_window"
     },
     {
-      "key": "UoW002",
+      "key": "WsUrMD",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T21:59:27Z",
+      "value": "Full",
+      "change": "new_analysis",
+      "cluster": "favorites-auto-add-threads",
+      "window": "new_window"
+    },
+    {
+      "key": "dW9Kov",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T21:59:27Z",
+      "value": "Favorites limit reached",
+      "change": "new_analysis",
+      "cluster": "favorites-auto-add-threads",
+      "window": "new_window"
+    },
+    {
+      "key": "g2vHYJ",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T21:59:27Z",
+      "value": "Threads you join go to an \"Auto-Added Threads\" category.",
+      "change": "new_analysis",
+      "cluster": "favorites-auto-add-threads",
+      "window": "new_window"
+    },
+    {
+      "key": "EHMPvA",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T22:22:40Z",
+      "value": "Allow Remixing",
+      "change": "new_analysis",
+      "cluster": "app-project-remix",
+      "window": "new_window"
+    },
+    {
+      "key": "V+azw/",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T22:22:40Z",
+      "value": "Remix App",
+      "change": "new_analysis",
+      "cluster": "app-project-remix",
+      "window": "new_window"
+    },
+    {
+      "key": "bTAItn",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T22:22:40Z",
+      "value": "This app is still being worked on. Let it finish, then remix it.",
+      "change": "new_analysis",
+      "cluster": "app-project-remix",
+      "window": "new_window"
+    },
+    {
+      "key": "ekrwGo",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T22:22:40Z",
+      "value": "I couldn’t remix this app. Try again?",
+      "change": "new_analysis",
+      "cluster": "app-project-remix",
+      "window": "new_window"
+    },
+    {
+      "key": "so1WC7",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T22:22:40Z",
+      "value": "I just made this as a remix of another app. Look it over, tell me what it does, and suggest some ways to make it my own.",
+      "change": "new_analysis",
+      "cluster": "app-project-remix",
+      "window": "new_window"
+    },
+    {
+      "key": "vPI794",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T22:22:40Z",
+      "value": "Remix",
+      "change": "new_analysis",
+      "cluster": "app-project-remix",
+      "window": "new_window"
+    },
+    {
+      "key": "P9nKjJ",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T23:50:30Z",
+      "value": "Clip {positionNumber}",
+      "change": "new_analysis",
+      "cluster": "profile-widget-clip-position",
+      "window": "new_window"
+    },
+    {
+      "key": "OuGtH8",
       "lang": "ko",
       "status": "added",
       "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "브라질 정부 명령에 따라 현재 회원님의 지역에서는 동영상이 비활성화되었습니다.",
+      "value": "30초 동안의 성능 데이터를 기록하고 지원 티켓에 첨부할 수 있는 파일로 저장합니다.",
       "change": "new_analysis",
-      "cluster": "brazil-video-restriction-korean",
-      "window": "new_window"
+      "cluster": "performance-trace-korean",
+      "window": "carry_forward"
     },
     {
-      "key": "OkWAc/",
+      "key": "sFN1/M",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T17:11:06.582997+00:00",
+      "value": "Share Profile",
+      "change": "new_analysis",
+      "cluster": "profile-share-action",
+      "window": "carry_forward"
+    },
+    {
+      "key": "sFN1/M",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-14T17:11:24Z",
+      "value": "Share Profile",
+      "change": "new_analysis",
+      "cluster": "profile-share-action",
+      "window": "carry_forward"
+    },
+    {
+      "key": "sFN1/M",
       "lang": "ko",
       "status": "added",
       "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "브라질 정부 명령에 따라 현재 회원님의 지역에서는 화면 공유가 비활성화되었습니다.",
+      "value": "프로필 공유",
       "change": "new_analysis",
-      "cluster": "brazil-video-restriction-korean",
-      "window": "new_window"
-    },
-    {
-      "key": "dta2JM",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "이 서버는 회원님의 지역에서 연령 제한이 적용됩니다. 연령을 확인하고 참여하시겠습니까?",
-      "change": "new_analysis",
-      "cluster": "regional-age-restricted-server-korean",
-      "window": "new_window"
-    },
-    {
-      "key": "/YEoH2",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "이 서버는 회원님의 지역에서 연령 제한이 적용됩니다. 회원님은 제한된 연령대에 속하는 것으로 확인되었습니다. 당사의 실수라고 생각하신다면 다시 확인할 수 있습니다.",
-      "change": "new_analysis",
-      "cluster": "regional-age-restricted-server-korean",
-      "window": "new_window"
+      "cluster": "profile-share-action",
+      "window": "carry_forward"
     }
   ],
   "deferred": [
@@ -15891,26 +15922,6 @@
       "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
     },
     {
-      "key": "sFN1/M",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-14T17:11:24Z",
-      "value": "Share Profile",
-      "reason": "bounded_run_limit",
-      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
-      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
-    },
-    {
-      "key": "sFN1/M",
-      "lang": "en",
-      "status": "added",
-      "timestamp": "2026-08-14T17:11:06.582997+00:00",
-      "value": "Share Profile",
-      "reason": "bounded_run_limit",
-      "checked_context": "The same-window strings provide a plausible product surface, but this high-value candidate was outside the 80-row bounded selection.",
-      "next_check_hint": "Prioritize this cluster in the next run and confirm the exact current consumer before annotation."
-    },
-    {
       "key": "TYPING_USERS",
       "lang": "en",
       "status": "added",
@@ -17931,16 +17942,6 @@
       "next_check_hint": "Recheck against the paired English consumer and promote in the next bounded localization pass."
     },
     {
-      "key": "sFN1/M",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "프로필 공유",
-      "reason": "bounded_korean_localization_not_selected",
-      "checked_context": "The Korean localization has a recognizable surrounding feature, but higher-priority safety, policy, reward, Channel Tabs, and Auto Clips rows filled this run's limit.",
-      "next_check_hint": "Recheck against the paired English consumer and promote in the next bounded localization pass."
-    },
-    {
       "key": "sElzfG",
       "lang": "ko",
       "status": "added",
@@ -17956,16 +17957,6 @@
       "status": "added",
       "timestamp": "2026-08-20T04:12:41.313564+00:00",
       "value": "마지막으로 본 화면 기억하기",
-      "reason": "bounded_korean_localization_not_selected",
-      "checked_context": "The Korean localization has a recognizable surrounding feature, but higher-priority safety, policy, reward, Channel Tabs, and Auto Clips rows filled this run's limit.",
-      "next_check_hint": "Recheck against the paired English consumer and promote in the next bounded localization pass."
-    },
-    {
-      "key": "qPHr0x",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "배지가 {from} 위치에서 {to} 위치로 이동했습니다",
       "reason": "bounded_korean_localization_not_selected",
       "checked_context": "The Korean localization has a recognizable surrounding feature, but higher-priority safety, policy, reward, Channel Tabs, and Auto Clips rows filled this run's limit.",
       "next_check_hint": "Recheck against the paired English consumer and promote in the next bounded localization pass."
@@ -18121,16 +18112,6 @@
       "next_check_hint": "Recheck against the paired English consumer and promote in the next bounded localization pass."
     },
     {
-      "key": "WvuuHt",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "드래그하여 배지 순서 변경하기",
-      "reason": "bounded_korean_localization_not_selected",
-      "checked_context": "The Korean localization has a recognizable surrounding feature, but higher-priority safety, policy, reward, Channel Tabs, and Auto Clips rows filled this run's limit.",
-      "next_check_hint": "Recheck against the paired English consumer and promote in the next bounded localization pass."
-    },
-    {
       "key": "WnnzG7",
       "lang": "ko",
       "status": "added",
@@ -18149,16 +18130,6 @@
       "reason": "malformed_extraction",
       "checked_context": "The value contains unresolved localization hook fragments and is not safe to explain as final user-facing copy.",
       "next_check_hint": "Recheck when a clean extraction of the same key appears."
-    },
-    {
-      "key": "TPp3Mq",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "이 배지를 프로필에 표시할지 여부를 전환합니다",
-      "reason": "bounded_korean_localization_not_selected",
-      "checked_context": "The Korean localization has a recognizable surrounding feature, but higher-priority safety, policy, reward, Channel Tabs, and Auto Clips rows filled this run's limit.",
-      "next_check_hint": "Recheck against the paired English consumer and promote in the next bounded localization pass."
     },
     {
       "key": "SU2mY/",
@@ -18181,26 +18152,6 @@
       "next_check_hint": "Recheck against the paired English consumer and promote in the next bounded localization pass."
     },
     {
-      "key": "QVHyhK",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "아직 숨길 수 있는 배지가 없습니다.",
-      "reason": "bounded_korean_localization_not_selected",
-      "checked_context": "The Korean localization has a recognizable surrounding feature, but higher-priority safety, policy, reward, Channel Tabs, and Auto Clips rows filled this run's limit.",
-      "next_check_hint": "Recheck against the paired English consumer and promote in the next bounded localization pass."
-    },
-    {
-      "key": "OuGtH8",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "30초 동안의 성능 데이터를 기록하고 지원 티켓에 첨부할 수 있는 파일로 저장합니다.",
-      "reason": "bounded_korean_localization_not_selected",
-      "checked_context": "The Korean localization has a recognizable surrounding feature, but higher-priority safety, policy, reward, Channel Tabs, and Auto Clips rows filled this run's limit.",
-      "next_check_hint": "Recheck against the paired English consumer and promote in the next bounded localization pass."
-    },
-    {
       "key": "MxXgrL",
       "lang": "ko",
       "status": "added",
@@ -18211,41 +18162,11 @@
       "next_check_hint": "Recheck against the paired English consumer and promote in the next bounded localization pass."
     },
     {
-      "key": "KKGxNt",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "새로운 기능! Nitro로 나만의 위젯을 디자인해 보세요",
-      "reason": "bounded_korean_localization_not_selected",
-      "checked_context": "The Korean localization has a recognizable surrounding feature, but higher-priority safety, policy, reward, Channel Tabs, and Auto Clips rows filled this run's limit.",
-      "next_check_hint": "Recheck against the paired English consumer and promote in the next bounded localization pass."
-    },
-    {
-      "key": "JrOki0",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "Nitro로 배지 순서 변경하기",
-      "reason": "bounded_korean_localization_not_selected",
-      "checked_context": "The Korean localization has a recognizable surrounding feature, but higher-priority safety, policy, reward, Channel Tabs, and Auto Clips rows filled this run's limit.",
-      "next_check_hint": "Recheck against the paired English consumer and promote in the next bounded localization pass."
-    },
-    {
       "key": "JEHHJ1",
       "lang": "ko",
       "status": "added",
       "timestamp": "2026-08-20T04:12:41.313564+00:00",
       "value": "Discord에서 30초 동안 성능 정보를 캡처하여 다운로드(Downloads) 폴더에 저장합니다.",
-      "reason": "bounded_korean_localization_not_selected",
-      "checked_context": "The Korean localization has a recognizable surrounding feature, but higher-priority safety, policy, reward, Channel Tabs, and Auto Clips rows filled this run's limit.",
-      "next_check_hint": "Recheck against the paired English consumer and promote in the next bounded localization pass."
-    },
-    {
-      "key": "Fp+l7E",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "공개적으로 표시하고 싶지 않은 배지 숨기기",
       "reason": "bounded_korean_localization_not_selected",
       "checked_context": "The Korean localization has a recognizable surrounding feature, but higher-priority safety, policy, reward, Channel Tabs, and Auto Clips rows filled this run's limit.",
       "next_check_hint": "Recheck against the paired English consumer and promote in the next bounded localization pass."
@@ -18289,16 +18210,6 @@
       "reason": "malformed_extraction",
       "checked_context": "The value contains unresolved localization hook fragments and is not safe to explain as final user-facing copy.",
       "next_check_hint": "Recheck when a clean extraction of the same key appears."
-    },
-    {
-      "key": "21W3EN",
-      "lang": "ko",
-      "status": "added",
-      "timestamp": "2026-08-20T04:12:41.313564+00:00",
-      "value": "배지 {position}, {badgeName}",
-      "reason": "bounded_korean_localization_not_selected",
-      "checked_context": "The Korean localization has a recognizable surrounding feature, but higher-priority safety, policy, reward, Channel Tabs, and Auto Clips rows filled this run's limit.",
-      "next_check_hint": "Recheck against the paired English consumer and promote in the next bounded localization pass."
     },
     {
       "key": "+vMoL1",
@@ -18569,101 +18480,263 @@
       "reason": "bounded_korean_localization_not_selected",
       "checked_context": "The Korean localization has a recognizable surrounding feature, but higher-priority safety, policy, reward, Channel Tabs, and Auto Clips rows filled this run's limit.",
       "next_check_hint": "Recheck against the paired English consumer and promote in the next bounded localization pass."
+    },
+    {
+      "key": "wve4kg",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-24T23:24:16Z",
+      "value": "User Settings (Build Override: {webBuildOverride}, built {builtAt})",
+      "reason": "internal_or_low_public_context",
+      "checked_context": "The label exposes build-override and build-time placeholders in a User Settings title, but the current public evidence does not establish a normal visitor workflow.",
+      "next_check_hint": "Recheck if a supported diagnostics or developer setting consumer is confirmed."
+    },
+    {
+      "key": "Gc6FB2",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-24T22:22:40Z",
+      "value": "This app is still being worked on. Let it finish, then fork it.",
+      "reason": "deleted_history_only",
+      "checked_context": "This row is a deletion record. Related current strings were checked, but deletion alone does not prove rollout, rollback, replacement, or feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer establishes the replacement behavior."
+    },
+    {
+      "key": "GKiadO",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-24T22:22:40Z",
+      "value": "I couldn’t make a copy of this app. Try again?",
+      "reason": "deleted_history_only",
+      "checked_context": "This row is a deletion record. Related current strings were checked, but deletion alone does not prove rollout, rollback, replacement, or feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer establishes the replacement behavior."
+    },
+    {
+      "key": "gsSrw3",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-24T22:22:40Z",
+      "value": "I just made this as a copy of another app of mine. Look it over, tell me what it does, and suggest some ways to make it my own.",
+      "reason": "deleted_history_only",
+      "checked_context": "This row is a deletion record. Related current strings were checked, but deletion alone does not prove rollout, rollback, replacement, or feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer establishes the replacement behavior."
+    },
+    {
+      "key": "sFFX7L",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-24T22:22:40Z",
+      "value": "Fork App",
+      "reason": "deleted_history_only",
+      "checked_context": "This row is a deletion record. Related current strings were checked, but deletion alone does not prove rollout, rollback, replacement, or feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer establishes the replacement behavior."
+    },
+    {
+      "key": "hU9QAE",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-24T22:22:40Z",
+      "value": "Fork",
+      "reason": "deleted_history_only",
+      "checked_context": "This row is a deletion record. Related current strings were checked, but deletion alone does not prove rollout, rollback, replacement, or feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer establishes the replacement behavior."
+    },
+    {
+      "key": "8L/eYB",
+      "lang": "ko",
+      "status": "deleted",
+      "timestamp": "2026-08-24T19:58:55.540792+00:00",
+      "value": "위젯 보기",
+      "reason": "deleted_history_only",
+      "checked_context": "This row is a deletion record. Related current strings were checked, but deletion alone does not prove rollout, rollback, replacement, or feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer establishes the replacement behavior."
+    },
+    {
+      "key": "8L/eYB",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-24T19:56:13Z",
+      "value": "View Widget",
+      "reason": "deleted_history_only",
+      "checked_context": "This row is a deletion record. Related current strings were checked, but deletion alone does not prove rollout, rollback, replacement, or feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer establishes the replacement behavior."
+    },
+    {
+      "key": "files",
+      "lang": "en",
+      "status": "modified",
+      "timestamp": "2026-08-24T17:08:36.364415+00:00",
+      "value": "rive.jsrive.js.maprive.wasmrive_fallback.wasmrive.d.tsrive_advanced.mjs.d.tsruntimeLoader.d.tsutilssemantics",
+      "reason": "malformed_extraction",
+      "checked_context": "The modified value concatenates package filenames and type fragments rather than presenting a clean Discord user-facing message.",
+      "next_check_hint": "Recheck if a clean localization value or a concrete rendered consumer appears."
+    },
+    {
+      "key": "B5gWPk",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-23T06:39:35Z",
+      "value": "Capture Region",
+      "reason": "deleted_history_only",
+      "checked_context": "This row is a deletion record. Related current strings were checked, but deletion alone does not prove rollout, rollback, replacement, or feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer establishes the replacement behavior."
+    },
+    {
+      "key": "9MOgRI",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-23T06:39:35Z",
+      "value": "Capture a region of the app",
+      "reason": "deleted_history_only",
+      "checked_context": "This row is a deletion record. Related current strings were checked, but deletion alone does not prove rollout, rollback, replacement, or feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer establishes the replacement behavior."
+    },
+    {
+      "key": "ydkvBR",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-23T06:39:35Z",
+      "value": "Drag to capture a piece of your app. ESC to cancel.",
+      "reason": "deleted_history_only",
+      "checked_context": "This row is a deletion record. Related current strings were checked, but deletion alone does not prove rollout, rollback, replacement, or feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer establishes the replacement behavior."
+    },
+    {
+      "key": "4DQd7d",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-23T06:39:35Z",
+      "value": "I couldn’t get a screenshot of that. Try again?",
+      "reason": "deleted_history_only",
+      "checked_context": "This row is a deletion record. Related current strings were checked, but deletion alone does not prove rollout, rollback, replacement, or feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer establishes the replacement behavior."
+    },
+    {
+      "key": "7MCiK9",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-23T02:53:53Z",
+      "value": "A trivia game about server members",
+      "reason": "deleted_history_only",
+      "checked_context": "This row is a deletion record. Related current strings were checked, but deletion alone does not prove rollout, rollback, replacement, or feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer establishes the replacement behavior."
+    },
+    {
+      "key": "7MCiK9",
+      "lang": "en",
+      "status": "deleted",
+      "timestamp": "2026-08-23T02:53:53Z",
+      "value": "A trivia game about server members",
+      "reason": "deleted_history_only",
+      "checked_context": "This row is a deletion record. Related current strings were checked, but deletion alone does not prove rollout, rollback, replacement, or feature removal.",
+      "next_check_hint": "Recheck only if this exact key returns or a current consumer establishes the replacement behavior."
+    },
+    {
+      "key": "bBkuBd",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-22T07:27:46Z",
+      "value": "Bot",
+      "reason": "low_context_label",
+      "checked_context": "The standalone label is generic and the same-timestamp rows do not identify a sufficiently specific Discord surface for visitor-facing interpretation.",
+      "next_check_hint": "Recheck if the exact key appears with a current menu, experiment, or visible consumer."
+    },
+    {
+      "key": "O5ij4K",
+      "lang": "en",
+      "status": "added",
+      "timestamp": "2026-08-22T07:27:46Z",
+      "value": "Activity",
+      "reason": "low_context_label",
+      "checked_context": "The standalone label is generic and the same-timestamp rows do not identify a sufficiently specific Discord surface for visitor-facing interpretation.",
+      "next_check_hint": "Recheck if the exact key appears with a current menu, experiment, or visible consumer."
     }
   ],
   "search_signals": {
     "search_console_used": false,
     "public_google_used": false,
     "queries": [],
-    "notes": "Search Console was not used. Public Google search was unnecessary because current paired strings, Canary locale evidence, public experiments, and prior public reports supplied sufficient product context. Public search snippets remain secondary signals.",
+    "notes": "Search Console was not used. Public Google search was unnecessary because current paired strings, Canary locale evidence, public experiments, APIs, and prior public reports supplied sufficient product context. Public search snippets remain secondary signals.",
     "results": []
   },
   "validations": {
-    "status": "passed",
-    "completed_at": "2026-08-22T00:24:06Z",
+    "status": "pending",
+    "completed_at": null,
     "checks": [
       {
         "name": "required JSON parsing",
-        "result": "passed"
+        "result": "pending"
       },
       {
-        "name": "80 selected analysis-only row changes across 78 identities",
-        "result": "passed"
+        "name": "80 selected analysis-only row changes across 73 identities",
+        "result": "pending"
       },
       {
-        "name": "54,891-row source/web core parity before publish",
-        "result": "passed"
+        "name": "54,976-row source/web core parity before publish",
+        "result": "pending"
       },
       {
-        "name": "54,891-row private/ignored/web full parity after synchronization",
-        "result": "passed"
+        "name": "54,976-row private/ignored/web full parity after synchronization",
+        "result": "pending"
       },
       {
-        "name": "193-row ignored-history synchronization",
-        "result": "passed"
+        "name": "82-row ignored-history synchronization",
+        "result": "pending"
       },
       {
         "name": "paired Korean and English required fields",
-        "result": "passed"
+        "result": "pending"
       },
       {
         "name": "English-language purity",
-        "result": "passed"
+        "result": "pending"
       },
       {
         "name": "scoped private-path, credential-value, SEO, and overclaim scan",
-        "result": "passed"
+        "result": "pending"
       },
       {
-        "name": "unchanged empty latest string payload",
-        "result": "passed"
+        "name": "latest string_context limited to the current P9nKjJ payload key",
+        "result": "pending"
       },
       {
         "name": "dated/latest report pointer parity",
-        "result": "passed"
+        "result": "pending"
       },
       {
         "name": "compact tracked web JSON and four-space latest payload",
-        "result": "passed"
+        "result": "pending"
       },
       {
         "name": "private-runner fixed-path candidate scan and staged digest attestation",
-        "result": "passed"
+        "result": "pending"
       },
       {
         "name": "public security scan",
-        "result": "passed"
+        "result": "pending"
       },
       {
         "name": "public unit tests",
-        "result": "passed"
+        "result": "pending"
       },
       {
         "name": "private route, analysis, and security tests plus Python syntax checks",
-        "result": "passed"
+        "result": "pending"
       },
       {
         "name": "dependency audit",
-        "result": "passed"
+        "result": "pending"
       },
       {
         "name": "git diff checks",
-        "result": "passed"
+        "result": "pending"
       },
       {
         "name": "clean post-push branch parity",
-        "result": "passed"
+        "result": "pending"
       }
     ]
   },
-  "commits": [
-    {
-      "hash": "db4024d8",
-      "full_hash": "db4024d874b115310c684a579e79304eb8b48977",
-      "message": "Add August 22 string context interpretations",
-      "pushed": true,
-      "pushed_at": "2026-08-22T00:24:06Z"
-    }
-  ],
+  "commits": [],
   "security_privacy_impact": "No trust boundary, collection purpose, field set, recipient, retention period, deletion path, backup behavior, or access control changed. This run adds interpretation only to already-public Discord product metadata. It publishes no credential values, messages, user identifiers, private runner state, or private implementation logic."
 }
