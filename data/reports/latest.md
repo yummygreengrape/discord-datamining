@@ -1,21 +1,21 @@
-# Discord 데이터마이닝 주간 리포트 — 2026-08-22
+# Discord 데이터마이닝 주간 리포트 — 2026-08-26
 
 ## 처리 기간과 빌드
 
-- 처리 기간: `2026-08-19T04:08:23Z` ~ `2026-08-22T04:02:32Z`
-- build_hash: `2cd89e1a1aa5483dd4412bc87f2d90a859b025a2`
-- 근거 번들: `canary/web.01df9df165da1dfb.js`
-- 입력 기준: history.json을 우선 확인하고 current private extraction history 및 tracked data/web/*와 대조했습니다. public history에 빠진 문자열 3행을 동기화했으며, latest_changes.json은 마지막 빌드의 영어 문자열 3개만 담고 있어 보조 신호로만 사용했습니다.
+- 처리 기간: `2026-08-22T04:02:32Z` ~ `2026-08-26T04:06:44Z`
+- build_hash: `695206beb8c8d8c505b7afe5f5aa46cd31699325`
+- 근거 번들: `canary/web.1f137b42420f7ffc.js`
+- 입력 기준: history.json을 우선 확인하고 current private extraction history 및 tracked data/web/*와 대조했습니다. public history에 빠진 실험 8행, API 6행, 문자열 107행을 동기화했으며, latest_changes.json은 최종 빌드에서 비어 있어 보조 신호로만 사용했습니다.
 
 ## 핵심 요약
 
-- 실험 4행 / 3개 ID, API 2행(1개 URL), 문자열 196행(191개 고유 행)을 검토했습니다.
-- disposition은 strengthened_existing 3행, unresolved_needs_evidence 1행입니다.
-- 공간 음향 실험 2행은 현재 출력 장치 메뉴·기기 지원·음성 엔진 소비 근거로 기존 해석을 현재 빌드에 맞게 보강했습니다.
-- Nitro 맞춤 혜택 UI 실험 1행은 내부 축약 참조만 달라져 기존 사용자 해석을 현재 Nitro 탭 소비 근거로 보강했습니다.
-- 수동 연령 확인 fallback은 정확한 helper가 실험을 읽지만 실제 호출부가 없어 public analysis를 넣지 않고 unresolved로 남겼습니다.
-- 이전 unresolved 42개를 모두 재검색했으며 승격·제거 없이 유지해 총 43개가 됐습니다.
-- 비실험 변화로 연령 확인 이어하기, 앱 제작 외부 도구/MCP, 설정·비밀값, 공유·버전 복원, 이미지 편집, 선물 Orbs 보상, 지원 진단과 지역 제한 안내를 묶어 정리했습니다.
+- 실험 16행 / 16개 ID, API 6행(3개 URL), 문자열 189행(170개 고유 행)을 검토했습니다.
+- disposition은 interpreted 5행, strengthened_existing 1행, deleted_preserved_context 2행, unresolved_needs_evidence 3행, deletion_only_no_context 5행입니다.
+- 대표 서버 태그 스타일, 서버별 Soundboard 인기 소리, Clips 시간 동기화, 프로필 배지 관리, 웹 HEIC 사진 변환에 새 해석을 추가했습니다.
+- Nitro 맞춤 혜택 UI는 현재 Nitro 탭 소비를 다시 확인해 보강했고, 음성 통화·멤버 목록 게임 카드 2건은 삭제 행에 기존 맥락만 보존했습니다.
+- 음성 채널 게임 프로필, 채널 읽지 않음 표시, Nitro 이용 기간 배지 진행도는 정확한 소비 위치가 없어 unresolved로 남겼습니다.
+- 이전 unresolved 43개를 먼저 재검색했고, 근거 없는 삭제 5개를 제거하고 신규 3개를 추가해 총 41개를 유지했습니다.
+- 비실험 변화로 예약 메시지와 Nitro 한도, 앱 프로필 위젯, 앱 제작·리믹스, 성인 전용 서버 안내, Orbs 도전 과제, Living Room 접근성, 무료 체험 만료 처리 등을 묶어 정리했습니다.
 
 ## 실험 전수 분석 결과
 
@@ -23,66 +23,99 @@
 
 | ID | 시각 | 상태 | 판단 | 근거 |
 |---|---|---|---|---|
-| — | — | — | 해당 없음 | 이번 처리 창에 해당 행이 없습니다. |
+| `2026-08-user-profile-server-tag-style` | `2026-08-25T23:50:01Z` | added | interpreted | 현재 DiscordTag가 정확한 실험을 읽어 사용자 이름 옆 대표 서버 태그의 스타일 규칙을 바꾸는 표면을 확인했습니다. |
+| `2026-08-top-soundboard-sounds` | `2026-08-25T18:07:23.951765+00:00` | added | interpreted | 현재 Soundboard가 정확한 실험을 읽어 서버별 인기 소리를 가져오고 전용 영역의 위치를 결정하는 흐름을 확인했습니다. |
+| `2026-07-clips-ntp-clock` | `2026-08-24T18:31:18Z` | added | interpreted | Clips 관리 코드가 정확한 실험을 읽고 연결 직후 네트워크 시간 동기화를 시작합니다. |
+| `2026-08-badge-management` | `2026-08-24T18:23:13.729277+00:00` | added | interpreted | 자신의 프로필 배지 목록이 정확한 실험을 읽어 순서 변경·숨김 관리 화면 진입을 제어합니다. |
+| `2026-08-heic-upload-conversion` | `2026-08-24T16:24:56Z` | added | interpreted | 웹 업로드와 사전 변환 경로가 정확한 실험을 읽어 HEIC·HEIF의 JPEG 변환과 품질값을 적용합니다. |
 
 ### strengthened
 
 | ID | 시각 | 상태 | 판단 | 근거 |
 |---|---|---|---|---|
-| `2026-05-spatial-audio-for-voice` | `2026-08-19T19:01:08.382923+00:00` | modified | strengthened_existing | 현재 출력 장치 메뉴와 음성 엔진이 실험 설정 및 기기 지원 여부를 함께 읽는 흐름을 다시 확인해 기존 해석을 현재 빌드 근거로 갱신했습니다. |
-| `2026-05-spatial-audio-for-voice` | `2026-08-19T21:38:09.699230+00:00` | modified | strengthened_existing | 같은 날의 두 번째 raw 수정에서도 켜짐·꺼짐 비교안은 유지됐고 현재 메뉴·음성 처리 소비가 계속 확인됩니다. |
-| `2026-06-ml-offer-creation-ui-upgrade` | `2026-08-21T15:17:57.523414+00:00` | modified | strengthened_existing | Nitro 탭 버튼이 배지 모양과 안내 표면을 계속 직접 읽으며, 이 행의 raw 변화는 내부 축약 참조만 바꿉니다. |
+| `2026-06-ml-offer-creation-ui-upgrade` | `2026-08-25T19:21:37.816208+00:00` | modified | strengthened_existing | 현재 Nitro 탭 버튼이 badgeStyle과 surface를 계속 직접 읽으며, 이번 raw 수정은 내부 축약 참조만 바꿉니다. |
 
 ### unresolved
 
 | ID | 시각 | 상태 | 판단 | 근거 |
 |---|---|---|---|---|
-| `2026-07-manual-age-assurance-fallback` | `2026-08-20T06:27:03Z` | added | unresolved_needs_evidence | 연령 확인 시스템 메시지의 수동 검토 표시를 판정하는 helper가 이 실험을 읽지만, 현재 번들에서 그 helper를 호출해 실제 버튼을 그리는 화면은 찾지 못했습니다. |
+| `2026-08-game-profiles-vc` | `2026-08-25T20:51:21Z` | added | unresolved_needs_evidence | 현재 번들에 정확한 실험 ID나 비교안 소비 위치가 없어 음성 채널의 어느 게임 프로필 화면을 바꾸는지 확인하지 못했습니다. |
+| `2026-08-mark-channel-unread` | `2026-08-24T19:51:06Z` | added | unresolved_needs_evidence | 읽지 않음 표시 기능 자체는 존재하지만 현재 번들에 정확한 실험 ID나 비교안 소비 위치가 없습니다. |
+| `2026-08-nitro-tenure-badge-total-progress` | `2026-08-24T18:20:08Z` | added | unresolved_needs_evidence | 배지 상세·진행도 화면은 보이지만 현재 번들에 정확한 실험 ID나 두 비교안을 나누는 소비 위치가 없습니다. |
 
 ### skipped
 
 | ID | 시각 | 상태 | 판단 | 근거 |
 |---|---|---|---|---|
-| — | — | — | 해당 없음 | 이번 처리 창에 해당 행이 없습니다. |
+| `2026-07-rtc-panel-game-card` | `2026-08-25T17:10:54Z` | deleted | deleted_preserved_context | 이전의 확인된 음성 통화 게임 카드 해석을 삭제 행에 보존했습니다. 삭제만으로 배포나 철회를 뜻하지는 않습니다. |
+| `2026-07-server-tag-game-profiles-desktop` | `2026-08-25T17:09:53Z` | deleted | deletion_only_no_context | 기존 public analysis가 없고 현재 번들에도 정확한 소비 위치가 없어 삭제 사실만 기록합니다. |
+| `2026-07-hotwheels-clickable-game-icon` | `2026-08-25T17:07:46Z` | deleted | deleted_preserved_context | 이전의 확인된 멤버 목록 게임 카드 해석을 삭제 행에 보존했습니다. 삭제만으로 배포나 철회를 뜻하지는 않습니다. |
+| `2026-07-smag-wishlist-recommendations-dismiss-threshold` | `2026-08-25T00:44:57Z` | deleted | deletion_only_no_context | 기존 해석과 정확한 추천 닫기 임계값 소비 근거가 없어 삭제 사실만 기록합니다. |
+| `2026-07-smag-wishlist-nitro-first-slot` | `2026-08-24T20:34:36Z` | deleted | deletion_only_no_context | 기존 해석과 정확한 Nitro 첫 슬롯 소비 근거가 없어 삭제 사실만 기록합니다. |
+| `2026-06-similar-games-mobile` | `2026-08-24T20:13:23Z` | deleted | deletion_only_no_context | 기존 해석과 모바일 유사 게임 소비 근거가 없어 삭제 사실만 기록합니다. |
+| `2026-06-similar-games-desktop` | `2026-08-24T20:13:23Z` | deleted | deletion_only_no_context | 기존 해석과 데스크톱 유사 게임 소비 근거가 없어 삭제 사실만 기록합니다. |
 
 ## 중요한 실험 상세 해석
 
-### 음성 통화 공간 음향 (`2026-05-spatial-audio-for-voice`)
+### 대표 서버 태그 스타일 (`2026-08-user-profile-server-tag-style`)
 
-지원되는 기기에서 음성 출력 메뉴에 공간 음향 스위치를 보여 주고, 음성 통화 참가자 소리를 입체적으로 배치할 수 있게 합니다.
+사용자 이름 옆 대표 서버 태그의 표시 스타일을 바꾸는 실험입니다.
 
-- 근거: 현재 출력 장치 메뉴가 실험과 기기 지원을 함께 확인해 스위치를 렌더링하고, 음성 엔진도 같은 조건으로 공간 처리를 적용합니다.
-- 확인 단서: AudioDeviceMenu, Spatial Audio, SPATIAL_AUDIO capability, MediaEngineStore
+- 근거: 현재 DiscordTag가 정확한 실험을 읽어 대표 서버 태그에 적용할 스타일 규칙을 바꿉니다.
+- 확인 단서: DiscordTag, primaryGuild, user-profile-server-tag-style
 
-### 수동 연령 확인 fallback (`2026-07-manual-age-assurance-fallback`)
+### 서버별 Soundboard 인기 소리 (`2026-08-top-soundboard-sounds`)
 
-연령 확인 시스템 메시지에서 수동 검토 선택지를 허용하려는 설정으로 보이지만, 실제 버튼을 그리는 호출 경로는 아직 확인되지 않았습니다.
+음성 채널 Soundboard에 현재 서버에서 인기 있는 소리를 별도 묶음으로 보여 주는 실험입니다.
 
-- 근거: 정확한 실험과 request_manual_review를 함께 검사하는 helper는 있으나 현재 번들에 caller가 없습니다.
-- 확인 단서: request_manual_review, age-verification system message, Confirm your age group
+- 근거: Soundboard가 실험을 직접 읽고 서버별 순위 API 결과를 Top Sounds 영역으로 구성합니다.
+- 확인 단서: Top Sounds in {guildName}, /guilds/:param/top-soundboard-sounds, topSoundsFirst
 
-### Nitro 맞춤 혜택 표시 (`2026-06-ml-offer-creation-ui-upgrade`)
+### 프로필 배지 관리 (`2026-08-badge-management`)
 
-Nitro 탭의 맞춤 혜택 배지를 그라데이션·강조형·빛나는 모양으로 나누고 말풍선이나 도움말 노출을 비교합니다.
+내 프로필의 배지를 눌러 순서를 바꾸거나 공개 표시에서 숨길 수 있는 관리 화면을 여는 실험입니다.
 
-- 근거: 현재 Nitro 탭 버튼이 두 설정을 계속 직접 읽고 있으며, 이번 raw 수정은 사용자 비교안이 아닌 내부 축약 참조만 바꿉니다.
-- 확인 단서: NitroTabButton, badgeStyle, surface
+- 근거: 자신의 프로필 배지 목록과 관리 대화상자가 정확한 실험의 enabled 값을 소비합니다.
+- 확인 단서: Customize your badges, Hold and drag to reorder. Tap to hide., UserProfileBadgeList
+
+### 웹 HEIC 사진 변환 (`2026-08-heic-upload-conversion`)
+
+웹에서 HEIC·HEIF 사진을 올릴 때 JPEG로 바꿔 전송하도록 하는 실험입니다.
+
+- 근거: 일반 웹 업로드와 사전 변환 경로가 모두 정확한 실험에서 품질과 최대 크기를 읽습니다.
+- 확인 단서: CloudUpload, HEIC/HEIF, JPEG quality 60/80, 20 MiB
+
+### Clips 시간 동기화 (`2026-07-clips-ntp-clock`)
+
+Clips 녹화가 로컬 시간만 쓰는 대신 Discord가 맞춘 네트워크 시간 기준을 시작하도록 바꾸는 실험입니다.
+
+- 근거: ClipsManager가 연결 직후 useNtpClock을 읽어 데스크톱 시간 동기화를 시작합니다.
+- 확인 단서: ClipsManager, useNtpClock, connection open
+
+### Nitro 이용 기간 배지 진행도 (`2026-08-nitro-tenure-badge-total-progress`)
+
+배지 상세와 진행도 표면은 보이지만 정확한 실험 소비 위치가 없어 두 비교안의 차이는 아직 확인되지 않았습니다.
+
+- 근거: View Badge Details와 진행도 그래픽 코드는 존재하지만 정확한 실험 ID가 현재 번들에 없습니다.
+- 확인 단서: View Badge Details, tenure badge progress, Variant 0/1
 
 ## 실험에서 나타나지 않는 변화
 
-- API endpoint 변경은 2행이며 두 alias가 같은 일반 마케팅 캠페인 eligibility URL의 삭제를 나타냅니다. 이 기록만으로 서버 기능 제거 또는 선물 보상 흐름의 종료를 단정하지 않습니다.
+- API endpoint 변경은 6행이며 3개 URL의 alias 쌍입니다: 사용자별 결제 혜택 trigger, 앱 프로필 위젯 refresh, 서버별 Soundboard 인기 소리. 마지막 항목만 이번 실험 해석과 직접 연결됐습니다.
 
 | 영역 | 제품 변화 | 근거와 확신도 |
 |---|---|---|
-| 연령 확인 이어하기와 연령대 확인 | 다른 창에서 진행 중인 연령 확인을 안내하고, 성인으로 확인될 때 열리는 연령 제한 콘텐츠와 설정을 설명하는 흐름이 추가됐습니다. | 같은 처리 창의 문자열이 다른 창에서 계속하기, 다른 방법 선택, 연령대 확인, 성인 확인 뒤 접근 범위를 하나의 사용자 흐름으로 설명합니다. (high) |
-| 앱 제작 외부 도구 연결과 MCP | 앱 제작 프로젝트를 외부 코딩 도구에서 이어서 작업할 수 있도록 24시간 링크를 만들고 새 링크로 교체하는 흐름이 추가됐으며, 뒤이어 해당 진입점 문구가 MCP 연결 중심으로 바뀌었습니다. | 외부 도구용 링크 생성·만료·새로고침·연결 도구 갱신 문구가 함께 추가됐고, Build with your tools가 Conjuring MCP로 수정됐습니다. (high) |
-| 앱 설정과 비밀값 보관 | 앱 설정과 비밀값을 구분해 저장하고, 비밀값은 채팅이나 도우미에게 보이지 않는 잠긴 보관소로 보내며 설정 변경 뒤 재빌드하는 흐름이 추가됐습니다. | App Settings, Secrets, locked vault, 저장 성공·실패, 설정 변경 뒤 rebuild 문구가 한 흐름을 구성합니다. 이전 플랫폼별 credential 입력 문구는 같은 창에서 삭제됐습니다. (high) |
-| 앱 프로젝트 공유와 버전 복원 | 서버 안에서 프로젝트를 공개·비공개로 전환하고 공유받은 프로젝트를 확인하며, 저장된 버전 기록에서 이전 상태를 복원하는 흐름이 추가됐습니다. | Make public/private, shared projects, Version History, Restore, 현재 작업 보존과 복원 성공·실패 문구가 함께 나타납니다. (high) |
-| 앱 미리보기와 이미지 편집 | 앱을 휴대전화 크기 또는 전체 크기로 미리 보고 파일·사진을 올리며, 이미지 자체를 교체·재배치·편집하는 제작 흐름이 확장됐습니다. | Preview at phone/full size, Files, Photos, Uploading과 마지막 빌드의 Edit/Change/Reposition Image 문자열이 편집 단계를 연결합니다. (high) |
-| 선물 구매 Orbs 보상 | 선물 구매를 완료하면 5,000 Orbs를 받는다는 보상 안내와 여러 선물의 수량을 고르는 문구가 추가됐습니다. | 영어·한국어 보상 문구가 구매 완료 조건과 보상량을 명시합니다. 일반 마케팅 캠페인 eligibility URL의 두 alias는 삭제됐지만, 이 사실만으로 실제 서버 기능 제거를 뜻하지는 않습니다. (high) |
-| 앱 제작 도우미 진행과 질문 제어 | 도우미가 작업에 쓴 시간을 보여 주고 완료·실패·중단 상태를 구분하며, 질문을 건너뛰거나 닫고 별도 대화를 이어 갈 수 있게 하는 흐름이 추가됐습니다. | Thought for, Finished/Couldn’t finish/Stopped, Skip to the next question, Or chat about it 문구가 작업 상태와 사용자 개입을 설명합니다. (high) |
-| 성능 추적 지원 파일 | Discord 성능 정보를 30초 동안 기록해 다운로드 폴더에 저장하고 지원 티켓에 첨부할 수 있는 진단 흐름이 한국어 문자열에 나타났습니다. | 캡처 시작, 수집 중, 다운로드 폴더 저장, 지원 티켓 첨부 설명이 하나의 진단 절차를 이룹니다. (high) |
-| 지역별 영상 기능 제한 안내 | 브라질 정부 명령에 따라 일부 지역에서 동영상 또는 화면 공유를 사용할 수 없다는 안내 문구가 한국어에 추가됐습니다. | 동영상 비활성화와 화면 공유 비활성화 문구가 같은 법적 사유와 지역 조건을 명시합니다. (high) |
+| 예약 메시지 안내와 Nitro 한도 | 모바일에서 메시지 작성 뒤 더하기 버튼을 길게 눌러 예약하는 안내가 추가됐고, 예약 한도에 도달하면 기존 예약을 취소하거나 Nitro로 한도를 늘리는 선택지가 표시됩니다. | Scheduled Messages 안내, 한도 도달 오류, Manage Messages, Nitro 한도 상향 문구가 같은 흐름을 구성합니다. (high) |
+| 앱 프로필 위젯과 새로고침 | 앱이 사용자 프로필에 표시할 카드형 위젯을 만들고, 접근 권한이 있으면 사용자가 최신 내용으로 새로고침하도록 요청하는 흐름이 확장됐습니다. | Widget, Custom card, Refresh Profile Widget, 권한 철회 상태 문구와 application widget refresh API가 함께 나타납니다. (high) |
+| 앱 제작 대상 선택과 공개 자료 가져오기 | 앱 제작을 시작할 때 개인용인지 서버용인지 먼저 고르고, 공개 링크의 내용을 프로필 카드에 가져오도록 요청하는 단계가 추가됐습니다. | Who is this for, Just me, A server, Import as, public link, Start conjuring 문구가 하나의 설정 흐름을 설명합니다. (high) |
+| 앱 템플릿·리믹스·공동 개발 | 빈 프로젝트나 템플릿에서 앱을 시작하고, 다른 앱을 복사하는 동작을 Remix로 정리했으며 서버 공동 개발과 완성된 앱 내보내기 흐름을 보강했습니다. | Build from scratch, Import a template, Remix App, Co-development, 앱 패키징·다운로드 문구가 처리 창에서 함께 바뀌었습니다. (high) |
+| 성인 전용 서버 접근 확인 | 18세 이상 전용 서버에 들어갈 때 민감한 콘텐츠 가능성을 알리고, 계정 연령대에 따라 성인 확인을 요청하는 안내가 추가됐습니다. | 성인 전용 서버 설명, teen age group 상태, confirm you are an adult 문구가 계정 상태별 안내를 구분합니다. (high) |
+| 도전 과제와 Orbs 보상 진입점 | 활성 도전 과제를 확인하고 완료 보상을 받으며, 충분한 Orbs가 생기면 Shop에서 쓸 수 있다고 알려 주는 흐름이 추가됐습니다. | ACTIVE CHALLENGES, Challenge completed, Claim, Shop 구매 가능 알림이 같은 시점에 나타납니다. (high) |
+| Living Room 좌석과 노트 접근성 | Living Room에서 빈 좌석을 고르고 주변에 노트를 배치할 때 화면 읽기 도구가 현재 좌석·배치·취소 상태를 더 분명하게 안내합니다. | unoccupied seat, choose one to sit, placing note, note canceled와 키보드 안내가 함께 추가·수정됐습니다. (high) |
+| 결제 중 만료된 무료 체험 처리 | 선택한 요금제의 무료 체험이 결제 도중 더 이상 유효하지 않으면 가격을 다시 확인하고 구매를 처음부터 시작하도록 안내합니다. | Your free trial is no longer available와 restart the purchase after checking the price 문구가 실패 후 복구 행동을 명시합니다. (high) |
+| 개인 맞춤 결제 혜택 trigger API | 클라이언트가 사용자별 결제 혜택이 노출된 시점을 서버에 알릴 수 있는 요청 경로가 추가됐습니다. 이 기록만으로 어떤 혜택이나 화면이 대상인지는 확인되지 않습니다. | USER_OFFER_TRIGGER 두 alias가 같은 billing user-offer trigger URL을 추가하지만 연결된 화면 이름은 제공하지 않습니다. (medium) |
+| Group DM 다중 선택 접근성 | 여러 Group DM을 고르는 화면에서 선택·해제·전체 취소 뒤 현재 선택 개수를 화면 읽기 도구가 안내하도록 문구가 추가됐습니다. | Selected, Unselected, Cleared selection 문구가 Group DM 개수를 함께 읽어 줍니다. (high) |
+| Clips transcript와 미리보기 제어 | Clips 편집에서 항목을 transcript에 표시하는 선택지가 추가됐고, Discord가 포커스를 잃었을 때 앱 미리보기를 멈추는 설정도 나타났습니다. | Show this in the transcript와 Pause Preview When Discord Isn’t Focused가 각각 독립된 편집·미리보기 제어를 나타내지만 특정 실험과 연결되지는 않습니다. (medium) |
 
 ## unresolved 후보와 다음 확인 포인트
 
@@ -93,17 +126,12 @@ Nitro 탭의 맞춤 혜택 배지를 그라데이션·강조형·빛나는 모�
 | `2026-06-server-setup-boost-cta` | server perk and Boost copy exists, but no current experiment id or config consumer links server setup to a Boost CTA | Re-search the current Canary bundle for a concrete useConfig/getConfig consumer, route, store/action, component, or user-facing string linkage before writing public analysis. |
 | `2026-06-non-friend-messages-requests-in-uk` | no current experiment id or consumer ties UK users to a changed non-friend message-request path | Re-search the current Canary bundle for a concrete useConfig/getConfig consumer, route, store/action, component, or user-facing string linkage before writing public analysis. |
 | `2026-06-clips-editor-v2` | Auto Clips copy is present in the current window, but the exact experiment id and an editor-v2 consumer remain absent from the current bundle. | Re-search the current Canary bundle for a concrete useConfig/getConfig consumer, route, store/action, component, or user-facing string linkage before writing public analysis. |
-| `2026-06-mobile-server-tag` | the current guild profile/store module still registers the experiment without assigning or reading the returned config | Re-search the current Canary bundle for a concrete useConfig/getConfig consumer, route, store/action, component, or user-facing string linkage before writing public analysis. |
+| `2026-06-mobile-server-tag` | the older mobile server-tag experiment remains registration-only; the new user-profile-server-tag-style consumer is a different experiment and does not establish linkage | Re-search the current Canary bundle for a concrete useConfig/getConfig consumer, route, store/action, component, or user-facing string linkage before writing public analysis. |
 | `2026-06-game-invites-channel` | new built-in-voice LFG copy confirms a product surface, but no current exact id or config consumer links it to this experiment | Re-search the current Canary bundle for a concrete useConfig/getConfig consumer, route, store/action, component, or user-facing string linkage before writing public analysis. |
-| `2026-06-similar-games-desktop` | new game media and rating labels strengthen a game-profile surface, but no exact id or similar-games desktop consumer was found | Re-search the current Canary bundle for a concrete useConfig/getConfig consumer, route, store/action, component, or user-facing string linkage before writing public analysis. |
-| `2026-06-similar-games-mobile` | new game media and rating labels strengthen a game-profile surface, but no exact id or similar-games mobile consumer was found | Re-search the current Canary bundle for a concrete useConfig/getConfig consumer, route, store/action, component, or user-facing string linkage before writing public analysis. |
 | `2026-06-orb-redemptions-billing-history` | partner and Orbs benefit copy changed, but no exact id or billing-history config consumer links those strings to this experiment | Re-search the current Canary bundle for a concrete useConfig/getConfig consumer, route, store/action, component, or user-facing string linkage before writing public analysis. |
 | `2026-05-clips-timeline` | no current experiment id or Clips timeline consumer found in the current bundle | Re-search the current Canary bundle for a concrete useConfig/getConfig consumer, route, store/action, component, or user-facing string linkage before writing public analysis. |
 | `2026-06-improved-shop-loading` | no current experiment id or Shop loading consumer found | Re-search the current Canary bundle for a concrete useConfig/getConfig consumer, route, store/action, component, or user-facing string linkage before writing public analysis. |
-| `2026-07-server-tag-game-profiles-desktop` | a new guild-profile-server-tag row and game-profile copy appeared, but no exact id or desktop server-tag consumer was confirmed | Re-search the current Canary bundle for a concrete useConfig/getConfig consumer, route, store/action, component, or user-facing string linkage before writing public analysis. |
 | `2026-06-quest-home-layout-visual-tweaks` | the current Quest module exports the experiment, but no current import site reads the exported config object | Re-search the current Canary bundle for a concrete useConfig/getConfig consumer, route, store/action, component, or user-facing string linkage before writing public analysis. |
-| `2026-07-smag-wishlist-recommendations-dismiss-threshold` | wishlist routes and a new direct-to-gifting row are present, but no exact id or dismissal-threshold consumer was found | Recheck wishlist recommendation modules for a dismissal counter or threshold config consumer. |
-| `2026-07-smag-wishlist-nitro-first-slot` | wishlist routes and a new direct-to-gifting row are present, but no exact id or Nitro-first-slot consumer was found | Search current wishlist recommendation rendering for a Nitro-first-slot config read or visible placement consumer. |
 | `2026-07-smag-dm-sidebar-nitro-recommendation` | wishlist routes and a new direct-to-gifting row are present, but no exact id or DM-sidebar Nitro recommendation consumer was found | Look for a DM sidebar recommendation component that reads this experiment or a matching config export. |
 | `2026-07-shop-this-look` | Shop This Look and an item-unavailable purchase state are visible, but no exact experiment id or config consumer links that surface to this row | Trace the Shop this Look dismissible content to an exact experiment read before adding public analysis. |
 | `2026-07-quest-bar-secondary-cta` | showPlayInstantlyLabel remains defined, but no Quest bar component reads the experiment | Find a Quest bar component that reads the exported experiment before writing user-facing analysis. |
@@ -111,7 +139,7 @@ Nitro 탭의 맞춤 혜택 배지를 그라데이션·강조형·빛나는 모�
 | `2026-06-wysiwyg-user-profile-premium-try-it-out` | current Korean Custom Widget and Nitro copy makes the visible profile-upsell surface clearer, but no exact experiment id or config consumer links it to this row | 커스텀 위젯 미리보기 renderer가 이 실험을 직접 읽는지 확인한 뒤 public analysis를 작성하세요. |
 | `2026-03-boost-to-unlock-mobile-coachmark` | the mobile Powerups manager still reads showCoachmark only as part of its data-fetch decision; no visible coachmark renderer consumes the result | Trace the mobile Powerups coachmark renderer and confirm that the fetched data plus this experiment controls visible exposure before writing public analysis. |
 | `2026-07-wishlist-direct-to-gifting` | wishlist and gifting flows exist, but no exact experiment match or variant consumer links them to this row | Find a wishlist item or gifting action that reads this experiment and distinguishes Variant 1 from Variant 2 before writing public analysis. |
-| `2026-06-guild-profile-server-tag` | server-tag state and profile copy exist, but no exact experiment match or config consumer connects this row to the visible guild profile | Trace guild-profile tag rendering to an exact experiment read or matching exported helper before writing public analysis. |
+| `2026-06-guild-profile-server-tag` | the new user-profile-server-tag-style experiment has a concrete DiscordTag consumer, but the older guild-profile-server-tag id is absent and remains unlinked | Trace guild-profile tag rendering to an exact experiment read or matching exported helper before writing public analysis. |
 | `2026-07-powerups-coachmark-scroll-close` | Powerups coachmark code exists, but no exact experiment match or scroll-close consumer links that behavior to this row | Trace the visible Powerups coachmark close handler and confirm that scrolling reads this experiment before writing public analysis. |
 | `2026-07-collectibles-collabs-filter` | Collabs, Collabs counts, and Offer Eligible counts confirm a Shop filter surface, but no exact experiment id or filter consumer was found | Trace the Shop filter rendering and confirm an exact experiment read before adding public analysis. |
 | `2026-05-quest-home-tile-redesign` | the current definition exports layout and clickable-tile options, but no current Quest Home component reads the exported experiment object | Find a Quest Home tile or layout component that reads the exported experiment object before writing public analysis. |
@@ -122,20 +150,23 @@ Nitro 탭의 맞춤 혜택 배지를 그라데이션·강조형·빛나는 모�
 | `2026-07-call-of-duty-3pp-expired` | 새 Call of Duty nagbar는 nagbar 실험과 non-sub marketing gate를 직접 읽지만, expired helper는 현재 배너·보상 카드에서 호출되지 않습니다. | 만료 상태 화면이 expired helper를 직접 읽는 호출 경로를 찾은 뒤 public analysis를 작성하세요. |
 | `2026-07-cod-3pp` | 새 Call of Duty nagbar와 Nitro 탭은 nagbar 및 marketing helper를 사용하지만, base experiment helper를 호출하는 현재 소비 위치는 없습니다. | Call of Duty 보상 진입점이 base helper를 직접 읽는 경로를 찾은 뒤 public analysis를 작성하세요. |
 | `2026-07-wishlist-show-owned-items-last` | wishlist and gifting surfaces exist, but no exact experiment id or owned-item sorting consumer was found | Find the wishlist item sorter and confirm that it reads this experiment before moving owned items to the end. |
-| `2026-08-soundboard-desktop-nux` | the desktop Soundboard introduction exists in localized copy, but no exact experiment id or config read links NUX exposure to this row | Trace the Soundboard NUX renderer to an exact experiment read before adding public analysis. |
+| `2026-08-soundboard-desktop-nux` | the new Top Sounds experiment and server-ranked Soundboard section are confirmed, but no exact desktop-NUX experiment id or coachmark consumer appears | Trace the Soundboard NUX renderer to an exact experiment read before adding public analysis. |
 | `2026-07-game-mentions-v2-mobile` | the exact mobile experiment remains registration-only; its returned config is not assigned or read by the mobile autocomplete path | Find the mobile game-mention autocomplete component that reads this experiment before writing public analysis. |
-| `2026-07-clips-editor-text-track` | Clips now has title and text-or-image editing copy, but no exact experiment id, config object, or text-track consumer links those controls to this row | Find a Clips editor text or caption track component tied to this experiment before writing public analysis. |
-| `2026-07-plan-select-ui-redesign` | yearly-switch copy was deleted in the same window, but no current exact experiment id or plan-selection variant consumer was found | Find a plan-selection screen that reads this experiment and compare Variant 0 with Variant 1 before writing public analysis. |
+| `2026-07-clips-editor-text-track` | a new “Show this in the transcript” string confirms a transcript control, but the exact experiment id and a text-track consumer remain absent | Find a Clips editor text or caption track component tied to this experiment before writing public analysis. |
+| `2026-07-plan-select-ui-redesign` | expired free-trial recovery copy changed in this window, but no exact experiment id or plan-selection variant consumer was found | Find a plan-selection screen that reads this experiment and compare Variant 0 with Variant 1 before writing public analysis. |
 | `2026-08-hide-gift-shop-upsell` | gift and Shop purchase surfaces remain present, but no current exact experiment id or consumer that hides the upsell was found | Trace the gifting checkout or Shop upsell renderer to an exact experiment read before describing what is hidden. |
 | `2026-07-custom-app-store-overlay` | the exact experiment remains registration-only beside the existing app-store overlay gate; no visible overlay component reads it | Find an overlay component that reads this exact experiment before describing how the custom app-store overlay differs from the existing feature gate. |
-| `2026-08-premium-gifting-gogo-promotion` | the exact experiment is still read by the free-SKU-step helper, but no current module calls that export; new 5,000-Orb gift copy and deletion of a generic marketing eligibility alias do not establish the missing checkout caller | 선물 결제 화면이 free-SKU helper 또는 새 eligibility hook을 호출하고 enabled 상태에서 단계가 어떻게 달라지는지 확인하세요. |
+| `2026-08-premium-gifting-gogo-promotion` | the exact experiment is still read by the free-SKU-step helper, but no current module calls that export; the new generic user-offer trigger API does not establish the missing checkout caller | 선물 결제 화면이 free-SKU helper 또는 새 eligibility hook을 호출하고 enabled 상태에서 단계가 어떻게 달라지는지 확인하세요. |
 | `2026-08-profile-embed-share-button` | current Korean Share Profile copy confirms the product surface, but the exact experiment id and a config consumer are absent from the current bundle | Share Profile 버튼 renderer가 정확한 실험을 읽는 경로를 찾은 뒤 노출 조건이나 배치를 설명하세요. |
-| `2026-07-manual-age-assurance-fallback` | the exact experiment gates a helper that recognizes request_manual_review in age-verification system messages, but no current module calls the exported helper, so a visible manual-review fallback is not confirmed | Trace the age-verification system-message CTA renderer to the exported helper and confirm what action starts after a user requests manual review. |
+| `2026-07-manual-age-assurance-fallback` | the exact experiment still gates a helper that recognizes request_manual_review, but no current module calls the exported helper; new adult-server copy does not establish a visible manual-review CTA | Trace the age-verification system-message CTA renderer to the exported helper and confirm what action starts after a user requests manual review. |
+| `2026-08-nitro-tenure-badge-total-progress` | badge detail and progress surfaces exist, but the exact experiment id and a consumer distinguishing Variant 0 from Variant 1 are absent | Find the Nitro tenure badge progress renderer that reads the exact experiment and identify the visible difference between the two variants. |
+| `2026-08-mark-channel-unread` | mark-as-unread behavior exists generally, but the exact experiment id and a variant consumer are absent from current Canary | Trace the channel context-menu or unread action to an exact experiment read before describing what Variant 1 changes. |
+| `2026-08-game-profiles-vc` | the exact experiment id is absent from current Canary; existing game-profile and voice-channel surfaces do not identify which two variants this row controls | Find a voice-channel game-profile component that reads the exact experiment and compare Variant 0 with Variant 1. |
 
 ## 검증 및 커밋/푸시 결과
 
-- JSON/report shape, exact private/public/web parity, 한영 해석 203행, unresolved 43건, raw 필드·latest_changes 불변성, 금지 문구, report pointer, 공개 저장소 12개 테스트, 비공개 보안·파서 테스트, scoped 공개 경로 보안 검사, git diff 검사가 통과했습니다.
-- 데이터·리포트 커밋 `844e5aec76dc`와 최종 메타데이터 follow-up 커밋을 `origin/main`에 push했습니다.
+- Validation has not yet completed.
+- Publication has not yet completed.
 
 ### Security/privacy impact
 
