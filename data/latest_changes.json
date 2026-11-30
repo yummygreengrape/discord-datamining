@@ -1,81 +1,164 @@
 {
-    "build_hash": "ee828e9f440551442f007c8051cc567d7bac9f49",
+    "build_hash": "74221895fc2f70985e68bc2b3aa6cfc643af2f55",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [
-        {
-            "analysis": {
-                "detailed_summary": "기본 상태에서는 이 실험의 새 소리 표시를 켜지 않아요. 비교안에서는 새로 볼 소리가 있는 서버의 통화 버튼과 사운드보드 목록에 표시를 붙일 수 있어요. 목록은 새 소리와 서버 구역을 구분해 표시하고, 펼친 구역을 확인하면 해당 서버의 소리를 본 것으로 처리해요. 통화 버튼이 음소거 등으로 비활성화된 경우에는 표시 조건이 달라요. 같은 시점의 접근성 문구도 새 소리가 있다는 안내를 포함해요.",
-                "evidence": [
-                    "994153.N/V read enabled; 27651 SoundboardRTCPanelButton checks guild unseen-sound status and disabled state; 754388 SoundboardSoundGrid sets isNew/showNewBadge and markGuildSeen.",
-                    "String D923q4: Open Soundboard, new sounds available."
-                ],
-                "evidence_level": "current_canary_consumer",
-                "generated_at": "2026-10-31T00:30:45.669822+00:00",
-                "importance": "medium",
-                "summary": "사운드보드에 새 소리가 있을 때 버튼과 소리 목록에 표시를 붙이는 실험이에요.",
-                "why_it_matters": "목록을 매번 훑지 않아도 새로 추가된 소리를 찾기 쉬워질 수 있어요."
-            },
-            "analysis_en": {
-                "detailed_summary": "The default does not enable the experiment’s new-sound markers. The variant can mark a server’s call button and Soundboard list when unseen sounds exist. The list marks individual sounds and server sections, and viewing an expanded section marks that server’s sounds as seen. The call-button condition also depends on whether the control is disabled, such as by mute or deafen state. A new accessibility label explicitly announces that new sounds are available.",
-                "evidence": [
-                    "994153.N/V read enabled; 27651 SoundboardRTCPanelButton checks guild unseen-sound status and disabled state; 754388 SoundboardSoundGrid sets isNew/showNewBadge and markGuildSeen.",
-                    "String D923q4: Open Soundboard, new sounds available."
-                ],
-                "evidence_level": "current_canary_consumer",
-                "generated_at": "2026-10-31T00:30:45.669822+00:00",
-                "importance": "medium",
-                "summary": "This experiment marks new sounds on the Soundboard button and in its sound list.",
-                "why_it_matters": "It could make newly added sounds easier to find without browsing the entire list."
-            },
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-10-soundboard-new-sounds-badge",
-            "kind": "user",
-            "status": "deleted",
-            "timestamp": "2026-11-30T23:32:00Z",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
-    "deleted_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-10-soundboard-new-sounds-badge",
-            "kind": "user",
-            "timestamp": "2026-11-30T23:32:00Z",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "deleted_experiment_details": [],
+    "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
-    "modified_experiment_details": [],
-    "modified_experiments": [],
+    "modified_experiment_details": [
+        {
+            "analysis": {
+                "detailed_summary": "기본 상태에서는 채널 탭이 꺼져 있어요. 탭이 켜지면 1번은 작은 탭 선택창을 열고, 2번은 친구 화면으로 가며, 3번은 빠른 전환 검색을 새 탭의 목적지 선택에 사용해요. 이미 새 탭 선택 화면이 열려 있으면 같은 동작으로 닫을 수 있어요. 같은 기간에 오른쪽 탭 닫기와 다른 탭 닫기 문구도 추가됐어요.",
+                "evidence": [
+                    "web.8309e9a8e3fde489.js:858760, 716099 and QuickSwitcherManager; new variant 3 uses NEW_TAB_QUICKSWITCHER in tab-picker mode",
+                    "old_variations had popout and friends. Strings 0rIskX, zYSR6A, wSX6N3 and lJzCAB cover tab actions and onboarding"
+                ],
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-11-26T16:18:27.119147+00:00",
+                "importance": "high",
+                "summary": "데스크톱에서 새 채널 탭을 열 때 작은 선택창과 친구 화면에 더해 빠른 전환 검색을 여는 세 번째 비교안이 생겼어요.",
+                "why_it_matters": "채널이나 DM, 서버를 여러 탭에 열어 둘 때 새 탭을 만들고 목적지를 찾는 첫 동작이 달라져요."
+            },
+            "analysis_en": {
+                "detailed_summary": "Channel tabs are disabled by default. When enabled, variant 1 opens the small tab picker, variant 2 goes to Friends, and variant 3 uses Quick Switcher to choose a destination for the new tab. Repeating the action can close an already open tab picker. This period also added labels for closing tabs to the right and closing other tabs.",
+                "evidence": [
+                    "web.8309e9a8e3fde489.js:858760, 716099 and QuickSwitcherManager; new variant 3 uses NEW_TAB_QUICKSWITCHER in tab-picker mode",
+                    "old_variations had popout and friends. Strings 0rIskX, zYSR6A, wSX6N3 and lJzCAB cover tab actions and onboarding"
+                ],
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-11-26T16:18:27.119147+00:00",
+                "importance": "high",
+                "summary": "Desktop channel tabs add a third new-tab option that opens Quick Switcher alongside the small picker and Friends options.",
+                "why_it_matters": "When you keep channels, DMs, and servers open in separate tabs, the first step for finding a new destination can change."
+            },
+            "config_keys": [
+                "enabled",
+                "newTabExperience"
+            ],
+            "default_config": {
+                "enabled": false,
+                "newTabExperience": "popout"
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-07-desktop-channel-tabs",
+            "kind": "user",
+            "old_config_keys": [
+                "enabled",
+                "newTabExperience",
+                "newTabPopoutRowStyle"
+            ],
+            "old_default_config": {
+                "enabled": false,
+                "newTabExperience": "popout",
+                "newTabPopoutRowStyle": "two_line"
+            },
+            "old_experiment_type": "apex",
+            "old_kind": "user",
+            "old_treatments": [
+                "Variant 1",
+                "Variant 2",
+                "Variant 3"
+            ],
+            "old_variations": {
+                "1": {
+                    "enabled": true,
+                    "newTabExperience": "popout",
+                    "newTabPopoutRowStyle": "two_line"
+                },
+                "2": {
+                    "enabled": true,
+                    "newTabExperience": "friends",
+                    "newTabPopoutRowStyle": "two_line"
+                },
+                "3": {
+                    "enabled": true,
+                    "newTabExperience": "popout",
+                    "newTabPopoutRowStyle": "quickswitcher"
+                }
+            },
+            "status": "modified",
+            "treatments": [
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "1": {
+                    "enabled": true,
+                    "newTabExperience": "popout"
+                },
+                "2": {
+                    "enabled": true,
+                    "newTabExperience": "friends"
+                }
+            }
+        }
+    ],
+    "modified_experiments": [
+        {
+            "config_keys": [
+                "enabled",
+                "newTabExperience"
+            ],
+            "default_config": {
+                "enabled": false,
+                "newTabExperience": "popout"
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-07-desktop-channel-tabs",
+            "kind": "user",
+            "old_config_keys": [
+                "enabled",
+                "newTabExperience",
+                "newTabPopoutRowStyle"
+            ],
+            "old_default_config": {
+                "enabled": false,
+                "newTabExperience": "popout",
+                "newTabPopoutRowStyle": "two_line"
+            },
+            "old_experiment_type": "apex",
+            "old_kind": "user",
+            "old_treatments": [
+                "Variant 1",
+                "Variant 2",
+                "Variant 3"
+            ],
+            "old_variations": {
+                "1": {
+                    "enabled": true,
+                    "newTabExperience": "popout",
+                    "newTabPopoutRowStyle": "two_line"
+                },
+                "2": {
+                    "enabled": true,
+                    "newTabExperience": "friends",
+                    "newTabPopoutRowStyle": "two_line"
+                },
+                "3": {
+                    "enabled": true,
+                    "newTabExperience": "popout",
+                    "newTabPopoutRowStyle": "quickswitcher"
+                }
+            },
+            "status": "modified",
+            "treatments": [
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "1": {
+                    "enabled": true,
+                    "newTabExperience": "popout"
+                },
+                "2": {
+                    "enabled": true,
+                    "newTabExperience": "friends"
+                }
+            }
+        }
+    ],
     "new_api_endpoints": [],
     "new_experiment_details": [],
     "new_experiments": [],
@@ -92,5 +175,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-11-30T23:33:52.562312+00:00"
+    "timestamp": "2026-11-30T23:44:48.051244+00:00"
 }
