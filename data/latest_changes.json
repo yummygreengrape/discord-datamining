@@ -1,19 +1,114 @@
 {
-    "build_hash": "cef15a6e75e0b485b1abae89d4d1458d4086a77e",
+    "build_hash": "17765ccf16f5590daa59ad411d435765132ccc7d",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
-    "modified_experiment_details": [],
-    "modified_experiments": [],
+    "modified_experiment_details": [
+        {
+            "config_keys": [
+                "canSaveImages"
+            ],
+            "default_config": {
+                "canSaveImages": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-11-build-a-bear-images",
+            "kind": "user",
+            "old_config_keys": [
+                "canSaveCharacter"
+            ],
+            "old_default_config": {
+                "canSaveCharacter": false
+            },
+            "old_experiment_type": "apex",
+            "old_kind": "user",
+            "old_treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "old_variations": {
+                "0": {
+                    "canSaveCharacter": false
+                },
+                "1": {
+                    "canSaveCharacter": true
+                }
+            },
+            "status": "modified",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "canSaveImages": false
+                },
+                "1": {
+                    "canSaveImages": true
+                }
+            }
+        }
+    ],
+    "modified_experiments": [
+        {
+            "config_keys": [
+                "canSaveImages"
+            ],
+            "default_config": {
+                "canSaveImages": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-11-build-a-bear-images",
+            "kind": "user",
+            "old_config_keys": [
+                "canSaveCharacter"
+            ],
+            "old_default_config": {
+                "canSaveCharacter": false
+            },
+            "old_experiment_type": "apex",
+            "old_kind": "user",
+            "old_treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "old_variations": {
+                "0": {
+                    "canSaveCharacter": false
+                },
+                "1": {
+                    "canSaveCharacter": true
+                }
+            },
+            "status": "modified",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "canSaveImages": false
+                },
+                "1": {
+                    "canSaveImages": true
+                }
+            }
+        }
+    ],
     "new_api_endpoints": [],
     "new_experiment_details": [],
     "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "BpyNeM": "[Terms apply]({termsUrl}).",
+                "kAnw7l": "{legalese} [Terms apply]({termsUrl})."
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +118,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-11-30T15:15:46.034040+00:00"
+    "timestamp": "2026-11-30T16:28:51.296724+00:00"
 }
