@@ -1,8 +1,79 @@
 {
-    "build_hash": "9317f06c421741c8f8bf152f2baf9c032fd93cb6",
+    "build_hash": "9e826b8779cb746971c9ca16fcd482f68846cee7",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [],
-    "deleted_experiments": [],
+    "deleted_experiment_details": [
+        {
+            "analysis": {
+                "detailed_summary": "기본 상태에서는 기존 Nitro 이용 여부를 확인한 뒤 선물 배지 안내를 표시합니다. 비교안에서는 선물 배지가 아직 없는 사람에게 새 안내를 예약하고, 이미 배지가 있는 사람에게는 선물 횟수를 숨긴 상태로 표시할 수 있습니다. 이 동작은 선물 배지 기능 자체가 켜져 있고 안내를 아직 닫지 않은 경우에만 적용됩니다. 현재 배지 표시 경로가 정확한 실험을 읽습니다.",
+                "evidence": [
+                    "The gifting-badge display helper reads the exact audience experiment.",
+                    "The branch combines badge ownership, earlier Nitro use, dismissal, and platform-specific feature gates."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "focus_area": "선물 배지 안내",
+                "generated_at": "2026-09-26T04:08:03Z",
+                "importance": "medium",
+                "summary": "선물 배지 안내를 처음 보는 사람에게 보여 주는 조건을 비교합니다.",
+                "why_it_matters": "선물 배지를 처음 발견하는 시점과 배지에 표시되는 정보가 달라질 수 있습니다."
+            },
+            "analysis_en": {
+                "detailed_summary": "The default checks prior Nitro use before showing the gifting-badge coachmark. The variant can schedule the coachmark for people without a gifting badge and show an existing badge without its count. These branches require the badge feature to be enabled and the prompt not already dismissed. The current badge presentation reads the exact experiment.",
+                "evidence": [
+                    "The gifting-badge display helper reads the exact audience experiment.",
+                    "The branch combines badge ownership, earlier Nitro use, dismissal, and platform-specific feature gates."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "focus_area": "Gifting badge coachmark",
+                "generated_at": "2026-09-26T04:08:03Z",
+                "importance": "medium",
+                "summary": "Tests who sees the gifting-badge coachmark and which badge count is displayed.",
+                "why_it_matters": "It may change when people discover the gifting badge and what detail it shows."
+            },
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-09-gifting-badge-coachmark-audience",
+            "kind": "user",
+            "status": "deleted",
+            "timestamp": "2026-11-30T21:02:17Z",
+            "treatments": [
+                "Variant 1"
+            ],
+            "variations": {
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
+    "deleted_experiments": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-09-gifting-badge-coachmark-audience",
+            "kind": "user",
+            "timestamp": "2026-11-30T21:02:17Z",
+            "treatments": [
+                "Variant 1"
+            ],
+            "variations": {
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -14,14 +85,58 @@
     "string_changes": {
         "en": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "0N8fCf": "Oh hey, generous. You've sent enough gifts to earn a profile badge that levels up the more you give."
+            },
             "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "0N8fCf": "오, 정말 마음 씀씀이가 넉넉하시네요. 선물을 많이 보낼수록 레벨이 오르는 프로필 배지를 획득했어요."
+            },
             "modified": {}
         }
     },
-    "timestamp": "2026-11-30T21:00:49.029420+00:00"
+    "string_context": {
+        "ko": {
+            "0N8fCf": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "한국어 화면의 “선물을 많이 보내 프로필 배지 레벨이 올랐다는 안내” 문구는 Discord의 선물과 프로모션 보상 상태에서 이 상태나 동작을 가리킵니다. 같은 처리 창에 Nitro 선물과 무료·독점 꾸미기 보상 문구가 함께 있습니다. 문구 자체로 확인되는 범위에서 의미를 읽어야 하며, 실제 노출 여부는 계정과 화면에 따라 다를 수 있습니다.",
+                    "generated_at": "2026-09-27T00:15:57Z",
+                    "intent_type": "quest_or_reward_status",
+                    "related_terms": [
+                        "Nitro 선물",
+                        "무료 꾸미기",
+                        "프로필 장식",
+                        "독점 보상"
+                    ],
+                    "search_intent": "Discord 한국어 화면의 선물을 많이 보내 프로필 배지 레벨이 올랐다는 안내 문구를 보고 해당 상태나 버튼이 무엇을 뜻하는지 확인하려는 검색입니다.",
+                    "source_context": "같은 처리 창에 Nitro 선물과 무료·독점 꾸미기 보상 문구가 함께 있습니다.",
+                    "summary": "한국어 화면의 “선물을 많이 보내 프로필 배지 레벨이 올랐다는 안내” 문구는 Discord의 선물과 프로모션 보상 상태에서 이 상태나 동작을 가리킵니다.",
+                    "what_it_means": "한국어 화면의 이 문구는 선물을 많이 보내 프로필 배지 레벨이 올랐다는 안내이라는 의미입니다.",
+                    "when_it_appears": "한국어 화면의 선물을 많이 보내 프로필 배지 레벨이 올랐다는 안내 문구는 선물과 프로모션 보상 상태와 관련된 문자열에서 확인되며, 해당 Discord 화면에 보일 가능성이 있습니다."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "In the Korean UI, this Discord string refers to the notice that gifting raised a profile badge level in gifting and promotion reward status. The same window includes Nitro gifts and free or exclusive decoration rewards. The text supports this reading, but availability can vary by account and screen.",
+                    "generated_at": "2026-09-27T00:15:57Z",
+                    "intent_type": "quest_or_reward_status",
+                    "related_terms": [
+                        "Nitro gift",
+                        "free decoration",
+                        "profile decoration",
+                        "exclusive reward"
+                    ],
+                    "search_intent": "A search after seeing the notice that gifting raised a profile badge level in the Korean UI on Discord to understand that status or action.",
+                    "source_context": "The same window includes Nitro gifts and free or exclusive decoration rewards.",
+                    "summary": "In the Korean UI, this Discord string refers to the notice that gifting raised a profile badge level in gifting and promotion reward status.",
+                    "what_it_means": "In the Korean UI, the phrase means the notice that gifting raised a profile badge level.",
+                    "when_it_appears": "The the notice that gifting raised a profile badge level string appears in the gifting and promotion reward status group for the Korean UI and may be shown on the related Discord screen."
+                }
+            }
+        }
+    },
+    "timestamp": "2026-11-30T21:11:42.348927+00:00"
 }
