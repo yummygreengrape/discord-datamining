@@ -1,5 +1,5 @@
 {
-    "build_hash": "afa22612a2032657d917e500c0baaea3a5b0c94d",
+    "build_hash": "6356a1db45b1b071d88b65bac933e42277a9b935",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,8 +13,17 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
-            "deleted": {},
+            "added": {
+                "2DL3aX": "Reset Checkpoint",
+                "FBTrPZ": "Still holiday shopping?",
+                "X1JWCe": "Hard resets your character and progress in the Checkpoint flow. Does not modify your stats. Used for QA only.",
+                "oaSJoH": "No shame. Send a Discord gift card instantly, or pick one up in stores today."
+            },
+            "deleted": {
+                "HYMZmZ": "Reset Progress",
+                "Q9JHSs": "Reset Character",
+                "WM19oT": "Reset Character + Progress"
+            },
             "modified": {}
         },
         "ko": {
@@ -23,5 +32,45 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-11-30T22:27:28.969708+00:00"
+    "string_context": {
+        "en": {
+            "WM19oT": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "같은 옵션 묶음에 캐릭터만 초기화하는 항목도 확인돼요. ‘+ Progress’는 이 항목을 선택했을 때 진행 기록도 초기화 범위에 포함된다는 뜻이에요.",
+                    "generated_at": "2026-11-24T15:03:57Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Discord 활동",
+                        "캐릭터 초기화",
+                        "진행 기록",
+                        "옵션"
+                    ],
+                    "search_intent": "캐릭터 초기화와 캐릭터 및 진행도 초기화의 차이를 알고 싶을 때 찾는 문구예요.",
+                    "source_context": "활동 옵션에 캐릭터 초기화와 캐릭터 및 진행 기록 초기화가 별도 항목으로 나와요.",
+                    "summary": "Discord 활동 메뉴에서 캐릭터와 진행 기록을 함께 초기화하는 옵션이에요.",
+                    "what_it_means": "여기서 ‘Progress’는 캐릭터에 더해 함께 초기화되는 활동 진행 기록을 가리켜요.",
+                    "when_it_appears": "캐릭터 초기화를 지원하는 Discord 활동의 옵션 메뉴에서 보일 수 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "A neighboring menu option resets the character by itself. The words “+ Progress” tell you that this option also applies to progression within the activity.",
+                    "generated_at": "2026-11-24T15:03:57Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Discord Activities",
+                        "Reset Character",
+                        "progress",
+                        "Options"
+                    ],
+                    "search_intent": "You may be looking up the difference between the two reset choices before selecting one.",
+                    "source_context": "The activity options show separate actions for resetting the character and resetting the character together with progress.",
+                    "summary": "This Discord Activity option resets both the character and its progress.",
+                    "what_it_means": "“Progress” is the additional part of the activity that this reset covers.",
+                    "when_it_appears": "It can appear in the options menu of a Discord Activity that offers character resets."
+                }
+            }
+        }
+    },
+    "timestamp": "2026-11-30T22:38:20.904422+00:00"
 }
