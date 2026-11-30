@@ -1,5 +1,5 @@
 {
-    "build_hash": "11b629b84a41ad5543bceb071965ab062347ab25",
+    "build_hash": "9cbef637eb936d4390a91ca97dc5ca44409c97f4",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -7,9 +7,73 @@
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
     "modified_experiments": [],
-    "new_api_endpoints": [],
-    "new_experiment_details": [],
-    "new_experiments": [],
+    "new_api_endpoints": [
+        {
+            "name": "ACTIVITY_TRACE_GRANT",
+            "status": "added",
+            "url": "/activities/trace-grant"
+        },
+        {
+            "name": "ENDPOINT_ACTIVITIES_TRACE_GRANT",
+            "status": "added",
+            "url": "/activities/trace-grant"
+        }
+    ],
+    "new_experiment_details": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-11-embedded-app-platform-trace-detail",
+            "kind": "user",
+            "status": "added",
+            "timestamp": "2026-11-30T17:56:44Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
+    "new_experiments": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-11-embedded-app-platform-trace-detail",
+            "kind": "user",
+            "timestamp": "2026-11-30T17:56:44Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
@@ -23,5 +87,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-11-30T17:55:32.344227+00:00"
+    "timestamp": "2026-11-30T18:06:27.296303+00:00"
 }
