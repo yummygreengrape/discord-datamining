@@ -1,8 +1,77 @@
 {
-    "build_hash": "a128b56331de8ed3c5df2391429329cfb02c486e",
+    "build_hash": "ee828e9f440551442f007c8051cc567d7bac9f49",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [],
-    "deleted_experiments": [],
+    "deleted_experiment_details": [
+        {
+            "analysis": {
+                "detailed_summary": "기본 상태에서는 이 실험의 새 소리 표시를 켜지 않아요. 비교안에서는 새로 볼 소리가 있는 서버의 통화 버튼과 사운드보드 목록에 표시를 붙일 수 있어요. 목록은 새 소리와 서버 구역을 구분해 표시하고, 펼친 구역을 확인하면 해당 서버의 소리를 본 것으로 처리해요. 통화 버튼이 음소거 등으로 비활성화된 경우에는 표시 조건이 달라요. 같은 시점의 접근성 문구도 새 소리가 있다는 안내를 포함해요.",
+                "evidence": [
+                    "994153.N/V read enabled; 27651 SoundboardRTCPanelButton checks guild unseen-sound status and disabled state; 754388 SoundboardSoundGrid sets isNew/showNewBadge and markGuildSeen.",
+                    "String D923q4: Open Soundboard, new sounds available."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-10-31T00:30:45.669822+00:00",
+                "importance": "medium",
+                "summary": "사운드보드에 새 소리가 있을 때 버튼과 소리 목록에 표시를 붙이는 실험이에요.",
+                "why_it_matters": "목록을 매번 훑지 않아도 새로 추가된 소리를 찾기 쉬워질 수 있어요."
+            },
+            "analysis_en": {
+                "detailed_summary": "The default does not enable the experiment’s new-sound markers. The variant can mark a server’s call button and Soundboard list when unseen sounds exist. The list marks individual sounds and server sections, and viewing an expanded section marks that server’s sounds as seen. The call-button condition also depends on whether the control is disabled, such as by mute or deafen state. A new accessibility label explicitly announces that new sounds are available.",
+                "evidence": [
+                    "994153.N/V read enabled; 27651 SoundboardRTCPanelButton checks guild unseen-sound status and disabled state; 754388 SoundboardSoundGrid sets isNew/showNewBadge and markGuildSeen.",
+                    "String D923q4: Open Soundboard, new sounds available."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-10-31T00:30:45.669822+00:00",
+                "importance": "medium",
+                "summary": "This experiment marks new sounds on the Soundboard button and in its sound list.",
+                "why_it_matters": "It could make newly added sounds easier to find without browsing the entire list."
+            },
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-10-soundboard-new-sounds-badge",
+            "kind": "user",
+            "status": "deleted",
+            "timestamp": "2026-11-30T23:32:00Z",
+            "treatments": [
+                "Variant 1"
+            ],
+            "variations": {
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
+    "deleted_experiments": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-10-soundboard-new-sounds-badge",
+            "kind": "user",
+            "timestamp": "2026-11-30T23:32:00Z",
+            "treatments": [
+                "Variant 1"
+            ],
+            "variations": {
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -13,17 +82,8 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "2DL3aX": "Reset Checkpoint",
-                "FBTrPZ": "Still holiday shopping?",
-                "X1JWCe": "Hard resets your character and progress in the Checkpoint flow. Does not modify your stats. Used for QA only.",
-                "oaSJoH": "No shame. Send a Discord gift card instantly, or pick one up in stores today."
-            },
-            "deleted": {
-                "HYMZmZ": "Reset Progress",
-                "Q9JHSs": "Reset Character",
-                "WM19oT": "Reset Character + Progress"
-            },
+            "added": {},
+            "deleted": {},
             "modified": {}
         },
         "ko": {
@@ -32,45 +92,5 @@
             "modified": {}
         }
     },
-    "string_context": {
-        "en": {
-            "WM19oT": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "같은 옵션 묶음에 캐릭터만 초기화하는 항목도 확인돼요. ‘+ Progress’는 이 항목을 선택했을 때 진행 기록도 초기화 범위에 포함된다는 뜻이에요.",
-                    "generated_at": "2026-11-24T15:03:57Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Discord 활동",
-                        "캐릭터 초기화",
-                        "진행 기록",
-                        "옵션"
-                    ],
-                    "search_intent": "캐릭터 초기화와 캐릭터 및 진행도 초기화의 차이를 알고 싶을 때 찾는 문구예요.",
-                    "source_context": "활동 옵션에 캐릭터 초기화와 캐릭터 및 진행 기록 초기화가 별도 항목으로 나와요.",
-                    "summary": "Discord 활동 메뉴에서 캐릭터와 진행 기록을 함께 초기화하는 옵션이에요.",
-                    "what_it_means": "여기서 ‘Progress’는 캐릭터에 더해 함께 초기화되는 활동 진행 기록을 가리켜요.",
-                    "when_it_appears": "캐릭터 초기화를 지원하는 Discord 활동의 옵션 메뉴에서 보일 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "A neighboring menu option resets the character by itself. The words “+ Progress” tell you that this option also applies to progression within the activity.",
-                    "generated_at": "2026-11-24T15:03:57Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Discord Activities",
-                        "Reset Character",
-                        "progress",
-                        "Options"
-                    ],
-                    "search_intent": "You may be looking up the difference between the two reset choices before selecting one.",
-                    "source_context": "The activity options show separate actions for resetting the character and resetting the character together with progress.",
-                    "summary": "This Discord Activity option resets both the character and its progress.",
-                    "what_it_means": "“Progress” is the additional part of the activity that this reset covers.",
-                    "when_it_appears": "It can appear in the options menu of a Discord Activity that offers character resets."
-                }
-            }
-        }
-    },
-    "timestamp": "2026-11-30T23:22:56.060773+00:00"
+    "timestamp": "2026-11-30T23:33:52.562312+00:00"
 }
