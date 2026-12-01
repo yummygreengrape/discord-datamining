@@ -1,8 +1,63 @@
 {
-    "build_hash": "4604acbbec018c23d1671a8d169b0d5cc90232b6",
+    "build_hash": "acfb63d9064c39940eb47788c9d62263daf44a93",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [],
-    "deleted_experiments": [],
+    "deleted_experiment_details": [
+        {
+            "analysis": {
+                "detailed_summary": "기본 상태의 미리 듣기 버튼에는 스피커 모양이 쓰이고, 비교안에서는 음성 파형 모양으로 바뀌어요. 같은 실험은 사운드보드의 음량 조절 버튼에도 연결돼, 비교안에서 들어오는 사운드보드 음량이라는 접근성 이름을 사용해요. 미리 듣기를 누르는 동작은 두 경우 모두 같은 재생 요청으로 이어져요. 이번 근거는 아이콘과 버튼 이름의 차이를 확인한 것이며 음소거 정책이나 음량 자체의 변경을 뜻하지 않아요. 새 문자열에도 Incoming Soundboard Volume이 추가됐어요.",
+                "evidence": [
+                    "340368 defines a boolean experiment; 805945.PI reads it in PreviewButton and switches 983851.H (speaker) to 342073.L (waveform) while preserving previewSound().",
+                    "754388 reads the same gate in SoundboardSoundGrid and switches the volume-control aria-label to wQKOBb."
+                ],
+                "evidence_build_hash": "b610693c2991162bd0e4097098c8bd2b5c65d3fe",
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-10-28T00:38:27.623803+00:00",
+                "importance": "medium",
+                "summary": "사운드보드의 미리 듣기 아이콘과 들어오는 소리 음량 버튼의 이름을 바꿔 비교해요.",
+                "why_it_matters": "미리 듣기와 수신 음량 조절을 서로 구분하기 쉽게 표시하려는 비교로 볼 수 있어요."
+            },
+            "analysis_en": {
+                "detailed_summary": "The default preview button uses a speaker icon; the comparison uses an audio-waveform icon. The same experiment changes the volume control accessibility label to Incoming Soundboard Volume. Both preview branches still call the same preview action. The confirmed difference is the icon and control label, rather than a changed mute policy or volume level. Incoming Soundboard Volume also appears among the new strings.",
+                "evidence": [
+                    "340368 defines a boolean experiment; 805945.PI reads it in PreviewButton and switches 983851.H (speaker) to 342073.L (waveform) while preserving previewSound().",
+                    "754388 reads the same gate in SoundboardSoundGrid and switches the volume-control aria-label to wQKOBb."
+                ],
+                "evidence_build_hash": "b610693c2991162bd0e4097098c8bd2b5c65d3fe",
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-10-28T00:38:27.623803+00:00",
+                "importance": "medium",
+                "summary": "Soundboard compares a new preview icon and a clearer label for incoming volume.",
+                "why_it_matters": "The comparison can help distinguish previewing a sound from controlling incoming Soundboard volume."
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-10-fix-soundboard-muting-iconography",
+            "kind": "user",
+            "status": "deleted",
+            "timestamp": "2026-12-01T16:43:23Z",
+            "treatments": [
+                "Variant 1"
+            ],
+            "variations": {
+                "1": true
+            }
+        }
+    ],
+    "deleted_experiments": [
+        {
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-10-fix-soundboard-muting-iconography",
+            "kind": "user",
+            "timestamp": "2026-12-01T16:43:23Z",
+            "treatments": [
+                "Variant 1"
+            ],
+            "variations": {
+                "1": true
+            }
+        }
+    ],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -23,5 +78,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-01T16:38:04.055188+00:00"
+    "timestamp": "2026-12-01T16:48:56.399170+00:00"
 }
