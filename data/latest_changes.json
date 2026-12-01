@@ -1,112 +1,74 @@
 {
-    "build_hash": "bc574047ab9f74dd4dc65a2f511db9b78e40070c",
+    "build_hash": "cad075f8ce5cd59e42a080c4a1d1976dbabfc95e",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [
-        {
-            "analysis": {
-                "config_notes": [
-                    {
-                        "key": "default",
-                        "note": "기본 상태는 기존 Premium Group 안내 문구를 사용합니다."
-                    },
-                    {
-                        "key": "true",
-                        "note": "켜진 비교안은 인당 가격과 더 직접적인 시작 버튼 문구를 사용합니다."
-                    }
-                ],
-                "detailed_summary": "Nitro 탭의 팝오버와 혜택 카드에서 Premium Group을 소개할 때, 인당 가격 문구와 시작 버튼 스타일을 다르게 보여 줍니다. 켜진 비교안은 기존 설명형 안내보다 바로 Premium Group 구매 흐름으로 이어지는 표현을 사용합니다.",
-                "evidence": [
-                    "Canary module 769623 reads the experiment through useConfig.",
-                    "Nitro tab popover code calls the helper at nitro_tab_popover.",
-                    "Nitro bento box code calls the helper at bento_box and adjusts Premium Group card copy."
-                ],
-                "evidence_level": "current_canary_consumer",
-                "focus_area": "Nitro 탭 Premium Group 안내",
-                "generated_at": "2026-06-28T00:13:23Z",
-                "importance": "medium",
-                "summary": "Nitro 탭에서 Premium Group 안내를 더 직접적인 초대/가격 안내로 바꾸는 실험입니다.",
-                "why_it_matters": "여러 명이 함께 쓰는 Nitro 상품을 이해하고 시작하는 데 필요한 정보가 더 빨리 보이는지 확인할 수 있습니다."
-            },
-            "analysis_en": {
-                "config_notes": [
-                    {
-                        "key": "default",
-                        "note": "The default state keeps existing Premium Group announcement copy."
-                    },
-                    {
-                        "key": "true",
-                        "note": "The enabled treatment uses per-person price and more direct start copy."
-                    }
-                ],
-                "detailed_summary": "In Nitro tab popovers and benefit cards, Premium Group can be introduced with per-person price copy and a more direct action button. The enabled treatment uses copy that leads more directly into starting the Premium Group purchase flow.",
-                "evidence": [
-                    "Canary module 769623 reads the experiment through useConfig.",
-                    "Nitro tab popover code calls the helper at nitro_tab_popover.",
-                    "Nitro bento box code calls the helper at bento_box and adjusts Premium Group card copy."
-                ],
-                "evidence_level": "current_canary_consumer",
-                "focus_area": "Premium Group messaging on the Nitro tab",
-                "generated_at": "2026-06-28T00:13:23Z",
-                "importance": "medium",
-                "summary": "Changes Premium Group announcement copy on the Nitro tab.",
-                "why_it_matters": "This tests whether users understand and start a shared Nitro product more easily when the key price and action are clearer."
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-07-premium-group-expansion-announcement",
-            "kind": "user",
-            "status": "deleted",
-            "treatments": [],
-            "variations": {
-                "0": false,
-                "1": true
-            }
-        }
-    ],
-    "deleted_experiments": [
-        {
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-07-premium-group-expansion-announcement",
-            "kind": "user",
-            "treatments": [],
-            "variations": {
-                "0": false,
-                "1": true
-            }
-        }
-    ],
+    "deleted_experiment_details": [],
+    "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiment_details": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-10-conjure-clips-library",
+            "kind": "user",
+            "status": "added",
+            "timestamp": "2026-12-01T19:26:45Z",
+            "treatments": [
+                "Variant 1"
+            ],
+            "variations": {
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
+    "new_experiments": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-10-conjure-clips-library",
+            "kind": "user",
+            "timestamp": "2026-12-01T19:26:45Z",
+            "treatments": [
+                "Variant 1"
+            ],
+            "variations": {
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
-            "deleted": {
-                "HXu14O": "6 Nitro memberships. One plan for you and your friends.",
-                "MuUV5u": "Get {totalSeats} Nitro memberships on one shared plan, and take your crew to the next level with {premiumGroupProductName}.",
-                "QnXCe6": "Get Nitro for as low as {pricePerPerson} per person each month.",
-                "c+NBSl": "{premiumGroupProductName}: Nitro for your whole crew",
-                "luFmt7": "Save on Nitro with your crew"
+            "added": {
+                "nlNLcm": "Read your local Clips library, videos, game and audio events, recorded participants, and who speaks when during this app session. Closing the app ends access."
             },
+            "deleted": {},
             "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {
-                "HXu14O": "6개의 Nitro 멤버십. 여러분과 친구들을 위한 단 하나의 플랜.",
-                "MuUV5u": "하나의 공유 플랜에서 Discord Nitro 멤버십을 {totalSeats}건 확보하고, {premiumGroupProductName}을(를) 활용하여 팀을 한 단계 더 성장시켜 보세요.",
-                "QnXCe6": "1인당 월 최저 {pricePerPerson}에 Nitro를 이용해 보세요.",
-                "c+NBSl": "{premiumGroupProductName}: 모든 팀원을 위한 Nitro",
-                "luFmt7": "동료들과 함께 Nitro 요금을 절약하세요"
-            },
+            "deleted": {},
             "modified": {}
         }
     },
-    "timestamp": "2026-12-01T19:21:55.106444+00:00"
+    "timestamp": "2026-12-01T19:32:56.033078+00:00"
 }
