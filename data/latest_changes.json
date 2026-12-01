@@ -1,5 +1,5 @@
 {
-    "build_hash": "c0a22c584bee651ef5aefe7cd375f403d9899f50",
+    "build_hash": "7c64e6e3fd5130efa048a0823fc24c2b011d4ae5",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,8 +8,77 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiment_details": [
+        {
+            "config_keys": [
+                "enabled",
+                "hideActivity"
+            ],
+            "default_config": {
+                "enabled": false,
+                "hideActivity": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-12-account-popout-cleanup",
+            "kind": "user",
+            "status": "added",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false,
+                    "hideActivity": false
+                },
+                "1": {
+                    "enabled": true,
+                    "hideActivity": false
+                },
+                "2": {
+                    "enabled": true,
+                    "hideActivity": true
+                }
+            }
+        }
+    ],
+    "new_experiments": [
+        {
+            "config_keys": [
+                "enabled",
+                "hideActivity"
+            ],
+            "default_config": {
+                "enabled": false,
+                "hideActivity": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-12-account-popout-cleanup",
+            "kind": "user",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false,
+                    "hideActivity": false
+                },
+                "1": {
+                    "enabled": true,
+                    "hideActivity": false
+                },
+                "2": {
+                    "enabled": true,
+                    "hideActivity": true
+                }
+            }
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
@@ -23,5 +92,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-01T20:27:33.817354+00:00"
+    "timestamp": "2026-12-01T20:38:30.235401+00:00"
 }
