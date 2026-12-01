@@ -1,5 +1,5 @@
 {
-    "build_hash": "06af308f36c4eae61f41b4733c62a04c98bdd42a",
+    "build_hash": "927166ece32bd5abe085ad3ef8b63f1726740d90",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,145 +8,32 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-11-certified-device-store-removal",
-            "kind": "user",
-            "status": "added",
-            "timestamp": "2026-12-01T23:23:53Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-11-certified-device-store-removal",
-            "kind": "user",
-            "timestamp": "2026-12-01T23:23:53Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
             "added": {
-                "0AERDB": "Your Nitro perks stay until then.",
-                "3CPKlT": "{subscriptionName} stays until then.",
-                "5oPI4m": "{subscriptionName} stays until then. After that, you’ll pay {price}.",
-                "9b5akL": "{subscriptionName} resumes {date, date, ::MMMMd}",
-                "CGnRaI": "{subscriptionName} starts {date, date, ::MMMMd}",
-                "L4QajD": "Your subscription is paused, perks included. Want them back sooner? Resume anytime.",
-                "OtsnVU": "{subscriptionName} stays until then. After that, you’ll pay {price} + applicable taxes.",
-                "P2lSsV": "You have more than one Nitro subscription, but you only need one to keep your perks. [Learn how to cancel extras.]({helpCenterLink})",
-                "TtLaB9": "Your Nitro perks stay until then. After that, you’ll pay {price}.",
-                "W0tJLZ": "{subscriptionName} ends {date, date, ::MMMMd}",
-                "b4b/nr": "Your {percent, number}% discount will end on your next renewal date, {renewalDate, date, medium}. After that, you'll be charged **{regularPrice}**, unless cancelled.",
-                "e/9otH": "Pending Plan Change",
-                "fi4LZG": "Your Nitro perks stay until then. After that, you’ll pay {price} + applicable taxes.",
-                "mGezoP": "Changed your mind? $[Keep your current plan](keepPlan)",
-                "pF66Dv": "Your subscription has been canceled. Changed your mind? Resubscribe anytime.",
-                "qV2Lhg": "{subscriptionName} pauses {date, date, ::MMMMd}",
-                "qs4eRA": "You'll lose access to Nitro perks on **{endDate, date, long}**. Add a payment method below to keep your subscription.",
-                "wBUToS": "You’ll keep your perks until then. Changed your mind? Cancel the pause anytime."
+                "B2FrZ9": "Reward Claimed",
+                "Ciw3Z9": "Game Code",
+                "DHHjEO": "{count}",
+                "GljgLJ": "Favorite Sound",
+                "Okjub1": "{completed} of {total} Complete",
+                "YUUS6I": "Complete all {count} to earn",
+                "btEz0m": "Reset Reward",
+                "eFWBML": "Unfavorite Sound",
+                "mNK32X": "Reward progress",
+                "oT/eeB": "Finish all {count} to unlock {rewardName}.",
+                "tXrSEX": "Quests to complete"
             },
             "deleted": {},
-            "modified": {
-                "x0akIq": {
-                    "new_value": "Multiple Nitro subscriptions",
-                    "old_value": "Multiple Nitro Subscriptions"
-                }
-            }
+            "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {
-                "x0akIq": "여러 Nitro 구독"
-            },
+            "deleted": {},
             "modified": {}
         }
     },
-    "string_context": {
-        "ko": {
-            "x0akIq": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "제목만으로는 중복 청구가 발생했다고 판단할 수 없어요. 어떤 구독이 활성 상태인지와 해결 방법은 이어지는 본문이 있어야 알 수 있어요.",
-                    "generated_at": "2026-12-01T00:10:20Z",
-                    "intent_type": "billing_or_subscription_issue",
-                    "related_terms": [
-                        "Nitro",
-                        "결제",
-                        "구독",
-                        "새 총액",
-                        "QR 코드",
-                        "무료 체험"
-                    ],
-                    "search_intent": "여러 Nitro 구독이라는 안내를 보고 이중 결제인지 확인하려는 검색이에요.",
-                    "source_context": "같은 시점의 문구에 QR 결제 만료, 가격·주문 변경, 연체 상태, 여러 Nitro 구독, 체험 종료일과 할인 종료 후 청구 안내가 함께 있어요.",
-                    "summary": "Nitro 구독이 둘 이상 잡혀 있는 상황을 가리키는 제목이에요.",
-                    "what_it_means": "한 계정과 관련해 Nitro 구독이 복수라는 점을 알리는 라벨이에요.",
-                    "what_to_do": "구독 관리 화면과 결제 내역에서 각 구독의 상태와 청구일을 확인하세요.",
-                    "when_it_appears": "계정의 구독 관리나 관련 경고 화면에 보일 가능성이 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "The title alone does not prove a double charge. Which plans are active and how to resolve it would need the accompanying body copy.",
-                    "generated_at": "2026-12-01T00:10:20Z",
-                    "intent_type": "billing_or_subscription_issue",
-                    "related_terms": [
-                        "Nitro",
-                        "payment",
-                        "subscription",
-                        "new total",
-                        "QR code",
-                        "free trial"
-                    ],
-                    "search_intent": "You may be checking whether a multiple-subscriptions notice means you pay twice.",
-                    "source_context": "The same update carried QR payment expiry, price and order changes, a past-due state, multiple Nitro subscriptions, trial end dates and post-discount charges.",
-                    "summary": "This heading flags a situation involving more than one Nitro subscription.",
-                    "what_it_means": "It labels the presence of several Nitro subscriptions tied to the account context.",
-                    "what_to_do": "Review each plan’s status and billing date in subscription management and payment history.",
-                    "when_it_appears": "It may appear in subscription management or a related warning."
-                }
-            }
-        }
-    },
-    "timestamp": "2026-12-01T23:34:04.529317+00:00"
+    "timestamp": "2026-12-01T23:45:03.460348+00:00"
 }
