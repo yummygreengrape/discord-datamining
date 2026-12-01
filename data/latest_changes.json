@@ -1,8 +1,168 @@
 {
-    "build_hash": "3ecc729cde811fe3fbacb95b3f9b5ac12c7263e9",
+    "build_hash": "1c8dac9242318d4a3d1fe4eef7319e82392476ab",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [],
-    "deleted_experiments": [],
+    "deleted_experiment_details": [
+        {
+            "analysis": {
+                "config_notes": [
+                    {
+                        "key": "enabled",
+                        "note": "켜지면 Nitro 탭 진입점에 YouTube 제휴 팝오버를 연결합니다."
+                    }
+                ],
+                "detailed_summary": "기본 상태에서는 Nitro 탭 버튼이 YouTube 제휴 팝오버를 예약하지 않습니다. 비교안에서는 현재 Canary의 Nitro 탭 버튼이 설정을 읽어 `YOUTUBE_3P_POPOVER`를 표시 대기열에 넣고, 새 항목 배지를 붙일 수 있습니다. 이는 일반 YouTube 계정 연결 전체를 켜는 설정이 아니라 Nitro 진입점에 붙은 제휴 혜택 안내입니다. 구체적인 혜택 조건과 대상 지역은 현재 클라이언트 코드에서 확인되지 않습니다.",
+                "evidence": [
+                    "Current Canary module 612413 exposes the exact experiment as an enabled helper.",
+                    "The Nitro tab button reads that helper and queues YOUTUBE_3P_POPOVER when enabled.",
+                    "The same entry point can display a new-item badge; benefit terms and regional eligibility are not present in the client code."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "focus_area": "Nitro 탭 YouTube 제휴 안내",
+                "generated_at": "2026-09-12T04:08:49Z",
+                "importance": "medium",
+                "summary": "Nitro 탭에서 YouTube 제휴 혜택 팝오버를 안내하는 실험입니다.",
+                "why_it_matters": "일부 사용자는 Nitro 탭에서 새로운 YouTube 관련 혜택을 발견할 수 있지만, 혜택의 자격과 내용은 서버가 정한 조건에 따라 달라질 수 있습니다."
+            },
+            "analysis_en": {
+                "config_notes": [
+                    {
+                        "key": "enabled",
+                        "note": "When enabled, the Nitro tab entry point can queue the YouTube partner popover."
+                    }
+                ],
+                "detailed_summary": "By default, the Nitro tab button does not queue the YouTube partner popover. In the treatment, current Canary reads the experiment from that button, queues YOUTUBE_3P_POPOVER, and can mark the entry point as new. This is evidence for a Nitro-surface offer, not a switch for every YouTube integration. The client code does not expose the offer terms or regional eligibility.",
+                "evidence": [
+                    "Current Canary module 612413 exposes the exact experiment as an enabled helper.",
+                    "The Nitro tab button reads that helper and queues YOUTUBE_3P_POPOVER when enabled.",
+                    "The same entry point can display a new-item badge; benefit terms and regional eligibility are not present in the client code."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "focus_area": "Nitro tab YouTube partner offer",
+                "generated_at": "2026-09-12T04:08:49Z",
+                "importance": "medium",
+                "summary": "Adds a YouTube partner-offer popover to the Nitro tab entry point.",
+                "why_it_matters": "Some users may discover a new YouTube-related benefit from the Nitro tab, while the actual value and eligibility can still depend on server-side terms."
+            },
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-09-youtube-3p",
+            "kind": "user",
+            "status": "deleted",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        },
+        {
+            "analysis": {
+                "detailed_summary": "현재 클라이언트는 이 실험이 켜졌고 별도 YouTube 혜택 조건도 충족한 사용자에게 안내 막대를 보여 줄 수 있습니다. 막대에는 혜택 설명과 이동 버튼이 있으며, Nitro 구독 여부에 따라 버튼 문구와 Nitro 홈에서 열리는 목적지가 달라집니다. 기본 상태에서는 이 막대의 노출 조건이 꺼져 있습니다. 혜택 자격이나 실제 노출 규모는 이 코드만으로 확인되지 않습니다.",
+                "evidence": [
+                    "Current Canary reads the exact nagbar flag together with the YouTube perk flag.",
+                    "The notice renders perk copy and routes its action to Nitro Home based on subscription state."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "focus_area": "Nitro 제휴 혜택 안내",
+                "generated_at": "2026-09-30T04:08:56Z",
+                "importance": "medium",
+                "summary": "Nitro 홈으로 이어지는 YouTube 혜택 안내 막대의 노출을 비교합니다.",
+                "why_it_matters": "사용자는 Discord 안에서 제휴 혜택을 발견하고 Nitro 홈의 관련 카드로 이동할 수 있습니다."
+            },
+            "analysis_en": {
+                "detailed_summary": "The current client can show the notice bar when this experiment and a separate YouTube perk condition are enabled. The bar includes perk copy and an action button; its label and Nitro Home destination differ for Nitro subscribers and other eligible users. The default experiment setting does not enable this bar. The code does not establish eligibility rules or how widely the bar appears.",
+                "evidence": [
+                    "Current Canary reads the exact nagbar flag together with the YouTube perk flag.",
+                    "The notice renders perk copy and routes its action to Nitro Home based on subscription state."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "focus_area": "Nitro partner perk notice",
+                "generated_at": "2026-09-30T04:08:56Z",
+                "importance": "medium",
+                "summary": "Tests a YouTube perk notice bar that leads into Nitro Home.",
+                "why_it_matters": "Eligible users may discover the partner perk in Discord and open its related Nitro Home destination."
+            },
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-09-youtube-3p-nagbar",
+            "kind": "user",
+            "status": "deleted",
+            "timestamp": "2026-12-01T22:13:14Z",
+            "treatments": [
+                "Variant 1"
+            ],
+            "variations": {
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
+    "deleted_experiments": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-09-youtube-3p",
+            "kind": "user",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        },
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-09-youtube-3p-nagbar",
+            "kind": "user",
+            "timestamp": "2026-12-01T22:13:14Z",
+            "treatments": [
+                "Variant 1"
+            ],
+            "variations": {
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -13,15 +173,25 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
-            "deleted": {},
+            "added": {
+                "TuX+HW": "{days, plural, one {# day left} other {# days left}}",
+                "UvvTv6": "Unlock the Game Code",
+                "br9VB+": "Unlock Orbs",
+                "jvorWm": "{hours, plural, one {# hour left} other {# hours left}}",
+                "nWBLJi": "Unlock the Avatar Decoration"
+            },
+            "deleted": {
+                "Hgo1xT": "New Nitro Reward! Get 20% off your next 6 months of YouTube Premium. [Terms apply]({helpCenterUrl})"
+            },
             "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "Hgo1xT": "새로운 Nitro 보상! 향후 6개월 동안 YouTube Premium을 20% 할인받으세요. [약관이 적용됩니다]({helpCenterUrl})"
+            },
             "modified": {}
         }
     },
-    "timestamp": "2026-12-01T22:07:08.851703+00:00"
+    "timestamp": "2026-12-01T22:18:06.601652+00:00"
 }
