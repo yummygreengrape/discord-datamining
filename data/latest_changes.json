@@ -1,5 +1,5 @@
 {
-    "build_hash": "e45ee71dc4c47628e470270181a1712271b301d0",
+    "build_hash": "7db7e08090990da3a65d45fcf8992a1533af9ee3",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,66 +8,15 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-10-timestamp-editor",
-            "kind": "user",
-            "status": "added",
-            "timestamp": "2026-12-01T19:51:20Z",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-10-timestamp-editor",
-            "kind": "user",
-            "timestamp": "2026-12-01T19:51:20Z",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "BuFOwE": "Format",
-                "IamGW0": "{zone} (UTC{offset}) · Everyone sees this in their own local time",
-                "KC3qmW": "Insert timestamp",
-                "YdICLA": "Edit timestamp: {date}",
-                "Z1+mZU": "Open timestamp editor",
-                "h55fr3": "Couldn't understand “{query}”. Try another date or open the timestamp editor.",
-                "y2BeR8": "Edit timestamp"
+            "added": {},
+            "deleted": {
+                "FZED79": "{moreCount, plural, =0 {{name} is working on {projectName}} other {{name} is working on {projectName} and # more}}"
             },
-            "deleted": {},
             "modified": {}
         },
         "ko": {
@@ -76,5 +25,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-01T19:54:47.832744+00:00"
+    "timestamp": "2026-12-01T20:05:45.366981+00:00"
 }
