@@ -1,5 +1,5 @@
 {
-    "build_hash": "cad075f8ce5cd59e42a080c4a1d1976dbabfc95e",
+    "build_hash": "f4cde76bac47a408aff3ce782714755dc9d8671e",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,59 +8,12 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-10-conjure-clips-library",
-            "kind": "user",
-            "status": "added",
-            "timestamp": "2026-12-01T19:26:45Z",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-10-conjure-clips-library",
-            "kind": "user",
-            "timestamp": "2026-12-01T19:26:45Z",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "nlNLcm": "Read your local Clips library, videos, game and audio events, recorded participants, and who speaks when during this app session. Closing the app ends access."
-            },
+            "added": {},
             "deleted": {},
             "modified": {}
         },
@@ -70,5 +23,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-01T19:32:56.033078+00:00"
+    "timestamp": "2026-12-01T19:43:52.506867+00:00"
 }
