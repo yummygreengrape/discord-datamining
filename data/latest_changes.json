@@ -1,5 +1,5 @@
 {
-    "build_hash": "54a09ded7c0b53562e7bdb45e37863731677e1c1",
+    "build_hash": "c75d9b3b5c3298c48f722c38403cca1bb4d92ec4",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,7 +13,10 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "GP8IbM": "Auto Clips is paused because your disk is almost full. Free up at least {limit} GB and it'll turn back on automatically.",
+                "JjL5D6": "Auto Clips needs more storage"
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +26,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-02T17:02:02.175149+00:00"
+    "timestamp": "2026-12-02T17:12:57.665685+00:00"
 }
