@@ -1,8 +1,19 @@
 {
-    "build_hash": "608cd94f967ec27c2dd345a01c7acdf68c4a4c5b",
+    "build_hash": "0f8f273b96a7e70303e29d93fe30fd08c8d77c35",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
-    "deleted_experiments": [],
+    "deleted_experiments": [
+        {
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-11-multiquest-client",
+            "kind": "user",
+            "timestamp": "2026-12-02T19:59:01Z",
+            "treatments": [
+                "Variant 1"
+            ]
+        }
+    ],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -13,9 +24,30 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "PnKwcR": "You can only add up to {maxWidgets} widgets. Remove one before adding another.",
+                "THVBXs": "Employee apps are hosted on Vibeyard. Open the link in your browser and sign in with Okta to register this app. Once that finishes, you'll approve the publish.",
+                "UO6m21": "Register this app on Vibeyard"
+            },
             "deleted": {},
-            "modified": {}
+            "modified": {
+                "5qiUbF": {
+                    "new_value": "Approve this publish",
+                    "old_value": "Review this publish"
+                },
+                "8kdvyn": {
+                    "new_value": "Open Vibeyard in your browser and sign in with Okta to approve this version. Publishing continues automatically after approval, and future updates won't need this step unless permissions change.",
+                    "old_value": "The app owner must review this publish in a browser window. Publishing continues after approval."
+                },
+                "9+kNt8": {
+                    "new_value": "Publish approved…",
+                    "old_value": "Approved by your standing publish approval"
+                },
+                "TkHHD+": {
+                    "new_value": "Waiting for browser approval…",
+                    "old_value": "Waiting for approval…"
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -23,5 +55,49 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-02T20:16:36.258095+00:00"
+    "string_context": {
+        "en": {
+            "8kdvyn": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "검토를 해야 하는 주체는 해당 앱의 소유자예요. 승인이 끝나면 대기 중인 게시를 이어가도록 안내돼요.",
+                    "generated_at": "2026-11-21T15:08:26Z",
+                    "intent_type": "server_or_permission_notice",
+                    "related_terms": [
+                        "Conjure",
+                        "Publish",
+                        "Unpublish from Server",
+                        "Manage Server",
+                        "Manage Channels"
+                    ],
+                    "search_intent": "Conjure 게시가 브라우저 승인에서 멈춘 이유를 확인하려는 검색이에요.",
+                    "source_context": "같은 시기의 Conjure 문구에는 게시, 게시 취소, 명령 갱신, 봇과 앱 채널 누락 안내가 나타나요.",
+                    "summary": "Conjure 앱을 게시하려면 소유자가 브라우저 창에서 검토를 마쳐야 한다는 안내예요.",
+                    "what_it_means": "승인이 끝나면 대기 중인 게시를 이어가도록 안내돼요.",
+                    "what_to_do": "앱 소유자라면 브라우저 창에서 게시 내용을 검토하세요. 다른 사용자라면 소유자에게 확인을 요청하세요.",
+                    "when_it_appears": "게시 요청이 소유자의 검토를 기다릴 때 표시돼요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "The message specifically asks for the app owner to complete that review. The publish is held until the owner approves it.",
+                    "generated_at": "2026-11-21T15:08:26Z",
+                    "intent_type": "server_or_permission_notice",
+                    "related_terms": [
+                        "Conjure",
+                        "Publish",
+                        "Unpublish from Server",
+                        "Manage Server",
+                        "Manage Channels"
+                    ],
+                    "search_intent": "Why is my Conjure publish waiting for a browser review?",
+                    "source_context": "The same Conjure update includes publishing, unpublishing, command update and missing bot or channel notices.",
+                    "summary": "This notice says a Conjure publish is waiting for the app owner to review it in a browser window.",
+                    "what_it_means": "The publish is held until the owner approves it.",
+                    "what_to_do": "If you own the app, open the browser review. Otherwise, ask the owner to check it.",
+                    "when_it_appears": "It appears when a publish request needs the owner’s approval to continue."
+                }
+            }
+        }
+    },
+    "timestamp": "2026-12-02T20:27:53.786657+00:00"
 }
