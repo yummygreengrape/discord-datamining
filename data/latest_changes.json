@@ -1,93 +1,8 @@
 {
-    "build_hash": "23b45f4309c96c4837bc9d4bf75b3052535c34ab",
+    "build_hash": "22ebbbd95907de3915cd43135b56218565a53d17",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [
-        {
-            "analysis": {
-                "detailed_summary": "기본 상태에서는 이 실험이 추가하는 채널 안내를 표시하지 않아요. 한 비교안은 읽지 않은 활동 중 가장 최근 메시지가 있는 채널을 고르고, 다른 비교안은 멘션이 있는 채널을 먼저 고르되 없으면 최근 활동 채널을 보여 줘요. 서버가 이용 가능한 상태이고 읽지 않은 활동이나 알림 배지가 있을 때, 열린 툴팁에서 설정을 읽어요. 알림을 끈 서버는 제외하며, 채널의 읽지 않음 표시 기준을 통과한 일반 채널과 참여 중인 활성 스레드를 함께 살펴봐요. 같은 시점에 추가된 문구도 채널 이름 앞에 멘션 또는 새 활동을 구분해 표시해요. 메시지 본문을 미리 보여 주는 동작은 이 코드에서 확인되지 않았어요.",
-                "evidence": [
-                    "Canary module 112943: GuildTooltip.serverTooltipNotificationContext reads mode while shown; caller requires an available guild and unread or badge state.",
-                    "iX excludes muted guilds, filters unread channels and active joined threads, compares lastMessageId, and chooses latestMention before latest in mentions_first mode.",
-                    "String keys HwW3zP and FwKQxx are rendered with the selected channel name."
-                ],
-                "evidence_level": "current_canary_consumer",
-                "generated_at": "2026-10-03T00:36:24.650025+00:00",
-                "importance": "medium",
-                "summary": "서버 아이콘에 마우스를 올리면 어느 채널에 새 활동이나 멘션이 있는지 툴팁에서 볼 수 있게 하는 실험이에요.",
-                "why_it_matters": "서버에 들어가기 전에 어느 채널을 확인할지 판단하는 데 도움이 될 수 있어요. 멘션 우선 비교안은 단순히 가장 최근에 활발했던 대화보다 자신을 부른 대화를 먼저 찾도록 해요."
-            },
-            "analysis_en": {
-                "detailed_summary": "The default does not show the extra channel context from this experiment. One variant selects the unread channel with the latest message; another prefers a channel with mentions and falls back to the latest unread activity. The setting is read while the tooltip is open for an available server with unread activity or a notification badge. Muted servers are excluded, and eligible regular channels and active joined threads are considered. New copy distinguishes a mention from new activity and includes the channel name. This code does not establish message-body previews.",
-                "evidence": [
-                    "Canary module 112943: GuildTooltip.serverTooltipNotificationContext reads mode while shown; caller requires an available guild and unread or badge state.",
-                    "iX excludes muted guilds, filters unread channels and active joined threads, compares lastMessageId, and chooses latestMention before latest in mentions_first mode.",
-                    "String keys HwW3zP and FwKQxx are rendered with the selected channel name."
-                ],
-                "evidence_level": "current_canary_consumer",
-                "generated_at": "2026-10-03T00:36:24.650025+00:00",
-                "importance": "medium",
-                "summary": "Hovering over a server icon can identify the channel with new activity or a mention in its tooltip.",
-                "why_it_matters": "This can help people decide which channel to check before entering a server. The mention-first variant prioritizes conversations that called for their attention over the most recently active conversation."
-            },
-            "config_keys": [
-                "mode"
-            ],
-            "default_config": {
-                "mode": "disabled"
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-09-server-tooltip-notification-context",
-            "kind": "user",
-            "status": "deleted",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2"
-            ],
-            "variations": {
-                "0": {
-                    "mode": "disabled"
-                },
-                "1": {
-                    "mode": "latest"
-                },
-                "2": {
-                    "mode": "mentions_first"
-                }
-            }
-        }
-    ],
-    "deleted_experiments": [
-        {
-            "config_keys": [
-                "mode"
-            ],
-            "default_config": {
-                "mode": "disabled"
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-09-server-tooltip-notification-context",
-            "kind": "user",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2"
-            ],
-            "variations": {
-                "0": {
-                    "mode": "disabled"
-                },
-                "1": {
-                    "mode": "latest"
-                },
-                "2": {
-                    "mode": "mentions_first"
-                }
-            }
-        }
-    ],
+    "deleted_experiment_details": [],
+    "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -99,20 +14,14 @@
     "string_changes": {
         "en": {
             "added": {},
-            "deleted": {
-                "FwKQxx": "New activity in #{channelName}",
-                "HwW3zP": "Mention in #{channelName}"
-            },
+            "deleted": {},
             "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {
-                "FwKQxx": "#{channelName}의 신규 활동",
-                "HwW3zP": "#{channelName}의 멘션"
-            },
+            "deleted": {},
             "modified": {}
         }
     },
-    "timestamp": "2026-12-02T11:15:46.256093+00:00"
+    "timestamp": "2026-12-02T12:07:54.059537+00:00"
 }
