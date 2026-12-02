@@ -1,8 +1,176 @@
 {
-    "build_hash": "41014edbc004d28d7834e752a5945819de3e115a",
+    "build_hash": "12bc4771e8a702a367267de68244b6315ffc5bcf",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [],
-    "deleted_experiments": [],
+    "deleted_experiment_details": [
+        {
+            "analysis": {
+                "detailed_summary": "기본 상태에서는 해당 카드를 만들지 않아요. 두 비교안은 혜택을 켜고 소개 문구의 단계를 다르게 선택해요. 현재 연결된 카드에는 My Best Buy Plus 로고, 혜택 잠금 해제 버튼, 일회용 코드 안내가 있고, 문구는 첫해 무료와 일부 게임 예약 구매의 보상 혜택을 설명해요. 한 비교안의 문구는 현재 문자열 파일에 식별자만 남아 있어 정확한 차이를 읽을 수 없어요. 화면 코드에 적힌 날짜나 혜택 조건은 실제 제공 기간·대상 전체를 확정하지 않아요.",
+                "evidence": [
+                    "331730 useMacaronPerkCard and useMacaronBentoBox read enabled/phase, render My Best Buy Plus assets and open a partner reward dialog.",
+                    "H6cz/6 and K/UZHJ describe the first-year offer; phase-one XuYNQR/MJep2r localization is placeholder-only in the current chunk."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-10-10T00:38:37.504026+00:00",
+                "importance": "high",
+                "summary": "Nitro 혜택 화면에 My Best Buy Plus 첫해 무료 혜택을 소개하는 카드와 안내를 준비해요.",
+                "why_it_matters": "Nitro 이용자가 제휴 혜택을 찾아 수령하는 새로운 카드 흐름으로 보여요. 가입의 자동 갱신과 취소 조건은 별도의 혜택 문구를 확인해야 해요."
+            },
+            "analysis_en": {
+                "detailed_summary": "The default produces no card. Two variants enable the benefit and choose different copy phases. The connected card has the My Best Buy Plus logo, an unlock action, and a one-time-code reward dialog; strings describe a free first year and rewards on selected game preorders. One phase currently resolves to placeholder identifiers, so its exact copy difference is unreadable. Dates and conditions embedded in the UI do not confirm the complete live offer period or eligibility.",
+                "evidence": [
+                    "331730 useMacaronPerkCard and useMacaronBentoBox read enabled/phase, render My Best Buy Plus assets and open a partner reward dialog.",
+                    "H6cz/6 and K/UZHJ describe the first-year offer; phase-one XuYNQR/MJep2r localization is placeholder-only in the current chunk."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-10-10T00:38:37.504026+00:00",
+                "importance": "high",
+                "summary": "Nitro benefit surfaces prepare a card for a free first year of My Best Buy Plus.",
+                "why_it_matters": "This appears to add a discoverable claim flow for a Nitro partner benefit. Separate offer copy discloses renewal and cancellation conditions."
+            },
+            "config_keys": [
+                "enabled",
+                "phase"
+            ],
+            "default_config": {
+                "enabled": false,
+                "phase": 0
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-10-macaron",
+            "kind": "user",
+            "status": "deleted",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false,
+                    "phase": 0
+                },
+                "1": {
+                    "enabled": true,
+                    "phase": 1
+                },
+                "2": {
+                    "enabled": true,
+                    "phase": 2
+                }
+            }
+        },
+        {
+            "analysis": {
+                "detailed_summary": "기본 상태에서는 이 실험으로 비구독자에게 Best Buy 안내를 추가하지 않아요. 비교안은 별도의 Best Buy 혜택 조건이 켜져 있을 때 비구독자도 Nitro 탭 안내의 대상에 넣어요. 안내가 선택되면 탭에 보상 배지가 표시되고, 가입 버튼을 누른 뒤 구독을 확인하면 해당 혜택 카드로 이동해요. 같은 빌드의 한영 문구는 My Best Buy Plus 첫해 무료와 일부 게임 예약 구매 보상 환급을 설명해요. 이미 Nitro를 이용하는 사람의 안내 조건과 실제 보상 자격은 별도로 판단돼요.",
+                "evidence": [
+                    "canary/web.1925078953c5fae9.js: module 886205 A read by NitroTabButton; candidate condition C && (Tier2 member || enabled); coachmark arbitration can suppress the prompt.",
+                    "179657 selects subscription action for non-members and navigates to perk best_buy after confirmation; members navigate directly.",
+                    "Same-window l6SlkF/XuYNQR/4y7mjC and current xL7Cfe/b9LwCb describe the offer."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-10-14T00:40:27.190943+00:00",
+                "importance": "high",
+                "summary": "Nitro를 이용하지 않는 사람도 Nitro 탭에서 My Best Buy Plus 혜택 안내를 보고 가입으로 이어질 수 있어요.",
+                "why_it_matters": "구독 전에 혜택을 발견하고 가입 후 어디에서 받을지 이어서 안내해요. 이 실험이 모든 계정에 혜택을 지급하거나 지역·기간 제한을 없앤다는 뜻은 아니에요."
+            },
+            "analysis_en": {
+                "detailed_summary": "The default does not add non-members to this Best Buy prompt through this experiment. The enabled variant includes them when the separate Best Buy feature gate is also enabled. If the prompt is selected, the tab displays a reward badge; its signup action opens the benefit card after subscription confirmation. English and Korean copy in the same build describes a free first year of My Best Buy Plus and rewards on select game pre-orders. Existing members and actual reward eligibility remain subject to separate checks.",
+                "evidence": [
+                    "canary/web.1925078953c5fae9.js: module 886205 A read by NitroTabButton; candidate condition C && (Tier2 member || enabled); coachmark arbitration can suppress the prompt.",
+                    "179657 selects subscription action for non-members and navigates to perk best_buy after confirmation; members navigate directly.",
+                    "Same-window l6SlkF/XuYNQR/4y7mjC and current xL7Cfe/b9LwCb describe the offer."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-10-14T00:40:27.190943+00:00",
+                "importance": "high",
+                "summary": "People without Nitro can see a My Best Buy Plus offer at the Nitro tab and continue into subscribing.",
+                "why_it_matters": "The prompt helps people discover the benefit before subscribing and find its card afterward. It does not establish universal eligibility or removal of regional and timing restrictions."
+            },
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-10-macaron-non-sub-marketing",
+            "kind": "user",
+            "status": "deleted",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
+    "deleted_experiments": [
+        {
+            "config_keys": [
+                "enabled",
+                "phase"
+            ],
+            "default_config": {
+                "enabled": false,
+                "phase": 0
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-10-macaron",
+            "kind": "user",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false,
+                    "phase": 0
+                },
+                "1": {
+                    "enabled": true,
+                    "phase": 1
+                },
+                "2": {
+                    "enabled": true,
+                    "phase": 2
+                }
+            }
+        },
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-10-macaron-non-sub-marketing",
+            "kind": "user",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -14,14 +182,274 @@
     "string_changes": {
         "en": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "0RERAa": "My Best Buy Plus™ Nitro Reward",
+                "2370GD": "Claim your free first year of My Best Buy Plus™ membership. $29.99 annually. Auto-renews. Cancel anytime.",
+                "4y7mjC": "Unlock your first year of My Best Buy Plus™ free. Earn {rewardPercentage}% back in rewards on select pre-orders of the season’s biggest games.",
+                "9gMXJv": "First year free with Nitro",
+                "AHwDIp": "Power up your pre-orders",
+                "DZRLe2": "First year of My Best Buy Plus™ ($29.99 value), free with Nitro. Get double rewards on select games and gear, 2-day shipping, and extended returns at Best Buy. Redeem by {date}. [Terms apply.]({termsUrl})",
+                "GPbgSS": "Get your first year of My Best Buy Plus™ ($29.99) for free with Nitro. Enjoy double rewards on select games and gear, 2-day shipping, and extended returns at Best Buy. [Terms apply.]({termsUrl})",
+                "H6cz/6": "First year of My Best Buy Plus™ ($29.99 value), free with Nitro. Get {rewardPercentage}% back in rewards on select pre-orders of the season’s biggest games. Redeem by {date}.",
+                "IoM52w": "First year free with Nitro",
+                "JymAGu": "Unlock your free first year of My Best Buy Plus™ and earn {rewardPercentage}% back in rewards on select pre-orders of the season’s biggest games.",
+                "K/UZHJ": "First year of My Best Buy Plus™ ($29.99 value), free with Nitro. Get {rewardPercentage}% back in rewards on select pre-orders of the season’s biggest games and more. Redeem by {date}. [Terms apply.]({termsUrl})",
+                "L0gVH/": "Get your free first year of My Best Buy Plus™ ($29.99). Earn {rewardPercentage}% back in rewards on select pre-orders of the season’s biggest games. [Terms apply.]({termsUrl})",
+                "MJep2r": "First year of My Best Buy Plus™ ($29.99 value), free with Nitro. Get {rewardPercentage}% back in rewards on select pre-orders of the season’s biggest games like Call of Duty: Modern Warfare 4 and more. Redeem by {date}. [Terms apply.]({termsUrl})",
+                "NzvIo/": "Power up your pre-orders",
+                "Q86yGA": "Unlock Reward",
+                "RAQCKQ": "First year of My Best Buy Plus™ ($29.99 value), free with Nitro. Get double rewards on select games and gear, 2-day shipping, and extended returns at Best Buy. Redeem by {date}.",
+                "UzF3CN": "Power up your pre-orders",
+                "VeAbZT": "Claim a 1-year My Best Buy Plus membership. Expires {expirationDate}.",
+                "XuYNQR": "First year of My Best Buy Plus™ ($29.99 value), free with Nitro. Get {rewardPercentage}% back in rewards on select pre-orders of the season’s biggest games like Call of Duty: Modern Warfare 4 and more. Redeem by {date}.",
+                "ZZNyeP": "Get your first year of My Best Buy Plus™ ($29.99) free. Earn {rewardPercentage}% back in rewards on select pre-orders of the season’s biggest games. [Terms apply.]({termsUrl})",
+                "b9LwCb": "Unlock your first year of My Best Buy Plus™ free and earn {rewardPercentage}% back in rewards on select pre-orders of the season’s biggest games.",
+                "cfEYME": "Unlock Offer",
+                "ecPCdG": "My Best Buy Plus™ membership",
+                "evF0PO": "Claim your first year of My Best Buy Plus™ membership free. $29.99 annually. Auto-renews. Cancel anytime.",
+                "iIK+QI": "Unlock your first year of My Best Buy Plus™ for free and get double rewards on select games and gear, 2-day shipping, and extended returns at Best Buy.",
+                "l6SlkF": "First year of My Best Buy Plus™ ($29.99 value), free with Nitro. Get {rewardPercentage}% back in rewards on select pre-orders of the season’s biggest games. Redeem by {date}.",
+                "lyE3Rw": "Unlock Offer",
+                "xL7Cfe": "Get your first year of My Best Buy Plus™ ($29.99) free. Earn {rewardPercentage}% back in rewards on select pre-orders of the season’s biggest games. [Terms apply.]({termsUrl})",
+                "xV2y1G": "Best Buy Reward"
+            },
             "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "0RERAa": "My Best Buy Plus™ Nitro 보상",
+                "2370GD": "첫해 My Best Buy Plus™ 무료 멤버십을 수령하세요. 연간 29.99달러입니다. 자동 갱신됩니다. 언제든지 취소할 수 있습니다.",
+                "4y7mjC": "첫해 My Best Buy Plus™를 무료로 잠금 해제하세요. 이번 시즌 최고 기대작의 지정된 예약 구매 시 {rewardPercentage}% 보상 환급을 받으세요.",
+                "9gMXJv": "Nitro 구독 시 첫해 무료",
+                "AHwDIp": "예약 구매 보너스 강화",
+                "DZRLe2": "Nitro를 통해 첫해 My Best Buy Plus™(29.99달러 상당)를 무료로 이용하세요! 일부 게임 및 장비 한정 보상 2배 혜택, 2일 배송, 반품 기한 연장 혜택을 Best Buy로 누려 보세요. {date}까지 교환 가능해요. [이용약관이 적용됩니다.]({termsUrl})",
+                "GPbgSS": "Nitro를 통해 첫해 My Best By Plus™(29.99달러 상당)를 무료로 이용하세요! 일부 게임 및 장비 한정 보상 2배 혜택, 2일 배송,  반품 기한 연장 혜택을 Best Buy로 누려 보세요. [이용약관이 적용됩니다.]({termsUrl})",
+                "H6cz/6": "Nitro를 통해 첫해 My Best Buy Plus™(29.99달러 상당)를 무료로 이용하세요. 이번 시즌 최고 기대작의 지정된 예약 구매 시 {rewardPercentage}% 보상 환급을 받으세요. {date}까지 받아 가세요.",
+                "IoM52w": "Nitro 구독 시 첫해 무료",
+                "JymAGu": "첫해 My Best Buy Plus™를 무료로 잠금 해제하고 이번 시즌 최고 기대작의 지정된 예약 구매 시 {rewardPercentage}% 보상 환급을 받으세요.",
+                "K/UZHJ": "Nitro를 통해 첫해 My Best Buy Plus™(29.99달러 상당)를 무료로 이용하세요. 이번 시즌 최고 기대작 등의 지정된 예약 구매 시 {rewardPercentage}% 보상 환급을 받으세요. {date}까지 받아 가세요. [약관이 적용됩니다.]({termsUrl})",
+                "L0gVH/": "첫해 My Best Buy Plus™(29.99달러)를 무료로 이용하세요. 이번 시즌 최고 기대작의 지정된 예약 구매 시 {rewardPercentage}% 보상 환급을 받으세요. [약관이 적용됩니다.]({termsUrl})",
+                "MJep2r": "Nitro를 통해 첫해 My Best Buy Plus™(29.99달러 상당)를 무료로 이용하세요. Call of Duty: Modern Warfare 4 등 이번 시즌 최고 기대작의 지정된 예약 구매 시 {rewardPercentage}% 보상 환급을 받으세요. {date}까지 교환하세요. {date}약관이 적용됩니다.]({termsUrl})",
+                "NzvIo/": "예약 구매 보너스 강화",
+                "Q86yGA": "보상 잠금 해제",
+                "RAQCKQ": "Nitro를 통해 첫해 My Best Buy Plus™(29.99달러 상당)를 무료로 이용하세요! 일부 게임 및 장비 한정 보상 2배 혜택, 2일 배송,  반품 기한 연장 혜택을 Best Buy로 누려 보세요. {date}까지 교환 가능해요.",
+                "UzF3CN": "예약 구매 보너스 강화",
+                "VeAbZT": "1년 My Best Buy Plus 멤버십을 수령하세요. {expirationDate}에 만료됩니다.",
+                "XuYNQR": "Nitro를 통해 첫해 My Best Buy Plus™(29.99달러 상당)를 무료로 이용하세요. Call of Duty: Modern Warfare 4 등 이번 시즌 최고 기대작의 지정된 예약 구매 시 {rewardPercentage}% 보상 환급을 받으세요. {date}까지 교환하세요.",
+                "ZZNyeP": "첫해 My Best Buy Plus™(29.99달러)를 무료로 이용하세요. 이번 시즌 최고 기대작의 지정된 예약 구매 시 {rewardPercentage}% 보상 환급을 받으세요. [약관이 적용됩니다.]({termsUrl})",
+                "b9LwCb": "첫해 My Best Buy Plus™를 무료로 잠금 해제하고 이번 시즌 최고 기대작의 지정된 예약 구매 시 {rewardPercentage}% 보상 환급을 받으세요.",
+                "cfEYME": "혜택 잠금 해제",
+                "ecPCdG": "My Best Buy Plus™ 멤버십",
+                "evF0PO": "첫해 My Best Buy Plus™ 멤버십을 무료로 수령하세요. 연간 29.99달러. 자동 갱신됩니다. 언제든지 취소할 수 있습니다.",
+                "iIK+QI": "My Best Buy Plus™ 첫해 무료 이용권을 잠금 해제하고, 일부 게임 및 장비 한정 보상 2배 혜택, 2일 배송, 그리고 연장된 반품 혜택을 Best Buy로 누려 보세요.",
+                "l6SlkF": "Nitro를 통해 첫해 My Best Buy Plus™(29.99달러 상당)를 무료로 이용하세요. 이번 시즌 최고 기대작의 지정된 예약 구매 시 {rewardPercentage}% 보상 환급을 받으세요. {date}까지 받아 가세요.",
+                "lyE3Rw": "혜택 잠금 해제",
+                "xL7Cfe": "첫해 My Best Buy Plus™(29.99달러)를 무료로 이용하세요. 이번 시즌 최고 기대작의 지정된 예약 구매 시 {rewardPercentage}% 보상 환급을 받으세요. [약관이 적용됩니다.]({termsUrl})",
+                "xV2y1G": "Best Buy 보상"
+            },
             "modified": {}
         }
     },
-    "timestamp": "2026-12-02T13:41:36.189576+00:00"
+    "string_context": {
+        "en": {
+            "0RERAa": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "상품명을 Nitro Reward와 함께 표시해 혜택의 종류를 구분해요. 이름 자체는 자격 승인이나 코드 지급 완료를 확인하는 문장이 아니에요.",
+                    "generated_at": "2026-10-10T15:14:05.482352Z",
+                    "intent_type": "billing_or_subscription_issue",
+                    "related_terms": [
+                        "My Best Buy Plus",
+                        "Nitro Reward",
+                        "annual renewal",
+                        "one-time code",
+                        "expiration"
+                    ],
+                    "search_intent": "영어 My Best Buy Plus Nitro Reward 카드가 어떤 상품을 안내하는지 찾는 검색이에요.",
+                    "source_context": "같은 신규 보상 묶음에 My Best Buy Plus Nitro 보상, 첫해 무료, 연간 요금·자동 갱신, 일회용 코드·교환 기한이 있어요. 구체적인 자격 조건은 이 문구만으로 확인되지 않아요.",
+                    "summary": "영어 Nitro 혜택 카드의 My Best Buy Plus 보상 제목이에요.",
+                    "what_it_means": "My Best Buy Plus 멤버십을 대상으로 한 Nitro 보상 이름이에요.",
+                    "when_it_appears": "영어로 표시되는 Nitro 보상 목록에서 해당 멤버십을 구분할 때 보일 수 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "The product name and Nitro Reward identify the offer category. The title does not itself confirm eligibility approval or delivery of a code.",
+                    "generated_at": "2026-10-10T15:14:05.482352Z",
+                    "intent_type": "billing_or_subscription_issue",
+                    "related_terms": [
+                        "My Best Buy Plus",
+                        "Nitro Reward",
+                        "annual renewal",
+                        "one-time code",
+                        "expiration"
+                    ],
+                    "search_intent": "A search about the product named by an English My Best Buy Plus Nitro Reward card.",
+                    "source_context": "The new reward group includes My Best Buy Plus through Nitro, a free first year, an annual price and auto-renewal, one-time codes and redemption deadlines. The strings alone do not establish eligibility.",
+                    "summary": "This is the My Best Buy Plus reward title on an English Nitro benefit card.",
+                    "what_it_means": "It names the Nitro offer associated with My Best Buy Plus membership.",
+                    "when_it_appears": "It may appear where an English Nitro reward list identifies this membership."
+                }
+            },
+            "evF0PO": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "첫해를 무료로 받는 문장 뒤에 연간 29.99달러와 자동 갱신이 붙어 있어요. 이 문구를 계속 무료인 혜택으로 읽지 말고 갱신 전에 확인할 조건으로 봐야 해요.",
+                    "generated_at": "2026-10-10T15:14:05.482352Z",
+                    "intent_type": "billing_or_subscription_issue",
+                    "related_terms": [
+                        "My Best Buy Plus",
+                        "Nitro Reward",
+                        "annual renewal",
+                        "one-time code",
+                        "expiration"
+                    ],
+                    "search_intent": "영어 Best Buy 혜택의 Auto-renews와 연간 요금을 확인하려는 검색이에요.",
+                    "source_context": "같은 신규 보상 묶음에 My Best Buy Plus Nitro 보상, 첫해 무료, 연간 요금·자동 갱신, 일회용 코드·교환 기한이 있어요. 구체적인 자격 조건은 이 문구만으로 확인되지 않아요.",
+                    "summary": "영어 혜택 설명에서 Best Buy 첫해 무료 이후의 연간 요금을 고지해요.",
+                    "what_it_means": "무료 첫해와 이후 자동 갱신 요금을 함께 안내하는 고지예요.",
+                    "what_to_do": "수령 전 첫해 종료 이후의 요금, 자동 갱신과 취소 조건을 화면의 약관에서 확인해 주세요.",
+                    "when_it_appears": "영어 My Best Buy Plus 수령 화면에서 무료 기간과 요금 조건을 읽을 때 보일 수 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "The free-first-year statement is followed by $29.99 annually and auto-renewal. Read those as renewal conditions rather than an indefinitely free benefit.",
+                    "generated_at": "2026-10-10T15:14:05.482352Z",
+                    "intent_type": "billing_or_subscription_issue",
+                    "related_terms": [
+                        "My Best Buy Plus",
+                        "Nitro Reward",
+                        "annual renewal",
+                        "one-time code",
+                        "expiration"
+                    ],
+                    "search_intent": "A search about Auto-renews and the annual price in the English Best Buy offer.",
+                    "source_context": "The new reward group includes My Best Buy Plus through Nitro, a free first year, an annual price and auto-renewal, one-time codes and redemption deadlines. The strings alone do not establish eligibility.",
+                    "summary": "This English offer discloses the annual cost following the free Best Buy first year.",
+                    "what_it_means": "It discloses both the free first year and a later auto-renewal price.",
+                    "what_to_do": "Before claiming, review the later price, auto-renewal and cancellation terms shown in the offer.",
+                    "when_it_appears": "It may appear where an English My Best Buy Plus claim view explains the free period and price."
+                }
+            }
+        },
+        "ko": {
+            "0RERAa": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "My Best Buy Plus 멤버십과 연결된 Nitro 보상의 이름이에요. 같은 묶음의 첫해 무료와 갱신 안내가 이 보상의 종류를 설명해요. 제목만으로 자동 수령이나 모든 Nitro 계정의 자격을 확인할 수는 없어요.",
+                    "generated_at": "2026-10-10T15:14:05.482352Z",
+                    "intent_type": "billing_or_subscription_issue",
+                    "related_terms": [
+                        "My Best Buy Plus",
+                        "Nitro Reward",
+                        "annual renewal",
+                        "one-time code",
+                        "expiration"
+                    ],
+                    "search_intent": "My Best Buy Plus Nitro 보상이 어떤 혜택인지 알아보려는 검색이에요.",
+                    "source_context": "같은 신규 보상 묶음에 My Best Buy Plus Nitro 보상, 첫해 무료, 연간 요금·자동 갱신, 일회용 코드·교환 기한이 있어요. 구체적인 자격 조건은 이 문구만으로 확인되지 않아요.",
+                    "summary": "My Best Buy Plus 멤버십과 연결된 Nitro 보상의 이름이에요.",
+                    "what_it_means": "Nitro에서 안내하는 My Best Buy Plus 멤버십 혜택을 가리켜요.",
+                    "when_it_appears": "Nitro 혜택 목록의 My Best Buy Plus 카드 제목에서 보일 수 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "This title names a Nitro reward associated with My Best Buy Plus membership. The free-first-year and renewal copy in the group describes the reward. Its title does not confirm automatic redemption or eligibility for every Nitro account.",
+                    "generated_at": "2026-10-10T15:14:05.482352Z",
+                    "intent_type": "billing_or_subscription_issue",
+                    "related_terms": [
+                        "My Best Buy Plus",
+                        "Nitro Reward",
+                        "annual renewal",
+                        "one-time code",
+                        "expiration"
+                    ],
+                    "search_intent": "A search to identify the My Best Buy Plus Nitro Reward.",
+                    "source_context": "The new reward group includes My Best Buy Plus through Nitro, a free first year, an annual price and auto-renewal, one-time codes and redemption deadlines. The strings alone do not establish eligibility.",
+                    "summary": "This title names a Nitro reward associated with My Best Buy Plus membership.",
+                    "what_it_means": "It identifies a My Best Buy Plus membership offer shown through Nitro.",
+                    "when_it_appears": "It may appear as the title of a My Best Buy Plus card in Nitro benefits."
+                }
+            },
+            "K/UZHJ": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "화면의 수령 기한과 보상률은 자리표시자로 들어가요. 모든 예약 구매가 대상인 것은 아니므로 실제 제휴 약관에서 조건을 확인해야 해요.",
+                    "generated_at": "2026-10-18T15:18:00.972138Z",
+                    "intent_type": "billing_or_subscription_issue",
+                    "related_terms": [
+                        "Nitro",
+                        "Logitech G",
+                        "Xbox Game Pass",
+                        "My Best Buy Plus"
+                    ],
+                    "search_intent": "Nitro의 My Best Buy Plus 제휴 혜택과 예약 구매 보상 조건을 찾는 검색이에요.",
+                    "source_context": "관련 Nitro 제휴 문자열에는 월별 장비 할인 코드, Game Pass 받기, My Best Buy Plus 수령 조건이 있어요. 각 혜택의 이용 가능 여부는 표시된 약관을 따라요.",
+                    "summary": "Nitro를 통한 My Best Buy Plus 첫해 무료 혜택과 지정 예약 구매 보상을 소개해요.",
+                    "what_it_means": "이용권 첫해와 지정된 구매 보상에 조건이 붙은 제휴 제안이에요.",
+                    "what_to_do": "표시된 수령 기한과 대상 구매·이용 자격을 해당 약관에서 확인하세요.",
+                    "when_it_appears": "Nitro 제휴 혜택에서 My Best Buy Plus 이용권을 소개할 때 보일 수 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "The claim deadline and reward rate are filled in by the offer. Not every pre-order is necessarily eligible, so the partner terms determine which purchases qualify.",
+                    "generated_at": "2026-10-18T15:18:00.972138Z",
+                    "intent_type": "billing_or_subscription_issue",
+                    "related_terms": [
+                        "Nitro",
+                        "Logitech G",
+                        "Xbox Game Pass",
+                        "My Best Buy Plus"
+                    ],
+                    "search_intent": "To check the Nitro My Best Buy Plus offer and eligible pre-order rewards.",
+                    "source_context": "Related Nitro partner copy describes monthly gear codes, claiming Game Pass, and My Best Buy Plus conditions. Availability depends on the individual offer terms.",
+                    "summary": "This Nitro offer describes a free first year of My Best Buy Plus and rewards on select pre-orders.",
+                    "what_it_means": "The offer concerns a conditional first-year membership and rewards for specified purchases.",
+                    "what_to_do": "Check the displayed claim deadline, qualifying purchases, and eligibility terms.",
+                    "when_it_appears": "It may appear in Nitro’s My Best Buy Plus partner-benefit description."
+                }
+            },
+            "evF0PO": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "My Best Buy Plus 첫해 무료와 이후 연간 자동 갱신을 함께 알리는 안내예요. 문구에는 연간 29.99달러와 언제든 취소할 수 있다는 안내가 있어요. 무료라는 표현은 첫해에 붙어 있으므로 이후도 계속 무료라고 이해하면 안 돼요.",
+                    "generated_at": "2026-10-10T15:14:05.482352Z",
+                    "intent_type": "billing_or_subscription_issue",
+                    "related_terms": [
+                        "My Best Buy Plus",
+                        "Nitro Reward",
+                        "annual renewal",
+                        "one-time code",
+                        "expiration"
+                    ],
+                    "search_intent": "Nitro의 Best Buy 무료 혜택이 자동 갱신되고 다음 해에 요금이 생기는지 확인하려는 검색이에요.",
+                    "source_context": "같은 신규 보상 묶음에 My Best Buy Plus Nitro 보상, 첫해 무료, 연간 요금·자동 갱신, 일회용 코드·교환 기한이 있어요. 구체적인 자격 조건은 이 문구만으로 확인되지 않아요.",
+                    "summary": "My Best Buy Plus 첫해 무료와 이후 연간 자동 갱신을 함께 알리는 안내예요.",
+                    "what_it_means": "첫해 무료 뒤에는 안내된 연간 요금으로 갱신될 수 있다는 뜻이에요.",
+                    "what_to_do": "수령 전 첫해 종료 이후의 요금, 자동 갱신과 취소 조건을 화면의 약관에서 확인해 주세요.",
+                    "when_it_appears": "My Best Buy Plus 혜택의 수령 조건을 읽는 단계에서 보일 수 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "This offer pairs a free first year of My Best Buy Plus with annual auto-renewal. The string states an annual price of $29.99 and cancellation at any time. Free applies to the first year; it does not promise free renewals.",
+                    "generated_at": "2026-10-10T15:14:05.482352Z",
+                    "intent_type": "billing_or_subscription_issue",
+                    "related_terms": [
+                        "My Best Buy Plus",
+                        "Nitro Reward",
+                        "annual renewal",
+                        "one-time code",
+                        "expiration"
+                    ],
+                    "search_intent": "A search about auto-renewal and later charges for the free-first-year Best Buy offer.",
+                    "source_context": "The new reward group includes My Best Buy Plus through Nitro, a free first year, an annual price and auto-renewal, one-time codes and redemption deadlines. The strings alone do not establish eligibility.",
+                    "summary": "This offer pairs a free first year of My Best Buy Plus with annual auto-renewal.",
+                    "what_it_means": "The stated annual price can apply to renewal after the free first year.",
+                    "what_to_do": "Before claiming, review the later price, auto-renewal and cancellation terms shown in the offer.",
+                    "when_it_appears": "It may appear when reviewing the My Best Buy Plus claim offer."
+                }
+            }
+        }
+    },
+    "timestamp": "2026-12-02T15:15:18.405738+00:00"
 }
