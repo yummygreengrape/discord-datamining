@@ -1,5 +1,5 @@
 {
-    "build_hash": "ad35f73ac915919263a818b251f9e381fd256812",
+    "build_hash": "cbc3150edf94c37d2c8398ef8bdb72b73559c6b9",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -9,13 +9,30 @@
     "modified_experiments": [],
     "new_api_endpoints": [],
     "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiments": [
+        {
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-11-profile-widget-add-animation",
+            "kind": "user",
+            "timestamp": "2026-12-02T19:42:35Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ]
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
             "added": {},
             "deleted": {},
-            "modified": {}
+            "modified": {
+                "USER_PROFILE_MODAL_KEY": {
+                    "new_value": ";n.d(t,{},{h:i,n:function(e,t){return`${i}${e}:${null==t?",
+                    "old_value": ",E=new Set;function A(e,t){return`${_}${e}:${null==t?"
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -23,5 +40,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-02T19:32:21.974230+00:00"
+    "timestamp": "2026-12-02T19:43:19.435349+00:00"
 }
