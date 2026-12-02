@@ -1,119 +1,15 @@
 {
-    "build_hash": "ce0b61d590ec58852679fc03ee5ace0ffbb4959a",
+    "build_hash": "7ee3a1f4d539e43b199a902628f3af421b9b3635",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
-    "deleted_experiments": [
-        {
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-11-per-server-profile-upsell-brand-refresh",
-            "kind": "user",
-            "timestamp": "2026-12-02T22:55:01Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ]
-        }
-    ],
+    "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "tc"
-            ],
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-12-super-lettuce",
-            "kind": "user",
-            "status": "added",
-            "timestamp": "2026-12-02T23:08:35Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "tc": "sl-v1"
-                }
-            }
-        },
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-12-syntax-highlighting-2",
-            "kind": "user",
-            "status": "added",
-            "timestamp": "2026-12-02T22:58:05Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "tc"
-            ],
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-12-super-lettuce",
-            "kind": "user",
-            "timestamp": "2026-12-02T23:08:35Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "tc": "sl-v1"
-                }
-            }
-        },
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-12-syntax-highlighting-2",
-            "kind": "user",
-            "timestamp": "2026-12-02T22:58:05Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
@@ -127,5 +23,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-02T23:13:34.333036+00:00"
+    "timestamp": "2026-12-02T23:24:32.112875+00:00"
 }
