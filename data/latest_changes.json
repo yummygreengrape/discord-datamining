@@ -1,5 +1,5 @@
 {
-    "build_hash": "16c93426020dfe8fc435d433a075b4fc2137db49",
+    "build_hash": "30436b04aad39106a18c6a9b09caf1d54f562f4a",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,7 +13,14 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "F1bZkG": "This server may contain content that is limited to adults (18+). Confirm you’re an adult to access its content. You can still manage its settings, and if you disagree with this decision, you can submit a ticket.",
+                "JtvMPB": "This server may contain content that is limited to adults (18+). If you disagree with this decision, you can submit a ticket. You can still manage its settings, but you’ll need to confirm you’re an adult to access its content.",
+                "OHS3mC": "Discord has age-restricted this server because it may contain content that is limited to adults (18+). If you disagree, you can [submit a ticket]({handleOnSubmitTicketHook}).",
+                "UThTzx": "Submit A Ticket",
+                "Zu/c2d": "Discord has age-restricted this server",
+                "dA3UoS": "Discord has age-restricted this server because it may contain content that is limited to adults (18+). If you disagree, you can [submit a ticket]({handleOnSubmitTicketHook}) or [confirm you’re an adult]({handleOnConfirmAgeHook}) to access this server’s content."
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +30,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-02T02:49:04.304759+00:00"
+    "timestamp": "2026-12-02T03:00:01.376753+00:00"
 }
