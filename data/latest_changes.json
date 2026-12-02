@@ -1,8 +1,53 @@
 {
-    "build_hash": "c712b56ce0dca7fe2eb64b88ec6989fde2c2ca8d",
+    "build_hash": "39b1f929890c5e8cf20ea7fbcca5a1e233973485",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [],
-    "deleted_experiments": [],
+    "deleted_experiment_details": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2025-08-browser-hevc",
+            "kind": "user",
+            "status": "deleted",
+            "timestamp": "2026-12-02T03:40:17Z",
+            "treatments": [
+                "Variant 1"
+            ],
+            "variations": {
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
+    "deleted_experiments": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2025-08-browser-hevc",
+            "kind": "user",
+            "timestamp": "2026-12-02T03:40:17Z",
+            "treatments": [
+                "Variant 1"
+            ],
+            "variations": {
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -15,12 +60,7 @@
         "en": {
             "added": {},
             "deleted": {},
-            "modified": {
-                "Zj4E+A": {
-                    "new_value": "How'd this build turn out?",
-                    "old_value": "Your app is live. Rate this build before you head anywhere else."
-                }
-            }
+            "modified": {}
         },
         "ko": {
             "added": {},
@@ -28,5 +68,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-02T03:21:59.181714+00:00"
+    "timestamp": "2026-12-02T03:43:13.539732+00:00"
 }
