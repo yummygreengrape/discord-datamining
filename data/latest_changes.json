@@ -1,53 +1,8 @@
 {
-    "build_hash": "f70612b9f29d5069521dc701d0108b2b7a60251d",
+    "build_hash": "608cd94f967ec27c2dd345a01c7acdf68c4a4c5b",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-11-multiquest-client",
-            "kind": "user",
-            "status": "deleted",
-            "timestamp": "2026-12-02T19:59:01Z",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
-    "deleted_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-11-multiquest-client",
-            "kind": "user",
-            "timestamp": "2026-12-02T19:59:01Z",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "deleted_experiment_details": [],
+    "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -68,5 +23,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-02T20:05:14.594297+00:00"
+    "timestamp": "2026-12-02T20:16:36.258095+00:00"
 }
