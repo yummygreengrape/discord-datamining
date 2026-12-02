@@ -1,5 +1,5 @@
 {
-    "build_hash": "1b7594fa2936a2b6f73cc0a41b1042a24844f39f",
+    "build_hash": "35c6fee4f8edbe9feeb15accb10fcbe2ffcbd49c",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,16 +13,9 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "ORN9V2": "Make Your Own"
-            },
+            "added": {},
             "deleted": {},
-            "modified": {
-                "XWgAfc": {
-                    "new_value": "Make a Copy",
-                    "old_value": "Make a copy"
-                }
-            }
+            "modified": {}
         },
         "ko": {
             "added": {},
@@ -30,47 +23,5 @@
             "modified": {}
         }
     },
-    "string_context": {
-        "en": {
-            "XWgAfc": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "같은 키의 이전 값은 Remix였고 이번에 Make a copy로 바뀌었어요. 주변 설명도 원본과 별개로 고칠 수 있는 자기 버전을 말해요.",
-                    "generated_at": "2026-12-01T00:10:20Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "복사본 만들기",
-                        "Remix",
-                        "자동 업데이트",
-                        "원본 앱",
-                        "비밀값과 설정"
-                    ],
-                    "search_intent": "Remix 버튼이 Make a copy로 바뀐 뒤 기능이 같은지 확인하려는 검색이에요.",
-                    "source_context": "11월 26일에 Remix 표현이 copy로 바뀌고, 개인·서버 프로젝트 선택과 복사본 자동 업데이트 문구가 함께 추가됐어요.",
-                    "summary": "앱의 복사본을 만드는 버튼이에요.",
-                    "what_it_means": "선택한 앱을 바탕으로 새 프로젝트를 만드는 동작이에요.",
-                    "when_it_appears": "복사가 허용된 Conjure 앱의 동작 버튼으로 보일 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "The same key previously read “Remix” and now says “Make a copy.” Nearby text describes a version of your own that you can change.",
-                    "generated_at": "2026-12-01T00:10:20Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Make a copy",
-                        "Remix",
-                        "auto-updates",
-                        "original app",
-                        "secrets and settings"
-                    ],
-                    "search_intent": "You may be checking whether the feature stayed the same after Remix became Make a copy.",
-                    "source_context": "On November 26, Remix wording changed to copy, alongside new personal-or-server choices and auto-update strings for copies.",
-                    "summary": "This button creates a copy of an app.",
-                    "what_it_means": "It starts a new project based on the selected app.",
-                    "when_it_appears": "It can appear as an action on a Conjure app that allows copying."
-                }
-            }
-        }
-    },
-    "timestamp": "2026-12-02T10:23:01.757406+00:00"
+    "timestamp": "2026-12-02T11:04:49.190784+00:00"
 }
