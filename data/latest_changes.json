@@ -1,377 +1,112 @@
 {
-    "build_hash": "b19c1ae76089dde2608ee0b20cad8b3e37feb068",
+    "build_hash": "5fc6618bb4fff4ffac42b033c5b407caa43d1c2e",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [],
-    "deleted_experiments": [],
+    "deleted_experiment_details": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2025-12-katsudon",
+            "kind": "user",
+            "status": "deleted",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
+    "deleted_experiments": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2025-12-katsudon",
+            "kind": "user",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        },
+        {
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-07-premium-group-expansion-announcement",
+            "kind": "user",
+            "timestamp": "2026-12-03T00:07:12Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ]
+        }
+    ],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "placement"
-            ],
-            "default_config": {
-                "placement": "off"
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-11-nitro-default-sounds",
-            "kind": "user",
-            "status": "added",
-            "timestamp": "2026-12-02T23:47:18Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2",
-                "Variant 3"
-            ],
-            "variations": {
-                "0": {
-                    "placement": "off"
-                },
-                "1": {
-                    "placement": "action_bar"
-                },
-                "2": {
-                    "placement": "picker_carousel"
-                },
-                "3": {
-                    "placement": "quick_access_takeover"
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "placement"
-            ],
-            "default_config": {
-                "placement": "off"
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-11-nitro-default-sounds",
-            "kind": "user",
-            "timestamp": "2026-12-02T23:47:18Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2",
-                "Variant 3"
-            ],
-            "variations": {
-                "0": {
-                    "placement": "off"
-                },
-                "1": {
-                    "placement": "action_bar"
-                },
-                "2": {
-                    "placement": "picker_carousel"
-                },
-                "3": {
-                    "placement": "quick_access_takeover"
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
             "added": {
-                "0QAXTx": "{count} New Nitro Sounds",
-                "2ChYpV": "Check It Out",
-                "ANfV46": "Meow",
-                "CTvFso": "Ding Dong",
-                "DNhduu": "{count} new sounds, take your pick",
-                "JeEvFm": "Check It out",
-                "LC5GUk": "Bonk, Knock, Oof, and more new sounds to react with. Only with Nitro.",
-                "McCIhN": "What the Bleep",
-                "Nws1CD": "Nitro Exclusive",
-                "XtNqyy": "Get Nitro",
-                "ZDndBD": "Preview Nitro Sounds",
-                "ZcGBYv": "Bonk",
-                "ZdFqTs": "Hehehe",
-                "codVim": "Bonk, Oof, and {count} more new sounds to react with.",
-                "e26TM3": "Wow",
-                "fUfSsZ": "carousel",
-                "fj9udC": "Flush",
-                "gi5HMy": "{soundName}, {position} of {total}",
-                "hVFFDL": "Dun Dun Dun",
-                "rbbMa5": "Oof",
-                "sScunQ": "{count} new Nitro Sounds",
-                "zo9GWH": "Hype",
-                "zzXrvT": "Nitro Sounds"
+                "PwbnCt": "No slots left",
+                "htRfPJ": "Redeem {orbAmount, number} Orbs",
+                "xfryaP": "{orbAmount, number} Orbs available"
             },
-            "deleted": {},
-            "modified": {
-                "CN0Hvb": {
-                    "new_value": "We announced updates to our policies last month, which are now in effect. Check out our [article here]({url}) for a summary of these changes, and read the full policies below.",
-                    "old_value": "We announced updates to our policies in August, which are now in effect. Check out our [article here]({url}) for a summary of these changes, and read the full policies below."
-                }
-            }
+            "deleted": {
+                "BkJYQ5": "Unlock custom emoji and more perks for up to 6 people with Nitro Squad",
+                "JlyGQj": "Get {totalSeats} memberships on one shared plan, and take your crew to the next level with {premiumGroupProductName}.",
+                "PREMIUM_GROUP_CARD_ID": "premiumGroup",
+                "VFEDDB": "{premiumGroupProductName}: Nitro for your whole crew",
+                "WudmR3": "Get {totalSeats} memberships on one shared plan, and take your crew to the next level with {premiumGroupProductName}.",
+                "YkvksF": "Nitro for the whole crew",
+                "Z4xttr": "Unlock HD streaming and more perks for up to 6 people with Nitro Squad",
+                "vmvhN5": "Get Nitro for as low as {pricePerPerson} per person each month. One plan for you and {totalMember} friends.",
+                "yYyGJH": "See plan eligibility and details."
+            },
+            "modified": {}
         },
         "ko": {
-            "added": {
-                "0QAXTx": "새로운 Nitro 사운드 {count}개",
-                "2ChYpV": "확인하러 가기",
-                "DNhduu": "새로운 사운드 {count}개! 마음껏 골라 보세요",
-                "LC5GUk": "Bonk, Knock, Oof 등 반응할 때 사용할 수 있는 새로운 사운드를 만나보세요. Nitro 구독 시에만 가능해요.",
-                "XtNqyy": "Nitro 구독하기",
-                "sScunQ": "새로운 Nitro 사운드 {count}개",
-                "zzXrvT": "Nitro 소리"
+            "added": {},
+            "deleted": {
+                "BkJYQ5": "Nitro Squad로 최대 6명까지 사용자 지정 이모지 및 추가 혜택을 열어 보세요.",
+                "JlyGQj": "하나의 공유 플랜으로 멤버십을 {totalSeats}건 확보하고, {premiumGroupProductName}을(를) 활용하여 팀을 한 단계 더 성장시켜 보세요.",
+                "VFEDDB": "{premiumGroupProductName}: 모든 팀원을 위한 Nitro",
+                "WudmR3": "하나의 공유 플랜으로 멤버십을 {totalSeats}건 확보하고, {premiumGroupProductName}을(를) 활용하여 팀을 한 단계 더 성장시켜 보세요.",
+                "YkvksF": "모든 팀원을 위한 Nitro",
+                "Z4xttr": "Nitro Squad로 최대 6명까지 HD 스트리밍 및 추가 혜택을 열어 보세요.",
+                "vmvhN5": "1인당 월 최저 {pricePerPerson}에 Nitro를 이용해 보세요. 나와 친구 {totalMember}명을 위한 단일 플랜이에요.",
+                "yYyGJH": "플랜 자격 및 세부 정보를 확인하세요."
             },
-            "deleted": {},
             "modified": {}
         }
     },
-    "string_context": {
-        "en": {
-            "0QAXTx": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "제목은 이용자가 볼 수 있는 새 소리의 묶음을 Nitro 이름과 함께 소개해요. 주변 본문에서는 실제로 어떤 소리가 있는지 예를 들어요.",
-                    "generated_at": "2026-11-24T15:03:57Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Nitro Sounds",
-                        "Soundboard",
-                        "Bonk",
-                        "Knock",
-                        "Oof",
-                        "Get Nitro"
-                    ],
-                    "search_intent": "Nitro Sounds 제목에 나온 개수가 무슨 혜택을 가리키는지 확인하려는 검색이에요.",
-                    "source_context": "같은 시점에 새 Nitro 소리 수, Bonk·Knock·Oof 예시와 Nitro 가입 버튼이 함께 추가됐어요. Discord의 Soundboard 도움말은 반응 소리의 쓰임을 설명해요.",
-                    "summary": "‘New Nitro Sounds’ 앞에 새로 소개하는 반응 소리의 개수가 표시되는 제목이에요.",
-                    "what_it_means": "제목의 숫자는 그 안내에서 새로 소개하는 소리의 개수예요.",
-                    "when_it_appears": "새 Nitro 효과음을 소개하는 제목에서 소리 개수가 채워져 보일 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The title presents the new collection under the Nitro name. Nearby description text gives examples of what the sounds are.",
-                    "generated_at": "2026-11-24T15:03:57Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Nitro Sounds",
-                        "Soundboard",
-                        "Bonk",
-                        "Knock",
-                        "Oof",
-                        "Get Nitro"
-                    ],
-                    "search_intent": "You may be looking up which Nitro perk the number in this heading measures.",
-                    "source_context": "New Nitro sound counts, examples such as Bonk, Knock, and Oof, and a Nitro signup label were observed together. Discord’s Soundboard guide describes the general use of reaction sounds.",
-                    "summary": "“New Nitro Sounds” is a headline that leads with the number of newly promoted reaction sounds.",
-                    "what_it_means": "The headline counts the sounds newly featured in that announcement.",
-                    "when_it_appears": "It can appear as a Nitro sound headline with the number of clips filled in."
-                }
-            },
-            "DNhduu": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "표시된 숫자는 소개되는 새 소리의 개수예요. ‘take your pick’은 소리 예시 중 마음에 드는 것을 고르라는 뜻이에요.",
-                    "generated_at": "2026-11-24T15:03:57Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Nitro Sounds",
-                        "Soundboard",
-                        "Bonk",
-                        "Knock",
-                        "Oof",
-                        "Get Nitro"
-                    ],
-                    "search_intent": "‘new sounds’ 옆 숫자가 무엇을 세는지, ‘take your pick’이 어떤 선택을 뜻하는지 궁금할 때 찾을 수 있어요.",
-                    "source_context": "같은 시점에 새 Nitro 소리 수, Bonk·Knock·Oof 예시와 Nitro 가입 버튼이 함께 추가됐어요. Discord의 Soundboard 도움말은 반응 소리의 쓰임을 설명해요.",
-                    "summary": "새 반응 소리가 몇 개 있고 그중에서 골라 쓸 수 있다고 소개하는 문구예요.",
-                    "what_it_means": "이 문구의 숫자는 새 효과음 선택지가 몇 개인지 알려 줘요.",
-                    "when_it_appears": "Nitro 소리 소개에서 선택지 수를 알려 주는 짧은 홍보 문구로 보일 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The count is the size of the newly advertised selection. “Take your pick” invites you to choose an effect you like.",
-                    "generated_at": "2026-11-24T15:03:57Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Nitro Sounds",
-                        "Soundboard",
-                        "Bonk",
-                        "Knock",
-                        "Oof",
-                        "Get Nitro"
-                    ],
-                    "search_intent": "You may want to know what the number counts or what Discord is asking you to pick.",
-                    "source_context": "New Nitro sound counts, examples such as Bonk, Knock, and Oof, and a Nitro signup label were observed together. Discord’s Soundboard guide describes the general use of reaction sounds.",
-                    "summary": "This line tells you how many new reaction sounds are available to choose from.",
-                    "what_it_means": "The figure counts the new audio effects being offered as choices.",
-                    "when_it_appears": "It can appear in a Nitro sounds promotion that highlights the size of the new selection."
-                }
-            },
-            "LC5GUk": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "짧은 이름들은 이 안내에 나열된 반응 소리 예시예요. 문구 끝에 붙은 ‘Only with Nitro’는 여기에 소개된 새 소리의 이용 조건을 설명해요.",
-                    "generated_at": "2026-11-24T15:03:57Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Nitro Sounds",
-                        "Soundboard",
-                        "Bonk",
-                        "Knock",
-                        "Oof",
-                        "Get Nitro"
-                    ],
-                    "search_intent": "Bonk이나 Oof가 Discord에서 무엇을 가리키고 왜 Nitro가 언급되는지 알고 싶을 때 찾을 수 있어요.",
-                    "source_context": "같은 시점에 새 Nitro 소리 수, Bonk·Knock·Oof 예시와 Nitro 가입 버튼이 함께 추가됐어요. Discord의 Soundboard 도움말은 반응 소리의 쓰임을 설명해요.",
-                    "summary": "Bonk, Knock, Oof 같은 효과음으로 반응할 수 있다고 소개하는 Nitro 문구예요.",
-                    "what_it_means": "나열된 이름은 반응용 클립이고, 안내는 이 소리 묶음을 Nitro 혜택으로 설명해요.",
-                    "when_it_appears": "Nitro 반응 소리의 예시와 이용 조건을 함께 보여 주는 소개 본문에 나올 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The short names refer to individual audio effects. The “Only with Nitro” line describes the access condition for the new sounds promoted here.",
-                    "generated_at": "2026-11-24T15:03:57Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Nitro Sounds",
-                        "Soundboard",
-                        "Bonk",
-                        "Knock",
-                        "Oof",
-                        "Get Nitro"
-                    ],
-                    "search_intent": "You may have searched for Bonk or Oof to learn what those names mean and why Discord mentions Nitro.",
-                    "source_context": "New Nitro sound counts, examples such as Bonk, Knock, and Oof, and a Nitro signup label were observed together. Discord’s Soundboard guide describes the general use of reaction sounds.",
-                    "summary": "This Nitro description names Bonk, Knock, and Oof as examples of sounds you can play to react.",
-                    "what_it_means": "The examples are audio clips in the collection that the notice presents as a Nitro perk.",
-                    "when_it_appears": "It can appear in Nitro promotional copy that gives examples of the reaction sounds and explains who can use them."
-                }
-            },
-            "XtNqyy": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "안내는 새 소리의 예와 Nitro 이용 조건을 먼저 보여 줘요. 이 버튼은 해당 혜택을 이용하려는 사람이 Nitro 가입 안내로 이동하는 동작이에요.",
-                    "generated_at": "2026-11-24T15:03:57Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Nitro Sounds",
-                        "Soundboard",
-                        "Bonk",
-                        "Knock",
-                        "Oof",
-                        "Get Nitro"
-                    ],
-                    "search_intent": "소리 안내 옆 ‘Get Nitro’를 누르면 무엇이 열리는지 알고 싶을 때 찾는 문구예요.",
-                    "source_context": "같은 시점에 새 Nitro 소리 수, Bonk·Knock·Oof 예시와 Nitro 가입 버튼이 함께 추가됐어요. Discord의 Soundboard 도움말은 반응 소리의 쓰임을 설명해요.",
-                    "summary": "이 ‘Get Nitro’는 새 Nitro 반응 소리 소개에 함께 나온 구독 버튼 문구예요.",
-                    "what_it_means": "이 버튼은 Nitro 가입 옵션을 확인하는 입구예요.",
-                    "when_it_appears": "Nitro 전용 반응 소리의 소개나 구독 제안에서 동작 버튼으로 보일 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The promotion shows example effects and marks the collection as a Nitro perk. This button opens the Nitro signup options for someone interested in that benefit.",
-                    "generated_at": "2026-11-24T15:03:57Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Nitro Sounds",
-                        "Soundboard",
-                        "Bonk",
-                        "Knock",
-                        "Oof",
-                        "Get Nitro"
-                    ],
-                    "search_intent": "You may be checking what clicking “Get Nitro” next to the sounds promotion will open.",
-                    "source_context": "New Nitro sound counts, examples such as Bonk, Knock, and Oof, and a Nitro signup label were observed together. Discord’s Soundboard guide describes the general use of reaction sounds.",
-                    "summary": "This “Get Nitro” button accompanies the promotion for new Nitro reaction sounds.",
-                    "what_it_means": "The button takes you to Nitro signup options.",
-                    "when_it_appears": "It can appear as the call to action on a Nitro reaction-sounds promotion."
-                }
-            },
-            "sScunQ": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "소문자 ‘new’가 들어간 문구도 화면의 숫자로 새 소리의 수량을 설명해요. 앞이나 뒤에 붙는 안내에서 효과음 이름과 Nitro 제공 조건을 볼 수 있어요.",
-                    "generated_at": "2026-11-24T15:03:57Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Nitro Sounds",
-                        "Soundboard",
-                        "Bonk",
-                        "Knock",
-                        "Oof",
-                        "Get Nitro"
-                    ],
-                    "search_intent": "Discord가 표시한 새 Nitro 소리 개수가 기존 Soundboard 전체를 뜻하는지 궁금할 때 찾을 문구예요.",
-                    "source_context": "같은 시점에 새 Nitro 소리 수, Bonk·Knock·Oof 예시와 Nitro 가입 버튼이 함께 추가됐어요. Discord의 Soundboard 도움말은 반응 소리의 쓰임을 설명해요.",
-                    "summary": "‘new Nitro Sounds’는 Nitro 반응음 안내에서 새로 추가된 소리 수를 보여 주는 짧은 표현이에요.",
-                    "what_it_means": "여기서 세는 것은 소개 중인 새 효과음이에요.",
-                    "when_it_appears": "Nitro 소리 모음을 소개하면서 신규 소리 수를 짧게 표시하는 곳에 나올 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The wording uses lowercase “new” and fills in a number at display time. Related copy names individual effects and presents them as part of Nitro.",
-                    "generated_at": "2026-11-24T15:03:57Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Nitro Sounds",
-                        "Soundboard",
-                        "Bonk",
-                        "Knock",
-                        "Oof",
-                        "Get Nitro"
-                    ],
-                    "search_intent": "You may be checking how the count relates to the sounds already in Soundboard.",
-                    "source_context": "New Nitro sound counts, examples such as Bonk, Knock, and Oof, and a Nitro signup label were observed together. Discord’s Soundboard guide describes the general use of reaction sounds.",
-                    "summary": "This short Nitro Sounds label gives a count of newly introduced reaction effects.",
-                    "what_it_means": "The count applies to the new effects featured in the promotion.",
-                    "when_it_appears": "It can appear wherever this Nitro promotion displays a compact count for the new effects."
-                }
-            },
-            "zzXrvT": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "같은 안내 묶음에서 Bonk, Knock, Oof를 예로 들고, 선택할 수 있는 새 소리 수를 표시해요. Discord의 Soundboard 도움말도 음성 채널과 스트림에서 짧은 소리로 반응하는 기능을 설명해요.",
-                    "generated_at": "2026-11-24T15:03:57Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Nitro Sounds",
-                        "Soundboard",
-                        "Bonk",
-                        "Knock",
-                        "Oof",
-                        "Get Nitro"
-                    ],
-                    "search_intent": "Nitro Sounds가 어떤 소리인지, 어디에 쓰는지 궁금할 때 찾는 표현이에요.",
-                    "source_context": "같은 시점에 새 Nitro 소리 수, Bonk·Knock·Oof 예시와 Nitro 가입 버튼이 함께 추가됐어요. Discord의 Soundboard 도움말은 반응 소리의 쓰임을 설명해요.",
-                    "summary": "‘Nitro Sounds’는 Nitro 혜택으로 소개되는 짧은 반응 소리의 이름이에요.",
-                    "what_it_means": "여기서 Sounds는 대화나 스트림에 짧게 재생해 반응하는 효과음이에요.",
-                    "when_it_appears": "Nitro에서 반응용 소리 모음을 소개하는 제목이나 이름으로 보일 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The surrounding copy names examples such as Bonk, Knock, and Oof and advertises a selection of new sounds. Discord’s Soundboard guide explains how short clips are used to react in voice channels and streams.",
-                    "generated_at": "2026-11-24T15:03:57Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Nitro Sounds",
-                        "Soundboard",
-                        "Bonk",
-                        "Knock",
-                        "Oof",
-                        "Get Nitro"
-                    ],
-                    "search_intent": "You may be looking up what Nitro Sounds are and what they’re used for.",
-                    "source_context": "New Nitro sound counts, examples such as Bonk, Knock, and Oof, and a Nitro signup label were observed together. Discord’s Soundboard guide describes the general use of reaction sounds.",
-                    "summary": "“Nitro Sounds” is the name used for a set of reaction sounds presented as a Nitro perk.",
-                    "what_it_means": "“Sounds” here refers to short audio effects you can play to react in Discord.",
-                    "when_it_appears": "It can appear as the title or name of a reaction-sound collection promoted with Nitro."
-                }
-            }
-        }
-    },
-    "timestamp": "2026-12-02T23:57:21.776060+00:00"
+    "timestamp": "2026-12-03T00:08:24.268393+00:00"
 }
