@@ -1,8 +1,20 @@
 {
-    "build_hash": "41da0b7609bb932cd39e4b2856d9df03ec073033",
+    "build_hash": "213127f275b4984ffaf57084a2b75e6b8dd27fab",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
-    "deleted_experiments": [],
+    "deleted_experiments": [
+        {
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-10-collectibles-interactive-jumble-bar",
+            "kind": "user",
+            "timestamp": "2026-12-03T21:21:24Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ]
+        }
+    ],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -23,5 +35,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-03T21:18:44.857415+00:00"
+    "timestamp": "2026-12-03T21:30:00.969620+00:00"
 }
