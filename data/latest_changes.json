@@ -1,5 +1,5 @@
 {
-    "build_hash": "5c37d51d93c193db0302a6819d3dc3ba33edc9af",
+    "build_hash": "0971280e136e0d2954267d61225fee344477ef12",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,167 +13,15 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "3OxSVW": "{trackTitle}, open in Spotify",
-                "Dfr/du": "{trackTitle} by {artistName}, open in Spotify",
-                "FxyDby": "Spotify views",
-                "RgWfAj": "$[{artistName}](artistHook)$[Open in Spotify](spotifyHook)"
-            },
+            "added": {},
             "deleted": {},
             "modified": {}
         },
         "ko": {
-            "added": {
-                "+ARzoH": "최근 사용",
-                "1xXyBR": "Nitro를 {duration} 동안 무료로 즐겨보세요. 결제 수단은 필요 없어요.",
-                "9BRB6M": "직접 시작하고 싶으세요? createServerHookHook서버 만들기",
-                "A4O3eO": "통화 신고하기",
-                "ANfV46": "야옹",
-                "B2FrZ9": "보상 수령 완료",
-                "BYt55g": "소리",
-                "BZm6pe": "BZm6pe",
-                "CTvFso": "딩동",
-                "Ciw3Z9": "게임 코드",
-                "DCUcOh": "DCUcOh",
-                "DHHjEO": "퀘스트 {count}개를 완료하고 받아 가세요",
-                "DvApnG": "계속 플레이하기",
-                "EkdZ+M": "선택한 음성 채널",
-                "FkWR/p": "위젯이 {from}번째 위치에서 {to}번째 위치로 이동했어요",
-                "GP8IbM": "디스크 공간이 거의 가득 차서 자동 클립이 일시 중지됐어요. 최소 {limit}GB의 공간을 확보하면 자동으로 다시 켜져요.",
-                "GU7kdp": "GU7kdp",
-                "IEqWmf": "IEqWmf",
-                "IQVCvz": "청소년은 이 설정을 변경할 수 없어요",
-                "JeEvFm": "확인하러 가기",
-                "JjL5D6": "자동 클립에 저장공간이 더 필요해요",
-                "JwDlGy": "다른 사람들이 내 방송에 그림을 그리고 스탬프를 찍을 수 있도록 허용해요.",
-                "KQzTQ4": "손을 떼면 삭제해요",
-                "KyJJ2U": "Discord를 더 안전하게 만드는 데 도움을 주셔서 감사합니다.",
-                "L7XfA6": "최신",
-                "LzorWu": "이름순",
-                "MZtqVC": "MZtqVC",
-                "McCIhN": "삐익",
-                "N9rsFG": "나가면 사라지고 다시 플레이할 수 없어요. 획득한 Orbs는 그대로 유지돼요.",
-                "Nws1CD": "Nitro 전용",
-                "NyYbcx": "명령어 불러오는 중…",
-                "O66l5m": "bHook{price}에 관련 세금만 더한 값에 사용자 지정 이모지, 대용량 업로드 등 혜택을 드려요.",
-                "Okjub1": "({completed} / {total} 완료)",
-                "Qaxl2i": "피부색",
-                "TUtm8/": "{channelName} 나가기",
-                "TYmU48": "길게 눌러 녹음하기(최대 {maxSeconds}초)",
-                "TuX+HW": "{days}일 남음",
-                "UHz/AS": "통화에서 나가기",
-                "UvvTv6": "게임 코드 잠금 해제",
-                "WABWEC": "권한 {count}개 부여됨",
-                "XwItTs": "손을 떼면 완료하고, 왼쪽으로 밀면 삭제해요",
-                "YUUS6I": "{count}개를 모두 완료하면 획득할 수 있어요",
-                "Z8GK4c": "Z8GK4c",
-                "ZcGBYv": "뿅",
-                "ZdFqTs": "히히히",
-                "asPo8x": "추가 작업",
-                "br9VB+": "Orbs 잠금 해제",
-                "btEz0m": "보상 초기화",
-                "codVim": "\"뿅\", \"윽\" 외에도 반응할 때 사용할 수 있는 신규 소리 {count}개가 더 있어요.",
-                "e26TM3": "우와",
-                "eT7Nh3": "bHook{price}에 사용자 지정 이모지, 대용량 업로드 등 혜택을 드려요.",
-                "fj9udC": "화장실",
-                "hVFFDL": "뚠 뚠 뚠",
-                "jvorWm": "{hours}시간 남음",
-                "k2Kyqz": "이 통화에 대한 신고가 이미 접수되었어요.",
-                "kOiiUl": "초대는 {inviteCode} 또는 discord.gg/{inviteCode} 형식이에요",
-                "kRqAlZ": "이미 연결되어 있어요!",
-                "lD21Ob": "noticeHook",
-                "lJzCAB": "탭으로 채팅창을 전환하세요",
-                "mNK32X": "보상 진행 상황",
-                "nWBLJi": "아바타 장식 잠금 해제",
-                "oT/eeB": "{count}개를 모두 완료하면 {rewardName}의 잠금이 해제돼요.",
-                "q1D42l": "잠김",
-                "rbbMa5": "윽",
-                "rt73eS": "자주 사용",
-                "ryEPne": "ryEPne",
-                "sMaBDv": "이용해 보기",
-                "sYNW2u": "녹음 삭제",
-                "sfp1IW": "이 게임에서 나갈까요?",
-                "t6lONM": "이용해 보기",
-                "tXrSEX": "완료할 퀘스트",
-                "wSX6N3": "보던 위치를 유지하면서 서버, DM, 채널을 열어 두세요",
-                "wry2Bo": "좋아할 만한 앱",
-                "xnLm1j": "이미 이 청소년과 연결되어 있어요. Family Center에서 해당 청소년의 활동을 확인할 수 있어요.",
-                "zo9GWH": "열광"
-            },
+            "added": {},
             "deleted": {},
-            "modified": {
-                "2ChYpV": {
-                    "new_value": "확인하기",
-                    "old_value": "확인하러 가기"
-                },
-                "CN0Hvb": {
-                    "new_value": "당사는 지난달 정책에 대한 업데이트를 공지했으며, 해당 정책을 시행 중입니다. 이 변경 사항에 대한 요약본은 [이 문서]({url})를 참조하시고 아래의 정책 전문을 읽어보시기 바랍니다.",
-                    "old_value": "당사는 8월에 정책에 대한 업데이트를 공지했으며, 해당 정책을 시행 중입니다. 이 변경 사항에 대한 요약본은 [이 문서]({url})를 참조하시고 아래의 정책 전문을 읽어보시기 바랍니다."
-                },
-                "HdDf7r": {
-                    "new_value": "Nitro로 전환해 별명 스타일, 프로필 테마 등 다양한 프로필 특전을 이용해 보세요.",
-                    "old_value": "표시 이름 스타일, 프로필 테마 등 프로필 혜택을 이용하려면 Nitro로 전환하세요."
-                },
-                "INiT2j": {
-                    "new_value": "Nitro Basic에는 사용자 지정 프로필이 포함되지 않아요",
-                    "old_value": "Nitro Basic에는 사용자 지정 프로필이 포함되지 않습니다"
-                },
-                "c846NN": {
-                    "new_value": "살펴보기",
-                    "old_value": "찾아보기"
-                },
-                "cb30Fe": {
-                    "new_value": "스피커 리스트 ({count})",
-                    "old_value": "스피커 목록 ({count})"
-                },
-                "ndXhdC": {
-                    "new_value": "게임이 {from} 위치에서 {to} 위치로 이동했어요",
-                    "old_value": "게임이 {from}번째 위치에서 {to}번째 위치로 이동했습니다"
-                }
-            }
+            "modified": {}
         }
     },
-    "string_context": {
-        "ko": {
-            "cb30Fe": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "{count}에 목록의 수가 들어가요. 번역의 ‘스피커’는 영어 Speaker list에서 온 말이라 장치 개수로 오해될 수 있어요.",
-                    "generated_at": "2026-12-01T00:10:20Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "화자 목록",
-                        "음량",
-                        "음성",
-                        "클립 편집",
-                        "연설자"
-                    ],
-                    "search_intent": "스피커 목록의 숫자가 기기 수인지 사람 수인지 알아보려는 검색이에요.",
-                    "source_context": "11월 26일에 Speaker가 Speakers로 바뀌고 이름별 음량·음성과 화자 목록 개수 문구가 추가됐어요. 한국어 번역은 11월 30일에 올라왔어요. 클립 편집 화면이라는 해석은 이전 Clips 문구 묶음을 근거로 해요.",
-                    "summary": "화자 목록과 그 인원수를 보여 주는 제목이에요.",
-                    "what_it_means": "목록에 포함된 말한 사람의 수를 알려 주는 것으로 보여요.",
-                    "when_it_appears": "여러 화자의 음량 항목을 모은 영역 위에 보일 가능성이 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "The count fills the placeholder. The Korean wording transliterates Speaker and may be mistaken for a device tally.",
-                    "generated_at": "2026-12-01T00:10:20Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Speaker list",
-                        "volume",
-                        "voice",
-                        "clip editing",
-                        "Speakers"
-                    ],
-                    "search_intent": "You may want to know whether the number counts devices or people.",
-                    "source_context": "On November 26, Speaker became Speakers alongside per-name volume, voice and speaker-count strings, translated on November 30. The clip editor reading relies on the earlier Clips string group.",
-                    "summary": "This heading shows the speaker list with a count.",
-                    "what_it_means": "It appears to report how many talking participants are listed.",
-                    "when_it_appears": "It may sit above a group of per-speaker audio controls."
-                }
-            }
-        }
-    },
-    "timestamp": "2026-12-03T20:45:27.454729+00:00"
+    "timestamp": "2026-12-03T20:56:23.891076+00:00"
 }
