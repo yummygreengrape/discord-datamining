@@ -1,5 +1,5 @@
 {
-    "build_hash": "aab9516f9dbf54c68b5755be2b920d0ebca1d3fd",
+    "build_hash": "2a76ebee2b4fa98577dea7a683b89a3febd2d2dc",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,12 +8,59 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiment_details": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-11-phoenix-install",
+            "kind": "user",
+            "status": "added",
+            "timestamp": "2026-12-03T23:52:10Z",
+            "treatments": [
+                "Variant 1"
+            ],
+            "variations": {
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
+    "new_experiments": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-11-phoenix-install",
+            "kind": "user",
+            "timestamp": "2026-12-03T23:52:10Z",
+            "treatments": [
+                "Variant 1"
+            ],
+            "variations": {
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "V9mMV+": "Labs"
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +70,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-03T23:47:02.225756+00:00"
+    "timestamp": "2026-12-03T23:57:59.864648+00:00"
 }
