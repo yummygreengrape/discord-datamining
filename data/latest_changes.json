@@ -1,8 +1,20 @@
 {
-    "build_hash": "56714a2e4fb4f92c8589f11a0b02130469f6cc4b",
+    "build_hash": "abcf6be23aac6907d5d9d764c442b9996b72c06a",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
-    "deleted_experiments": [],
+    "deleted_experiments": [
+        {
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-10-collectibles-upgraded-search",
+            "kind": "user",
+            "timestamp": "2026-12-03T01:04:42Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ]
+        }
+    ],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -13,7 +25,19 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "6iMo+4": "Gifting badge progress",
+                "DymT/f": "{tierName}, locked",
+                "I8RvS0": "{tierName}, current badge",
+                "IPIZLu": "{tierName} badge unlocked",
+                "J8HTtz": "Earned {earnedCount} of {totalCount, plural, one {# reward} other {# rewards}}",
+                "MM/fZo": "You've unlocked every gifting badge!",
+                "RIanNU": "You can now draw and stamp over your friend's stream. The streamer and all viewers will see it on their screen too!",
+                "pDCIPB": "Send another gift",
+                "qDxWRO": "{count, plural, one {Your gift is on its way} other {Your gifts are on their way}}",
+                "qJsqv/": "Send {count, plural, one {# more gift} other {# more gifts}} to unlock the {tierName} badge.",
+                "tWnL3X": "Equipped"
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +47,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-03T01:03:58.709457+00:00"
+    "timestamp": "2026-12-03T01:15:34.903949+00:00"
 }
