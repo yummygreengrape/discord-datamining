@@ -1,8 +1,117 @@
 {
-    "build_hash": "2039468fe57a2e6c7d0f2e592e4c3912d6cf2903",
+    "build_hash": "1fe9732fda40207a7d04df5e4aa581ccfc17cad8",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [],
-    "deleted_experiments": [],
+    "deleted_experiment_details": [
+        {
+            "analysis": {
+                "config_notes": [
+                    {
+                        "key": "enabled",
+                        "note": "켜진 비교안은 자신의 배지 목록을 관리 화면 진입점으로 만듭니다."
+                    },
+                    {
+                        "key": "tenureBadgeHideable",
+                        "note": "Nitro 이용 기간 배지의 숨김 가능 여부를 나누는 값이지만 현재 화면 소비 위치는 확인되지 않았습니다."
+                    }
+                ],
+                "detailed_summary": "기본 상태에서는 프로필 배지 목록이 관리 화면을 여는 진입점으로 동작하지 않습니다. 비교안에서는 자신의 프로필 배지 목록이 클릭 가능한 영역이 되고, 배지를 길게 끌어 순서를 바꾸거나 탭해 숨기는 관리 화면을 열 수 있습니다. 같은 시점의 문자열에는 “Customize your badges”, “Hold and drag to reorder. Tap to hide.”와 배지별 더보기 안내가 추가되어 이 흐름을 뒷받침합니다. 현재 소비 코드는 enabled만 직접 읽으므로 Nitro 이용 기간 배지를 숨길 수 있는지 나누는 tenureBadgeHideable의 비교안 차이는 아직 확인되지 않았습니다.",
+                "evidence": [
+                    "Current Canary UserProfileBadgeList reads the exact experiment and makes the current user badge list interactive when enabled.",
+                    "The badge-management dialog and per-badge menu are present in the same component path.",
+                    "Current strings describe badge customization, drag-to-reorder, hide, show, and per-badge options."
+                ],
+                "evidence_level": "current_canary_consumer_and_strings",
+                "focus_area": "프로필 배지 순서와 공개 표시 관리",
+                "generated_at": "2026-08-26T04:06:44Z",
+                "importance": "high",
+                "summary": "내 프로필의 배지를 눌러 순서를 바꾸거나 공개 표시에서 숨길 수 있는 관리 화면을 여는 실험입니다.",
+                "why_it_matters": "프로필에서 어떤 배지를 먼저 보여 주고 어떤 배지를 공개하지 않을지 직접 정할 수 있어 개인화와 공개 범위 선택이 늘어납니다."
+            },
+            "analysis_en": {
+                "config_notes": [
+                    {
+                        "key": "enabled",
+                        "note": "Enabled variants turn the current user’s badge list into a management entry point."
+                    },
+                    {
+                        "key": "tenureBadgeHideable",
+                        "note": "Intended to vary whether the Nitro tenure badge can be hidden, but no current UI consumer reads this field."
+                    }
+                ],
+                "detailed_summary": "By default, the profile badge list does not act as an entry point to badge management. Enabled variants make the current user’s badge list interactive and open a view where badges can be dragged to reorder or tapped to hide. Same-window strings such as “Customize your badges” and “Hold and drag to reorder. Tap to hide.” support this flow. The current consumer reads only enabled, so the difference controlled by tenureBadgeHideable for the Nitro tenure badge is not yet confirmed.",
+                "evidence": [
+                    "Current Canary UserProfileBadgeList reads the exact experiment and makes the current user badge list interactive when enabled.",
+                    "The badge-management dialog and per-badge menu are present in the same component path.",
+                    "Current strings describe badge customization, drag-to-reorder, hide, show, and per-badge options."
+                ],
+                "evidence_level": "current_canary_consumer_and_strings",
+                "focus_area": "Profile badge order and visibility management",
+                "generated_at": "2026-08-26T04:06:44Z",
+                "importance": "high",
+                "summary": "Opens a management view where people can reorder profile badges or hide them from public display.",
+                "why_it_matters": "People gain more control over which badges appear publicly and the order in which their profile presents them."
+            },
+            "config_keys": [
+                "enabled",
+                "tenureBadgeHideable"
+            ],
+            "default_config": {
+                "enabled": false,
+                "tenureBadgeHideable": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-08-badge-management",
+            "kind": "user",
+            "status": "deleted",
+            "timestamp": "2026-12-03T18:05:34Z",
+            "treatments": [
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "1": {
+                    "enabled": true,
+                    "tenureBadgeHideable": true
+                },
+                "2": {
+                    "enabled": true,
+                    "tenureBadgeHideable": false
+                }
+            }
+        }
+    ],
+    "deleted_experiments": [
+        {
+            "config_keys": [
+                "enabled",
+                "tenureBadgeHideable"
+            ],
+            "default_config": {
+                "enabled": false,
+                "tenureBadgeHideable": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-08-badge-management",
+            "kind": "user",
+            "timestamp": "2026-12-03T18:05:34Z",
+            "treatments": [
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "1": {
+                    "enabled": true,
+                    "tenureBadgeHideable": true
+                },
+                "2": {
+                    "enabled": true,
+                    "tenureBadgeHideable": false
+                }
+            }
+        }
+    ],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -14,14 +123,28 @@
     "string_changes": {
         "en": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "3cWDuO": "Legacy Username Badge",
+                "MEV0GI": "Orbs exclusive Shop item",
+                "UNIQUE_USERNAME_TOGGLE_SUBTITLE": "Display {username} on your profile.",
+                "UNIQUE_USERNAME_TOGGLE_TITLE": "Legacy Username Badge",
+                "aYhclf": "Display {username} on your profile.",
+                "eD6Yq0": "Display on your profile.",
+                "lTHkqd": "Apprentice"
+            },
             "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "3cWDuO": "레거시 사용자명 배지",
+                "MEV0GI": "Orbs 전용 상점 아이템",
+                "aYhclf": "프로필에 {username}(을)를 표시합니다.",
+                "eD6Yq0": "프로필에 표시합니다.",
+                "lTHkqd": "어프렌티스"
+            },
             "modified": {}
         }
     },
-    "timestamp": "2026-12-03T18:01:38.005333+00:00"
+    "timestamp": "2026-12-03T18:12:33.174425+00:00"
 }
