@@ -1,5 +1,5 @@
 {
-    "build_hash": "932801f847ef731770faa547797dcb9299c3cfcc",
+    "build_hash": "1193aac684c9dab48669abd46fc6977f9a3e5d68",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,9 +13,21 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "+z/i45": "Try again or skip for now.",
+                "0JwYUQ": "Connect Your Accounts",
+                "OYUipC": "You can skip this step for now.",
+                "Y3JHC/": "Link your accounts so friends can see what you’re playing and jump in with you.",
+                "g99NWl": "Select up to 10 games. We'll suggest communities based on your interests.",
+                "sbvN6F": "Link Accounts"
+            },
             "deleted": {},
-            "modified": {}
+            "modified": {
+                "M+GlVV": {
+                    "new_value": "Connect Your Games",
+                    "old_value": "Connect your games"
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -23,5 +35,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-03T03:15:06.800994+00:00"
+    "timestamp": "2026-12-03T03:26:00.815084+00:00"
 }
