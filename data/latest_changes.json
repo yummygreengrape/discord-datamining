@@ -1,66 +1,15 @@
 {
-    "build_hash": "5fc6618bb4fff4ffac42b033c5b407caa43d1c2e",
+    "build_hash": "905cdf6501985c7005f3f3c02a44fd9e3f01e9b7",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2025-12-katsudon",
-            "kind": "user",
-            "status": "deleted",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "deleted_experiment_details": [],
     "deleted_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2025-12-katsudon",
-            "kind": "user",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        },
         {
             "experiment_source": "reference_comment",
             "experiment_type": "apex",
-            "id": "2026-07-premium-group-expansion-announcement",
+            "id": "2026-08-split-payments",
             "kind": "user",
-            "timestamp": "2026-12-03T00:07:12Z",
+            "timestamp": "2026-12-03T00:10:16Z",
             "treatments": [
-                "Variant 0",
                 "Variant 1"
             ]
         }
@@ -75,38 +24,15 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "PwbnCt": "No slots left",
-                "htRfPJ": "Redeem {orbAmount, number} Orbs",
-                "xfryaP": "{orbAmount, number} Orbs available"
-            },
-            "deleted": {
-                "BkJYQ5": "Unlock custom emoji and more perks for up to 6 people with Nitro Squad",
-                "JlyGQj": "Get {totalSeats} memberships on one shared plan, and take your crew to the next level with {premiumGroupProductName}.",
-                "PREMIUM_GROUP_CARD_ID": "premiumGroup",
-                "VFEDDB": "{premiumGroupProductName}: Nitro for your whole crew",
-                "WudmR3": "Get {totalSeats} memberships on one shared plan, and take your crew to the next level with {premiumGroupProductName}.",
-                "YkvksF": "Nitro for the whole crew",
-                "Z4xttr": "Unlock HD streaming and more perks for up to 6 people with Nitro Squad",
-                "vmvhN5": "Get Nitro for as low as {pricePerPerson} per person each month. One plan for you and {totalMember} friends.",
-                "yYyGJH": "See plan eligibility and details."
-            },
+            "added": {},
+            "deleted": {},
             "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {
-                "BkJYQ5": "Nitro Squad로 최대 6명까지 사용자 지정 이모지 및 추가 혜택을 열어 보세요.",
-                "JlyGQj": "하나의 공유 플랜으로 멤버십을 {totalSeats}건 확보하고, {premiumGroupProductName}을(를) 활용하여 팀을 한 단계 더 성장시켜 보세요.",
-                "VFEDDB": "{premiumGroupProductName}: 모든 팀원을 위한 Nitro",
-                "WudmR3": "하나의 공유 플랜으로 멤버십을 {totalSeats}건 확보하고, {premiumGroupProductName}을(를) 활용하여 팀을 한 단계 더 성장시켜 보세요.",
-                "YkvksF": "모든 팀원을 위한 Nitro",
-                "Z4xttr": "Nitro Squad로 최대 6명까지 HD 스트리밍 및 추가 혜택을 열어 보세요.",
-                "vmvhN5": "1인당 월 최저 {pricePerPerson}에 Nitro를 이용해 보세요. 나와 친구 {totalMember}명을 위한 단일 플랜이에요.",
-                "yYyGJH": "플랜 자격 및 세부 정보를 확인하세요."
-            },
+            "deleted": {},
             "modified": {}
         }
     },
-    "timestamp": "2026-12-03T00:08:24.268393+00:00"
+    "timestamp": "2026-12-03T00:19:22.698476+00:00"
 }
