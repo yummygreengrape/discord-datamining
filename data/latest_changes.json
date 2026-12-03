@@ -1,19 +1,47 @@
 {
-    "build_hash": "0b56b50a212ee4e29cebac5d63cfd03cf4f72c81",
+    "build_hash": "74b2c97e4a7f0e9e054c405c31274f3fe0f8c4a4",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
-    "deleted_experiments": [],
+    "deleted_experiments": [
+        {
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-08-no-fill-logging",
+            "kind": "user",
+            "timestamp": "2026-12-03T19:12:49Z",
+            "treatments": [
+                "Variant 1",
+                "Variant 2"
+            ]
+        }
+    ],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
     "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiments": [
+        {
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-08-no-fill-logging",
+            "kind": "user",
+            "timestamp": "2026-12-03T19:14:52Z",
+            "treatments": [
+                "Variant 1",
+                "Variant 2"
+            ]
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "5/kSa8": "Last viewed",
+                "u2FU0s": "{productName}, last viewed",
+                "wry2Bo": "You might also like"
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +51,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-03T19:07:17.111921+00:00"
+    "timestamp": "2026-12-03T19:18:12.298273+00:00"
 }
