@@ -1,5 +1,5 @@
 {
-    "build_hash": "d535764d9f89e8062eb886110f8d951d86340654",
+    "build_hash": "22cda0feef3a92bbb2a44e6e771d66acc562a77e",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,12 +8,116 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiment_details": [
+        {
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-11-server-cap-upsell-brand-refresh",
+            "kind": "user",
+            "status": "added",
+            "treatments": [],
+            "variations": {
+                "0": false,
+                "1": true
+            }
+        },
+        {
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-11-super-react-upsell-brand-refresh",
+            "kind": "user",
+            "status": "added",
+            "treatments": [],
+            "variations": {
+                "0": false,
+                "1": true
+            }
+        },
+        {
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-11-video-background-tile-brand-refresh",
+            "kind": "user",
+            "status": "added",
+            "treatments": [],
+            "variations": {
+                "0": false,
+                "1": true
+            }
+        },
+        {
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-12-word-count-upsell-brand-refresh",
+            "kind": "user",
+            "status": "added",
+            "timestamp": "2026-12-03T22:28:08Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": false,
+                "1": true
+            }
+        }
+    ],
+    "new_experiments": [
+        {
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-11-server-cap-upsell-brand-refresh",
+            "kind": "user",
+            "treatments": [],
+            "variations": {
+                "0": false,
+                "1": true
+            }
+        },
+        {
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-11-super-react-upsell-brand-refresh",
+            "kind": "user",
+            "treatments": [],
+            "variations": {
+                "0": false,
+                "1": true
+            }
+        },
+        {
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-11-video-background-tile-brand-refresh",
+            "kind": "user",
+            "treatments": [],
+            "variations": {
+                "0": false,
+                "1": true
+            }
+        },
+        {
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-12-word-count-upsell-brand-refresh",
+            "kind": "user",
+            "timestamp": "2026-12-03T22:28:08Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": false,
+                "1": true
+            }
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "dDIU0a": "Send longer messages with [Nitro]({onLearnMore})"
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +127,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-03T22:19:22.362190+00:00"
+    "timestamp": "2026-12-03T22:30:18.202041+00:00"
 }
