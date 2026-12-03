@@ -1,20 +1,8 @@
 {
-    "build_hash": "abcf6be23aac6907d5d9d764c442b9996b72c06a",
+    "build_hash": "691edef792da8b229c4d6e7021bfea48f7ab4515",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
-    "deleted_experiments": [
-        {
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-10-collectibles-upgraded-search",
-            "kind": "user",
-            "timestamp": "2026-12-03T01:04:42Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ]
-        }
-    ],
+    "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -26,20 +14,29 @@
     "string_changes": {
         "en": {
             "added": {
-                "6iMo+4": "Gifting badge progress",
-                "DymT/f": "{tierName}, locked",
-                "I8RvS0": "{tierName}, current badge",
-                "IPIZLu": "{tierName} badge unlocked",
-                "J8HTtz": "Earned {earnedCount} of {totalCount, plural, one {# reward} other {# rewards}}",
-                "MM/fZo": "You've unlocked every gifting badge!",
-                "RIanNU": "You can now draw and stamp over your friend's stream. The streamer and all viewers will see it on their screen too!",
-                "pDCIPB": "Send another gift",
-                "qDxWRO": "{count, plural, one {Your gift is on its way} other {Your gifts are on their way}}",
-                "qJsqv/": "Send {count, plural, one {# more gift} other {# more gifts}} to unlock the {tierName} badge.",
-                "tWnL3X": "Equipped"
+                "6iKgKK": "Dismiss Conjure banner",
+                "7emJXn": "Lets people pin your app to a voice channel, where it opens for everyone who joins.",
+                "AQ8TQS": "Want to make something custom?",
+                "FXaXce": "Publish to server",
+                "GSE3jm": "Try Conjure",
+                "H0NU+9": "Conjure a channel for calendar, planner, and more!",
+                "HueT9h": "Lets people launch your app as an Activity.",
+                "Ibrgwj": "Private App Channels",
+                "Jozt2g": "Publish for myself",
+                "N2EkbR": "Pinnable in a voice channel",
+                "Z36A4Q": "Your app no longer has {views}. Ask Conjure to add back what’s missing before you publish.",
+                "bcboiR": "Off",
+                "ewjRj6": "Make your own",
+                "hPCH/D": "Apply the changes you made in your draft to live so that everyone who uses this can see your changes.",
+                "v/8/7j": "Launchable"
             },
             "deleted": {},
-            "modified": {}
+            "modified": {
+                "9G0FW8": {
+                    "new_value": "These views are not shown anywhere and people won’t be able to open it: {views}",
+                    "old_value": "Not shown anywhere: {views}. People won’t be able to open it."
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -47,5 +44,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-03T01:15:34.903949+00:00"
+    "timestamp": "2026-12-03T01:26:38.314487+00:00"
 }
