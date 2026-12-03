@@ -1,5 +1,5 @@
 {
-    "build_hash": "8eabae74b3ea07457a0a159091bd25f5fdbcc608",
+    "build_hash": "7decd95742325f062a2d92b5cd4d217a96662ebb",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,8 +8,61 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiment_details": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-11-eclair",
+            "kind": "user",
+            "status": "added",
+            "timestamp": "2026-12-03T19:47:44Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
+    "new_experiments": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-11-eclair",
+            "kind": "user",
+            "timestamp": "2026-12-03T19:47:44Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
@@ -23,5 +76,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-03T19:40:00.237673+00:00"
+    "timestamp": "2026-12-03T19:50:55.623595+00:00"
 }
