@@ -1,5 +1,5 @@
 {
-    "build_hash": "2a76ebee2b4fa98577dea7a683b89a3febd2d2dc",
+    "build_hash": "3fc83c722be1a0bed342446e406bb855e757ef24",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -16,18 +16,53 @@
             "default_config": {
                 "enabled": false
             },
-            "experiment_source": "reference_comment",
+            "experiment_source": "self_apex_extraction",
             "experiment_type": "apex",
-            "id": "2026-11-phoenix-install",
+            "id": "2026-11-quest-home-bounties-shared-ad-refresh",
             "kind": "user",
             "status": "added",
-            "timestamp": "2026-12-03T23:52:10Z",
             "treatments": [
-                "Variant 1"
+                "Variant 0",
+                "Variant 1",
+                "Variant 2",
+                "Variant 3",
+                "Variant 4",
+                "Variant 5",
+                "Variant 6",
+                "Variant 7",
+                "Variant 8",
+                "Variant 9"
             ],
             "variations": {
+                "0": {
+                    "enabled": false
+                },
                 "1": {
-                    "enabled": true
+                    "enabled": false
+                },
+                "2": {
+                    "enabled": false
+                },
+                "3": {
+                    "enabled": false
+                },
+                "4": {
+                    "enabled": false
+                },
+                "5": {
+                    "enabled": false
+                },
+                "6": {
+                    "enabled": false
+                },
+                "7": {
+                    "enabled": false
+                },
+                "8": {
+                    "enabled": false
+                },
+                "9": {
+                    "enabled": false
                 }
             }
         }
@@ -40,17 +75,52 @@
             "default_config": {
                 "enabled": false
             },
-            "experiment_source": "reference_comment",
+            "experiment_source": "self_apex_extraction",
             "experiment_type": "apex",
-            "id": "2026-11-phoenix-install",
+            "id": "2026-11-quest-home-bounties-shared-ad-refresh",
             "kind": "user",
-            "timestamp": "2026-12-03T23:52:10Z",
             "treatments": [
-                "Variant 1"
+                "Variant 0",
+                "Variant 1",
+                "Variant 2",
+                "Variant 3",
+                "Variant 4",
+                "Variant 5",
+                "Variant 6",
+                "Variant 7",
+                "Variant 8",
+                "Variant 9"
             ],
             "variations": {
+                "0": {
+                    "enabled": false
+                },
                 "1": {
-                    "enabled": true
+                    "enabled": false
+                },
+                "2": {
+                    "enabled": false
+                },
+                "3": {
+                    "enabled": false
+                },
+                "4": {
+                    "enabled": false
+                },
+                "5": {
+                    "enabled": false
+                },
+                "6": {
+                    "enabled": false
+                },
+                "7": {
+                    "enabled": false
+                },
+                "8": {
+                    "enabled": false
+                },
+                "9": {
+                    "enabled": false
                 }
             }
         }
@@ -59,9 +129,13 @@
     "string_changes": {
         "en": {
             "added": {
-                "V9mMV+": "Labs"
+                "0jZObP": "Enter a valid school email address, like name@school.edu."
             },
-            "deleted": {},
+            "deleted": {
+                "+XhinA": "Not now",
+                "Gs0CAV": "New widget available",
+                "s2vNx0": "{appName} from {guildName}"
+            },
             "modified": {}
         },
         "ko": {
@@ -70,5 +144,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-03T23:57:59.864648+00:00"
+    "timestamp": "2026-12-04T00:09:50.036931+00:00"
 }
