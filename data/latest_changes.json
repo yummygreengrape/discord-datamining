@@ -1,84 +1,174 @@
 {
-    "build_hash": "3fc83c722be1a0bed342446e406bb855e757ef24",
+    "build_hash": "84ff94c62f04e0e7a36a776a0e283cfe492e6c26",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [],
-    "deleted_experiments": [],
+    "deleted_experiment_details": [
+        {
+            "analysis": {
+                "detailed_summary": "기본 상태는 기존 배치를 써요. 비교안은 검색 배치를 켠 뒤 새 퀘스트 카드와 추천 카드의 표시 방식을 조합해요. 일부 안은 카드에 마우스를 올렸을 때 동작 버튼이 나타나는 방식을 포함해요. 새 카드와 추천 배치는 실제 데스크톱 화면에서 읽어요.",
+                "evidence": [
+                    "62ff494ee72ec4ad.js reads aD from 914313 for layout, hover CTA, ordinary tiles and featured tiles."
+                ],
+                "evidence_build_hash": "332d32709fa395a8e7ae240a906776516320065c",
+                "evidence_level": "later_canary_consumer",
+                "generated_at": "2026-11-21T00:49:29.792158+00:00",
+                "importance": "medium",
+                "summary": "퀘스트 홈에서 검색, 새 카드와 추천 퀘스트 배치, 마우스를 올렸을 때의 버튼을 비교해요.",
+                "why_it_matters": "찾는 퀘스트를 검색하는 과정과 카드에서 참여 버튼을 발견하는 방식이 달라질 수 있어요."
+            },
+            "analysis_en": {
+                "detailed_summary": "The default uses the existing layout. The alternatives enable the searchable layout and combine different settings for standard cards and featured cards. Some also change when the action button appears on hover. The desktop page reads the settings for both card types.",
+                "evidence": [
+                    "62ff494ee72ec4ad.js reads aD from 914313 for layout, hover CTA, ordinary tiles and featured tiles."
+                ],
+                "evidence_build_hash": "332d32709fa395a8e7ae240a906776516320065c",
+                "evidence_level": "later_canary_consumer",
+                "generated_at": "2026-11-21T00:49:29.792158+00:00",
+                "importance": "medium",
+                "summary": "Quest Home tests search, redesigned regular and featured cards, and an action on hover.",
+                "why_it_matters": "The comparison affects how users find a Quest and discover the action to join it."
+            },
+            "config_keys": [
+                "ctaOnHover",
+                "useNewFeaturedTiles",
+                "useNewLayoutWithSearch",
+                "useNewTile"
+            ],
+            "default_config": {
+                "ctaOnHover": false,
+                "useNewFeaturedTiles": false,
+                "useNewLayoutWithSearch": false,
+                "useNewTile": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-05-quest-home-tile-redesign",
+            "kind": "user",
+            "status": "deleted",
+            "timestamp": "2026-12-04T00:17:53Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2",
+                "Variant 3",
+                "Variant 4"
+            ],
+            "variations": {
+                "0": {
+                    "ctaOnHover": false,
+                    "useNewFeaturedTiles": false,
+                    "useNewLayoutWithSearch": false,
+                    "useNewTile": false
+                },
+                "1": {
+                    "ctaOnHover": false,
+                    "useNewFeaturedTiles": false,
+                    "useNewLayoutWithSearch": true,
+                    "useNewTile": false
+                },
+                "2": {
+                    "ctaOnHover": true,
+                    "useNewFeaturedTiles": true,
+                    "useNewLayoutWithSearch": true,
+                    "useNewTile": true
+                },
+                "3": {
+                    "ctaOnHover": true,
+                    "useNewFeaturedTiles": false,
+                    "useNewLayoutWithSearch": true,
+                    "useNewTile": true
+                },
+                "4": {
+                    "ctaOnHover": false,
+                    "useNewFeaturedTiles": true,
+                    "useNewLayoutWithSearch": true,
+                    "useNewTile": true
+                }
+            }
+        }
+    ],
+    "deleted_experiments": [
+        {
+            "config_keys": [
+                "ctaOnHover",
+                "useNewFeaturedTiles",
+                "useNewLayoutWithSearch",
+                "useNewTile"
+            ],
+            "default_config": {
+                "ctaOnHover": false,
+                "useNewFeaturedTiles": false,
+                "useNewLayoutWithSearch": false,
+                "useNewTile": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-05-quest-home-tile-redesign",
+            "kind": "user",
+            "timestamp": "2026-12-04T00:17:53Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2",
+                "Variant 3",
+                "Variant 4"
+            ],
+            "variations": {
+                "0": {
+                    "ctaOnHover": false,
+                    "useNewFeaturedTiles": false,
+                    "useNewLayoutWithSearch": false,
+                    "useNewTile": false
+                },
+                "1": {
+                    "ctaOnHover": false,
+                    "useNewFeaturedTiles": false,
+                    "useNewLayoutWithSearch": true,
+                    "useNewTile": false
+                },
+                "2": {
+                    "ctaOnHover": true,
+                    "useNewFeaturedTiles": true,
+                    "useNewLayoutWithSearch": true,
+                    "useNewTile": true
+                },
+                "3": {
+                    "ctaOnHover": true,
+                    "useNewFeaturedTiles": false,
+                    "useNewLayoutWithSearch": true,
+                    "useNewTile": true
+                },
+                "4": {
+                    "ctaOnHover": false,
+                    "useNewFeaturedTiles": true,
+                    "useNewLayoutWithSearch": true,
+                    "useNewTile": true
+                }
+            }
+        }
+    ],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-11-quest-home-bounties-shared-ad-refresh",
-            "kind": "user",
-            "status": "added",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2",
-                "Variant 3",
-                "Variant 4",
-                "Variant 5",
-                "Variant 6",
-                "Variant 7",
-                "Variant 8",
-                "Variant 9"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": false
-                },
-                "2": {
-                    "enabled": false
-                },
-                "3": {
-                    "enabled": false
-                },
-                "4": {
-                    "enabled": false
-                },
-                "5": {
-                    "enabled": false
-                },
-                "6": {
-                    "enabled": false
-                },
-                "7": {
-                    "enabled": false
-                },
-                "8": {
-                    "enabled": false
-                },
-                "9": {
-                    "enabled": false
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
     "new_experiments": [
         {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-11-phoenix-install",
+            "kind": "user",
+            "timestamp": "2026-12-03T23:52:10Z",
+            "treatments": [
+                "Variant 1"
+            ]
+        },
+        {
+            "experiment_source": "reference_comment",
             "experiment_type": "apex",
             "id": "2026-11-quest-home-bounties-shared-ad-refresh",
             "kind": "user",
+            "timestamp": "2026-12-04T00:00:17Z",
             "treatments": [
                 "Variant 0",
                 "Variant 1",
@@ -90,50 +180,22 @@
                 "Variant 7",
                 "Variant 8",
                 "Variant 9"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": false
-                },
-                "2": {
-                    "enabled": false
-                },
-                "3": {
-                    "enabled": false
-                },
-                "4": {
-                    "enabled": false
-                },
-                "5": {
-                    "enabled": false
-                },
-                "6": {
-                    "enabled": false
-                },
-                "7": {
-                    "enabled": false
-                },
-                "8": {
-                    "enabled": false
-                },
-                "9": {
-                    "enabled": false
-                }
-            }
+            ]
         }
     ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
             "added": {
-                "0jZObP": "Enter a valid school email address, like name@school.edu."
+                "0jZObP": "Enter a valid school email address, like name@school.edu.",
+                "V9mMV+": "Labs"
             },
             "deleted": {
                 "+XhinA": "Not now",
                 "Gs0CAV": "New widget available",
+                "SRE0Wm": "Couldn't load live content. Try again in a moment.",
+                "Ur+gRZ": "Hang out",
+                "qBW4/o": "Get updates",
                 "s2vNx0": "{appName} from {guildName}"
             },
             "modified": {}
@@ -144,5 +206,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-04T00:09:50.036931+00:00"
+    "timestamp": "2026-12-04T00:21:14.850648+00:00"
 }
