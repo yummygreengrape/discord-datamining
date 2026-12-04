@@ -1,5 +1,5 @@
 {
-    "build_hash": "a8305fac3eb623a2953505ddf826eec9fafe4d18",
+    "build_hash": "48d901be3fa2d4b7d0cb228d2ecaacce783fb918",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,44 +8,75 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiment_details": [
+        {
+            "config_keys": [
+                "dismissOnNavigation",
+                "showBanner"
+            ],
+            "default_config": {
+                "dismissOnNavigation": false,
+                "showBanner": true
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-12-amp-up-your-profile-negative-test",
+            "kind": "user",
+            "status": "added",
+            "timestamp": "2026-12-04T20:18:30Z",
+            "treatments": [
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "1": {
+                    "dismissOnNavigation": false,
+                    "showBanner": false
+                },
+                "2": {
+                    "dismissOnNavigation": true,
+                    "showBanner": true
+                }
+            }
+        }
+    ],
+    "new_experiments": [
+        {
+            "config_keys": [
+                "dismissOnNavigation",
+                "showBanner"
+            ],
+            "default_config": {
+                "dismissOnNavigation": false,
+                "showBanner": true
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-12-amp-up-your-profile-negative-test",
+            "kind": "user",
+            "timestamp": "2026-12-04T20:18:30Z",
+            "treatments": [
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "1": {
+                    "dismissOnNavigation": false,
+                    "showBanner": false
+                },
+                "2": {
+                    "dismissOnNavigation": true,
+                    "showBanner": true
+                }
+            }
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "/HzaEf": "Linked text channels",
-                "0asS+9": "{displayNoun, select, ALLIANCE {You are linking the following text channels to {gameName} alliance chats.} CLAN {You are linking the following text channels to {gameName} clan chats.} other {You are linking the following text channels to {gameName} guild chats.}}",
-                "1GilEt": "New text channel",
-                "5Y95WX": "Review your setup",
-                "6w1vpt": "The following text channels are linked to in-game chats.",
-                "9m3V15": "Existing channels",
-                "DoLpwh": "Linked channels",
-                "Jua0d6": "{displayNoun, select, ALLIANCE {No alliances to link} CLAN {No clans to link} other {No guilds to link}}",
-                "KHLp70": "Keep conversation going anywhere. With a linked channel, messages will flow between the game chat and Discord.",
-                "LicF4i": "{gameOrganizationName} is linked to this server",
-                "NouFcC": "{displayNoun, select, ALLIANCE {Alliance members in the server who linked their accounts will automatically access these channels based on their synced role permissions.} CLAN {Clan members in the server who linked their accounts will automatically access these channels based on their synced role permissions.} other {Guild members in the server who linked their accounts will automatically access these channels based on their synced role permissions.}}",
-                "PzMRNg": "{displayNoun, select, ALLIANCE {Link Alliance} CLAN {Link Clan} other {Link Guild}}",
-                "QhvmZM": "Select a channel…",
-                "WAlYvN": "Auto-synced roles",
-                "YS7wFr": "The following roles were imported from the game, auto-assigned to linked members based on their in-game rank, and will update automatically.",
-                "a5Zg5w": "Linked roles",
-                "kD0uzP": "{displayNoun, select, ALLIANCE {Roles now sync with alliance rank, chat connects across {gameName} and Discord, and members with permission can send alliance invites.} CLAN {Roles now sync with clan rank, chat connects across {gameName} and Discord, and members with permission can send clan invites.} other {Roles now sync with guild rank, chat connects across {gameName} and Discord, and members with permission can send guild invites.}}",
-                "mI9ID5": "{displayNoun, select, ALLIANCE {We detected you are a part of the following alliances in {gameName}. Only alliances you’re an admin of can be linked.} CLAN {We detected you are a part of the following clans in {gameName}. Only clans you’re an admin of can be linked.} other {We detected you are a part of the following guilds in {gameName}. Only guilds you’re an admin of can be linked.}}",
-                "mWRWZh": "new-channel",
-                "phi7L5": "Channel name for {chatName}",
-                "rIarAg": "{displayNoun, select, ALLIANCE {These roles match {gameName}’s alliance ranks. Discord assigns them to linked members and keeps them in sync as ranks change.} CLAN {These roles match {gameName}’s clan ranks. Discord assigns them to linked members and keeps them in sync as ranks change.} other {These roles match {gameName}’s guild ranks. Discord assigns them to linked members and keeps them in sync as ranks change.}}",
-                "uJQ/fg": "{displayNoun, select, ALLIANCE {To link an alliance from {gameName}, you need to be an alliance admin, and the alliance can’t already be linked to another Discord server.} CLAN {To link a clan from {gameName}, you need to be a clan admin, and the clan can’t already be linked to another Discord server.} other {To link a guild from {gameName}, you need to be a guild admin, and the guild can’t already be linked to another Discord server.}}",
-                "z/blIz": "{displayNoun, select, ALLIANCE {Link your alliance chat to a channel} CLAN {Link your clan chat to a channel} other {Link your guild chat to a channel}}",
-                "zw+ian": "$[{channelName}](channelHook) is linked to $[{chatName}](chatHook)"
-            },
+            "added": {},
             "deleted": {},
-            "modified": {
-                "81y3Y1": {
-                    "new_value": "Link Guild",
-                    "old_value": "Link guild"
-                }
-            }
+            "modified": {}
         },
         "ko": {
             "added": {},
@@ -53,5 +84,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-04T19:59:04.283172+00:00"
+    "timestamp": "2026-12-04T20:20:16.055092+00:00"
 }
