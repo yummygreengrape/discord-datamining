@@ -1,5 +1,5 @@
 {
-    "build_hash": "cf7cc089d657ddf5293439b07653bff474100b1c",
+    "build_hash": "9478465ef8dbdb0fc1b4c125fdbfa26158acc276",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,9 +13,44 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
-            "deleted": {},
-            "modified": {}
+            "added": {
+                "CRxf9v": "{count, plural, other {#+ Communities}}"
+            },
+            "deleted": {
+                "/WOdZY": "Add an avatar and a bio so others recognize you.",
+                "0613RM": "{count, plural, one {# reply} other {# replies}}",
+                "0W4YlP": "Deck out your profile",
+                "2iP+h2": "Suggested Servers",
+                "4+9DTQ": "Add games",
+                "4EgXea": "Sync your contacts to find or invite friends that you know offline.",
+                "59Sv5p": "{count, plural, one {# reaction} other {# reactions}}",
+                "5b7I4g": "Sync Contacts",
+                "COA17L": "Give Discord a Vice City Makeover",
+                "DClDU4": "Try again",
+                "Lbv/tp": "Quest details",
+                "M+GlVV": "Connect Your Games",
+                "MRyzn/": "{count, plural, one {# share} other {# shares}}",
+                "MT5edJ": "Try the Vice City Theme: custom theme, app icon, and font.",
+                "OiOilX": "New in Shop",
+                "Rv8xIR": "Share what you play",
+                "UIjdhg": "Connect accounts",
+                "VAepc6": "Games for you",
+                "W+vK3H": "Show your in-game stats and send game invites",
+                "Yon2eI": "Add to My Games",
+                "buaJ7E": "Set up your profile and find your friends",
+                "ida6Xd": "Suggested games",
+                "kLY+0J": "Find your next favorite",
+                "kdR/I+": "Complete Profile",
+                "nPkih+": "View announcement",
+                "qw4r6u": "Show friends when you play.",
+                "vht9OV": "Suggested quest"
+            },
+            "modified": {
+                "3UaWuf": {
+                    "new_value": "{count, plural, one {# Community} other {# Communities}}",
+                    "old_value": "{count} Communities"
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -23,5 +58,169 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-04T04:07:06.909160+00:00"
+    "string_context": {
+        "en": {
+            "4EgXea": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "용도는 친구 찾기와 초대 두 가지예요. 업로드 범위나 보관 기간은 이 문장에 나오지 않아요.",
+                    "generated_at": "2026-12-01T00:10:20Z",
+                    "intent_type": "account_or_safety_notice",
+                    "related_terms": [
+                        "연락처 동기화",
+                        "친구 찾기",
+                        "플레이 중 표시",
+                        "게임 연결",
+                        "활동 공유"
+                    ],
+                    "search_intent": "Discord 연락처 동기화가 무엇에 쓰이는지 확인하려는 검색이에요.",
+                    "source_context": "11월 25일에 프로필 설정, 친구 초대, 연락처 동기화, 게임 플레이 공개 문구가 함께 추가됐어요.",
+                    "summary": "연락처를 동기화해 오프라인에서 아는 친구를 찾거나 초대한다는 설명이에요.",
+                    "what_it_means": "기기 연락처를 활용해 지인을 연결하는 선택 기능이에요.",
+                    "what_to_do": "동기화를 허용하기 전에 연락처 처리 안내와 설정을 확인하세요.",
+                    "when_it_appears": "처음 설정이나 친구 찾기 단계의 권한 안내에서 보일 수 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "Two uses are given, finding and inviting. Upload scope and retention are not mentioned here.",
+                    "generated_at": "2026-12-01T00:10:20Z",
+                    "intent_type": "account_or_safety_notice",
+                    "related_terms": [
+                        "sync contacts",
+                        "find friends",
+                        "show what you’re playing",
+                        "connect games",
+                        "share activity"
+                    ],
+                    "search_intent": "You may be checking what Discord uses contact sync for.",
+                    "source_context": "Profile setup, friend invitation, contact sync and play-visibility strings were added together on November 25.",
+                    "summary": "Syncing contacts is described as a way to find or invite people you know offline.",
+                    "what_it_means": "It is a feature that connects acquaintances through your contacts.",
+                    "what_to_do": "Read how contacts are handled and review the setting before allowing sync.",
+                    "when_it_appears": "It can appear at the permission step of setup or friend finding."
+                }
+            },
+            "COA17L": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "이어지는 설명은 전용 테마, 앱 아이콘, 글꼴을 체험하라고 해요. 공개 보도는 이를 GTA VI 관련 협업으로 소개해요.",
+                    "generated_at": "2026-12-01T00:10:20Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Vice City",
+                        "테마",
+                        "앱 아이콘",
+                        "Hello Kitty",
+                        "겨울 번들",
+                        "상점"
+                    ],
+                    "search_intent": "Discord의 Vice City 꾸미기가 무엇인지 알아보려는 검색이에요.",
+                    "source_context": "11월 25일에 Vice City 테마와 Hello Kitty 겨울 번들 홍보 문구가 각각 올라왔어요. 공개 보도에는 11월 중순의 Discord Vice City 테마가 소개돼 있어요.",
+                    "summary": "Discord를 Vice City 분위기로 꾸며 보라고 권하는 홍보 제목이에요.",
+                    "what_it_means": "앱 외형을 해당 콘셉트로 바꾸는 선택지를 소개하는 말이에요.",
+                    "when_it_appears": "홈이나 홍보 카드의 제목으로 보일 수 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "Its companion names a theme, app icon and font. Press coverage presents it as a GTA VI tie-in.",
+                    "generated_at": "2026-12-01T00:10:20Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Vice City",
+                        "theme",
+                        "app icon",
+                        "Hello Kitty",
+                        "winter bundle",
+                        "Shop"
+                    ],
+                    "search_intent": "You may be finding out what the Discord Vice City makeover is.",
+                    "source_context": "Vice City theme and Hello Kitty winter bundle promotions were added on November 25. Press coverage reports a Discord Vice City theme from mid-November.",
+                    "summary": "This promotional headline invites you to restyle Discord with a Vice City look.",
+                    "what_it_means": "It introduces an option to change the app’s appearance to that concept.",
+                    "when_it_appears": "It can appear as the title of a home or promotional card."
+                }
+            },
+            "MT5edJ": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "바꿀 수 있는 요소 세 가지를 한 문장에 나열해요. 무료 제공 기간이나 Nitro 조건은 이 문자열에 없어요.",
+                    "generated_at": "2026-12-01T00:10:20Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Vice City",
+                        "테마",
+                        "앱 아이콘",
+                        "Hello Kitty",
+                        "겨울 번들",
+                        "상점"
+                    ],
+                    "search_intent": "Vice City 테마를 적용하면 무엇이 바뀌는지 확인하려는 검색이에요.",
+                    "source_context": "11월 25일에 Vice City 테마와 Hello Kitty 겨울 번들 홍보 문구가 각각 올라왔어요. 공개 보도에는 11월 중순의 Discord Vice City 테마가 소개돼 있어요.",
+                    "summary": "Vice City 테마의 구성으로 맞춤 테마, 앱 아이콘, 글꼴을 소개해요.",
+                    "what_it_means": "색상 테마 외에 아이콘과 글꼴까지 함께 꾸밀 수 있다는 안내예요.",
+                    "when_it_appears": "테마를 써 보라는 카드의 본문에 보일 가능성이 커요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "Three changeable elements are named. The string gives no free period or Nitro condition.",
+                    "generated_at": "2026-12-01T00:10:20Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Vice City",
+                        "theme",
+                        "app icon",
+                        "Hello Kitty",
+                        "winter bundle",
+                        "Shop"
+                    ],
+                    "search_intent": "You may want to know what changes when the Vice City Theme is applied.",
+                    "source_context": "Vice City theme and Hello Kitty winter bundle promotions were added on November 25. Press coverage reports a Discord Vice City theme from mid-November.",
+                    "summary": "This lists the Vice City Theme contents: a custom theme, app icon and font.",
+                    "what_it_means": "The look extends to the icon and font as well as colors.",
+                    "when_it_appears": "It is likely the body text of a card offering the theme."
+                }
+            },
+            "qw4r6u": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "공개 대상은 친구이고 상황은 게임을 할 때예요. 어떤 게임 정보까지 보이는지는 정해 말하지 않아요.",
+                    "generated_at": "2026-12-01T00:10:20Z",
+                    "intent_type": "account_or_safety_notice",
+                    "related_terms": [
+                        "연락처 동기화",
+                        "친구 찾기",
+                        "플레이 중 표시",
+                        "게임 연결",
+                        "활동 공유"
+                    ],
+                    "search_intent": "내 게임 활동이 친구에게 보이는 옵션을 확인하려는 검색이에요.",
+                    "source_context": "11월 25일에 프로필 설정, 친구 초대, 연락처 동기화, 게임 플레이 공개 문구가 함께 추가됐어요.",
+                    "summary": "플레이할 때 친구에게 보여 준다는 활동 공개 설정의 짧은 설명이에요.",
+                    "what_it_means": "켜면 친구가 내 플레이 상태를 알 수 있게 된다는 취지예요.",
+                    "what_to_do": "보여 주고 싶지 않은 게임이 있다면 활동 공개 설정을 확인하세요.",
+                    "when_it_appears": "게임 활동 공유를 켜는 카드 본문에서 보일 수 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "The audience is friends and the trigger is playing; the amount of game detail is not specified.",
+                    "generated_at": "2026-12-01T00:10:20Z",
+                    "intent_type": "account_or_safety_notice",
+                    "related_terms": [
+                        "sync contacts",
+                        "find friends",
+                        "show what you’re playing",
+                        "connect games",
+                        "share activity"
+                    ],
+                    "search_intent": "You may be checking the option that exposes your gaming activity to friends.",
+                    "source_context": "Profile setup, friend invitation, contact sync and play-visibility strings were added together on November 25.",
+                    "summary": "This short description shows friends when you play.",
+                    "what_it_means": "Enabling it lets friends learn that you are playing.",
+                    "what_to_do": "If some games should stay private, review your activity sharing settings.",
+                    "when_it_appears": "It can appear in a card that turns on game activity sharing."
+                }
+            }
+        }
+    },
+    "timestamp": "2026-12-04T04:18:57.771126+00:00"
 }
