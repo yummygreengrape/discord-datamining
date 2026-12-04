@@ -1,5 +1,5 @@
 {
-    "build_hash": "0464b12f7483b30abdfa80e38f11102b7349e319",
+    "build_hash": "c77070c768723bef0036536ceb90e705e2325578",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -9,12 +9,38 @@
     "modified_experiments": [],
     "new_api_endpoints": [],
     "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiments": [
+        {
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-12-gift-nitro-expiration-winback",
+            "kind": "user",
+            "timestamp": "2026-12-04T16:57:33Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ]
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "24OcbD": "Reverted to the previous context and the version from before it.",
+                "4liZ45": "Smart Context",
+                "7q2YyD": "Go back to previous context",
+                "9fvHNe": "Couldn’t go back to the previous context.",
+                "FzX9h8": "Revert to previous context",
+                "I5cl7p": "Automatically start a new conversation context when you move on to a new task, so I stay on task.",
+                "QoixaY": "Can’t go back while I’m working. Try again when I’m done.",
+                "fMBZmD": "This discards the work done in the new context and takes your preview back to the version from before it. The chat keeps a record of the revert.",
+                "i+xjZM": "Revert to previous context?",
+                "i5f3Uo": "Revert",
+                "iBrh0c": "New Context",
+                "sRY8wn": "Looks like this is a new task, starting a new conversation context to stay on task.",
+                "uQRAzS": "Previous Context"
+            },
             "modified": {}
         },
         "ko": {
@@ -23,5 +49,203 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-04T16:53:29.410070+00:00"
+    "string_context": {
+        "en": {
+            "4liZ45": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "같은 시점의 자동 전환 설명과 이전 컨텍스트로 복귀하는 문구가 뜻을 밝혀요. 앱 제작 중의 대화 관리 기능으로 보이며 일반 Discord 채팅 전체를 자동 요약한다는 근거는 없어요.",
+                    "generated_at": "2026-10-18T05:41:51.962275Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Smart Context",
+                        "New Context",
+                        "Previous Context",
+                        "Revert",
+                        "app preview"
+                    ],
+                    "search_intent": "Discord의 Smart Context가 어떤 대화 기능인지 알아보려는 검색이에요.",
+                    "source_context": "이전 컨텍스트 복귀·작업 중 제한·새 작업 자동 전환 문구가 같은 묶음에서 확인돼요.",
+                    "summary": "앱 제작 대화에서 새 작업에 맞춰 대화 컨텍스트를 전환하는 설정 이름이에요.",
+                    "what_it_means": "새 작업으로 넘어갔을 때 대화의 작업 범위를 새로 시작하는 설정이에요.",
+                    "when_it_appears": "앱 제작 대화의 컨텍스트 전환 설정 이름으로 쓰였을 가능성이 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "The companion automatic-switching and previous-context text identify its purpose. It appears to manage an app-building conversation, without evidence that it summarizes all ordinary Discord chats.",
+                    "generated_at": "2026-10-18T05:41:51.962275Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Smart Context",
+                        "New Context",
+                        "Previous Context",
+                        "Revert",
+                        "app preview"
+                    ],
+                    "search_intent": "A visitor may be asking what conversation feature Discord calls Smart Context.",
+                    "source_context": "The same group includes returning to a previous context, waiting for work to finish, and automatic task-context changes.",
+                    "summary": "Smart Context names a setting that switches conversation context for a new app-building task.",
+                    "what_it_means": "It restarts the conversation’s task scope when work moves to a new task.",
+                    "when_it_appears": "It likely appears as a context-switching setting in an app-building conversation."
+                }
+            },
+            "9fvHNe": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "진행 중 작업 때문에 막히는 별도 안내와 달리 구체적인 실패 원인은 적혀 있지 않아요. 이 문구만으로 이전 버전이 삭제됐거나 작업 결과가 손실됐다고 판단할 수는 없어요.",
+                    "generated_at": "2026-10-18T05:41:51.962275Z",
+                    "intent_type": "error_or_blocked_action",
+                    "related_terms": [
+                        "Smart Context",
+                        "New Context",
+                        "Previous Context",
+                        "Revert",
+                        "app preview"
+                    ],
+                    "search_intent": "이전 컨텍스트 복귀 실패가 무엇을 뜻하는지 알아보려는 검색이에요.",
+                    "source_context": "이전 컨텍스트 복귀·작업 중 제한·새 작업 자동 전환 문구가 같은 묶음에서 확인돼요.",
+                    "summary": "이전 대화 컨텍스트로 돌아가는 동작이 실패했다는 오류예요.",
+                    "what_it_means": "복귀 요청이 성공하지 않았으며 원인은 이 오류만으로 알 수 없어요.",
+                    "what_to_do": "작업 진행 중 안내가 함께 보이면 완료를 기다려 보세요. 그 외 원인은 이 문구에서 확인되지 않으므로 되돌아갔다고 가정하기 전에 현재 미리보기를 확인하세요.",
+                    "when_it_appears": "이전 컨텍스트 복귀를 실행했지만 완료하지 못했을 때 보일 수 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "Unlike the separate in-progress block, this error gives no specific cause. It does not establish that the earlier version was deleted or that work was lost.",
+                    "generated_at": "2026-10-18T05:41:51.962275Z",
+                    "intent_type": "error_or_blocked_action",
+                    "related_terms": [
+                        "Smart Context",
+                        "New Context",
+                        "Previous Context",
+                        "Revert",
+                        "app preview"
+                    ],
+                    "search_intent": "A visitor may be checking the meaning of a failed return to an earlier context.",
+                    "source_context": "The same group includes returning to a previous context, waiting for work to finish, and automatic task-context changes.",
+                    "summary": "This error reports a failed return to the previous conversation context.",
+                    "what_it_means": "The return request did not succeed, and this error alone does not explain why.",
+                    "what_to_do": "If an in-progress notice also appears, wait for the operation to finish. Otherwise the cause is unspecified; check the current preview before assuming that a revert occurred.",
+                    "when_it_appears": "It may appear when an attempt to return to the previous context does not complete."
+                }
+            },
+            "I5cl7p": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "Smart Context라는 짧은 설정명을 풀어 쓴 설명이에요. 작업을 바꿨다는 판단 기준이나 대화 데이터 삭제 여부는 이 문장에 적혀 있지 않아요.",
+                    "generated_at": "2026-10-18T05:41:51.962275Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Smart Context",
+                        "New Context",
+                        "Previous Context",
+                        "Revert",
+                        "app preview"
+                    ],
+                    "search_intent": "앱 제작 중 대화 컨텍스트가 자동으로 새로 시작되는 이유를 알아보려는 검색이에요.",
+                    "source_context": "이전 컨텍스트 복귀·작업 중 제한·새 작업 자동 전환 문구가 같은 묶음에서 확인돼요.",
+                    "summary": "새 작업으로 넘어가면 새 대화 컨텍스트를 자동 시작한다고 설명해요.",
+                    "what_it_means": "이전 작업 지시와 새 작업 지시를 다른 대화 컨텍스트로 다루려는 동작이에요.",
+                    "when_it_appears": "Smart Context 설정의 기능 설명 부분으로 보여요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "It explains the short Smart Context setting name. The text does not specify task-change detection rules or conversation-data deletion.",
+                    "generated_at": "2026-10-18T05:41:51.962275Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Smart Context",
+                        "New Context",
+                        "Previous Context",
+                        "Revert",
+                        "app preview"
+                    ],
+                    "search_intent": "Someone may be checking why an app-building conversation starts a new context automatically.",
+                    "source_context": "The same group includes returning to a previous context, waiting for work to finish, and automatic task-context changes.",
+                    "summary": "This explanation says a new conversation context starts automatically when the task changes.",
+                    "what_it_means": "It describes treating the previous and new task in different conversation contexts.",
+                    "when_it_appears": "It likely appears as the functional description of the Smart Context setting."
+                }
+            },
+            "QoixaY": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "복귀 자체가 영구적으로 불가능하다는 말이 아니라 작업 완료 후 다시 시도하라고 적혀 있어요. 같은 묶음의 복귀 확인 문구는 컨텍스트와 미리보기 버전을 되돌리는 동작이 따로 있음을 보여줘요.",
+                    "generated_at": "2026-10-18T05:41:51.962275Z",
+                    "intent_type": "error_or_blocked_action",
+                    "related_terms": [
+                        "Smart Context",
+                        "New Context",
+                        "Previous Context",
+                        "Revert",
+                        "app preview"
+                    ],
+                    "search_intent": "이전 대화 컨텍스트로 못 돌아간다는 안내를 해결하려는 검색이에요.",
+                    "source_context": "이전 컨텍스트 복귀·작업 중 제한·새 작업 자동 전환 문구가 같은 묶음에서 확인돼요.",
+                    "summary": "작업이 진행 중이라 이전 컨텍스트로 돌아갈 수 없다는 안내예요.",
+                    "what_it_means": "현재 진행 중인 작업 때문에 복귀 동작이 잠시 막힌 상태예요.",
+                    "what_to_do": "안내대로 진행 중인 작업이 끝난 뒤 이전 컨텍스트 복귀를 다시 시도해 보세요.",
+                    "when_it_appears": "앱 제작 작업 중 이전 컨텍스트 복귀를 시도할 때 보일 수 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "The text asks for another attempt after work finishes rather than describing a permanent block. The companion confirmation text identifies a separate context-and-preview revert action.",
+                    "generated_at": "2026-10-18T05:41:51.962275Z",
+                    "intent_type": "error_or_blocked_action",
+                    "related_terms": [
+                        "Smart Context",
+                        "New Context",
+                        "Previous Context",
+                        "Revert",
+                        "app preview"
+                    ],
+                    "search_intent": "A visitor may be looking for when the blocked return to the earlier context becomes available.",
+                    "source_context": "The same group includes returning to a previous context, waiting for work to finish, and automatic task-context changes.",
+                    "summary": "This notice blocks returning to the previous context while work is in progress.",
+                    "what_it_means": "The return action is temporarily blocked by the operation currently running.",
+                    "what_to_do": "Wait for the current operation to finish and try returning to the previous context again, as the message directs.",
+                    "when_it_appears": "It may appear when returning to an earlier context is attempted during an app-building operation."
+                }
+            },
+            "fMBZmD": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "단순히 대화 제목만 바꾸는 동작이 아니에요. 문구는 새 컨텍스트의 작업을 버리고 이전 버전의 미리보기로 돌아가며 채팅에는 복귀 기록이 남는다고 설명해요.",
+                    "generated_at": "2026-10-18T05:41:51.962275Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Smart Context",
+                        "New Context",
+                        "Previous Context",
+                        "Revert",
+                        "app preview"
+                    ],
+                    "search_intent": "컨텍스트 되돌리기가 앱 미리보기와 작업 결과에 미치는 영향을 확인하려는 검색이에요.",
+                    "source_context": "이전 컨텍스트 복귀·작업 중 제한·새 작업 자동 전환 문구가 같은 묶음에서 확인돼요.",
+                    "summary": "이전 컨텍스트로 복귀하면 새 작업 결과와 미리보기가 되돌아간다는 확인 안내예요.",
+                    "what_it_means": "새 작업 결과를 유지한 채 대화만 이동하는 동작으로 이해하면 안 돼요.",
+                    "when_it_appears": "이전 컨텍스트로 되돌리기 전에 영향을 확인하는 대화상자 본문으로 보여요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "The action changes more than a conversation heading. It discards work in the new context, restores the earlier preview version, and leaves a revert record in chat.",
+                    "generated_at": "2026-10-18T05:41:51.962275Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Smart Context",
+                        "New Context",
+                        "Previous Context",
+                        "Revert",
+                        "app preview"
+                    ],
+                    "search_intent": "Someone may be checking what a context revert does to the app preview and new work.",
+                    "source_context": "The same group includes returning to a previous context, waiting for work to finish, and automatic task-context changes.",
+                    "summary": "This confirmation explains that returning discards the new-context work and reverts the preview.",
+                    "what_it_means": "It does not describe switching the conversation while retaining the new work.",
+                    "when_it_appears": "It likely appears in the confirmation dialog before reverting to a previous context."
+                }
+            }
+        }
+    },
+    "timestamp": "2026-12-04T17:04:24.517980+00:00"
 }
