@@ -1,31 +1,8 @@
 {
-    "build_hash": "6bc696606ba777fa1eb1e259cf72f0401aeaf2fe",
+    "build_hash": "a8305fac3eb623a2953505ddf826eec9fafe4d18",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
-    "deleted_experiments": [
-        {
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-10-contextual-referrals-gdm-member-list",
-            "kind": "user",
-            "timestamp": "2026-12-04T19:44:48Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ]
-        },
-        {
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-09-referral-profile-contextual-menu-upsell",
-            "kind": "user",
-            "timestamp": "2026-12-04T19:44:48Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ]
-        }
-    ],
+    "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -37,104 +14,44 @@
     "string_changes": {
         "en": {
             "added": {
-                "qJ/3eC": "Your app still has this permission because @everyone has it."
+                "/HzaEf": "Linked text channels",
+                "0asS+9": "{displayNoun, select, ALLIANCE {You are linking the following text channels to {gameName} alliance chats.} CLAN {You are linking the following text channels to {gameName} clan chats.} other {You are linking the following text channels to {gameName} guild chats.}}",
+                "1GilEt": "New text channel",
+                "5Y95WX": "Review your setup",
+                "6w1vpt": "The following text channels are linked to in-game chats.",
+                "9m3V15": "Existing channels",
+                "DoLpwh": "Linked channels",
+                "Jua0d6": "{displayNoun, select, ALLIANCE {No alliances to link} CLAN {No clans to link} other {No guilds to link}}",
+                "KHLp70": "Keep conversation going anywhere. With a linked channel, messages will flow between the game chat and Discord.",
+                "LicF4i": "{gameOrganizationName} is linked to this server",
+                "NouFcC": "{displayNoun, select, ALLIANCE {Alliance members in the server who linked their accounts will automatically access these channels based on their synced role permissions.} CLAN {Clan members in the server who linked their accounts will automatically access these channels based on their synced role permissions.} other {Guild members in the server who linked their accounts will automatically access these channels based on their synced role permissions.}}",
+                "PzMRNg": "{displayNoun, select, ALLIANCE {Link Alliance} CLAN {Link Clan} other {Link Guild}}",
+                "QhvmZM": "Select a channel…",
+                "WAlYvN": "Auto-synced roles",
+                "YS7wFr": "The following roles were imported from the game, auto-assigned to linked members based on their in-game rank, and will update automatically.",
+                "a5Zg5w": "Linked roles",
+                "kD0uzP": "{displayNoun, select, ALLIANCE {Roles now sync with alliance rank, chat connects across {gameName} and Discord, and members with permission can send alliance invites.} CLAN {Roles now sync with clan rank, chat connects across {gameName} and Discord, and members with permission can send clan invites.} other {Roles now sync with guild rank, chat connects across {gameName} and Discord, and members with permission can send guild invites.}}",
+                "mI9ID5": "{displayNoun, select, ALLIANCE {We detected you are a part of the following alliances in {gameName}. Only alliances you’re an admin of can be linked.} CLAN {We detected you are a part of the following clans in {gameName}. Only clans you’re an admin of can be linked.} other {We detected you are a part of the following guilds in {gameName}. Only guilds you’re an admin of can be linked.}}",
+                "mWRWZh": "new-channel",
+                "phi7L5": "Channel name for {chatName}",
+                "rIarAg": "{displayNoun, select, ALLIANCE {These roles match {gameName}’s alliance ranks. Discord assigns them to linked members and keeps them in sync as ranks change.} CLAN {These roles match {gameName}’s clan ranks. Discord assigns them to linked members and keeps them in sync as ranks change.} other {These roles match {gameName}’s guild ranks. Discord assigns them to linked members and keeps them in sync as ranks change.}}",
+                "uJQ/fg": "{displayNoun, select, ALLIANCE {To link an alliance from {gameName}, you need to be an alliance admin, and the alliance can’t already be linked to another Discord server.} CLAN {To link a clan from {gameName}, you need to be a clan admin, and the clan can’t already be linked to another Discord server.} other {To link a guild from {gameName}, you need to be a guild admin, and the guild can’t already be linked to another Discord server.}}",
+                "z/blIz": "{displayNoun, select, ALLIANCE {Link your alliance chat to a channel} CLAN {Link your clan chat to a channel} other {Link your guild chat to a channel}}",
+                "zw+ian": "$[{channelName}](channelHook) is linked to $[{chatName}](chatHook)"
             },
-            "deleted": {
-                "2nw1yD": "They'll get 2 weeks of custom profiles, bigger file uploads, and more. [Learn more]({helpdeskArticle}).",
-                "JNgfIL": "Grant {recipientName} access to awesome Nitro perks like custom profiles, animated emojis, and more.",
-                "LVlgM4": "Share Nitro with {recipientName}"
-            },
-            "modified": {}
+            "deleted": {},
+            "modified": {
+                "81y3Y1": {
+                    "new_value": "Link Guild",
+                    "old_value": "Link guild"
+                }
+            }
         },
         "ko": {
             "added": {},
-            "deleted": {
-                "2nw1yD": "2주 동안 사용자 지정 프로필, 대용량 파일 업로드 등의 혜택을 누릴 수 있어요. [자세히 알아보기]({helpdeskArticle}).",
-                "JNgfIL": "{recipientName} 님에게 사용자 지정 프로필, 움직이는 이모지 등 멋진 Nitro 특전에 대한 액세스 권한을 부여하세요.",
-                "LVlgM4": "{recipientName} 님과 Nitro 공유하기"
-            },
+            "deleted": {},
             "modified": {}
         }
     },
-    "string_context": {
-        "ko": {
-            "JNgfIL": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "이름 자리표시자가 공유 받을 사람을 특정해요. 어떤 특전을 제공하는지는 예시로 나와 있지만 기간과 이용 자격 전체는 이 문장만으로 알 수 없어요.",
-                    "generated_at": "2026-10-18T15:18:00.972138Z",
-                    "intent_type": "billing_or_subscription_issue",
-                    "related_terms": [
-                        "Nitro Sharing",
-                        "Share Nitro Perks",
-                        "recipient",
-                        "two weeks"
-                    ],
-                    "search_intent": "Nitro를 공유받는 친구가 프로필과 이모지 혜택을 쓸 수 있는지 찾는 검색이에요.",
-                    "source_context": "관련 시점의 Nitro 공유 문구는 수신자 이름, 공유 특전, 2주 제안, 공유 닫기와 별도의 선물 동작을 구분해요.",
-                    "summary": "표시된 수신자에게 사용자 지정 프로필과 움직이는 이모지 혜택을 제공하는 안내예요.",
-                    "what_it_means": "이름이 표시된 친구에게 열어 줄 Nitro 특전의 예시를 알려 줘요.",
-                    "what_to_do": "받는 사람 이름과 화면에 제시된 공유 조건을 확인하세요.",
-                    "when_it_appears": "Nitro 공유 수신자를 선택한 후 특전을 설명할 때 보일 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "The name placeholder identifies the intended recipient. The examples do not supply the full duration or eligibility conditions.",
-                    "generated_at": "2026-10-18T15:18:00.972138Z",
-                    "intent_type": "billing_or_subscription_issue",
-                    "related_terms": [
-                        "Nitro Sharing",
-                        "Share Nitro Perks",
-                        "recipient",
-                        "two weeks"
-                    ],
-                    "search_intent": "To check the profile and emoji perks offered to a Nitro-sharing recipient.",
-                    "source_context": "Related Nitro-sharing strings distinguish recipients, offered perks, a two-week proposal, closing the panel, and a separate gifting action.",
-                    "summary": "This recipient notice highlights custom profiles and animated emoji among the Nitro perks offered.",
-                    "what_it_means": "The notice explains example Nitro perks intended for the named friend.",
-                    "what_to_do": "Review the recipient name and sharing conditions shown in the flow.",
-                    "when_it_appears": "It may describe benefits after a recipient is chosen for Nitro sharing."
-                }
-            },
-            "LVlgM4": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "recipientName에는 선택한 사람의 이름이 들어가요. 이 버튼은 공유 요청을 위한 것이며 수신 완료를 확인하는 상태 문구는 아니에요.",
-                    "generated_at": "2026-10-18T15:18:00.972138Z",
-                    "intent_type": "billing_or_subscription_issue",
-                    "related_terms": [
-                        "Nitro Sharing",
-                        "Share Nitro Perks",
-                        "recipient",
-                        "two weeks"
-                    ],
-                    "search_intent": "친구 이름이 표시된 Nitro 공유 버튼이 어떤 동작인지 확인하려는 검색이에요.",
-                    "source_context": "관련 시점의 Nitro 공유 문구는 수신자 이름, 공유 특전, 2주 제안, 공유 닫기와 별도의 선물 동작을 구분해요.",
-                    "summary": "표시된 친구와 Nitro를 공유하는 수신자별 버튼이에요.",
-                    "what_it_means": "화면에 이름이 표시된 사람을 공유 대상으로 지정해요.",
-                    "what_to_do": "보내기 전에 표시된 수신자가 맞는지 확인하세요.",
-                    "when_it_appears": "Nitro 공유 흐름에서 받을 사람을 선택한 뒤 보일 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "The recipientName placeholder is filled by the selected person. It initiates sharing rather than confirming that the friend has received Nitro.",
-                    "generated_at": "2026-10-18T15:18:00.972138Z",
-                    "intent_type": "billing_or_subscription_issue",
-                    "related_terms": [
-                        "Nitro Sharing",
-                        "Share Nitro Perks",
-                        "recipient",
-                        "two weeks"
-                    ],
-                    "search_intent": "To understand the named-recipient Share Nitro control.",
-                    "source_context": "Related Nitro-sharing strings distinguish recipients, offered perks, a two-week proposal, closing the panel, and a separate gifting action.",
-                    "summary": "This recipient-specific control offers to share Nitro with the named friend.",
-                    "what_it_means": "The displayed person is the intended recipient of this sharing action.",
-                    "what_to_do": "Check that the displayed recipient is the intended person before sending.",
-                    "when_it_appears": "It may appear after a recipient is selected in the Nitro-sharing flow."
-                }
-            }
-        }
-    },
-    "timestamp": "2026-12-04T19:48:10.439250+00:00"
+    "timestamp": "2026-12-04T19:59:04.283172+00:00"
 }
