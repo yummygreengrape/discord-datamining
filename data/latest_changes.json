@@ -1,5 +1,5 @@
 {
-    "build_hash": "48d901be3fa2d4b7d0cb228d2ecaacce783fb918",
+    "build_hash": "e21ccd7eeab146d1f0c46bfc52aa041a802137c3",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,73 +8,16 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "dismissOnNavigation",
-                "showBanner"
-            ],
-            "default_config": {
-                "dismissOnNavigation": false,
-                "showBanner": true
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-12-amp-up-your-profile-negative-test",
-            "kind": "user",
-            "status": "added",
-            "timestamp": "2026-12-04T20:18:30Z",
-            "treatments": [
-                "Variant 1",
-                "Variant 2"
-            ],
-            "variations": {
-                "1": {
-                    "dismissOnNavigation": false,
-                    "showBanner": false
-                },
-                "2": {
-                    "dismissOnNavigation": true,
-                    "showBanner": true
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "dismissOnNavigation",
-                "showBanner"
-            ],
-            "default_config": {
-                "dismissOnNavigation": false,
-                "showBanner": true
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-12-amp-up-your-profile-negative-test",
-            "kind": "user",
-            "timestamp": "2026-12-04T20:18:30Z",
-            "treatments": [
-                "Variant 1",
-                "Variant 2"
-            ],
-            "variations": {
-                "1": {
-                    "dismissOnNavigation": false,
-                    "showBanner": false
-                },
-                "2": {
-                    "dismissOnNavigation": true,
-                    "showBanner": true
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "4w8hVb": "Switch to Default",
+                "jRSNUe": "You can only rearrange emoji in Favorites",
+                "zkXn2B": "To rearrange Favorites, switch to Default sorting"
+            },
             "deleted": {},
             "modified": {}
         },
@@ -84,5 +27,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-04T20:20:16.055092+00:00"
+    "timestamp": "2026-12-04T20:31:07.130107+00:00"
 }
