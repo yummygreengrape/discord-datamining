@@ -1,5 +1,5 @@
 {
-    "build_hash": "daa24acb6df0cac1bd812f319f84e6b9f9db3b12",
+    "build_hash": "923d2cdd43951aec788938923f50d7f42de49359",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,12 +8,88 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiment_details": [
+        {
+            "config_keys": [
+                "forcedClient"
+            ],
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-11-phoenix-rollout",
+            "kind": "user",
+            "status": "added",
+            "timestamp": "2026-12-04T04:38:03Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "1": {
+                    "forcedClient": "r.N.PHOENIX"
+                },
+                "2": {
+                    "forcedClient": "r.N.LEGACY"
+                }
+            }
+        }
+    ],
+    "new_experiments": [
+        {
+            "config_keys": [
+                "forcedClient"
+            ],
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-11-phoenix-rollout",
+            "kind": "user",
+            "timestamp": "2026-12-04T04:38:03Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "1": {
+                    "forcedClient": "r.N.PHOENIX"
+                },
+                "2": {
+                    "forcedClient": "r.N.LEGACY"
+                }
+            }
+        },
+        {
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-11-phoenix-switch-entrypoint",
+            "kind": "user",
+            "timestamp": "2026-12-04T04:38:03Z",
+            "treatments": [
+                "Variant 1",
+                "Variant 2"
+            ]
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "0VKIPf": "Green",
+                "0jvQfD": "Discord will close and reopen as the new desktop app. You will stay signed in.",
+                "3+9YiW": "Blue",
+                "AJuiEs": "Teal",
+                "BdA1/h": "The new desktop app could not be started. Try again later.",
+                "H7meyD": "Pink",
+                "NxSRI/": "Purple",
+                "aMgm5P": "Switch to the new Discord desktop app. You will stay signed in.",
+                "ejPoi6": "Red",
+                "iDUdzA": "Use the new desktop app",
+                "iQRq17": "Black",
+                "igtWMD": "Yellow",
+                "ijeDN5": "{name}, {color}",
+                "o68s/w": "Orange",
+                "ugEIwP": "Switch to the new desktop app?"
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +99,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-04T04:29:56.021306+00:00"
+    "timestamp": "2026-12-04T04:40:52.754741+00:00"
 }
