@@ -1,39 +1,15 @@
 {
-    "build_hash": "19a17949bfd0d875fbe6d6db1f5bb8405836f1c7",
+    "build_hash": "6f48fb135232e82566cf8fc2a0b751b678f6bf7a",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
-    "deleted_experiments": [
-        {
-            "experiment_source": "reference_comment",
-            "id": "2025-10_community_account_link_onboarding",
-            "kind": "guild",
-            "timestamp": "2026-12-04T17:23:02Z",
-            "title": "Community Account Linking",
-            "treatments": [
-                "Control",
-                "Treatment 1: Enable Community Account Linking UI"
-            ]
-        }
-    ],
+    "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
     "new_experiment_details": [],
-    "new_experiments": [
-        {
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-12-community-account-link-onboarding",
-            "kind": "guild",
-            "timestamp": "2026-12-04T17:23:02Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ]
-        }
-    ],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
@@ -47,5 +23,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-04T17:26:15.527632+00:00"
+    "timestamp": "2026-12-04T17:37:10.739011+00:00"
 }
