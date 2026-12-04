@@ -1,5 +1,5 @@
 {
-    "build_hash": "7abeb077f503809369f4e65a9e3d319862691385",
+    "build_hash": "f237508f2a28834cceba014740ef8fec1894cc52",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -9,11 +9,29 @@
     "modified_experiments": [],
     "new_api_endpoints": [],
     "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiments": [
+        {
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-10-dm-gift-back-button",
+            "kind": "user",
+            "timestamp": "2026-12-04T23:45:46Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ]
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "8NN5eX": "Gift Back",
+                "C0Od/f": "Orbs Arcade Is Open",
+                "DpJ1Ap": "Start Playing",
+                "KhwPWn": "Spend Orbs on games in Quest Home. Score high to earn rare rewards.",
+                "iKGy5C": "Game controller"
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +41,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-04T23:37:47.785560+00:00"
+    "timestamp": "2026-12-04T23:48:41.975172+00:00"
 }
