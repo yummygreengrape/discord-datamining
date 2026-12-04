@@ -1,219 +1,24 @@
 {
-    "build_hash": "3767b472c51339f1f4d739cd9b5d003e55460902",
+    "build_hash": "40868954aeac55c97a7e0f2b7b1b3c6276add8fa",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [
-        {
-            "analysis": {
-                "detailed_summary": "프로필 안내가 표시될 수 있는 상태에서, 기본 상태는 기존 카드와 Nitro 구독 버튼을 사용해요. 비교안은 안내를 새 카드 틀에 넣고, Nitro가 없는 사용자에게는 다른 구독 버튼 형태를 보여줘요. 이미 Nitro를 쓰는 사용자의 혜택 보기와 상점 이동도 같은 안내 영역에 남아 있어요. 구독 가격이나 구매 자격이 바뀐다는 근거는 없어요.",
-                "evidence": [
-                    "925622: exact gate at UserProfileDismissibleUpsells; ee changes the card wrapper and passes isRefreshEnabled to Q; Q switches the non-premium subscribe button while retaining premium perks and Shop actions."
-                ],
-                "evidence_level": "current_canary_consumer",
-                "generated_at": "2026-10-31T00:30:45.669822+00:00",
-                "importance": "medium",
-                "summary": "프로필에 나타나는 Nitro·상점 안내의 카드 모양과 구독 버튼을 바꾸는 실험이에요.",
-                "why_it_matters": "프로필을 꾸미는 중에 Nitro 혜택과 상점으로 이동하는 안내를 더 분명하게 보이게 하려는 변경으로 보여요."
-            },
-            "analysis_en": {
-                "detailed_summary": "When the profile promotion is eligible to appear, the default uses the existing card and Nitro subscribe button. The variant places the promotion in a different card container and uses a different subscribe-button presentation for people without Nitro. Existing subscribers still have a benefits entry, alongside the Shop entry. No price or purchase-eligibility change is established.",
-                "evidence": [
-                    "925622: exact gate at UserProfileDismissibleUpsells; ee changes the card wrapper and passes isRefreshEnabled to Q; Q switches the non-premium subscribe button while retaining premium perks and Shop actions."
-                ],
-                "evidence_level": "current_canary_consumer",
-                "generated_at": "2026-10-31T00:30:45.669822+00:00",
-                "importance": "medium",
-                "summary": "This experiment changes the Nitro and Shop promotion card shown on profiles.",
-                "why_it_matters": "It appears intended to make Nitro benefits and the route to the Shop clearer while customizing a profile."
-            },
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-10-profile-nitro-upsell-refresh",
-            "kind": "user",
-            "status": "deleted",
-            "timestamp": "2026-12-04T00:30:08Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        },
-        {
-            "analysis": {
-                "detailed_summary": "기본 상태에서는 기존 안내 문구와 구독 버튼을 보여줘요. 비교안에서는 추천 소리 안내를 새 모양의 안내 영역으로 바꾸고, 입장 소리 안내에는 Nitro 아이콘과 닫기·설정 이동 동작이 있는 구성을 사용해요. 입장 소리를 이미 사용할 수 있는 사람에게는 관련 설정으로 이동하는 버튼을, 그렇지 않은 사람에게는 구독 버튼을 보여주는 흐름을 확인했어요. 이번 추가 행과 수정 행은 같은 표시 분기에 연결되며, 소리 이용 권한 자체를 새로 늘리는 근거는 없어요.",
-                "evidence": [
-                    "Module 24181 defines false/true comparisons. Modules 662080 and 233324 read it at suggested_sounds_upsell and entrance_sound_picker_upsell and branch to rendered prompts.",
-                    "Module 37336 renders the refreshed suggested-sound prompt; module 233324 renders the Nitro icon and eligibility-dependent settings/subscription action."
-                ],
-                "evidence_build_hash": "487041097df065ff730b8edd9f45081614158662",
-                "evidence_level": "current_canary_consumer",
-                "evidence_url": "https://canary.discord.com/assets/web.47594f3880dbf68b.js",
-                "generated_at": "2026-11-07T00:36:13.377225+00:00",
-                "importance": "medium",
-                "summary": "사운드보드에서 추천 소리와 입장 소리를 고를 때 보이는 Nitro 안내 디자인을 비교해요.",
-                "why_it_matters": "소리를 고르다가 Nitro 혜택을 알아보거나 입장 소리 설정으로 이동하는 안내가 달라질 수 있어요. 실제 노출 여부는 실험 배정과 기존 이용 자격에 따라 달라져요."
-            },
-            "analysis_en": {
-                "detailed_summary": "The default keeps the existing prompt and subscription button. The comparison uses a refreshed prompt for suggested sounds and an entrance-sound card with a Nitro icon, dismissal, and navigation actions. People who can already use custom entrance sounds are offered a settings action; others receive a subscription action. Both the addition and modification records lead to these same display branches. The evidence does not establish a new sound entitlement.",
-                "evidence": [
-                    "Module 24181 defines false/true comparisons. Modules 662080 and 233324 read it at suggested_sounds_upsell and entrance_sound_picker_upsell and branch to rendered prompts.",
-                    "Module 37336 renders the refreshed suggested-sound prompt; module 233324 renders the Nitro icon and eligibility-dependent settings/subscription action."
-                ],
-                "evidence_build_hash": "487041097df065ff730b8edd9f45081614158662",
-                "evidence_level": "current_canary_consumer",
-                "evidence_url": "https://canary.discord.com/assets/web.47594f3880dbf68b.js",
-                "generated_at": "2026-11-07T00:36:13.377225+00:00",
-                "importance": "medium",
-                "summary": "Tests a refreshed Nitro prompt in the suggested-sound and entrance-sound pickers.",
-                "why_it_matters": "People choosing sounds may see a different explanation of Nitro benefits or a clearer route to entrance-sound settings. Assignment and existing eligibility still determine what appears."
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-11-soundboard-upsells-brand-refresh",
-            "kind": "user",
-            "status": "deleted",
-            "timestamp": "2026-12-04T00:30:08Z",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": true
-            }
-        }
-    ],
-    "deleted_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-10-profile-nitro-upsell-refresh",
-            "kind": "user",
-            "timestamp": "2026-12-04T00:30:08Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        },
-        {
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-11-soundboard-upsells-brand-refresh",
-            "kind": "user",
-            "timestamp": "2026-12-04T00:30:08Z",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": true
-            }
-        }
-    ],
+    "deleted_experiment_details": [],
+    "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-10-favorite-gif-categories",
-            "kind": "user",
-            "status": "added",
-            "timestamp": "2026-12-04T00:24:00Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-10-favorite-gif-categories",
-            "kind": "user",
-            "timestamp": "2026-12-04T00:24:00Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
             "added": {
-                "60NhCK": "Move {name} down",
-                "6kD6N8": "Delete {name}",
-                "6m4oj/": "Create a category to sort your favorite GIFs.",
-                "AHecub": "Move {name} up",
-                "DIu9Pl": "The GIFs in this category will stay in your favorites.",
-                "JXHHkx": "Delete '{name}'?",
-                "MhWODo": "Category name",
-                "QGSgD0": "Edit {name}",
-                "QPvddI": "New category…",
-                "QivJT2": "No GIFs here yet. Use Add to Favorites on any GIF to add it to this category.",
-                "bUJQNG": "Add to category",
-                "fLgtLA": "New category",
-                "n01jzv": "You can have up to {count, number} categories.",
-                "qSVpwd": "Manage categories",
-                "qlfwKn": "Rename category"
+                "JHGKEA": "We'll suggest communities based on your interests."
             },
-            "deleted": {},
+            "deleted": {
+                "z/57xV": "Pick a few games. We'll suggest communities based on your interests."
+            },
             "modified": {}
         },
         "ko": {
@@ -222,5 +27,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-04T00:32:11.609736+00:00"
+    "timestamp": "2026-12-04T00:43:05.280366+00:00"
 }
