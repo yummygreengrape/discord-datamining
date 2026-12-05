@@ -1,5 +1,5 @@
 {
-    "build_hash": "645301a292617873b5141d7791f4dce5eaa15b73",
+    "build_hash": "a43b789de9f417d33888cb66e436c427ffd339af",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -10,36 +10,11 @@
         {
             "experiment_source": "self_apex_extraction",
             "experiment_type": "apex",
-            "id": "2026-12-super-lettuce",
+            "id": "2026-12-mega-lettuce",
             "kind": "user",
-            "old_config_keys": [
-                "tc"
-            ],
             "old_experiment_type": "apex",
             "old_kind": "user",
             "old_treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "old_variations": {
-                "1": {
-                    "tc": "sl-v1"
-                }
-            },
-            "status": "modified",
-            "treatments": []
-        }
-    ],
-    "new_api_endpoints": [],
-    "new_experiment_details": [],
-    "new_experiments": [
-        {
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-12-mega-lettuce",
-            "kind": "user",
-            "timestamp": "2026-12-05T02:39:27Z",
-            "treatments": [
                 "Variant 0",
                 "Variant 1",
                 "Variant 2",
@@ -51,9 +26,14 @@
                 "Variant 8",
                 "Variant 9",
                 "Variant 10"
-            ]
+            ],
+            "status": "modified",
+            "treatments": []
         }
     ],
+    "new_api_endpoints": [],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
@@ -67,5 +47,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-05T02:41:54.507745+00:00"
+    "timestamp": "2026-12-05T02:52:49.377762+00:00"
 }
