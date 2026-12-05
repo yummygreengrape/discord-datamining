@@ -1,148 +1,12 @@
 {
-    "build_hash": "c3b5057bf59b31b719324a42ed6413c22e76887f",
+    "build_hash": "82b0b2d7c865c23a07c4126b2c08baca0bd7071b",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
-    "modified_experiment_details": [
-        {
-            "analysis": {
-                "config_notes": [
-                    {
-                        "key": "showBanner",
-                        "note": "끄면 프로필의 Nitro·상점 안내 카드를 보여 주지 않아요."
-                    },
-                    {
-                        "key": "dismissOnNavigation",
-                        "note": "2번 비교안에서 켜지지만, 이 값을 읽는 코드는 아직 확인되지 않았어요."
-                    }
-                ],
-                "detailed_summary": "기본 상태에서는 지금처럼 프로필의 안내 카드를 보여 줘요. 이 카드에는 Nitro가 없는 사람에게 'Nitro 받기', 이미 Nitro를 쓰는 사람에게 '혜택 보기' 버튼이 있고, 옆에 '상점' 버튼이 함께 있어요. 1번 비교안은 이 카드를 표시하지 않고, 2번 비교안은 카드를 보여 주면서 '다른 화면으로 이동하면 닫기' 설정을 켜요. 현재 클라이언트는 카드를 보여 줄지만 읽고 있고, 화면 이동 시 닫히는 동작을 읽는 코드는 찾지 못했어요. 이미 닫은 사람이나 프로필 공개 범위 안내가 먼저 떠야 하는 사람에게는 원래도 이 카드가 나오지 않아요.",
-                "evidence": [
-                    "web.dd14d716ad621991.js:10958004 defines the experiment; the user profile Nitro/Shop entry card reads showBanner before showing itself",
-                    "The card offers 'Get Nitro' or 'View Perks' and a 'Shop' button; dismissOnNavigation is defined but no reader was found"
-                ],
-                "evidence_level": "current_canary_consumer",
-                "generated_at": "2026-12-05T00:41:41+00:00",
-                "importance": "low",
-                "summary": "내 프로필에 뜨는 Nitro·상점 안내 카드를 아예 숨겼을 때와 보여 줄 때를 비교하는 실험이에요.",
-                "why_it_matters": "이름의 '네거티브 테스트'처럼, 안내 카드를 빼면 Nitro 가입이나 상점 방문이 얼마나 줄어드는지 재려는 실험으로 보여요. 카드가 없는 쪽 사용자에게는 프로필 화면이 조금 더 단순해져요."
-            },
-            "analysis_en": {
-                "config_notes": [
-                    {
-                        "key": "showBanner",
-                        "note": "When off, the profile Nitro and Shop card is not shown."
-                    },
-                    {
-                        "key": "dismissOnNavigation",
-                        "note": "Turned on in variant 2, but no code reading it was found yet."
-                    }
-                ],
-                "detailed_summary": "By default the profile card appears as it does today. It offers 'Get Nitro' to people without Nitro or 'View Perks' to subscribers, next to a 'Shop' button. Variant 1 does not show the card, and variant 2 shows it with a 'dismiss on navigation' setting turned on. The current client reads only whether to show the card; no code reading the dismiss-on-navigation value was found. People who already dismissed the card, or who should first see the profile-privacy notice, never got this card anyway.",
-                "evidence": [
-                    "web.dd14d716ad621991.js:10958004 defines the experiment; the user profile Nitro/Shop entry card reads showBanner before showing itself",
-                    "The card offers 'Get Nitro' or 'View Perks' and a 'Shop' button; dismissOnNavigation is defined but no reader was found"
-                ],
-                "evidence_level": "current_canary_consumer",
-                "generated_at": "2026-12-05T00:41:41+00:00",
-                "importance": "low",
-                "summary": "Compares showing and fully hiding the Nitro and Shop card on your own profile.",
-                "why_it_matters": "As the 'negative test' name suggests, it looks like a measurement of how much Nitro sign-ups or Shop visits drop without the card. For people without the card, the profile screen becomes a little simpler."
-            },
-            "config_keys": [
-                "dismissOnNavigation"
-            ],
-            "default_config": {
-                "dismissOnNavigation": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-amp-up-your-profile-negative-test",
-            "kind": "user",
-            "old_config_keys": [
-                "dismissOnNavigation",
-                "showBanner"
-            ],
-            "old_default_config": {
-                "dismissOnNavigation": false,
-                "showBanner": true
-            },
-            "old_experiment_type": "apex",
-            "old_kind": "user",
-            "old_treatments": [
-                "Variant 1",
-                "Variant 2"
-            ],
-            "old_variations": {
-                "1": {
-                    "dismissOnNavigation": false,
-                    "showBanner": false
-                },
-                "2": {
-                    "dismissOnNavigation": true,
-                    "showBanner": true
-                }
-            },
-            "status": "modified",
-            "treatments": [
-                "Variant 2"
-            ],
-            "variations": {
-                "2": {
-                    "dismissOnNavigation": true
-                }
-            }
-        }
-    ],
-    "modified_experiments": [
-        {
-            "config_keys": [
-                "dismissOnNavigation"
-            ],
-            "default_config": {
-                "dismissOnNavigation": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-amp-up-your-profile-negative-test",
-            "kind": "user",
-            "old_config_keys": [
-                "dismissOnNavigation",
-                "showBanner"
-            ],
-            "old_default_config": {
-                "dismissOnNavigation": false,
-                "showBanner": true
-            },
-            "old_experiment_type": "apex",
-            "old_kind": "user",
-            "old_treatments": [
-                "Variant 1",
-                "Variant 2"
-            ],
-            "old_variations": {
-                "1": {
-                    "dismissOnNavigation": false,
-                    "showBanner": false
-                },
-                "2": {
-                    "dismissOnNavigation": true,
-                    "showBanner": true
-                }
-            },
-            "status": "modified",
-            "treatments": [
-                "Variant 2"
-            ],
-            "variations": {
-                "2": {
-                    "dismissOnNavigation": true
-                }
-            }
-        }
-    ],
+    "modified_experiment_details": [],
+    "modified_experiments": [],
     "new_api_endpoints": [],
     "new_experiment_details": [],
     "new_experiments": [],
@@ -159,5 +23,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-05T03:25:34.514556+00:00"
+    "timestamp": "2026-12-05T03:57:03.083069+00:00"
 }
