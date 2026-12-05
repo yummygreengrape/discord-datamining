@@ -1,5 +1,5 @@
 {
-    "build_hash": "6337c198ed59bb48f6c98014887e93cdcdc76e81",
+    "build_hash": "06da5925c933a5b91a2b30727295a3ae4341732c",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,68 +8,12 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-12-steam-streaming-audio-device-warning",
-            "kind": "user",
-            "status": "added",
-            "timestamp": "2026-12-05T00:46:49Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-12-steam-streaming-audio-device-warning",
-            "kind": "user",
-            "timestamp": "2026-12-05T00:46:49Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "fC7aQW": "Open Voice & Video",
-                "fnfz1u": "Well, it looks like your audio device is set to Steam Remote Play. Let's fix that!"
-            },
+            "added": {},
             "deleted": {},
             "modified": {}
         },
@@ -79,5 +23,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-05T00:54:09.476860+00:00"
+    "timestamp": "2026-12-05T01:05:06.091654+00:00"
 }
