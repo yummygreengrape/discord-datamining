@@ -1,8 +1,83 @@
 {
-    "build_hash": "86bf9de97d5bf86a1684a8fd269ae91fa362bc5f",
+    "build_hash": "9c5656532cf8cc6f1c85ebf48008fd8728dcaec9",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [],
-    "deleted_experiments": [],
+    "deleted_experiment_details": [
+        {
+            "analysis": {
+                "detailed_summary": "기본 상태에서는 Steam의 게임 식별 번호를 확인하는 새 경로가 꺼져 있어요. 비교안에서는 Linux 앱에서 실행 중인 게임을 확인하는 기능에 이 경로를 켜요. Discord 앱이 해당 기능을 지원하는 경우에 설정이 전달돼요.",
+                "evidence": [
+                    "Canary 671039 modules 574381 and 644727 link the Linux platform branch to setProcessObserverSteamSkuDetection. Module 253400 makes the native call conditional on support."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-11-11T00:45:55.038403+00:00",
+                "importance": "medium",
+                "summary": "Linux 데스크톱에서 Discord가 실행 중인 Steam 게임을 식별하는 방식을 시험해요.",
+                "why_it_matters": "게임을 실행했을 때 Discord가 어떤 게임인지 인식하는 단계에 영향을 줄 수 있어요. 실제 인식률은 이번 빌드에서 측정하지 않았어요."
+            },
+            "analysis_en": {
+                "detailed_summary": "The default leaves the Steam game-ID check off. The enabled variant passes it to the running-game detector on Linux. The check requires support in the installed desktop app.",
+                "evidence": [
+                    "Canary 671039 modules 574381 and 644727 link the Linux platform branch to setProcessObserverSteamSkuDetection. Module 253400 makes the native call conditional on support."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-11-11T00:45:55.038403+00:00",
+                "importance": "medium",
+                "summary": "Tests another way for Discord on Linux to recognize a running Steam game.",
+                "why_it_matters": "It can affect which game Discord recognizes when you launch it. The build evidence does not measure recognition rates."
+            },
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-11-linux-steam-sku-detection",
+            "kind": "user",
+            "status": "deleted",
+            "timestamp": "2026-12-05T00:35:41Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
+    "deleted_experiments": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-11-linux-steam-sku-detection",
+            "kind": "user",
+            "timestamp": "2026-12-05T00:35:41Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -23,5 +98,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-05T00:32:19.279311+00:00"
+    "timestamp": "2026-12-05T00:43:13.789894+00:00"
 }
