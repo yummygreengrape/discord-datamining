@@ -1,15 +1,59 @@
 {
-    "build_hash": "dedc4c27c31bf95597b78310ed52afbc209a3975",
+    "build_hash": "645301a292617873b5141d7791f4dce5eaa15b73",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
-    "modified_experiments": [],
+    "modified_experiments": [
+        {
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-12-super-lettuce",
+            "kind": "user",
+            "old_config_keys": [
+                "tc"
+            ],
+            "old_experiment_type": "apex",
+            "old_kind": "user",
+            "old_treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "old_variations": {
+                "1": {
+                    "tc": "sl-v1"
+                }
+            },
+            "status": "modified",
+            "treatments": []
+        }
+    ],
     "new_api_endpoints": [],
     "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiments": [
+        {
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-12-mega-lettuce",
+            "kind": "user",
+            "timestamp": "2026-12-05T02:39:27Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2",
+                "Variant 3",
+                "Variant 4",
+                "Variant 5",
+                "Variant 6",
+                "Variant 7",
+                "Variant 8",
+                "Variant 9",
+                "Variant 10"
+            ]
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
@@ -23,5 +67,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-05T02:30:59.347246+00:00"
+    "timestamp": "2026-12-05T02:41:54.507745+00:00"
 }
