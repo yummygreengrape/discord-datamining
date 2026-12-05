@@ -1,167 +1,15 @@
 {
-    "build_hash": "20dfb0238ea7f7fb92519cc60f8dbb61d48e1a35",
+    "build_hash": "86bf9de97d5bf86a1684a8fd269ae91fa362bc5f",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [
-        {
-            "analysis": {
-                "detailed_summary": "기본 상태에서는 채널 탭이 꺼져 있어요. 1번 비교안은 탭을 켜고 새 탭 선택창을 띄우고, 2번 비교안은 탭을 켠 뒤 새 탭을 친구 화면으로 열어요. 오늘 이 실험은 세 번 바뀌었는데, 이번 수정으로 빠른 전환 검색을 새 탭 목적지로 쓰던 비교안과 선택창 줄 모양(두 줄 또는 빠른 전환 스타일)을 정하던 설정이 모두 사라졌어요. 현재 클라이언트도 새 탭 동작을 팝업과 친구 화면 두 가지만 처리해요. 앞서 같은 날 추가된 탭 관련 문구(오른쪽 탭 닫기, 다른 탭 닫기, 최근 닫은 탭, 새 탭에서 열기)는 그대로 쓰여요.",
-                "evidence": [
-                    "web.e6dc21f12405f7d2.js:10545049 defines enabled and newTabExperience with popout and friends only",
-                    "New-tab handler at 10545049 switches only on friends and popout; newTabPopoutRowStyle and the quickswitcher destination no longer appear in the collected client"
-                ],
-                "evidence_level": "current_canary_consumer",
-                "generated_at": "2026-12-02T00:41:30+00:00",
-                "importance": "medium",
-                "summary": "데스크톱 채널 탭에서 새 탭을 열 때 작은 선택창을 띄울지, 친구 화면으로 보낼지만 남은 실험이에요.",
-                "why_it_matters": "새 탭을 처음 열 때 무엇을 보여 줄지에 대한 시험이 두 가지로 좁혀진 것으로 보여요."
-            },
-            "analysis_en": {
-                "detailed_summary": "By default channel tabs are off. Variant 1 turns tabs on and opens the new-tab picker, and variant 2 turns tabs on and opens the Friends screen for a new tab. The experiment changed three times today. This edit removed the variant that used quick switcher search as the new-tab destination and the setting for the picker row style (two lines or quick-switcher style). The current client also handles only the popup and Friends screen for a new tab. Tab strings added earlier the same day (close tabs to the right, close other tabs, recently closed tabs, open in new tab) still apply.",
-                "evidence": [
-                    "web.e6dc21f12405f7d2.js:10545049 defines enabled and newTabExperience with popout and friends only",
-                    "New-tab handler at 10545049 switches only on friends and popout; newTabPopoutRowStyle and the quickswitcher destination no longer appear in the collected client"
-                ],
-                "evidence_level": "current_canary_consumer",
-                "generated_at": "2026-12-02T00:41:30+00:00",
-                "importance": "medium",
-                "summary": "Channel tabs on desktop now test only whether a new tab opens a small picker or the Friends screen.",
-                "why_it_matters": "The test of what to show when opening a new tab has narrowed to two options."
-            },
-            "config_keys": [
-                "enabled",
-                "newTabExperience"
-            ],
-            "default_config": {
-                "enabled": false,
-                "newTabExperience": "popout"
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-07-desktop-channel-tabs",
-            "kind": "user",
-            "status": "deleted",
-            "treatments": [
-                "Variant 1",
-                "Variant 2"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true,
-                    "newTabExperience": "popout"
-                },
-                "2": {
-                    "enabled": true,
-                    "newTabExperience": "friends"
-                }
-            }
-        }
-    ],
-    "deleted_experiments": [
-        {
-            "config_keys": [
-                "enabled",
-                "newTabExperience"
-            ],
-            "default_config": {
-                "enabled": false,
-                "newTabExperience": "popout"
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-07-desktop-channel-tabs",
-            "kind": "user",
-            "treatments": [
-                "Variant 1",
-                "Variant 2"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true,
-                    "newTabExperience": "popout"
-                },
-                "2": {
-                    "enabled": true,
-                    "newTabExperience": "friends"
-                }
-            }
-        }
-    ],
+    "deleted_experiment_details": [],
+    "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "enabled",
-                "newTabExperience"
-            ],
-            "default_config": {
-                "enabled": false,
-                "newTabExperience": "popout"
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-desktop-channel-tabs",
-            "kind": "user",
-            "status": "added",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false,
-                    "newTabExperience": "popout"
-                },
-                "1": {
-                    "enabled": true,
-                    "newTabExperience": "popout"
-                },
-                "2": {
-                    "enabled": true,
-                    "newTabExperience": "friends"
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "enabled",
-                "newTabExperience"
-            ],
-            "default_config": {
-                "enabled": false,
-                "newTabExperience": "popout"
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-desktop-channel-tabs",
-            "kind": "user",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false,
-                    "newTabExperience": "popout"
-                },
-                "1": {
-                    "enabled": true,
-                    "newTabExperience": "popout"
-                },
-                "2": {
-                    "enabled": true,
-                    "newTabExperience": "friends"
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
@@ -175,5 +23,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-05T00:21:26.736448+00:00"
+    "timestamp": "2026-12-05T00:32:19.279311+00:00"
 }
