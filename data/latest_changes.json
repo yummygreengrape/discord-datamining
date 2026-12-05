@@ -1,83 +1,8 @@
 {
-    "build_hash": "b537b7e85aa1630a5bd359f0705607150934c60a",
+    "build_hash": "1b4efea38cbbed224c7b9d3b3d40f374b823d2c0",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [
-        {
-            "analysis": {
-                "detailed_summary": "기본 상태에서는 아직 닫지 않은 기존 상단 설치 배너가 표시 대상이에요. 비교안이 켜지면 Meta Quest 브라우저에서 기존 설치 배너를 숨겨요. 같은 시점에 Horizon Store에서 앱을 받으라는 새 안내 문구가 추가됐어요. 새 안내가 화면 어느 위치에 뜨는지는 확인되지 않았어요.",
-                "evidence": [
-                    "Canary 673652: showCoachmark, QUEST_APP_UPSELL",
-                    "QvXYv2 / zrko2m"
-                ],
-                "evidence_level": "medium",
-                "importance": "medium",
-                "summary": "Meta Quest 브라우저에서 Discord를 쓰는 사람에게 헤드셋용 앱을 설치하라는 안내를 다르게 보여 주는 실험이에요.",
-                "why_it_matters": "브라우저에서 Discord를 열었을 때 헤드셋용 앱을 어디에서 받는지 알려 주는 방식이 달라져요."
-            },
-            "analysis_en": {
-                "detailed_summary": "In the default group, the existing top banner remains eligible until it is dismissed. The test group suppresses that banner in the Meta Quest browser. New copy directs users to the Horizon Store, and the exact placement of that prompt remains unverified.",
-                "evidence": [
-                    "Canary 673652: showCoachmark, QUEST_APP_UPSELL",
-                    "QvXYv2 / zrko2m"
-                ],
-                "evidence_level": "medium",
-                "importance": "medium",
-                "summary": "Discord is testing a different way to point Meta Quest browser users to the headset app.",
-                "why_it_matters": "The change affects how people using Discord in VR find the install link for the headset app."
-            },
-            "config_keys": [
-                "showCoachmark"
-            ],
-            "default_config": {
-                "showCoachmark": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-10-meta-quest-app-upsell-coachmark",
-            "kind": "user",
-            "status": "deleted",
-            "timestamp": "2026-12-05T08:07:29Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "showCoachmark": false
-                },
-                "1": {
-                    "showCoachmark": true
-                }
-            }
-        }
-    ],
-    "deleted_experiments": [
-        {
-            "config_keys": [
-                "showCoachmark"
-            ],
-            "default_config": {
-                "showCoachmark": false
-            },
-            "experiment_source": "reference_comment",
-            "experiment_type": "apex",
-            "id": "2026-10-meta-quest-app-upsell-coachmark",
-            "kind": "user",
-            "timestamp": "2026-12-05T08:07:29Z",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "showCoachmark": false
-                },
-                "1": {
-                    "showCoachmark": true
-                }
-            }
-        }
-    ],
+    "deleted_experiment_details": [],
+    "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -89,11 +14,7 @@
     "string_changes": {
         "en": {
             "added": {},
-            "deleted": {
-                "2dsPje": "Get the full Discord experience, optimized for VR. Join voice, chat with friends, and start video calls as your Meta avatar, all without leaving your headset.",
-                "QvXYv2": "Get it on Horizon Store",
-                "zrko2m": "Download the new Discord app for Meta Quest!"
-            },
+            "deleted": {},
             "modified": {}
         },
         "ko": {
@@ -102,123 +23,5 @@
             "modified": {}
         }
     },
-    "string_context": {
-        "en": {
-            "2dsPje": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "음성 통화와 친구 채팅 외에도 Meta 아바타를 이용한 영상 통화가 안내돼요. 아바타 영상 통화에는 Meta 아바타 설정이 필요하다고 Discord 도움말에 나와요.",
-                    "generated_at": "2026-11-15T15:09:44Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Meta Quest",
-                        "Meta Horizon Store",
-                        "VR",
-                        "Discord 음성 통화",
-                        "Meta 아바타"
-                    ],
-                    "search_intent": "헤드셋을 벗지 않고 Discord에서 어떤 통화와 채팅을 이용할 수 있는지 확인하는 상황이에요.",
-                    "source_context": "Meta Quest용 앱 다운로드, 스토어 링크, 헤드셋 안의 통화 설명이 함께 관측됐어요. Discord의 Meta Quest 도움말에서 설치 경로와 기능을 확인할 수 있어요.",
-                    "summary": "Meta Quest 헤드셋 안에서 Discord 채팅과 통화를 이용할 수 있다는 소개예요.",
-                    "what_it_means": "Discord 채팅과 음성 통화를 Quest에서 이용할 수 있고 설정된 Meta 아바타를 영상 통화에 사용할 수 있어요.",
-                    "when_it_appears": "Quest 헤드셋용 Discord의 기능을 설명하는 화면에 나올 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "It mentions voice, friend chats, and video calls as your Meta avatar. Discord's guide says that avatar video calling requires a configured Meta Avatar.",
-                    "generated_at": "2026-11-15T15:09:44Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Meta Quest",
-                        "Meta Horizon Store",
-                        "VR",
-                        "Discord voice calls",
-                        "Meta Avatar"
-                    ],
-                    "search_intent": "Someone wants to know which Discord chat and call features work from inside the headset.",
-                    "source_context": "The observed prompts cover downloading the app, opening the store, and calling from a headset. Discord's Meta Quest FAQ confirms the store and supported features.",
-                    "summary": "This description lists ways to chat and call on Discord without leaving your Meta Quest headset.",
-                    "what_it_means": "You can use Discord chats and voice calls in the headset, and a configured Meta Avatar can be used in video calls.",
-                    "when_it_appears": "It can appear where Discord explains the experience offered by its Quest app."
-                }
-            },
-            "QvXYv2": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "Meta Horizon Store는 Quest 헤드셋의 앱을 받는 곳이에요. 이 버튼은 Discord를 기기에 설치할 수 있는 스토어 페이지를 여는 것으로 보여요.",
-                    "generated_at": "2026-11-15T15:09:44Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Meta Quest",
-                        "Meta Horizon Store",
-                        "VR",
-                        "Discord 음성 통화",
-                        "Meta 아바타"
-                    ],
-                    "search_intent": "Discord가 안내하는 ‘Get it on Horizon Store’에서 어느 스토어로 가는지 확인하는 검색이에요.",
-                    "source_context": "Meta Quest용 앱 다운로드, 스토어 링크, 헤드셋 안의 통화 설명이 함께 관측됐어요. Discord의 Meta Quest 도움말에서 설치 경로와 기능을 확인할 수 있어요.",
-                    "summary": "Meta Quest용 Discord를 받을 수 있는 Horizon Store로 이동하는 버튼이에요.",
-                    "what_it_means": "누르면 Meta Quest용 앱을 찾을 수 있는 스토어로 이어져요.",
-                    "when_it_appears": "헤드셋에서 쓸 Discord 앱을 안내하는 화면의 다운로드 항목에 보일 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "Meta Horizon Store is where Quest users get apps for their headsets. This button is the store link in Discord's download prompt.",
-                    "generated_at": "2026-11-15T15:09:44Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Meta Quest",
-                        "Meta Horizon Store",
-                        "VR",
-                        "Discord voice calls",
-                        "Meta Avatar"
-                    ],
-                    "search_intent": "Someone wants to know which store the Discord prompt opens and what it offers.",
-                    "source_context": "The observed prompts cover downloading the app, opening the store, and calling from a headset. Discord's Meta Quest FAQ confirms the store and supported features.",
-                    "summary": "“Get it on Horizon Store” points to the store listing for the Meta Quest version of Discord.",
-                    "what_it_means": "The button takes you to the Meta store where you can get Discord for Quest.",
-                    "when_it_appears": "It can appear as the download action in a prompt for the headset app."
-                }
-            },
-            "zrko2m": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "스토어 안내와 함께 Discord를 헤드셋에서 쓰도록 권하는 문구예요. 공식 도움말에서는 헤드셋에 설치한 뒤 기존 Discord 계정으로 로그인할 수 있다고 안내해요.",
-                    "generated_at": "2026-11-15T15:09:44Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Meta Quest",
-                        "Meta Horizon Store",
-                        "VR",
-                        "Discord 음성 통화",
-                        "Meta 아바타"
-                    ],
-                    "search_intent": "Discord가 Meta Quest에서 별도 앱으로 제공되는지 궁금할 때 찾는 표현이에요.",
-                    "source_context": "Meta Quest용 앱 다운로드, 스토어 링크, 헤드셋 안의 통화 설명이 함께 관측됐어요. Discord의 Meta Quest 도움말에서 설치 경로와 기능을 확인할 수 있어요.",
-                    "summary": "Meta Quest 헤드셋에 설치하는 Discord 앱을 소개하는 문구예요.",
-                    "what_it_means": "Meta Quest에 Discord 앱을 설치해 헤드셋에서 이용할 수 있어요.",
-                    "when_it_appears": "Discord가 Meta Quest용 앱을 소개하는 다운로드 안내에서 보일 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The nearby store button points to the headset app download. Discord's help page says you can sign in with your existing account after installing it.",
-                    "generated_at": "2026-11-15T15:09:44Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Meta Quest",
-                        "Meta Horizon Store",
-                        "VR",
-                        "Discord voice calls",
-                        "Meta Avatar"
-                    ],
-                    "search_intent": "Someone wants to know whether Meta Quest has an installable Discord app.",
-                    "source_context": "The observed prompts cover downloading the app, opening the store, and calling from a headset. Discord's Meta Quest FAQ confirms the store and supported features.",
-                    "summary": "Discord is promoting the app made for Meta Quest headsets.",
-                    "what_it_means": "You can install Discord on a supported Quest headset and use it there.",
-                    "when_it_appears": "It may appear in a Discord prompt introducing the Meta Quest app."
-                }
-            }
-        }
-    },
-    "timestamp": "2026-12-05T08:10:34.406724+00:00"
+    "timestamp": "2026-12-05T09:23:41.943217+00:00"
 }
