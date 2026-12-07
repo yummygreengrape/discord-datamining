@@ -1,8 +1,191 @@
 {
-    "build_hash": "8d1950ebcf0664fa39042be5128d89da5edd0b46",
+    "build_hash": "e6e797b2b21780034acb0176cc48ddde5a2ab285",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [],
-    "deleted_experiments": [],
+    "deleted_experiment_details": [
+        {
+            "analysis": {
+                "config_notes": [
+                    {
+                        "key": "enabled",
+                        "note": "켜지면 Bounty 응답을 버리지 않고 Quest bar 상태로 전달합니다."
+                    },
+                    {
+                        "key": "illustration / ctrVariant / hapticFeedbackOnRewardEarnedEnabled",
+                        "note": "원시 비교안에는 있지만 현재 실제 소비 위치는 확인되지 않았습니다."
+                    }
+                ],
+                "detailed_summary": "기본 상태에서는 Quest 제안 응답이 Bounty 형식이면 해당 카드를 버리고 기존 Quest만 처리합니다. 비교안에서는 Bounty 응답을 변환해 모바일 Quest bar 상태에 전달합니다. 현재 Canary의 제안 처리 경로가 정확한 실험의 켜짐 값을 직접 읽는 소비를 다시 확인했습니다. 원시 행에는 세 가지 그림, 세 가지 클릭 유도 방식, 보상 획득 시 진동 비교안도 있지만 현재 확인된 소비는 켜짐 값뿐이므로 그 시각·진동 차이가 실제 화면에 적용된다고 단정하지 않았습니다.",
+                "evidence": [
+                    "QuestActionCreators reads enabled from the exact experiment while processing /quests/decision.",
+                    "The default path drops BOUNTY creatives, while the enabled path converts and dispatches them.",
+                    "No current consumer was found for illustration, ctrVariant, or hapticFeedbackOnRewardEarnedEnabled."
+                ],
+                "evidence_level": "current_canary_action_consumer",
+                "focus_area": "모바일 Quest bar의 Bounty",
+                "generated_at": "2026-09-19T04:05:42Z",
+                "importance": "medium",
+                "summary": "모바일 Quest bar가 서버에서 받은 Bounty 카드를 표시할 수 있게 하는 실험입니다.",
+                "why_it_matters": "Quest bar에 표시될 수 있는 보상형 제안의 종류가 늘어납니다. 다만 그림·클릭 유도·진동 비교의 실제 사용자 차이는 추가 소비 근거가 필요합니다."
+            },
+            "analysis_en": {
+                "config_notes": [
+                    {
+                        "key": "enabled",
+                        "note": "Keeps a Bounty response and dispatches it into Quest-bar state."
+                    },
+                    {
+                        "key": "illustration / ctrVariant / hapticFeedbackOnRewardEarnedEnabled",
+                        "note": "Present in raw comparisons, but no current behavior-linked consumer was confirmed."
+                    }
+                ],
+                "detailed_summary": "In the default state, a Bounty creative returned by the Quest decision request is discarded while ordinary Quests continue through the existing path. The comparisons convert the Bounty payload and dispatch it into mobile Quest-bar state. Current Canary again confirms that the decision handler directly reads the exact experiment's enabled value. The raw row also lists three illustrations, three CTA variants, and reward-earned haptics, but no current consumer was found for those fields, so their visible behavior is not established.",
+                "evidence": [
+                    "QuestActionCreators reads enabled from the exact experiment while processing /quests/decision.",
+                    "The default path drops BOUNTY creatives, while the enabled path converts and dispatches them.",
+                    "No current consumer was found for illustration, ctrVariant, or hapticFeedbackOnRewardEarnedEnabled."
+                ],
+                "evidence_level": "current_canary_action_consumer",
+                "focus_area": "Bounties in the mobile Quest bar",
+                "generated_at": "2026-09-19T04:05:42Z",
+                "importance": "medium",
+                "summary": "Allows the mobile Quest bar to display a Bounty returned by the Quest decision request.",
+                "why_it_matters": "The Quest bar can carry a broader set of rewarded offers. The actual illustration, CTA, and haptic differences still need direct consumer evidence."
+            },
+            "config_keys": [
+                "ctrVariant",
+                "enabled",
+                "hapticFeedbackOnRewardEarnedEnabled",
+                "illustration"
+            ],
+            "default_config": {
+                "ctrVariant": 0,
+                "enabled": false,
+                "hapticFeedbackOnRewardEarnedEnabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-08-bounties-mobile-quest-bar",
+            "kind": "user",
+            "status": "deleted",
+            "treatments": [
+                "Variant 1",
+                "Variant 2",
+                "Variant 3",
+                "Variant 4",
+                "Variant 5",
+                "Variant 6",
+                "Variant 7"
+            ],
+            "variations": {
+                "1": {
+                    "ctrVariant": 0,
+                    "enabled": true,
+                    "hapticFeedbackOnRewardEarnedEnabled": false,
+                    "illustration": "illustration1"
+                },
+                "2": {
+                    "ctrVariant": 0,
+                    "enabled": true,
+                    "hapticFeedbackOnRewardEarnedEnabled": false,
+                    "illustration": "illustration2"
+                },
+                "3": {
+                    "ctrVariant": 0,
+                    "enabled": true,
+                    "hapticFeedbackOnRewardEarnedEnabled": false,
+                    "illustration": "illustration3"
+                },
+                "4": {
+                    "ctrVariant": 2,
+                    "enabled": true,
+                    "hapticFeedbackOnRewardEarnedEnabled": false
+                },
+                "5": {
+                    "ctrVariant": 3,
+                    "enabled": true,
+                    "hapticFeedbackOnRewardEarnedEnabled": false
+                },
+                "6": {
+                    "ctrVariant": 1,
+                    "enabled": true,
+                    "hapticFeedbackOnRewardEarnedEnabled": false
+                },
+                "7": {
+                    "ctrVariant": 0,
+                    "enabled": true,
+                    "hapticFeedbackOnRewardEarnedEnabled": true
+                }
+            }
+        }
+    ],
+    "deleted_experiments": [
+        {
+            "config_keys": [
+                "ctrVariant",
+                "enabled",
+                "hapticFeedbackOnRewardEarnedEnabled",
+                "illustration"
+            ],
+            "default_config": {
+                "ctrVariant": 0,
+                "enabled": false,
+                "hapticFeedbackOnRewardEarnedEnabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-08-bounties-mobile-quest-bar",
+            "kind": "user",
+            "treatments": [
+                "Variant 1",
+                "Variant 2",
+                "Variant 3",
+                "Variant 4",
+                "Variant 5",
+                "Variant 6",
+                "Variant 7"
+            ],
+            "variations": {
+                "1": {
+                    "ctrVariant": 0,
+                    "enabled": true,
+                    "hapticFeedbackOnRewardEarnedEnabled": false,
+                    "illustration": "illustration1"
+                },
+                "2": {
+                    "ctrVariant": 0,
+                    "enabled": true,
+                    "hapticFeedbackOnRewardEarnedEnabled": false,
+                    "illustration": "illustration2"
+                },
+                "3": {
+                    "ctrVariant": 0,
+                    "enabled": true,
+                    "hapticFeedbackOnRewardEarnedEnabled": false,
+                    "illustration": "illustration3"
+                },
+                "4": {
+                    "ctrVariant": 2,
+                    "enabled": true,
+                    "hapticFeedbackOnRewardEarnedEnabled": false
+                },
+                "5": {
+                    "ctrVariant": 3,
+                    "enabled": true,
+                    "hapticFeedbackOnRewardEarnedEnabled": false
+                },
+                "6": {
+                    "ctrVariant": 1,
+                    "enabled": true,
+                    "hapticFeedbackOnRewardEarnedEnabled": false
+                },
+                "7": {
+                    "ctrVariant": 0,
+                    "enabled": true,
+                    "hapticFeedbackOnRewardEarnedEnabled": true
+                }
+            }
+        }
+    ],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -23,5 +206,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-07T22:51:35.130887+00:00"
+    "timestamp": "2026-12-07T23:02:29.695506+00:00"
 }
