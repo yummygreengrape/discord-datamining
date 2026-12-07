@@ -1,5 +1,5 @@
 {
-    "build_hash": "5635567c8291f49fb5379247bde568ede08f2531",
+    "build_hash": "3995c6a9d18165ab73ecb7d9cda687a406c2dbd3",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -9,11 +9,24 @@
     "modified_experiments": [],
     "new_api_endpoints": [],
     "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiments": [
+        {
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-11-gifting-post-purchase-modal",
+            "kind": "user",
+            "timestamp": "2026-12-07T16:47:28Z",
+            "treatments": [
+                "Variant 1"
+            ]
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "PRnhjj": "Author Type"
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +36,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-07T16:30:13.101804+00:00"
+    "timestamp": "2026-12-07T16:51:51.422630+00:00"
 }
