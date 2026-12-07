@@ -1,5 +1,5 @@
 {
-    "build_hash": "5f5a56a1f0a6c8851bd30d554997229e7edfa893",
+    "build_hash": "0ed50eea60542ea97e0df7c4afc892ebc907d7cf",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -9,7 +9,19 @@
     "modified_experiments": [],
     "new_api_endpoints": [],
     "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiments": [
+        {
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-11-redeemed-discount-from-api",
+            "kind": "user",
+            "timestamp": "2026-12-07T17:51:49Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ]
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
@@ -23,5 +35,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-07T17:46:37.064173+00:00"
+    "timestamp": "2026-12-07T17:57:29.802680+00:00"
 }
