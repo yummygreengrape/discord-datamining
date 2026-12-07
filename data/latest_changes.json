@@ -1,5 +1,5 @@
 {
-    "build_hash": "8ad6a3da7acced8908f1b031b389ee6a03bebc89",
+    "build_hash": "faa7df8e5fd02d441024197647ae572d83cdb6c7",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,7 +13,9 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "STATUS_PUSH_DISABLED": "reactions"
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +25,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-07T18:08:26.610565+00:00"
+    "timestamp": "2026-12-07T18:19:21.327790+00:00"
 }
