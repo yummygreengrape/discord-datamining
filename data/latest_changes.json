@@ -1,5 +1,5 @@
 {
-    "build_hash": "7d7206dc994da73f31c9af1b2b3b494281661f7a",
+    "build_hash": "2c41148000214245c43d843663177f4bc91f792a",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,10 +13,17 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "eVN92/": "Ping"
+            "added": {},
+            "deleted": {
+                "6FmRyw": "Server",
+                "9b3KdT": "People from {server} who collaborate on this app will lose access to it.",
+                "DV2hcV": "Separate Test App",
+                "IT21e4": "Some settings are set for each server. They show up once your app is in one.",
+                "NVQu+I": "These settings have their own value in each server.",
+                "kCC2X2": "#{channel} in {server}",
+                "oQ3WRg": "You can’t remove its bot from {server}, so the bot stays there until the app is next published.",
+                "yjWIzb": "Try changes in a separate app before they go live. Without one, every change goes live right away."
             },
-            "deleted": {},
             "modified": {}
         },
         "ko": {
@@ -25,5 +32,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-07T19:24:52.076189+00:00"
+    "timestamp": "2026-12-07T19:35:48.998740+00:00"
 }
