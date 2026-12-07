@@ -1,191 +1,8 @@
 {
-    "build_hash": "e6e797b2b21780034acb0176cc48ddde5a2ab285",
+    "build_hash": "37716c0bbf48eb254e8318ac1a3ed0f0cd734393",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [
-        {
-            "analysis": {
-                "config_notes": [
-                    {
-                        "key": "enabled",
-                        "note": "켜지면 Bounty 응답을 버리지 않고 Quest bar 상태로 전달합니다."
-                    },
-                    {
-                        "key": "illustration / ctrVariant / hapticFeedbackOnRewardEarnedEnabled",
-                        "note": "원시 비교안에는 있지만 현재 실제 소비 위치는 확인되지 않았습니다."
-                    }
-                ],
-                "detailed_summary": "기본 상태에서는 Quest 제안 응답이 Bounty 형식이면 해당 카드를 버리고 기존 Quest만 처리합니다. 비교안에서는 Bounty 응답을 변환해 모바일 Quest bar 상태에 전달합니다. 현재 Canary의 제안 처리 경로가 정확한 실험의 켜짐 값을 직접 읽는 소비를 다시 확인했습니다. 원시 행에는 세 가지 그림, 세 가지 클릭 유도 방식, 보상 획득 시 진동 비교안도 있지만 현재 확인된 소비는 켜짐 값뿐이므로 그 시각·진동 차이가 실제 화면에 적용된다고 단정하지 않았습니다.",
-                "evidence": [
-                    "QuestActionCreators reads enabled from the exact experiment while processing /quests/decision.",
-                    "The default path drops BOUNTY creatives, while the enabled path converts and dispatches them.",
-                    "No current consumer was found for illustration, ctrVariant, or hapticFeedbackOnRewardEarnedEnabled."
-                ],
-                "evidence_level": "current_canary_action_consumer",
-                "focus_area": "모바일 Quest bar의 Bounty",
-                "generated_at": "2026-09-19T04:05:42Z",
-                "importance": "medium",
-                "summary": "모바일 Quest bar가 서버에서 받은 Bounty 카드를 표시할 수 있게 하는 실험입니다.",
-                "why_it_matters": "Quest bar에 표시될 수 있는 보상형 제안의 종류가 늘어납니다. 다만 그림·클릭 유도·진동 비교의 실제 사용자 차이는 추가 소비 근거가 필요합니다."
-            },
-            "analysis_en": {
-                "config_notes": [
-                    {
-                        "key": "enabled",
-                        "note": "Keeps a Bounty response and dispatches it into Quest-bar state."
-                    },
-                    {
-                        "key": "illustration / ctrVariant / hapticFeedbackOnRewardEarnedEnabled",
-                        "note": "Present in raw comparisons, but no current behavior-linked consumer was confirmed."
-                    }
-                ],
-                "detailed_summary": "In the default state, a Bounty creative returned by the Quest decision request is discarded while ordinary Quests continue through the existing path. The comparisons convert the Bounty payload and dispatch it into mobile Quest-bar state. Current Canary again confirms that the decision handler directly reads the exact experiment's enabled value. The raw row also lists three illustrations, three CTA variants, and reward-earned haptics, but no current consumer was found for those fields, so their visible behavior is not established.",
-                "evidence": [
-                    "QuestActionCreators reads enabled from the exact experiment while processing /quests/decision.",
-                    "The default path drops BOUNTY creatives, while the enabled path converts and dispatches them.",
-                    "No current consumer was found for illustration, ctrVariant, or hapticFeedbackOnRewardEarnedEnabled."
-                ],
-                "evidence_level": "current_canary_action_consumer",
-                "focus_area": "Bounties in the mobile Quest bar",
-                "generated_at": "2026-09-19T04:05:42Z",
-                "importance": "medium",
-                "summary": "Allows the mobile Quest bar to display a Bounty returned by the Quest decision request.",
-                "why_it_matters": "The Quest bar can carry a broader set of rewarded offers. The actual illustration, CTA, and haptic differences still need direct consumer evidence."
-            },
-            "config_keys": [
-                "ctrVariant",
-                "enabled",
-                "hapticFeedbackOnRewardEarnedEnabled",
-                "illustration"
-            ],
-            "default_config": {
-                "ctrVariant": 0,
-                "enabled": false,
-                "hapticFeedbackOnRewardEarnedEnabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-08-bounties-mobile-quest-bar",
-            "kind": "user",
-            "status": "deleted",
-            "treatments": [
-                "Variant 1",
-                "Variant 2",
-                "Variant 3",
-                "Variant 4",
-                "Variant 5",
-                "Variant 6",
-                "Variant 7"
-            ],
-            "variations": {
-                "1": {
-                    "ctrVariant": 0,
-                    "enabled": true,
-                    "hapticFeedbackOnRewardEarnedEnabled": false,
-                    "illustration": "illustration1"
-                },
-                "2": {
-                    "ctrVariant": 0,
-                    "enabled": true,
-                    "hapticFeedbackOnRewardEarnedEnabled": false,
-                    "illustration": "illustration2"
-                },
-                "3": {
-                    "ctrVariant": 0,
-                    "enabled": true,
-                    "hapticFeedbackOnRewardEarnedEnabled": false,
-                    "illustration": "illustration3"
-                },
-                "4": {
-                    "ctrVariant": 2,
-                    "enabled": true,
-                    "hapticFeedbackOnRewardEarnedEnabled": false
-                },
-                "5": {
-                    "ctrVariant": 3,
-                    "enabled": true,
-                    "hapticFeedbackOnRewardEarnedEnabled": false
-                },
-                "6": {
-                    "ctrVariant": 1,
-                    "enabled": true,
-                    "hapticFeedbackOnRewardEarnedEnabled": false
-                },
-                "7": {
-                    "ctrVariant": 0,
-                    "enabled": true,
-                    "hapticFeedbackOnRewardEarnedEnabled": true
-                }
-            }
-        }
-    ],
-    "deleted_experiments": [
-        {
-            "config_keys": [
-                "ctrVariant",
-                "enabled",
-                "hapticFeedbackOnRewardEarnedEnabled",
-                "illustration"
-            ],
-            "default_config": {
-                "ctrVariant": 0,
-                "enabled": false,
-                "hapticFeedbackOnRewardEarnedEnabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-08-bounties-mobile-quest-bar",
-            "kind": "user",
-            "treatments": [
-                "Variant 1",
-                "Variant 2",
-                "Variant 3",
-                "Variant 4",
-                "Variant 5",
-                "Variant 6",
-                "Variant 7"
-            ],
-            "variations": {
-                "1": {
-                    "ctrVariant": 0,
-                    "enabled": true,
-                    "hapticFeedbackOnRewardEarnedEnabled": false,
-                    "illustration": "illustration1"
-                },
-                "2": {
-                    "ctrVariant": 0,
-                    "enabled": true,
-                    "hapticFeedbackOnRewardEarnedEnabled": false,
-                    "illustration": "illustration2"
-                },
-                "3": {
-                    "ctrVariant": 0,
-                    "enabled": true,
-                    "hapticFeedbackOnRewardEarnedEnabled": false,
-                    "illustration": "illustration3"
-                },
-                "4": {
-                    "ctrVariant": 2,
-                    "enabled": true,
-                    "hapticFeedbackOnRewardEarnedEnabled": false
-                },
-                "5": {
-                    "ctrVariant": 3,
-                    "enabled": true,
-                    "hapticFeedbackOnRewardEarnedEnabled": false
-                },
-                "6": {
-                    "ctrVariant": 1,
-                    "enabled": true,
-                    "hapticFeedbackOnRewardEarnedEnabled": false
-                },
-                "7": {
-                    "ctrVariant": 0,
-                    "enabled": true,
-                    "hapticFeedbackOnRewardEarnedEnabled": true
-                }
-            }
-        }
-    ],
+    "deleted_experiment_details": [],
+    "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -201,10 +18,117 @@
             "modified": {}
         },
         "ko": {
-            "added": {},
+            "added": {
+                "0VKIPf": "녹색",
+                "3+9YiW": "파란색",
+                "6kD6N8": "{name} 삭제하기",
+                "AJuiEs": "청록색",
+                "H7meyD": "분홍색",
+                "Mc6zVt": "신규",
+                "NxSRI/": "보라색",
+                "PRnhjj": "작성자 유형",
+                "ejPoi6": "빨간색",
+                "iQRq17": "검은색",
+                "igtWMD": "노란색",
+                "o68s/w": "주황색",
+                "prSmEH": "결과 없음"
+            },
             "deleted": {},
-            "modified": {}
+            "modified": {
+                "LC5GUk": {
+                    "new_value": "꽝, 똑똑, 윽 등 반응할 때 사용할 수 있는 새로운 사운드를 만나보세요. Nitro 구독 시에만 가능해요.",
+                    "old_value": "Bonk, Knock, Oof 등 반응할 때 사용할 수 있는 새로운 사운드를 만나보세요. Nitro 구독 시에만 가능해요."
+                },
+                "vql1fM": {
+                    "new_value": "스트리밍 그리기를 사용하려면 원격 컨트롤러 조종을 취소하세요",
+                    "old_value": "스트리밍 그리기를 사용하려면 컨트롤러에서 손을 떼세요"
+                }
+            }
         }
     },
-    "timestamp": "2026-12-07T23:02:29.695506+00:00"
+    "string_context": {
+        "ko": {
+            "LC5GUk": {
+                "analysis": {
+                    "confidence": "high",
+                    "detailed_summary": "예시로 든 소리 이름은 영어 그대로 두었고, 이용 조건을 ‘Nitro 구독 시에만’으로 분명히 밝혀요. 무료 사용자는 소개만 보고 쓸 수 없는 혜택이라는 점이 핵심이에요.",
+                    "generated_at": "2026-12-04T00:06:36Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Nitro 사운드",
+                        "사운드보드",
+                        "Bonk",
+                        "Oof",
+                        "Nitro 전용",
+                        "미리 듣기"
+                    ],
+                    "search_intent": "Bonk, Oof 같은 Discord 반응 소리를 무료로 쓸 수 있는지 확인하려는 검색이에요.",
+                    "source_context": "12월 2일에 Nitro 사운드 소개 문구가 다시 추가되고 같은 시각에 2026-11-nitro-default-sounds 실험이 새로 잡혔어요. Bonk, Oof, Meow 같은 소리 이름과 미리 듣기, Nitro 전용 표시도 함께 들어왔고 한국어 번역은 12월 2~3일에 올라왔어요.",
+                    "summary": "Bonk, Knock, Oof 같은 새 반응 사운드를 Nitro 구독 시에만 쓸 수 있다는 한국어 소개예요.",
+                    "what_it_means": "소개된 새 반응 소리는 Nitro 구독자 전용이라는 뜻이에요.",
+                    "when_it_appears": "Nitro 사운드 홍보 화면의 본문 설명으로 보일 가능성이 커요."
+                },
+                "analysis_en": {
+                    "confidence": "high",
+                    "detailed_summary": "The sound names stay in English, and the condition is stated plainly as Nitro-only. The key point is that free users can see the promo but not use the sounds.",
+                    "generated_at": "2026-12-04T00:06:36Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Nitro Sounds",
+                        "Soundboard",
+                        "Bonk",
+                        "Oof",
+                        "Nitro Exclusive",
+                        "Preview Nitro Sounds"
+                    ],
+                    "search_intent": "You may be checking whether reaction sounds like Bonk or Oof are free to use.",
+                    "source_context": "The Nitro Sounds promotion was re-added on December 2 at the same time as a new 2026-11-nitro-default-sounds experiment. Sound names such as Bonk, Oof and Meow, a preview label and a Nitro Exclusive tag came with it, and Korean translations followed on December 2-3.",
+                    "summary": "Korean copy introducing new reaction sounds like Bonk, Knock and Oof, available only with Nitro.",
+                    "what_it_means": "The new reaction sounds are for Nitro subscribers only.",
+                    "when_it_appears": "Most likely the body text of the Nitro sounds promotion."
+                }
+            },
+            "vql1fM": {
+                "analysis": {
+                    "confidence": "high",
+                    "detailed_summary": "게임패드 입력과 그리기를 동시에 쓰지 못하는 상황으로 읽혀요. 기기 문제라고 단정할 만한 설명은 없고, 문구는 손을 떼는 동작만 요청해요.",
+                    "generated_at": "2026-12-01T00:10:20Z",
+                    "intent_type": "voice_video_or_device_issue",
+                    "related_terms": [
+                        "스트림 그리기",
+                        "스탬프",
+                        "연필",
+                        "그리기 활성화",
+                        "컨트롤러"
+                    ],
+                    "search_intent": "컨트롤러를 쓰는 중에 스트림 그리기가 안 되는 이유를 확인하려는 검색이에요.",
+                    "source_context": "같은 시점에 스트림 그리기 켜기·끄기, 도구, 연결 오류 문구가 함께 추가됐고 11월 19일과 23일에 stream-drawing 실험 두 개가 추가됐어요.",
+                    "summary": "그리기를 하려면 컨트롤러 조작을 멈추라고 안내해요.",
+                    "what_it_means": "그리기 도구를 쓰기 전에 컨트롤러 입력을 풀어야 한다는 뜻이에요.",
+                    "what_to_do": "컨트롤러에서 손을 뗀 뒤 그리기를 사용해 보세요.",
+                    "when_it_appears": "컨트롤러 입력이 감지되는 상태에서 그리기를 시작하려 할 때 보일 가능성이 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "high",
+                    "detailed_summary": "It suggests gamepad input and drawing cannot be used at once. The copy asks only for releasing the controller and names no hardware fault.",
+                    "generated_at": "2026-12-01T00:10:20Z",
+                    "intent_type": "voice_video_or_device_issue",
+                    "related_terms": [
+                        "stream drawing",
+                        "stamp",
+                        "pencil",
+                        "enable drawing",
+                        "controller"
+                    ],
+                    "search_intent": "You may be checking why drawing is unavailable while holding a controller.",
+                    "source_context": "Stream drawing enable and disable, tool and connection-error strings appeared together, and two stream-drawing experiments were added on November 19 and 23.",
+                    "summary": "This asks you to let go of the controller before using stream drawing.",
+                    "what_it_means": "Controller input has to stop before the drawing tools can be used.",
+                    "what_to_do": "Release the controller, then use stream drawing.",
+                    "when_it_appears": "It may appear when drawing is started while controller input is active."
+                }
+            }
+        }
+    },
+    "timestamp": "2026-12-07T23:13:30.212514+00:00"
 }
