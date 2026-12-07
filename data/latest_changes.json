@@ -1,8 +1,101 @@
 {
-    "build_hash": "faa7df8e5fd02d441024197647ae572d83cdb6c7",
+    "build_hash": "2f3737661ed697072d36f3d8b8c8b7b39c76e9fa",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [],
-    "deleted_experiments": [],
+    "deleted_experiment_details": [
+        {
+            "analysis": {
+                "detailed_summary": "기본 상태에서는 조작 영역을 확대하는 화면 설정과 통화 패널의 추가 변경이 모두 꺼져 있어요. 첫 비교안은 화면에 조작 영역 확대용 설정을 적용하고, 계정 옆 버튼의 별도 포커스 테두리 위치 보정을 제거해요. 두 번째 비교안은 여기에 통화 연결 상태를 채널 이름과 함께 표시하는 변경을 더해요. 현재 코드는 두 값을 각각 읽어 화면 루트, 계정 옆 버튼, 음성 연결 상태 표시에 전달해요. 정확한 픽셀 크기와 실제 마우스·키보드 사용감은 스타일 전체와 렌더 결과를 확인해야 알 수 있어요.",
+                "evidence": [
+                    "Module 657043 exports BX(enabled) and KN(rtcLargerTarget); module 597619 uses BX for enlarge-target-size, SideButton uses BX for focusProps, ConnectionStatus and module 999751 use KN for placement of the status label."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-10-07T00:42:42.579535+00:00",
+                "importance": "medium",
+                "summary": "Discord의 버튼과 음성 연결 표시를 누르는 영역을 조정하는 실험이에요. 별도의 비교안은 통화 패널의 연결 상태 표시 위치도 바꿔요.",
+                "why_it_matters": "작은 버튼을 선택하거나 통화 상태를 찾는 일을 쉽게 만들려는 변경으로 보여요. 화면 연결은 확인했지만 실제 접근성 개선 정도는 측정하지 않았어요."
+            },
+            "analysis_en": {
+                "detailed_summary": "The default disables both the target-enlargement setting and the additional call-panel change. The first enabled variant applies the target-enlargement class to the app root and removes a separate focus-ring offset on the account side button. The second also places the connection-status label alongside the channel name. Current consumers read the two settings separately in the app root, account side button, and voice-connection displays. Exact pixel sizes and mouse or keyboard usability require the complete styles and rendered interface.",
+                "evidence": [
+                    "Module 657043 exports BX(enabled) and KN(rtcLargerTarget); module 597619 uses BX for enlarge-target-size, SideButton uses BX for focusProps, ConnectionStatus and module 999751 use KN for placement of the status label."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-10-07T00:42:42.579535+00:00",
+                "importance": "medium",
+                "summary": "Adjusts interaction targets and voice-connection status controls in Discord. An additional variant also changes where the call panel shows connection status.",
+                "why_it_matters": "The change appears intended to make small controls easier to select and call status easier to find. The consumer links are confirmed, but the accessibility improvement was not measured."
+            },
+            "config_keys": [
+                "enabled",
+                "rtcLargerTarget"
+            ],
+            "default_config": {
+                "enabled": false,
+                "rtcLargerTarget": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-09-a11y-chassis-target-size",
+            "kind": "user",
+            "status": "deleted",
+            "timestamp": "2026-12-07T18:26:41Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false,
+                    "rtcLargerTarget": false
+                },
+                "1": {
+                    "enabled": true,
+                    "rtcLargerTarget": false
+                },
+                "2": {
+                    "enabled": true,
+                    "rtcLargerTarget": true
+                }
+            }
+        }
+    ],
+    "deleted_experiments": [
+        {
+            "config_keys": [
+                "enabled",
+                "rtcLargerTarget"
+            ],
+            "default_config": {
+                "enabled": false,
+                "rtcLargerTarget": false
+            },
+            "experiment_source": "reference_comment",
+            "experiment_type": "apex",
+            "id": "2026-09-a11y-chassis-target-size",
+            "kind": "user",
+            "timestamp": "2026-12-07T18:26:41Z",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false,
+                    "rtcLargerTarget": false
+                },
+                "1": {
+                    "enabled": true,
+                    "rtcLargerTarget": false
+                },
+                "2": {
+                    "enabled": true,
+                    "rtcLargerTarget": true
+                }
+            }
+        }
+    ],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -13,9 +106,7 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "STATUS_PUSH_DISABLED": "reactions"
-            },
+            "added": {},
             "deleted": {},
             "modified": {}
         },
@@ -25,5 +116,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-07T18:19:21.327790+00:00"
+    "timestamp": "2026-12-07T18:30:19.676402+00:00"
 }
