@@ -1,5 +1,5 @@
 {
-    "build_hash": "b9c3b788d6e58f04076ca0db7c7a977e4fbd1215",
+    "build_hash": "2e9af1b402547fb1748fa792c2744a7299d41840",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,7 +13,9 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "VRczbQ": "{count, plural, =0 {No mention suggestions} one {# mention suggestion available} other {# mention suggestions available}}"
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +25,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-07T18:41:14.580845+00:00"
+    "timestamp": "2026-12-07T18:52:09.137608+00:00"
 }
