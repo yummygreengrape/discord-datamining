@@ -1,166 +1,15 @@
 {
-    "build_hash": "8745efb9d0adc71ce52c2c8cdf350010d302d59e",
+    "build_hash": "cbe0fc5ec1572ff4ad217623d6adb6e5a8fb01e7",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
-    "modified_experiment_details": [
-        {
-            "analysis": {
-                "config_notes": [
-                    {
-                        "key": "forcedClient",
-                        "note": "'phoenix'면 새 데스크톱 앱, 'legacy'면 기존 앱으로 실행하도록 정해요. 기본값은 지정 없음이에요."
-                    }
-                ],
-                "detailed_summary": "기본 상태에서는 실행할 앱을 이 실험으로 정하지 않아요. 1번 비교안은 새 데스크톱 앱으로, 2번 비교안은 기존 앱으로 실행되도록 시작 프로그램의 선택을 바꿔요. 이 설정은 새 앱이 실제로 설치돼 있을 때만 적용돼요. 1번 비교안에서는 업데이트 후 다시 시작할 때 기존 앱을 재설치하는 대신 새 앱으로 바로 전환하는 요청을 먼저 보내요. 같은 시점에 '새 데스크톱 앱 사용', 'Discord가 닫혔다가 새 데스크톱 앱으로 다시 열립니다. 로그인 상태는 유지돼요' 같은 문구가 추가됐는데, 이 문구는 별도의 전환 진입점 실험과 함께 쓰이는 것으로 보여요.",
-                "evidence": [
-                    "web.dd14d716ad621991.js:11194020 defines the experiment; when the new desktop app is installed, the auto-update manager selects which app the launcher starts, and on restart-to-update can switch straight into the new app",
-                    "Variant values are 'phoenix' (new app) and 'legacy' (existing app)"
-                ],
-                "evidence_level": "current_canary_consumer",
-                "generated_at": "2026-12-05T00:41:41+00:00",
-                "importance": "high",
-                "summary": "새 데스크톱 앱이 설치된 컴퓨터에서 Discord를 열 때 새 앱과 기존 앱 중 무엇으로 실행할지 정하는 실험이에요.",
-                "why_it_matters": "새 데스크톱 앱으로의 전환을 일부 사용자에게만 강제로 적용하거나, 반대로 기존 앱으로 되돌리는 수단으로 보여요. 전환되면 같은 계정으로 계속 쓰지만 앱 겉모습과 동작이 달라질 수 있어요."
-            },
-            "analysis_en": {
-                "config_notes": [
-                    {
-                        "key": "forcedClient",
-                        "note": "'phoenix' launches the new desktop app, 'legacy' the existing app. The default sets neither."
-                    }
-                ],
-                "detailed_summary": "By default this experiment does not choose which app runs. Variant 1 sets the launcher to start the new desktop app, and variant 2 sets it to the existing app. The setting only applies when the new app is actually installed. In variant 1, restarting after an update first asks to switch straight into the new app instead of reinstalling the existing one. Strings such as 'Use the new desktop app' and 'Discord will close and reopen as the new desktop app. You will stay signed in.' were added at the same time and appear to belong to a separate switch-entry experiment.",
-                "evidence": [
-                    "web.dd14d716ad621991.js:11194020 defines the experiment; when the new desktop app is installed, the auto-update manager selects which app the launcher starts, and on restart-to-update can switch straight into the new app",
-                    "Variant values are 'phoenix' (new app) and 'legacy' (existing app)"
-                ],
-                "evidence_level": "current_canary_consumer",
-                "generated_at": "2026-12-05T00:41:41+00:00",
-                "importance": "high",
-                "summary": "Decides whether Discord opens as the new desktop app or the existing app on computers where the new app is installed.",
-                "why_it_matters": "It looks like a way to force the move to the new desktop app for some people, or to send them back to the existing app. After switching you keep the same account, but the app may look and behave differently."
-            },
-            "config_keys": [
-                "forcedClient"
-            ],
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-11-phoenix-rollout",
-            "kind": "user",
-            "old_config_keys": [
-                "forcedClient"
-            ],
-            "old_experiment_type": "apex",
-            "old_kind": "user",
-            "old_treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2"
-            ],
-            "old_variations": {
-                "1": {
-                    "forcedClient": "r.N.PHOENIX"
-                },
-                "2": {
-                    "forcedClient": "r.N.LEGACY"
-                }
-            },
-            "status": "modified",
-            "treatments": [],
-            "variations": {
-                "1": {
-                    "forcedClient": "r.N.PHOENIX"
-                },
-                "2": {
-                    "forcedClient": "r.N.LEGACY"
-                }
-            }
-        }
-    ],
-    "modified_experiments": [
-        {
-            "config_keys": [
-                "forcedClient"
-            ],
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-11-phoenix-rollout",
-            "kind": "user",
-            "old_config_keys": [
-                "forcedClient"
-            ],
-            "old_experiment_type": "apex",
-            "old_kind": "user",
-            "old_treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2"
-            ],
-            "old_variations": {
-                "1": {
-                    "forcedClient": "r.N.PHOENIX"
-                },
-                "2": {
-                    "forcedClient": "r.N.LEGACY"
-                }
-            },
-            "status": "modified",
-            "treatments": [],
-            "variations": {
-                "1": {
-                    "forcedClient": "r.N.PHOENIX"
-                },
-                "2": {
-                    "forcedClient": "r.N.LEGACY"
-                }
-            }
-        }
-    ],
+    "modified_experiment_details": [],
+    "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "forcedClient"
-            ],
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-phoenix-rollout-desktop",
-            "kind": "user",
-            "status": "added",
-            "treatments": [],
-            "variations": {
-                "1": {
-                    "forcedClient": "r.N.PHOENIX"
-                },
-                "2": {
-                    "forcedClient": "r.N.LEGACY"
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "forcedClient"
-            ],
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-phoenix-rollout-desktop",
-            "kind": "user",
-            "treatments": [],
-            "variations": {
-                "1": {
-                    "forcedClient": "r.N.PHOENIX"
-                },
-                "2": {
-                    "forcedClient": "r.N.LEGACY"
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
@@ -174,5 +23,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-08T01:13:58.165854+00:00"
+    "timestamp": "2026-12-08T01:35:08.830308+00:00"
 }
