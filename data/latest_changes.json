@@ -1,183 +1,19 @@
 {
-    "build_hash": "ded1540b4c75d727394618e31a8f47f9c27129c6",
+    "build_hash": "82b6b216e099bf1b74efa371cf9c0a5a8dcdd463",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
-    "modified_experiment_details": [
-        {
-            "analysis": {
-                "config_notes": [
-                    {
-                        "key": "placement",
-                        "note": "'off'가 기본이에요. action_bar, picker_carousel, quick_access_takeover는 알림 위치를 나누는 값으로 보이지만, 현재는 꺼짐이 아니면 같은 방식으로 Nitro 소리를 보여 줘요."
-                    }
-                ],
-                "detailed_summary": "기본 상태에서는 Nitro 전용 소리가 사운드보드에 나오지 않아요. 비교안에서는 음성 채널 사운드보드 선택창에 Nitro 소리 묶음이 따로 생기고 검색에도 잡혀요. Nitro가 없는 사람에게도 잠긴 상태로 보일 수 있고, 누르면 Nitro 안내로 이어지는 구조예요. 같은 시점의 문자열에는 'Nitro 사운드', 'Bonk, Oof 외 새 소리로 반응하세요', 'Nitro 전용', 'Nitro 사운드 미리 듣기'와 Bonk·Oof·Hype·Meow·Wow·Ding Dong 같은 소리 이름이 추가돼 이 흐름을 뒷받침해요. 비교안은 알림 위치를 통화 하단 버튼 줄, 선택창 위 넘겨 보기 영역, 빠른 실행 영역 전체 노출로 나누지만, 현재 클라이언트는 '꺼짐인지 아닌지'만 읽어서 위치별 화면 차이는 확인되지 않았어요.",
-                "evidence": [
-                    "web.dd14d716ad621991.js:10454404 defines the experiment; the soundboard picker adds Nitro sounds as their own section and to search whenever placement is not 'off'",
-                    "Strings in the same window: 'Nitro Sounds', '{count} new Nitro Sounds', 'Bonk, Oof, and {count} more new sounds to react with', 'Nitro Exclusive', 'Preview Nitro Sounds'"
-                ],
-                "evidence_level": "current_canary_consumer_and_strings",
-                "generated_at": "2026-12-05T00:41:41+00:00",
-                "importance": "medium",
-                "summary": "사운드보드에 Nitro 전용 새 소리 묶음을 넣고, 이를 어디에서 알릴지 세 가지 위치를 비교하는 실험이에요.",
-                "why_it_matters": "기본 제공 사운드보드에 Nitro 전용 소리를 더해 Nitro 가입 이유를 늘리려는 시도로 보여요. 통화 중 소리를 자주 쓰는 사람에게 가장 먼저 체감될 변화예요."
-            },
-            "analysis_en": {
-                "config_notes": [
-                    {
-                        "key": "placement",
-                        "note": "Default is 'off'. action_bar, picker_carousel and quick_access_takeover appear to choose the promotion spot, but currently any value other than off shows the Nitro sounds the same way."
-                    }
-                ],
-                "detailed_summary": "By default Nitro-only sounds do not appear in the soundboard. In the variants, the voice-channel soundboard picker gains its own Nitro sounds section and those sounds show up in search. People without Nitro can see them locked, and selecting one leads to a Nitro prompt. Strings added at the same time include 'Nitro Sounds', 'Bonk, Oof, and more new sounds to react with', 'Nitro Exclusive', 'Preview Nitro Sounds' and sound names such as Bonk, Oof, Hype, Meow, Wow and Ding Dong. The variants split the promotion between the call action bar, a carousel in the picker and a quick-access takeover, but the current client only checks whether the setting is off, so per-placement screen differences are not confirmed.",
-                "evidence": [
-                    "web.dd14d716ad621991.js:10454404 defines the experiment; the soundboard picker adds Nitro sounds as their own section and to search whenever placement is not 'off'",
-                    "Strings in the same window: 'Nitro Sounds', '{count} new Nitro Sounds', 'Bonk, Oof, and {count} more new sounds to react with', 'Nitro Exclusive', 'Preview Nitro Sounds'"
-                ],
-                "evidence_level": "current_canary_consumer_and_strings",
-                "generated_at": "2026-12-05T00:41:41+00:00",
-                "importance": "medium",
-                "summary": "Adds a set of Nitro-only sounds to the soundboard and compares three places to promote them.",
-                "why_it_matters": "It looks like an attempt to give people another reason to get Nitro by adding exclusive sounds to the soundboard. People who use sounds a lot in calls would notice it first."
-            },
-            "config_keys": [
-                "placement"
-            ],
-            "default_config": {
-                "placement": "r.OFF"
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-11-nitro-default-sounds",
-            "kind": "user",
-            "old_config_keys": [
-                "placement"
-            ],
-            "old_default_config": {
-                "placement": "off"
-            },
-            "old_experiment_type": "apex",
-            "old_kind": "user",
-            "old_treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2",
-                "Variant 3"
-            ],
-            "old_variations": {
-                "0": {
-                    "placement": "off"
-                },
-                "1": {
-                    "placement": "action_bar"
-                },
-                "2": {
-                    "placement": "picker_carousel"
-                },
-                "3": {
-                    "placement": "quick_access_takeover"
-                }
-            },
-            "status": "modified",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2",
-                "Variant 3"
-            ],
-            "variations": {
-                "0": {
-                    "placement": "r.OFF"
-                },
-                "1": {
-                    "placement": "r.ACTION_BAR"
-                },
-                "2": {
-                    "placement": "r.PICKER_CAROUSEL"
-                },
-                "3": {
-                    "placement": "r.QUICK_ACCESS_TAKEOVER"
-                }
-            }
-        }
-    ],
-    "modified_experiments": [
-        {
-            "config_keys": [
-                "placement"
-            ],
-            "default_config": {
-                "placement": "r.OFF"
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-11-nitro-default-sounds",
-            "kind": "user",
-            "old_config_keys": [
-                "placement"
-            ],
-            "old_default_config": {
-                "placement": "off"
-            },
-            "old_experiment_type": "apex",
-            "old_kind": "user",
-            "old_treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2",
-                "Variant 3"
-            ],
-            "old_variations": {
-                "0": {
-                    "placement": "off"
-                },
-                "1": {
-                    "placement": "action_bar"
-                },
-                "2": {
-                    "placement": "picker_carousel"
-                },
-                "3": {
-                    "placement": "quick_access_takeover"
-                }
-            },
-            "status": "modified",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2",
-                "Variant 3"
-            ],
-            "variations": {
-                "0": {
-                    "placement": "r.OFF"
-                },
-                "1": {
-                    "placement": "r.ACTION_BAR"
-                },
-                "2": {
-                    "placement": "r.PICKER_CAROUSEL"
-                },
-                "3": {
-                    "placement": "r.QUICK_ACCESS_TAKEOVER"
-                }
-            }
-        }
-    ],
+    "modified_experiment_details": [],
+    "modified_experiments": [],
     "new_api_endpoints": [],
     "new_experiment_details": [],
     "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "ACTION_BAR": "action_bar",
-                "PICKER_CAROUSEL": "picker_carousel",
-                "QUICK_ACCESS_TAKEOVER": "quick_access_takeover"
-            },
+            "added": {},
             "deleted": {},
             "modified": {}
         },
@@ -187,5 +23,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-08T00:30:06.990633+00:00"
+    "timestamp": "2026-12-08T00:41:07.319224+00:00"
 }
