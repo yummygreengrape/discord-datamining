@@ -1,131 +1,19 @@
 {
-    "build_hash": "3cba0f4081e39d32f95ee2874013468dc6d4a840",
+    "build_hash": "5d139712af0ce8e5b209711c49daec4397a8df37",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
-    "modified_experiment_details": [
-        {
-            "config_keys": [
-                "enabled",
-                "remoteControls"
-            ],
-            "default_config": {
-                "enabled": false,
-                "remoteControls": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-11-remote-voice-controls",
-            "kind": "user",
-            "old_config_keys": [
-                "enabled"
-            ],
-            "old_default_config": {
-                "enabled": false
-            },
-            "old_experiment_type": "apex",
-            "old_kind": "user",
-            "old_treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "old_variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            },
-            "status": "modified",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false,
-                    "remoteControls": false
-                },
-                "1": {
-                    "enabled": true,
-                    "remoteControls": false
-                },
-                "2": {
-                    "enabled": true,
-                    "remoteControls": true
-                }
-            }
-        }
-    ],
-    "modified_experiments": [
-        {
-            "config_keys": [
-                "enabled",
-                "remoteControls"
-            ],
-            "default_config": {
-                "enabled": false,
-                "remoteControls": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-11-remote-voice-controls",
-            "kind": "user",
-            "old_config_keys": [
-                "enabled"
-            ],
-            "old_default_config": {
-                "enabled": false
-            },
-            "old_experiment_type": "apex",
-            "old_kind": "user",
-            "old_treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "old_variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            },
-            "status": "modified",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false,
-                    "remoteControls": false
-                },
-                "1": {
-                    "enabled": true,
-                    "remoteControls": false
-                },
-                "2": {
-                    "enabled": true,
-                    "remoteControls": true
-                }
-            }
-        }
-    ],
+    "modified_experiment_details": [],
+    "modified_experiments": [],
     "new_api_endpoints": [],
     "new_experiment_details": [],
     "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "KFXuiR": "For your call on {deviceName}"
-            },
+            "added": {},
             "deleted": {},
             "modified": {}
         },
@@ -135,5 +23,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-09T21:25:10.823929+00:00"
+    "timestamp": "2026-12-09T21:36:05.753398+00:00"
 }
