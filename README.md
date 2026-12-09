@@ -8,8 +8,9 @@ Browse the data at **[dicoarki.com/datamining](https://dicoarki.com/datamining)*
 
 > **This repository is published output, not source code.**
 > Every data commit here is written by the runner, not by hand. The only files a human edits are
-> `README.md` and the two documents in `docs/`. The runner itself — its parsers, scanners, allowlists
-> and tests — lives in a separate private repository and is never published here.
+> `README.md`, `.gitignore`, the two documents in `docs/` and the licence text in `LICENSE`. The
+> runner itself — its parsers, scanners, allowlists and tests — lives in a separate private
+> repository and is never published here.
 
 ## What is in here right now
 
@@ -71,7 +72,7 @@ Records are history entries, not current-state rows: a key that changed twice ap
 - **The pre-publish scan is the privacy boundary, not this repository.** Deleting a file from a
   public repository does not erase it from Git history, so anything that must never be public has to
   be stopped before a commit exists.
-- **The public file set is fixed at exactly eleven paths, enforced by a pre-push hook.** Each
+- **The public file set is fixed at exactly twelve paths, enforced by a pre-push hook.** Each
   commit's tree must match that set exactly — additions *and* deletions fail the push. Runner code,
   scanners, allowlists, tests, CI workflows and internal reports cannot land here by accident.
 - **The published JSON is a cross-repository contract.** The bot and the website read these files
@@ -107,11 +108,12 @@ Canary 클라이언트 chunk를 추출해 이전 상태와 비교하고, 실험(
 엔드포인트의 변경을 JSON 7개로 발행해요. 데이터를 편하게 보려면
 [dicoarki.com/datamining](https://dicoarki.com/datamining)을 이용해 주세요.
 
-- **이 저장소의 데이터 커밋은 전부 러너가 만듭니다.** 사람이 직접 편집하는 파일은 `README.md`와 `docs/`
-  문서 두 개뿐이고, 러너 코드·검사기·테스트는 별도의 비공개 저장소에 있어요.
+- **이 저장소의 데이터 커밋은 전부 러너가 만듭니다.** 사람이 직접 편집하는 파일은 `README.md`,
+  `.gitignore`, `docs/` 문서 두 개, 라이선스 전문 `LICENSE`뿐이고, 러너 코드·검사기·테스트는
+  별도의 비공개 저장소에 있어요.
 - **발행 전 보안 검사가 프라이버시 경계입니다.** 공개 Git 이력은 파일을 지워도 남기 때문에, 공개되면
   안 되는 것은 커밋이 생기기 전에 막아요. 검사에 실패한 산출물은 발행하지 않고 비공개로 격리해요.
-- **공개 파일 집합은 11개로 고정돼 있고 pre-push 훅이 강제합니다.** 파일을 추가해도 삭제해도 push가
+- **공개 파일 집합은 12개로 고정돼 있고 pre-push 훅이 강제합니다.** 파일을 추가해도 삭제해도 push가
   막혀요.
 - **발행되는 JSON은 저장소 경계를 넘는 공개 인터페이스입니다.** 봇과 웹이 직접 읽으므로 새 필드는
   optional로만 추가하고, 기존 필드의 의미는 바꾸지 않아요.
@@ -139,7 +141,7 @@ Everything here exists for studying and analyzing data structures.
 arrangement of the records, the diff history and any annotation the runner adds — is offered under
 [Creative Commons Attribution-ShareAlike 4.0 International][cc-by-sa] (CC BY-SA 4.0). Credit the
 source with a link to the licence, state whether you changed anything, and share any derivative
-under the same licence.
+under the same licence. The full licence text is in [`LICENSE`](LICENSE).
 
 **What it does not license.** The underlying material is not this project's to relicense:
 
@@ -156,7 +158,7 @@ Please do not repost this work elsewhere as your own discovery.
 **이 저장소가 제공하는 라이선스.** 여기에 발행된 편집물 — 스키마, 레코드의 선택과 배열, 변경 이력,
 러너가 덧붙인 해석 — 은 [크리에이티브 커먼즈 저작자표시-동일조건변경허락 4.0 국제][cc-by-sa]
 (CC BY-SA 4.0)에 따라 이용할 수 있습니다. 출처와 라이선스 링크를 표시하고, 변경한 경우 그 사실을
-밝히며, 2차적 저작물은 동일한 라이선스로 공유해 주세요.
+밝히며, 2차적 저작물은 동일한 라이선스로 공유해 주세요. 라이선스 전문은 [`LICENSE`](LICENSE)에 있습니다.
 
 **이 라이선스가 미치지 않는 부분.** 아래 자료는 이 프로젝트가 재라이선스할 수 있는 대상이 아닙니다.
 
