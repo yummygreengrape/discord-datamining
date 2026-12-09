@@ -1,6 +1,17 @@
 {
-    "build_hash": "fc1b911c24981a4659bd030b2e19478332cdeabf",
-    "deleted_api_endpoints": [],
+    "build_hash": "4120bb43262ab61b724b3e72d92ab1313ec00c00",
+    "deleted_api_endpoints": [
+        {
+            "name": "ENDPOINT_VIRTUAL_CURRENCY_SKUS_REDEEM",
+            "status": "deleted",
+            "url": "/virtual-currency/skus/:param/redeem"
+        },
+        {
+            "name": "VIRTUAL_CURRENCY_SKU_REDEEM",
+            "status": "deleted",
+            "url": "/virtual-currency/skus/:param/redeem"
+        }
+    ],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
     "extractor_version": 24,
@@ -23,5 +34,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-09T20:41:42.236100+00:00"
+    "timestamp": "2026-12-09T20:52:33.652832+00:00"
 }
