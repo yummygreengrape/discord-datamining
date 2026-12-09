@@ -1,33 +1,1415 @@
 {
-    "build_hash": "0342779465b48128f98aa01acc53733ce96dffaa",
+    "build_hash": "b73425859b856d2f997ab57438061c4f26feefbe",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [],
-    "deleted_experiments": [],
+    "deleted_experiment_details": [
+        {
+            "analysis": {
+                "config_notes": [
+                    {
+                        "key": "enabled",
+                        "note": "켜지면 링크만 있는 사용자 프로필 embed 메시지에서 중복 원본 링크를 제거합니다."
+                    }
+                ],
+                "detailed_summary": "기본 상태에서는 사용자 프로필 링크가 미리보기와 함께 메시지 본문에도 남을 수 있습니다. 비교안에서는 메시지 본문을 후처리할 때 Discord 사용자 프로필 링크인지 확인하고, 링크 외의 내용이 없는 경우 원본 링크 노드를 제거합니다. 프로필 미리보기 자체는 별도 embed로 유지되므로 같은 정보를 URL과 카드로 두 번 보여 주지 않는 흐름입니다. 다른 텍스트가 함께 있는 메시지의 일반 링크 처리는 그대로 유지됩니다.",
+                "evidence": [
+                    "Current Canary module 521981 calls the experiment helper from MarkupPostProcessors.",
+                    "The enabled branch identifies /users/:id links and filters them only when the remaining message consists solely of profile links.",
+                    "Profile embeds remain separate from the filtered message text."
+                ],
+                "evidence_level": "current_canary_rendering_consumer",
+                "focus_area": "프로필 링크 미리보기",
+                "generated_at": "2026-08-15T04:03:35Z",
+                "importance": "medium",
+                "summary": "Discord 사용자 프로필 링크만 보낸 메시지에서 원본 URL을 중복 표시하지 않고 프로필 미리보기를 중심으로 보여 주는 실험입니다.",
+                "why_it_matters": "프로필을 공유한 메시지가 긴 URL보다 프로필 카드에 집중되어 더 읽기 쉬워질 수 있습니다. 일반 대화 내용이 있는 메시지를 임의로 지우지 않는 조건도 중요합니다."
+            },
+            "analysis_en": {
+                "config_notes": [
+                    {
+                        "key": "enabled",
+                        "note": "Removes the duplicate raw user-profile link from a link-only embed message."
+                    }
+                ],
+                "detailed_summary": "In the default state, a user-profile link can remain in message text alongside its preview. The comparison checks for Discord user-profile links during message markup post-processing and removes the raw link node when no other content is present. The separate profile embed remains, avoiding a duplicate URL-and-card presentation. Normal links in messages that also contain other text are left intact.",
+                "evidence": [
+                    "Current Canary module 521981 calls the experiment helper from MarkupPostProcessors.",
+                    "The enabled branch identifies /users/:id links and filters them only when the remaining message consists solely of profile links.",
+                    "Profile embeds remain separate from the filtered message text."
+                ],
+                "evidence_level": "current_canary_rendering_consumer",
+                "focus_area": "Profile-link previews",
+                "generated_at": "2026-08-15T04:03:35Z",
+                "importance": "medium",
+                "summary": "Centers a shared Discord user profile preview by removing the duplicate raw URL from link-only messages.",
+                "why_it_matters": "A shared profile can be easier to scan when the message focuses on the preview card instead of a long duplicate URL. The content-only condition also avoids removing ordinary conversation around a link."
+            },
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-08-profile-embed-rendering",
+            "kind": "user",
+            "status": "deleted",
+            "treatments": [
+                "Variant 1"
+            ],
+            "variations": {
+                "1": {
+                    "enabled": true
+                }
+            }
+        },
+        {
+            "analysis": {
+                "detailed_summary": "기본 상태에서는 검색 행에 별도 지원 기기 표시를 추가하지 않아요. 비교안에서는 데스크톱·모바일·콘솔 정보를 아이콘과 이름으로 보여 줘요. 이번 기록은 꺼진 비교안이 목록에 다시 들어온 변화이며, 현재 검색 행의 소비는 이전 해석과 같아요. 검색 순서나 검색 대상이 달라진다는 근거는 없어요.",
+                "evidence": [
+                    "168017 now lists both 0=false and 1=true; 719067 reads extraChromeEnabled and renders 404277 platform labels/icons."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-10-18T05:44:25.340695+00:00",
+                "importance": "medium",
+                "summary": "게임 검색 결과에서 지원 기기 표시를 덧붙일지 비교해요.",
+                "why_it_matters": "게임을 고르기 전에 자신의 기기에서 이용할 수 있는지 결과 목록에서 확인할 수 있어요."
+            },
+            "analysis_en": {
+                "detailed_summary": "The default adds no extra device display to a result row. The enabled variant shows desktop, mobile and console support with icons and labels. This record adds the disabled variant back to the list; the current row consumer preserves the previously observed behavior. There is no evidence of a ranking or search-scope change.",
+                "evidence": [
+                    "168017 now lists both 0=false and 1=true; 719067 reads extraChromeEnabled and renders 404277 platform labels/icons."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-10-18T05:44:25.340695+00:00",
+                "importance": "medium",
+                "summary": "Game search results can add supported-device indicators.",
+                "why_it_matters": "People can check device compatibility before opening a game result."
+            },
+            "config_keys": [
+                "extraChromeEnabled"
+            ],
+            "default_config": {
+                "extraChromeEnabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-09-game-search-row",
+            "kind": "user",
+            "status": "deleted",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "extraChromeEnabled": false
+                },
+                "1": {
+                    "extraChromeEnabled": true
+                }
+            }
+        }
+    ],
+    "deleted_experiments": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-08-profile-embed-rendering",
+            "kind": "user",
+            "treatments": [
+                "Variant 1"
+            ],
+            "variations": {
+                "1": {
+                    "enabled": true
+                }
+            }
+        },
+        {
+            "config_keys": [
+                "extraChromeEnabled"
+            ],
+            "default_config": {
+                "extraChromeEnabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-09-game-search-row",
+            "kind": "user",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "extraChromeEnabled": false
+                },
+                "1": {
+                    "extraChromeEnabled": true
+                }
+            }
+        }
+    ],
     "extractor_version": 24,
     "modified_api_endpoints": [],
-    "modified_experiment_details": [],
-    "modified_experiments": [],
+    "modified_experiment_details": [
+        {
+            "analysis": {
+                "detailed_summary": "기본 상태에서는 이 아이콘 섹션이 숨겨져 있어요. 두 켜짐 비교안에서는 행사 기간과 Nitro 가입 유형에 따라 아이콘을 선택하거나 잠긴 상태로 볼 수 있어요. 같은 빌드에는 기간 한정 아이콘과 Rockstar Games 프로모션 기간을 안내하는 문구가 있어요. 비교안의 퀘스트 페이지 이동 설정은 실제 화면 사용처를 확인하지 못했어요.",
+                "evidence": [
+                    "Canary 671039 modules 576254, 773527, 161368 and 236814 link the exact experiment to the app icon picker and its hidden, locked and selectable states. Copy EWenaG and y2YmJv describes the promotion."
+                ],
+                "evidence_level": "current_canary_consumer_and_string",
+                "generated_at": "2026-11-11T00:45:55.038403+00:00",
+                "importance": "medium",
+                "summary": "Discord 앱 아이콘 설정에서 기간 한정 Vice City 아이콘을 보여주는 실험이에요.",
+                "why_it_matters": "앱 아이콘을 바꾸기 전에 현재 선택 가능한지 확인할 수 있어요. 사용 가능 기간은 가입 유형에 따라 달라질 수 있어요."
+            },
+            "analysis_en": {
+                "detailed_summary": "The default hides the section. With either enabled comparison, the icon can appear as selectable or locked based on the campaign dates and Nitro tier. Copy in the same build describes the limited-time icon and the Rockstar Games promotion. The inspected icon controls do not establish whether either comparison redirects to Quests.",
+                "evidence": [
+                    "Canary 671039 modules 576254, 773527, 161368 and 236814 link the exact experiment to the app icon picker and its hidden, locked and selectable states. Copy EWenaG and y2YmJv describes the promotion."
+                ],
+                "evidence_level": "current_canary_consumer_and_string",
+                "generated_at": "2026-11-11T00:45:55.038403+00:00",
+                "importance": "medium",
+                "summary": "Tests showing a limited-time Vice City icon in Discord's app icon settings.",
+                "why_it_matters": "The picker can tell you whether the icon is available to select and whether your Nitro tier affects how long you can use it."
+            },
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-09-hexagon-campaign-client",
+            "kind": "user",
+            "old_config_keys": [
+                "enabled",
+                "questHomeRedirect"
+            ],
+            "old_default_config": {
+                "enabled": false,
+                "questHomeRedirect": false
+            },
+            "old_experiment_type": "apex",
+            "old_kind": "user",
+            "old_treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2"
+            ],
+            "old_variations": {
+                "0": {
+                    "enabled": false,
+                    "questHomeRedirect": false
+                },
+                "1": {
+                    "enabled": true,
+                    "questHomeRedirect": true
+                },
+                "2": {
+                    "enabled": true,
+                    "questHomeRedirect": false
+                }
+            },
+            "status": "modified",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                },
+                "2": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
+    "modified_experiments": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-09-hexagon-campaign-client",
+            "kind": "user",
+            "old_config_keys": [
+                "enabled",
+                "questHomeRedirect"
+            ],
+            "old_default_config": {
+                "enabled": false,
+                "questHomeRedirect": false
+            },
+            "old_experiment_type": "apex",
+            "old_kind": "user",
+            "old_treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2"
+            ],
+            "old_variations": {
+                "0": {
+                    "enabled": false,
+                    "questHomeRedirect": false
+                },
+                "1": {
+                    "enabled": true,
+                    "questHomeRedirect": true
+                },
+                "2": {
+                    "enabled": true,
+                    "questHomeRedirect": false
+                }
+            },
+            "status": "modified",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                },
+                "2": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
     "new_api_endpoints": [],
-    "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiment_details": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_extraction",
+            "id": "2023-09_iar_user_reporting",
+            "kind": "user",
+            "status": "added",
+            "title": "Safety Experience IAR User Reporting",
+            "treatments": [
+                "Control",
+                "Treatment 1: Enabled"
+            ]
+        },
+        {
+            "config_keys": [
+                "placement"
+            ],
+            "default_config": {
+                "placement": "r.OFF"
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-09-try-display-name-style",
+            "kind": "user",
+            "status": "added",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "0": {
+                    "placement": "r.OFF"
+                },
+                "1": {
+                    "placement": "r.TOP_LEVEL_MENU_ITEM"
+                },
+                "2": {
+                    "placement": "r.SUBMENU"
+                }
+            }
+        },
+        {
+            "config_keys": [
+                "available"
+            ],
+            "default_config": {
+                "available": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-11-media-picture-in-picture",
+            "kind": "user",
+            "status": "added",
+            "treatments": [
+                "Variant 1"
+            ],
+            "variations": {
+                "1": {
+                    "available": true
+                }
+            }
+        },
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-11-remote-voice-controls",
+            "kind": "user",
+            "status": "added",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        },
+        {
+            "analysis": {
+                "config_notes": [
+                    {
+                        "key": "enabled",
+                        "note": "켜지면 전체 프로필에서 '이 룩 쇼핑하기'를 더 보기 메뉴 밖의 전용 단추로 옮겨요."
+                    }
+                ],
+                "detailed_summary": "기본 상태에서는 '이 룩 쇼핑하기'가 프로필의 더 보기(⋯) 메뉴 안에 있어요. 비교안에서는 전체 프로필 화면의 더 보기 메뉴에서 이 항목을 빼고, 상점 아이콘이 있는 전용 단추를 누르면 그 사람이 쓰는 상점 아이템 목록이 열리도록 준비돼 있어요. 자신의 프로필이거나 보여 줄 아이템이 없으면 단추가 나오지 않아요. 단추가 화면의 어느 위치에 놓이는지는 수집한 코드에서 확인하지 못했어요.",
+                "evidence": [
+                    "Canary 689695 main chunk: the full-profile wrapper reads this flag (location FullProfileShopThisLook); when on, the profile overflow menu drops the 'Shop This Look' entry in the full profile view",
+                    "Same module defines a dedicated 'Shop This Look' profile button with a popout list; its mount point is not in the collected chunks"
+                ],
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-12-09T00:39:38+00:00",
+                "importance": "low",
+                "summary": "다른 사람의 전체 프로필에서 '이 룩 쇼핑하기'를 더 보기 메뉴 대신 별도 단추로 꺼내는 실험이에요.",
+                "why_it_matters": "마음에 드는 프로필 꾸미기를 메뉴를 열지 않고 바로 찾아볼 수 있게 될 가능성이 있어요."
+            },
+            "analysis_en": {
+                "config_notes": [
+                    {
+                        "key": "enabled",
+                        "note": "When on, 'Shop This Look' moves from the more menu to a dedicated button on full profiles."
+                    }
+                ],
+                "detailed_summary": "By default 'Shop This Look' sits inside the profile's more (⋯) menu. In the variant, the full profile view removes that menu entry, and a dedicated button with a shop icon is built to open the list of Shop items that person is wearing. The button stays hidden on your own profile or when there is nothing to show. Where exactly the button is placed on screen was not found in the collected code.",
+                "evidence": [
+                    "Canary 689695 main chunk: the full-profile wrapper reads this flag (location FullProfileShopThisLook); when on, the profile overflow menu drops the 'Shop This Look' entry in the full profile view",
+                    "Same module defines a dedicated 'Shop This Look' profile button with a popout list; its mount point is not in the collected chunks"
+                ],
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-12-09T00:39:38+00:00",
+                "importance": "low",
+                "summary": "Tests moving 'Shop This Look' on someone else's full profile out of the more menu into its own button.",
+                "why_it_matters": "People could browse a profile look they like without opening a menu first."
+            },
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-11-shop-this-look-full-profile-button",
+            "kind": "user",
+            "status": "added",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
+    "new_experiments": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_extraction",
+            "id": "2023-09_iar_user_reporting",
+            "kind": "user",
+            "title": "Safety Experience IAR User Reporting",
+            "treatments": [
+                "Control",
+                "Treatment 1: Enabled"
+            ]
+        },
+        {
+            "config_keys": [
+                "placement"
+            ],
+            "default_config": {
+                "placement": "r.OFF"
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-09-try-display-name-style",
+            "kind": "user",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "0": {
+                    "placement": "r.OFF"
+                },
+                "1": {
+                    "placement": "r.TOP_LEVEL_MENU_ITEM"
+                },
+                "2": {
+                    "placement": "r.SUBMENU"
+                }
+            }
+        },
+        {
+            "config_keys": [
+                "available"
+            ],
+            "default_config": {
+                "available": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-11-media-picture-in-picture",
+            "kind": "user",
+            "treatments": [
+                "Variant 1"
+            ],
+            "variations": {
+                "1": {
+                    "available": true
+                }
+            }
+        },
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-11-remote-voice-controls",
+            "kind": "user",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        },
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-11-shop-this-look-full-profile-button",
+            "kind": "user",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
             "added": {
-                "18TrKr": "Couldn't open the conversation",
-                "MmBKoa": "Couldn't load pinned messages",
-                "XoiBXs": "Couldn't load your collectibles",
-                "cI9c1r": "Couldn't load that message",
-                "iQTVdR": "Couldn't save the note"
+                "+0zXcl": "You have pending changes",
+                "+HIVFh": "Editor",
+                "/7Gy4g": "{displayNoun}",
+                "08CnFY": "Invite",
+                "0OD+7O": "Open Project",
+                "1Ar+xX": "Minecraft",
+                "1PMPYk": "{displayNoun}",
+                "1TVkQp": "Reconnecting in {seconds}…",
+                "1nbSIA": "Your preview in the editor reloads automatically as you make changes.",
+                "2/aTr2": "Invite is invalid",
+                "316Vsz": "{displayNoun}",
+                "3qrm/9": "No friends to invite yet",
+                "4I6yiG": "All games",
+                "4XMetY": "Failed to join {guildName} server",
+                "4cDvUT": "e.g. http://192.168.1.1:3000",
+                "4nIedb": "Transfer to This Device",
+                "5/4D6h": "App Channel, now shows {view}",
+                "6eKUyf": "Not currently in a voice channel",
+                "6jk81f": "{displayNoun}",
+                "8TGo9L": "Try again once a spot opens up.",
+                "91bI1O": "Bug Catcher Clyde",
+                "A7KWfD": "Modified",
+                "BBk7Qw": "{displayNoun}",
+                "BC/eIO": "Name your app",
+                "BaZ6nt": "Accept Invite",
+                "BqYryl": "Windows Laptop",
+                "Cz/ZUM": "{displayNoun}",
+                "DinVUQ": "{displayNoun}",
+                "EnTIIr": "{displayNoun}",
+                "FQoZBu": "An error occurred, and we couldn’t add you to {guildName}. Try again.",
+                "GpNuPI": "Hytale",
+                "H14A8i": "App Icon",
+                "H1wMHV": "Go to Server",
+                "HX14dX": "Upload cover",
+                "IIR/NZ": "{displayNoun}",
+                "IOfV3x": "iPhone",
+                "JZvIcM": "AutoMod rule preview",
+                "JhM1yt": "Enable Hot Reload",
+                "KdWkms": "Saving removes this link. {name} won’t be able to use this app’s data anymore.",
+                "L/fHgw": "{displayNoun}",
+                "L1HVy6": "Photo permission is required",
+                "L9xsqm": "Search…",
+                "LMW1ao": "No roles found",
+                "MDdo61": "Share your feedback",
+                "MgcCQT": "Head to the server and agree to the rules to get access.",
+                "NuKw7I": "Last published {time} ago",
+                "NyR+6P": "{displayNoun}",
+                "OFOZdo": "Work on this project with people in your server.",
+                "OGYgMi": "{displayNoun}",
+                "Ob7znG": "One last step...",
+                "OkMPbI": "Awaiting Response",
+                "PLgAGy": "Mac",
+                "R/h9HT": "{count}",
+                "Rdc7MC": "Sharing Copies",
+                "RwbjOr": "Linux PC",
+                "S6LZWc": "Push updates to copies",
+                "SKdPYf": "{count}",
+                "SdgFJP": "Android Tablet",
+                "TOP_LEVEL_MENU_ITEM": "top_level_menu_item",
+                "TWZLHf": "Collaborators",
+                "TeD6sn": "Connected on {deviceName}",
+                "URZXGf": "We’ll add...",
+                "UnSVli": "Project content",
+                "UoO0dk": "Invite friends to {orgName}",
+                "VGOQ4v": "{displayNoun}",
+                "VML2cf": "Look over where your app will show up and a few more details.",
+                "VNY3C1": "{displayNoun}",
+                "VR_HEADSET": "ios",
+                "VXcQmF": "Check it under Server Settings → AutoMod. Admins and mods with Manage Server are exempt, so test with a regular member account.",
+                "Vg/Uvb": "Linux Laptop",
+                "VkrhaO": "Review what’s changed in this project before applying the changes.",
+                "VuENGl": "{count}/{max}",
+                "W1dflN": "{label}: All games",
+                "WSf+pc": "Let people pin your app to a voice channel, so that it opens automatically for anyone that joins.",
+                "WW8FQx": "I agree to the immediate delivery of my digital purchase and acknowledge that I lose my 14-day statutory right to a refund, except as provided in the [Refund Policy]({refundPolicyUrl}), once this purchase is completed.",
+                "Wm4OMS": "Laptop",
+                "WmxMAI": "{displayNoun}",
+                "X26fLM": "Added",
+                "XhR1Pu": "Review Changes",
+                "XhxiEn": "Removed",
+                "Xm+emB": "{displayNoun}",
+                "Y2DU/l": "Added to {guildName} server",
+                "Y9O92D": "{displayNoun}",
+                "YoJwLe": "Pending {guildName} server access",
+                "YvPWQN": "Before we add your project, review details of your app, like the name, description, icon, and cover.",
+                "ZNZpLQ": "fair",
+                "a1DdcF": "{displayNoun}",
+                "bY80Jh": "Eligible guilds are full",
+                "bf78Om": "Publish to Server",
+                "bguoEH": "thermal state:",
+                "bhO39t": "MacBook",
+                "cNoEi9": "Cover Image",
+                "cRK6SQ": "{displayNoun}",
+                "cfst54": "Your project relies on server permissions that aren’t enabled: {permissions}. [Allow]({onAllow}) them, or [click here]({onRemove}) to have me update your app to not need them.",
+                "dEp6yI": "Transferred to {deviceName}",
+                "dHt+Mt": "Your stats are still syncing. Check back soon!",
+                "g5df3h": "Look over what will be added to your server and a few more details.",
+                "gb76h3": "Let people launch your app as an Activity.",
+                "gptW7Y": "{displayNoun}",
+                "gzWSCE": "You don’t have any changes.",
+                "hCx3j/": "Bzzz! Found a bug? Tap to submit.",
+                "hNgDMY": "Add a role",
+                "hWGi2y": "Change cover",
+                "hu9tJJ": "Allow collaborators",
+                "i3axsB": "You’re in!",
+                "iDW5G5": "iPad",
+                "jKi+kc": "{displayNoun}",
+                "jzv67E": "Remove {role}",
+                "k3tQjA": "Setting up your widget…",
+                "kdLF2T": "Add friends",
+                "kvDHqp": "{displayNoun}",
+                "lXyJMS": "{displayNoun}",
+                "lkFZEk": "Windows PC",
+                "mZ/VKS": "Awaiting server admin approval. We’ll notify you when you’re approved.",
+                "mvLVyz": "as {characterName}",
+                "oRVh5u": "Desktop",
+                "oVt9CC": "Question {step} of 2",
+                "pOV8et": "Owner",
+                "pPFwQW": "Your project can...",
+                "q6JNEL": "serious",
+                "qD9GKX": "Link Account",
+                "qJafqt": "{displayNoun}",
+                "rA1uk/": "Copies that enable auto-updates will receive each version you publish.",
+                "rMimTG": "{displayNoun}",
+                "rkQv0y": "Step {step} of {count}",
+                "sXbaMb": "Something went wrong",
+                "tMXUiV": "Make a cover image for this app.",
+                "tPn7DK": "Update the app so it doesn’t need these server permissions: {permissions}.",
+                "tiCyVr": "Transferred to this device",
+                "txHfjn": "Upon accepting the invite, {username} will automatically join the guild's linked server if not already a member. Your invite expires in {days} days.",
+                "tz2XvI": "You'll leave voice on {deviceName}",
+                "v5/qxX": "Choose a linked guild",
+                "v7A3HG": "No linked guilds to invite to.",
+                "vPbIHe": "Custom",
+                "vSlR1j": "{displayNoun}",
+                "vrKnie": "Conjure image",
+                "w403Q0": "nominal",
+                "wf2TdZ": "Permission",
+                "wkSug+": "Invite to Linked Guild",
+                "xd+PSv": "{displayNoun}",
+                "xuM052": "{displayNoun}",
+                "yKH2Ha": "{name} (You)",
+                "yKyx41": "Your invite expires in {days}.",
+                "ybJIQJ": "{displayNoun}",
+                "yoPvEj": "Account linking isn't available for {gameName} right now.",
+                "zKgXUd": "Android Phone",
+                "zUcO9c": "Invite collaborators"
             },
-            "deleted": {},
-            "modified": {}
+            "deleted": {
+                "48pvCR": "Also change the live app’s name?",
+                "FXaXce": "Publish to server",
+                "HDt8ip": "Choose from 20+ styles to find an in-app icon that fits your vibe.",
+                "HSyPrY": "Not now",
+                "KX1/jp": "Preview Theme",
+                "MPmoqj": "Allow",
+                "TYFwcy": "Unlock custom in-app icons with Nitro",
+                "XLqMej": "Apply the Color Theme, App Icon, and Display Name Style.",
+                "Xk+JsJ": "This will also publish any work-in-progress changes you have.",
+                "cSQsHm": "Your app needs more permissions",
+                "cbU1iq": "Your app needs its bot in the server to {reason}.",
+                "fTN8Xq": "Dismiss",
+                "guoHDk": "Publish",
+                "gvL7QS": "Select roles",
+                "hPCH/D": "Apply the changes you made in your draft to live so that everyone who uses this can see your changes.",
+                "jBqF2k": "Personalize your Discord with a selection of 20+ unique themes. Only with Nitro.",
+                "lCtBoO": "Make Discord feel like Vice City. Active during the Grand Theft Auto VI event. Remove anytime. Theme lasts until {nonPremiumEndDate} for non-Nitro and Nitro Basic members and until {premiumEndDate} for Nitro members.",
+                "oAG/BY": "Conjure it!",
+                "p0I2Bk": "Switch up your theme color",
+                "sRzJdk": "Add your bot to the server to preview full functionality",
+                "x2dQxN": "Make Discord yours with [Nitro]({onClick})",
+                "y++jD4": "Allow these for your project to {reason}."
+            },
+            "modified": {
+                "+dKy/B": {
+                    "new_value": "A tour of everything an app can do inside Discord: sign-in, sharing, menus, live voice and video, AI, live updates, reminders, saved data and files, and two App Channels that talk to each other.",
+                    "old_value": "A tour of everything an app can do inside Discord: sign-in, sharing, menus, live voice and video, AI, live updates, reminders, saved data and files, and two app channels that talk to each other."
+                },
+                "6upWvS": {
+                    "new_value": "This takes the live app out of its server, with its bot and App Channels. The project stays there as a draft, and you can publish it again at any time.",
+                    "old_value": "This takes the live app out of its server, with its bot and app channels. The project stays there as a draft, and you can publish it again at any time."
+                },
+                "7AVpta": {
+                    "new_value": "Add Clips Showcase Widget",
+                    "old_value": "Add Clips Gallery Widget"
+                },
+                "8OKM1N": {
+                    "new_value": "This takes the live app out of {server}, with its bot and App Channels. The project stays there as a draft until its owner publishes it again.",
+                    "old_value": "This takes the live app out of {server}, with its bot and app channels. The project stays there as a draft until its owner publishes it again."
+                },
+                "CscLHM": {
+                    "new_value": "Play Clip",
+                    "old_value": "Play clip"
+                },
+                "DbZ8af": {
+                    "new_value": "Delete its App Channels: {channels}",
+                    "old_value": "Delete its app channels: {channels}"
+                },
+                "FEcbkU": {
+                    "new_value": "Add up to {maxClips}. This widget won’t show up on your profile until you add at least 1 Clip.",
+                    "old_value": "Add up to {maxClips} to show off your gameplays! This widget won’t show up on your profile until you add at least 1 clip."
+                },
+                "PDnM11": {
+                    "new_value": "Edit Clip title",
+                    "old_value": "Edit clip title"
+                },
+                "RFRuwZ": {
+                    "new_value": "Uploading Clip",
+                    "old_value": "Uploading clip"
+                },
+                "cmSEup": {
+                    "new_value": "I want an App Channel that",
+                    "old_value": "I want an app channel that"
+                },
+                "gPRdVj": {
+                    "new_value": "Add Clip: {clipName}",
+                    "old_value": "Add clip: {clipName}"
+                },
+                "ib6Mgx": {
+                    "new_value": "Remove from Showcase",
+                    "old_value": "Remove Clip"
+                },
+                "xcLXWy": {
+                    "new_value": "Only Clips from a game can be uploaded.",
+                    "old_value": "Only clips from a game can be uploaded."
+                },
+                "zY8Ghg": {
+                    "new_value": "Clips Showcase",
+                    "old_value": "Clips Gallery"
+                },
+                "zrtAwA": {
+                    "new_value": "Show Clip {clipNumber}",
+                    "old_value": "Show clip {clipNumber}"
+                }
+            }
         },
         "ko": {
-            "added": {},
-            "deleted": {},
-            "modified": {}
+            "added": {
+                "1Ar+xX": "마인크래프트",
+                "8NN5eX": "답례 선물하기",
+                "GpNuPI": "하이테일",
+                "MDdo61": "피드백 공유하기",
+                "doJbY+": "신규 탭",
+                "lc2VLy": "탭 닫기"
+            },
+            "deleted": {
+                "HDt8ip": "20가지 이상의 스타일 중에 내 성격을 잘 표현하는 앱 내 아이콘을 선택하세요.",
+                "KX1/jp": "테마 미리 보기",
+                "TYFwcy": "Nitro로 사용자 지정 앱 내 아이콘을 잠금 해제하세요",
+                "XLqMej": "색상 테마, 앱 아이콘, 표시 이름 스타일을 적용해 보세요.",
+                "jBqF2k": "20개 이상의 독특한 테마로 Discord를 개성 있게 꾸며보세요. Nitro에서만 사용할 수 있어요.",
+                "lCtBoO": "Discord를 Vice City처럼 꾸며 보세요. Grand Theft Auto VI 이벤트 기간 동안 적용되며, 언제든지 제거할 수 있어요. 테마는 Nitro를 사용하지 않는 이용자 및 Nitro Basic 멤버의 경우 {nonPremiumEndDate}까지, Nitro 멤버의 경우 {premiumEndDate}까지 유지됩니다.",
+                "p0I2Bk": "테마 색상을 바꿔보세요",
+                "x2dQxN": "[Nitro]({onClick})를 구독해서 Discord를 내 것으로 만드세요"
+            },
+            "modified": {
+                "5ruW0c": {
+                    "new_value": "헬로키티의 새로운 겨울 번들과 함께 12일 간의 Discord를 만끽하세요.",
+                    "old_value": "그녀의 새로운 겨울 번들과 함께 12일 간의 Discord를 기념해 보세요."
+                },
+                "7p5Zyy": {
+                    "new_value": "헬로키티가 왔어요!",
+                    "old_value": "Hello Kitty®가 찾아왔어요!"
+                },
+                "98cHOp": {
+                    "new_value": "정리 기능을 사용하면 최근 bHook{days} 일 동안 Discord에서 활동하지 않은 멤버 중 아무 역할도 배정되지 않은 멤버를 bHook{members} 추방해요. 추방당한 멤버도 초대를 받으면 다시 서버에 참가할 수 있어요.",
+                    "old_value": "정리 기능을 사용하면 최근 bHook{days} 일 동안 Discord에서 활동하지 않은 멤버 중 아무 역할도 배정되지 않은 멤버를 bHook{members, plural, =-1 {[(계산 중)]명}\n{members} [(계산 중)] 명 추방해요. 추방당한 멤버도 초대를 받으면 다시 서버에 참가할 수 있어요."
+                },
+                "vEZeL1": {
+                    "new_value": "상품 살펴보기",
+                    "old_value": "특가 상품 쇼핑하기"
+                },
+                "xSDcLk": {
+                    "new_value": "정리 기능을 사용하면 최근 bHook{days} 일 동안 Discord에서 활동하지 않은 멤버 중 내가 배정해 준 역할만 있는 멤버를 bHook{members} 추방해요. 역할이 없는 멤버는 그대로 유지돼요. 추방당한 멤버도 초대를 받으면 다시 서버에 참가할 수 있어요.",
+                    "old_value": "정리 기능을 사용하면 최근 bHook{days} 일 동안 Discord에서 활동하지 않은 멤버 중 내가 배정해 준 역할만 있는 멤버를 bHook{members} [(계산 중)]명\n{members, days} [(계산 중)] 명 추방해요. 역할이 없는 멤버는 그대로 유지돼요. 추방당한 멤버도 초대를 받으면 다시 서버에 참가할 수 있어요."
+                }
+            }
         }
     },
-    "timestamp": "2026-12-08T18:16:12.527612+00:00"
+    "string_context": {
+        "en": {
+            "7AVpta": {
+                "analysis": {
+                    "confidence": "high",
+                    "detailed_summary": "현재 Profile Widgets 문자열은 Clips Gallery 위젯 추가, 클립 업로드, 번호별 표시, 게임 클립만 허용된다는 제한을 한 묶음으로 둡니다. 설명은 최소 1개 클립을 추가하기 전까지 위젯이 프로필에 표시되지 않는다고 명시합니다. 일반 영상 업로드 전체가 아니라 프로필 위젯에 넣을 gameplay 클립 선택 흐름입니다.",
+                    "generated_at": "2026-08-01T09:12:57.625Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Add Clips Gallery Widget",
+                        "Add Clip",
+                        "Uploading clip",
+                        "Show clip",
+                        "Profile Widgets",
+                        "gameplay clips"
+                    ],
+                    "search_intent": "Discord에서 ‘Add Clips Gallery Widget’ 문구가 어느 화면에서 왜 나타났는지, 무엇을 의미하고 필요한 조치가 있는지 확인하려는 검색입니다.",
+                    "source_context": "현재 Canary localization이 Add Clips Gallery Widget, Add Clip, Uploading clip, Show clip과 게임 클립 제한을 기존 Profile Widgets 묶음 안에 직접 배치합니다.",
+                    "summary": "Discord 프로필의 Clips Gallery 위젯에 게임 클립을 추가하고 순서를 정해 보여 주는 기능 문구입니다.",
+                    "what_it_means": "프로필 방문자에게 보여 줄 게임 클립 모음을 구성하는 단계이며, 적어도 한 개의 게임 클립이 있어야 위젯이 프로필에 나타납니다.",
+                    "when_it_appears": "프로필 편집에서 Clips Gallery 위젯을 추가하고, 위젯에 표시할 게임 클립을 선택·업로드·정렬할 때 나타납니다."
+                },
+                "analysis_en": {
+                    "confidence": "high",
+                    "detailed_summary": "Current Profile Widgets strings group Add Clips Gallery Widget, clip uploading, numbered display controls, and a restriction to clips from a game. The description explicitly says the widget remains hidden from the profile until at least one clip is added. This is a gameplay-clip selection flow for a profile widget, not a general video-upload surface.",
+                    "generated_at": "2026-08-01T09:12:57.625Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Add Clips Gallery Widget",
+                        "Add Clip",
+                        "Uploading clip",
+                        "Show clip",
+                        "Profile Widgets",
+                        "gameplay clips"
+                    ],
+                    "search_intent": "A visitor likely searched for “Add Clips Gallery Widget” to learn where it appears in Discord, what it means, and whether any action is needed.",
+                    "source_context": "Current Canary localization directly places Add Clips Gallery Widget, Add Clip, Uploading clip, Show clip, and the game-clip restriction inside the existing Profile Widgets group.",
+                    "summary": "Copy for adding gameplay clips to a Clips Gallery widget and arranging what the widget shows on a Discord profile.",
+                    "what_it_means": "It configures a collection of gameplay clips for profile visitors, and the widget needs at least one eligible clip before it becomes visible.",
+                    "when_it_appears": "It appears while adding a Clips Gallery widget in profile editing and selecting, uploading, or arranging gameplay clips for that widget."
+                }
+            },
+            "8OKM1N": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "소유자가 다시 게시할 때까지 앱은 그 상태로 남아요. 이 문구는 실행 중인 부분을 내리고 프로젝트 초안은 서버에 남긴다고 설명해요.",
+                    "generated_at": "2026-11-21T15:08:26Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Conjure",
+                        "Publish",
+                        "Unpublish from Server",
+                        "Manage Server",
+                        "Manage Channels"
+                    ],
+                    "search_intent": "게시 취소를 하면 Conjure 프로젝트까지 지워지는지 알아보려는 검색이에요.",
+                    "source_context": "같은 시기의 Conjure 문구에는 게시, 게시 취소, 명령 갱신, 봇과 앱 채널 누락 안내가 나타나요.",
+                    "summary": "서버에서 실행 중인 Conjure 앱의 게시를 취소하면 봇과 앱 채널은 빠지고 프로젝트는 초안으로 남는다는 안내예요.",
+                    "what_it_means": "이 문구는 실행 중인 부분을 내리고 프로젝트 초안은 서버에 남긴다고 설명해요.",
+                    "when_it_appears": "Conjure 앱을 서버에서 게시 취소하기 전에 결과를 확인할 때 보여요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "The owner can publish the draft again later. The live presence is taken down. The project stays in the server as a draft.",
+                    "generated_at": "2026-11-21T15:08:26Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Conjure",
+                        "Publish",
+                        "Unpublish from Server",
+                        "Manage Server",
+                        "Manage Channels"
+                    ],
+                    "search_intent": "Will unpublishing delete my Conjure project?",
+                    "source_context": "The same Conjure update includes publishing, unpublishing, command update and missing bot or channel notices.",
+                    "summary": "This confirmation says unpublishing removes a Conjure app’s live bot and app channels while keeping the project as a draft.",
+                    "what_it_means": "The live presence is taken down. The project stays in the server as a draft.",
+                    "when_it_appears": "It appears when confirming the removal of the live app from its Discord server."
+                }
+            },
+            "FEcbkU": {
+                "analysis": {
+                    "confidence": "high",
+                    "detailed_summary": "현재 Profile Widgets 문자열은 Clips Gallery 위젯 추가, 클립 업로드, 번호별 표시, 게임 클립만 허용된다는 제한을 한 묶음으로 둡니다. 설명은 최소 1개 클립을 추가하기 전까지 위젯이 프로필에 표시되지 않는다고 명시합니다. 일반 영상 업로드 전체가 아니라 프로필 위젯에 넣을 gameplay 클립 선택 흐름입니다.",
+                    "generated_at": "2026-08-01T09:12:57.625Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Add Clips Gallery Widget",
+                        "Add Clip",
+                        "Uploading clip",
+                        "Show clip",
+                        "Profile Widgets",
+                        "gameplay clips"
+                    ],
+                    "search_intent": "Discord에서 ‘Add up to {maxClips, plural, one {# clip} other {# clips}} to show off your gameplays! This widget won’t show up on your profile until you add at least 1 clip.’ 문구가 어느 화면에서 왜 나타났는지, 무엇을 의미하고 필요한 조치가 있는지 확인하려는 검색입니다.",
+                    "source_context": "현재 Canary localization이 Add Clips Gallery Widget, Add Clip, Uploading clip, Show clip과 게임 클립 제한을 기존 Profile Widgets 묶음 안에 직접 배치합니다.",
+                    "summary": "Discord 프로필의 Clips Gallery 위젯에 게임 클립을 추가하고 순서를 정해 보여 주는 기능 문구입니다.",
+                    "what_it_means": "프로필 방문자에게 보여 줄 게임 클립 모음을 구성하는 단계이며, 적어도 한 개의 게임 클립이 있어야 위젯이 프로필에 나타납니다.",
+                    "when_it_appears": "프로필 편집에서 Clips Gallery 위젯을 추가하고, 위젯에 표시할 게임 클립을 선택·업로드·정렬할 때 나타납니다."
+                },
+                "analysis_en": {
+                    "confidence": "high",
+                    "detailed_summary": "Current Profile Widgets strings group Add Clips Gallery Widget, clip uploading, numbered display controls, and a restriction to clips from a game. The description explicitly says the widget remains hidden from the profile until at least one clip is added. This is a gameplay-clip selection flow for a profile widget, not a general video-upload surface.",
+                    "generated_at": "2026-08-01T09:12:57.625Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Add Clips Gallery Widget",
+                        "Add Clip",
+                        "Uploading clip",
+                        "Show clip",
+                        "Profile Widgets",
+                        "gameplay clips"
+                    ],
+                    "search_intent": "A visitor likely searched for “Add up to {maxClips, plural, one {# clip} other {# clips}} to show off your gameplays! This widget won’t show up on your profile until you add at least 1 clip.” to learn where it appears in Discord, what it means, and whether any action is needed.",
+                    "source_context": "Current Canary localization directly places Add Clips Gallery Widget, Add Clip, Uploading clip, Show clip, and the game-clip restriction inside the existing Profile Widgets group.",
+                    "summary": "Copy for adding gameplay clips to a Clips Gallery widget and arranging what the widget shows on a Discord profile.",
+                    "what_it_means": "It configures a collection of gameplay clips for profile visitors, and the widget needs at least one eligible clip before it becomes visible.",
+                    "when_it_appears": "It appears while adding a Clips Gallery widget in profile editing and selecting, uploading, or arranging gameplay clips for that widget."
+                }
+            },
+            "PDnM11": {
+                "analysis": {
+                    "confidence": "high",
+                    "detailed_summary": "같은 문자열 묶음에는 Clips Gallery, Add Clip, 업로드 상태, 게임에서 생성된 클립만 허용된다는 안내와 Remove Clip이 있습니다. 이 문구는 영상 파일 자체를 편집하는 기능이 아니라 프로필 위젯에 표시될 클립 제목을 입력하거나 바꾸는 동작을 가리킵니다.",
+                    "generated_at": "2026-08-10T09:14:16.200Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Clips Gallery",
+                        "Add Clip",
+                        "Remove Clip",
+                        "Uploading clip",
+                        "Profile Widgets"
+                    ],
+                    "search_intent": "Discord의 ‘Edit clip title’ 버튼이 클립 영상 편집인지, 프로필 Clips Gallery 제목 설정인지 확인하려는 검색입니다.",
+                    "source_context": "현재 localization에서 Add a title과 Edit clip title은 Clips Gallery, Add Clip, 업로드·제거·게임 클립 제한 문구와 같은 묶음에 있습니다.",
+                    "summary": "프로필 Clips Gallery에 올릴 게임 클립의 제목을 추가하거나 수정하는 컨트롤입니다.",
+                    "what_it_means": "기존 클립의 표시 제목을 바꾸는 동작입니다.",
+                    "when_it_appears": "Discord 프로필을 편집하면서 Clips Gallery 위젯에 게임 클립을 추가하거나 이미 올린 클립의 제목을 관리할 때 보일 수 있습니다."
+                },
+                "analysis_en": {
+                    "confidence": "high",
+                    "detailed_summary": "The same localization group includes Clips Gallery, Add Clip, upload status, a game-clips-only restriction, and Remove Clip. This copy refers to the title shown with a clip in the profile widget, not to editing the video file itself.",
+                    "generated_at": "2026-08-10T09:14:16.200Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Clips Gallery",
+                        "Add Clip",
+                        "Remove Clip",
+                        "Uploading clip",
+                        "Profile Widgets"
+                    ],
+                    "search_intent": "A search to learn whether Discord's “Edit clip title” edits the video or sets its title in the profile Clips Gallery.",
+                    "source_context": "Current localization groups Add a title and Edit clip title with Clips Gallery, Add Clip, upload/removal states, and the game-clips-only restriction.",
+                    "summary": "A control for adding or editing the display title of a gameplay clip in a profile Clips Gallery.",
+                    "what_it_means": "It changes the display title of an existing clip.",
+                    "when_it_appears": "It may appear while editing a Discord profile and adding a gameplay clip to the Clips Gallery widget or managing a clip already there."
+                }
+            },
+            "RFRuwZ": {
+                "analysis": {
+                    "confidence": "high",
+                    "detailed_summary": "현재 Profile Widgets 문자열은 Clips Gallery 위젯 추가, 클립 업로드, 번호별 표시, 게임 클립만 허용된다는 제한을 한 묶음으로 둡니다. 설명은 최소 1개 클립을 추가하기 전까지 위젯이 프로필에 표시되지 않는다고 명시합니다. 일반 영상 업로드 전체가 아니라 프로필 위젯에 넣을 gameplay 클립 선택 흐름입니다.",
+                    "generated_at": "2026-08-01T09:12:57.625Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Add Clips Gallery Widget",
+                        "Add Clip",
+                        "Uploading clip",
+                        "Show clip",
+                        "Profile Widgets",
+                        "gameplay clips"
+                    ],
+                    "search_intent": "Discord에서 ‘Uploading clip’ 문구가 어느 화면에서 왜 나타났는지, 무엇을 의미하고 필요한 조치가 있는지 확인하려는 검색입니다.",
+                    "source_context": "현재 Canary localization이 Add Clips Gallery Widget, Add Clip, Uploading clip, Show clip과 게임 클립 제한을 기존 Profile Widgets 묶음 안에 직접 배치합니다.",
+                    "summary": "Discord 프로필의 Clips Gallery 위젯에 게임 클립을 추가하고 순서를 정해 보여 주는 기능 문구입니다.",
+                    "what_it_means": "프로필 방문자에게 보여 줄 게임 클립 모음을 구성하는 단계이며, 적어도 한 개의 게임 클립이 있어야 위젯이 프로필에 나타납니다.",
+                    "when_it_appears": "프로필 편집에서 Clips Gallery 위젯을 추가하고, 위젯에 표시할 게임 클립을 선택·업로드·정렬할 때 나타납니다."
+                },
+                "analysis_en": {
+                    "confidence": "high",
+                    "detailed_summary": "Current Profile Widgets strings group Add Clips Gallery Widget, clip uploading, numbered display controls, and a restriction to clips from a game. The description explicitly says the widget remains hidden from the profile until at least one clip is added. This is a gameplay-clip selection flow for a profile widget, not a general video-upload surface.",
+                    "generated_at": "2026-08-01T09:12:57.625Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Add Clips Gallery Widget",
+                        "Add Clip",
+                        "Uploading clip",
+                        "Show clip",
+                        "Profile Widgets",
+                        "gameplay clips"
+                    ],
+                    "search_intent": "A visitor likely searched for “Uploading clip” to learn where it appears in Discord, what it means, and whether any action is needed.",
+                    "source_context": "Current Canary localization directly places Add Clips Gallery Widget, Add Clip, Uploading clip, Show clip, and the game-clip restriction inside the existing Profile Widgets group.",
+                    "summary": "Copy for adding gameplay clips to a Clips Gallery widget and arranging what the widget shows on a Discord profile.",
+                    "what_it_means": "It configures a collection of gameplay clips for profile visitors, and the widget needs at least one eligible clip before it becomes visible.",
+                    "when_it_appears": "It appears while adding a Clips Gallery widget in profile editing and selecting, uploading, or arranging gameplay clips for that widget."
+                }
+            },
+            "WmxMAI": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "서버가 연결된 그룹은 가입 흐름에 Discord 서버 참여도 포함할 수 있어요. 문구는 그룹에 맞는 전용 기능이 열릴 수 있다고 설명해요.",
+                    "generated_at": "2026-11-18T15:18:50Z",
+                    "intent_type": "server_or_permission_notice",
+                    "related_terms": [
+                        "연결된 서버",
+                        "클랜",
+                        "동맹",
+                        "게임 랭크",
+                        "그룹 채팅"
+                    ],
+                    "search_intent": "게임 그룹 가입과 Discord 서버 멤버십이 함께 처리될 수 있는지 확인하려는 검색이에요.",
+                    "source_context": "게임 그룹 문구에서 연결된 서버, 역할 자동 동기화, Discord를 통한 가입 초대가 함께 확인돼요.",
+                    "summary": "게임에서 동맹이나 클랜에 가입할 때 연결된 Discord 서버에도 자동으로 추가될 수 있다는 안내예요.",
+                    "what_it_means": "게임의 동맹·클랜 가입과 Discord 서버 참여가 어떻게 연결되는지 알려 주는 안내예요.",
+                    "when_it_appears": "게임 그룹 가입 화면에 동맹과 클랜을 각각 표시하는 문구가 확인돼요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "When a group has a linked server, joining can include Discord membership. The notice also says that group-specific features may become available.",
+                    "generated_at": "2026-11-18T15:18:50Z",
+                    "intent_type": "server_or_permission_notice",
+                    "related_terms": [
+                        "Linked server",
+                        "Clan",
+                        "Alliance",
+                        "In-game rank",
+                        "Group chat"
+                    ],
+                    "search_intent": "Someone looking this up wants to know whether joining a game group also joins a Discord server.",
+                    "source_context": "Game-group copy mentions linked servers, automatically synced roles, and invitations through Discord.",
+                    "summary": "Joining an alliance or clan in a game can also add you to its linked Discord server.",
+                    "what_it_means": "The notice explains how joining a game group can lead to Discord server access.",
+                    "when_it_appears": "It can appear during a group join flow that names the alliance or clan and mentions Discord access."
+                }
+            },
+            "gPRdVj": {
+                "analysis": {
+                    "confidence": "high",
+                    "detailed_summary": "현재 클라이언트 문자열은 Clip tags와 View all tags를 Play clip, Remove Clip, Show clip, Uploading clip과 같은 묶음에 둡니다. 또한 게임에서 만든 클립만 업로드할 수 있다는 안내가 있어 태그가 일반 서버 태그가 아니라 프로필에 올리는 게임 클립을 분류하는 맥락임이 확인됩니다.",
+                    "generated_at": "2026-08-31T00:15:44.939956Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Clip tags",
+                        "View all tags",
+                        "Add clip",
+                        "Play clip",
+                        "Profile Widget",
+                        "game clip"
+                    ],
+                    "search_intent": "Discord의 Clip tags가 무엇인지, 프로필에 클립을 추가하거나 태그를 보는 위치를 확인하려는 검색입니다.",
+                    "source_context": "현재 클라이언트 문자열에서 Clip tags, View all tags, Add clip, Play clip, 업로드 상태와 게임 클립 제한 안내가 한 묶음으로 확인됩니다.",
+                    "summary": "프로필 위젯에서 클립을 추가하고 게임별 태그를 확인하는 클립 관리 문구입니다.",
+                    "what_it_means": "프로필에 표시할 게임 클립과 그 클립을 설명하는 태그를 관리하는 항목입니다.",
+                    "when_it_appears": "프로필 위젯에서 클립을 추가·업로드하거나 이미 추가된 클립의 태그를 펼쳐 볼 때 나타납니다."
+                },
+                "analysis_en": {
+                    "confidence": "high",
+                    "detailed_summary": "The current client strings place Clip tags and View all tags beside Play clip, Remove Clip, Show clip, and Uploading clip. A companion notice says only clips from a game can be uploaded, confirming that these tags classify game clips added to a profile rather than server tags.",
+                    "generated_at": "2026-08-31T00:15:44.939956Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Clip tags",
+                        "View all tags",
+                        "Add clip",
+                        "Play clip",
+                        "Profile Widget",
+                        "game clip"
+                    ],
+                    "search_intent": "The searcher likely wants to know what Discord Clip tags are or where to add a clip and view its tags on a profile.",
+                    "source_context": "Current client strings group Clip tags, View all tags, Add clip, Play clip, upload states, and the game-clip-only notice.",
+                    "summary": "These labels belong to adding and managing clips, including game-related tags, in a Profile Widget.",
+                    "what_it_means": "It identifies a game clip shown on a profile and the tags used to describe or filter that clip.",
+                    "when_it_appears": "It appears while adding or uploading a clip to a Profile Widget or expanding the tags on an existing clip."
+                }
+            },
+            "ib6Mgx": {
+                "analysis": {
+                    "confidence": "high",
+                    "detailed_summary": "영어에는 Remove Clip과 Clip removed 상태가 함께 추가됐고, 새 한국어 locale에는 Clips Gallery 위젯 추가, 클립 업로드, 클립 정보, 게임 클립만 업로드 가능, 번호별 클립 보기가 함께 있습니다. 이 묶음은 클립 라이브러리의 제거 상태와 프로필 위젯 편집을 모두 가리키지만, 로컬 파일 삭제 여부는 별도 확인 문구 없이 단정할 수 없습니다.",
+                    "generated_at": "2026-08-07T09:14:11.258Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Discord Clips",
+                        "Remove Clip",
+                        "Clip removed",
+                        "Clips Gallery",
+                        "Profile Widget",
+                        "Upload clip",
+                        "gameplay clip"
+                    ],
+                    "search_intent": "사용자는 Discord의 Remove Clip 또는 Clip removed가 무엇을 지우는지, Clips Gallery에 어떤 클립을 올릴 수 있는지 확인하려고 검색했을 가능성이 큽니다.",
+                    "source_context": "현재 locale은 Remove Clip·Clip removed와 Clips Gallery widget, upload, clip info, game-only upload 문구를 같은 Clips 제품 영역에 둡니다.",
+                    "summary": "Discord Clips에서 클립을 삭제하거나 프로필의 Clips Gallery 위젯에 게임 클립을 추가·업로드하는 흐름의 문구입니다.",
+                    "what_it_means": "선택한 클립이 Discord의 해당 목록 또는 위젯에서 제거됐거나, 프로필 위젯에 표시할 게임 클립을 추가하는 상태를 뜻합니다.",
+                    "when_it_appears": "Discord Clips 목록에서 클립을 제거하거나 프로필 편집기에서 Clips Gallery 위젯을 추가하고 게임 클립을 업로드할 때 나타날 수 있습니다."
+                },
+                "analysis_en": {
+                    "confidence": "high",
+                    "detailed_summary": "English adds Remove Clip and Clip removed together, while the new Korean locale includes adding a Clips Gallery widget, uploading clips, clip information, game-only upload eligibility, and opening a numbered clip. The group covers both removal in Clips and profile-widget editing, but it does not by itself establish whether a local file is deleted.",
+                    "generated_at": "2026-08-07T09:14:11.258Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Discord Clips",
+                        "Remove Clip",
+                        "Clip removed",
+                        "Clips Gallery",
+                        "Profile Widget",
+                        "Upload clip",
+                        "gameplay clip"
+                    ],
+                    "search_intent": "Searchers likely want to know what Remove Clip or Clip removed affects and which clips can be uploaded to a Discord Clips Gallery.",
+                    "source_context": "The current locale places Remove Clip and Clip removed with Clips Gallery widget, upload, clip-info, and game-only upload copy in the same Clips product area.",
+                    "summary": "Copy for removing a Discord Clip or adding and uploading gameplay clips to a profile Clips Gallery widget.",
+                    "what_it_means": "It means a selected clip was removed from the relevant Discord list or widget, or that gameplay clips are being added for display in a profile widget.",
+                    "when_it_appears": "May appear when removing a clip from Discord Clips or when adding a Clips Gallery widget and uploading gameplay clips in the profile editor."
+                }
+            },
+            "lCtBoO": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "Grand Theft Auto VI 행사 기간에 Discord 화면에 적용되는 테마로 소개돼요. 화면은 Nitro와 Nitro Basic·미구독 이용자에게 서로 다른 종료일을 보여주며, 언제든 해제할 수 있다고 설명해요.",
+                    "generated_at": "2026-11-12T15:08:00Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Grand Theft Auto VI",
+                        "Vice City",
+                        "색상 테마",
+                        "앱 아이콘",
+                        "표시 이름 스타일"
+                    ],
+                    "search_intent": "테마가 얼마나 오래 유지되고 원할 때 제거할 수 있는지 궁금할 수 있어요.",
+                    "source_context": "11월 10~11일 Canary에 Vice City의 색상, 앱 아이콘, 표시 이름 스타일과 구독 등급별 종료일이 같이 확인됐어요.",
+                    "summary": "Vice City 테마의 적용 기간과 해제 방법을 설명하는 안내예요.",
+                    "what_it_means": "테마의 표시 기간은 안내에 나오는 구독 등급별 날짜를 따르고, 이용자가 직접 끌 수 있어요.",
+                    "when_it_appears": "행사 테마의 적용 여부를 정하는 소개나 미리 보기에서 볼 수 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "Discord presents it as part of the Grand Theft Auto VI event. The text shows one end date for Nitro and another for Nitro Basic and users without Nitro.",
+                    "generated_at": "2026-11-12T15:08:00Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Grand Theft Auto VI",
+                        "Vice City",
+                        "color theme",
+                        "app icon",
+                        "display name style"
+                    ],
+                    "search_intent": "Someone wants to know when the theme expires for their plan and whether they can remove it sooner.",
+                    "source_context": "The Nov 10–11 Canary strings include the Vice City colors, app icon, display name style, and separate plan-based expiration dates.",
+                    "summary": "This notice explains how long the Vice City theme stays applied and says you can remove it at any time.",
+                    "what_it_means": "The displayed end date depends on your plan, and you can turn the theme off before then.",
+                    "when_it_appears": "It can appear when Discord presents the event theme for preview or activation."
+                }
+            },
+            "xcLXWy": {
+                "analysis": {
+                    "confidence": "high",
+                    "detailed_summary": "현재 Profile Widgets 문자열은 Clips Gallery 위젯 추가, 클립 업로드, 번호별 표시, 게임 클립만 허용된다는 제한을 한 묶음으로 둡니다. 설명은 최소 1개 클립을 추가하기 전까지 위젯이 프로필에 표시되지 않는다고 명시합니다. 일반 영상 업로드 전체가 아니라 프로필 위젯에 넣을 gameplay 클립 선택 흐름입니다.",
+                    "generated_at": "2026-08-01T09:12:57.625Z",
+                    "intent_type": "error_or_blocked_action",
+                    "related_terms": [
+                        "Add Clips Gallery Widget",
+                        "Add Clip",
+                        "Uploading clip",
+                        "Show clip",
+                        "Profile Widgets",
+                        "gameplay clips"
+                    ],
+                    "search_intent": "Discord에서 ‘Only clips from a game can be uploaded.’ 문구가 어느 화면에서 왜 나타났는지, 무엇을 의미하고 필요한 조치가 있는지 확인하려는 검색입니다.",
+                    "source_context": "현재 Canary localization이 Add Clips Gallery Widget, Add Clip, Uploading clip, Show clip과 게임 클립 제한을 기존 Profile Widgets 묶음 안에 직접 배치합니다.",
+                    "summary": "Discord 프로필의 Clips Gallery 위젯에 게임 클립을 추가하고 순서를 정해 보여 주는 기능 문구입니다.",
+                    "what_it_means": "프로필 방문자에게 보여 줄 게임 클립 모음을 구성하는 단계이며, 적어도 한 개의 게임 클립이 있어야 위젯이 프로필에 나타납니다.",
+                    "what_to_do": "Clips Gallery에는 게임에서 생성된 클립을 선택하세요. 일반 영상이 거부된 경우 현재 문구만으로 우회 업로드 방법은 확인되지 않습니다.",
+                    "when_it_appears": "프로필 편집에서 Clips Gallery 위젯을 추가하고, 위젯에 표시할 게임 클립을 선택·업로드·정렬할 때 나타납니다."
+                },
+                "analysis_en": {
+                    "confidence": "high",
+                    "detailed_summary": "Current Profile Widgets strings group Add Clips Gallery Widget, clip uploading, numbered display controls, and a restriction to clips from a game. The description explicitly says the widget remains hidden from the profile until at least one clip is added. This is a gameplay-clip selection flow for a profile widget, not a general video-upload surface.",
+                    "generated_at": "2026-08-01T09:12:57.625Z",
+                    "intent_type": "error_or_blocked_action",
+                    "related_terms": [
+                        "Add Clips Gallery Widget",
+                        "Add Clip",
+                        "Uploading clip",
+                        "Show clip",
+                        "Profile Widgets",
+                        "gameplay clips"
+                    ],
+                    "search_intent": "A visitor likely searched for “Only clips from a game can be uploaded.” to learn where it appears in Discord, what it means, and whether any action is needed.",
+                    "source_context": "Current Canary localization directly places Add Clips Gallery Widget, Add Clip, Uploading clip, Show clip, and the game-clip restriction inside the existing Profile Widgets group.",
+                    "summary": "Copy for adding gameplay clips to a Clips Gallery widget and arranging what the widget shows on a Discord profile.",
+                    "what_it_means": "It configures a collection of gameplay clips for profile visitors, and the widget needs at least one eligible clip before it becomes visible.",
+                    "what_to_do": "Choose a clip created from a game for the Clips Gallery. If a general video is rejected, the current copy does not provide a supported bypass.",
+                    "when_it_appears": "It appears while adding a Clips Gallery widget in profile editing and selecting, uploading, or arranging gameplay clips for that widget."
+                }
+            },
+            "zY8Ghg": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "`Clips Gallery`가 현재 프로필 위젯 localization에 추가되고 한국어 `최신 {count}개 클립`은 `최신 클립`으로 단순화되었습니다. Discord Clips 기능과 연결되는 것은 분명하지만, 갤러리가 모든 프로필에 제공되는지 또는 정확히 어떤 클립 수를 보여 주는지는 현재 근거로 확정할 수 없습니다.",
+                    "generated_at": "2026-07-28T09:12:22.356Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Clips Gallery",
+                        "Latest Clips",
+                        "Discord Clips",
+                        "profile widget",
+                        "captured clips"
+                    ],
+                    "search_intent": "Discord에서 `Clips Gallery` 문구가 무엇을 뜻하고 어떤 화면에서 보이는지, 그리고 별도 조치가 필요한지 확인하려는 검색입니다.",
+                    "source_context": "현재 Canary에서 Clips Gallery가 Profile Widgets 문자열 옆에 있고, 기존 Clips API·실험 및 최신 클립 문구가 같은 기능명을 뒷받침합니다.",
+                    "summary": "Discord Clips를 모아 보거나 최신 클립을 표시하는 갤러리·목록 라벨입니다.",
+                    "what_it_means": "Discord Clips를 한곳에서 보거나 가장 최근 클립 묶음을 표시하는 영역 이름입니다.",
+                    "when_it_appears": "프로필 위젯이나 Clips 탐색 화면에서 저장·캡처된 클립을 모아 볼 때 나타날 가능성이 큽니다."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "`Clips Gallery` was added to current profile-widget localization while Korean `Latest {count} Clips` was simplified to `Latest Clips`. The connection to Discord Clips is clear, but current evidence does not establish availability on every profile or the exact number shown.",
+                    "generated_at": "2026-07-28T09:12:22.356Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Clips Gallery",
+                        "Latest Clips",
+                        "Discord Clips",
+                        "profile widget",
+                        "captured clips"
+                    ],
+                    "search_intent": "A search to understand what `Clips Gallery` means in Discord, where it appears, and whether any action is required.",
+                    "source_context": "Current Canary places Clips Gallery beside Profile Widgets, while existing Clips API, experiment, and latest-clips copy support the feature name.",
+                    "summary": "Gallery and list labels for browsing Discord Clips or showing the latest captured clips.",
+                    "what_it_means": "It names an area for viewing Discord Clips together or highlighting the most recent clips.",
+                    "when_it_appears": "It is likely to appear in a profile widget or Clips browsing surface that collects saved or captured clips."
+                }
+            },
+            "zrtAwA": {
+                "analysis": {
+                    "confidence": "high",
+                    "detailed_summary": "현재 Profile Widgets 문자열은 Clips Gallery 위젯 추가, 클립 업로드, 번호별 표시, 게임 클립만 허용된다는 제한을 한 묶음으로 둡니다. 설명은 최소 1개 클립을 추가하기 전까지 위젯이 프로필에 표시되지 않는다고 명시합니다. 일반 영상 업로드 전체가 아니라 프로필 위젯에 넣을 gameplay 클립 선택 흐름입니다.",
+                    "generated_at": "2026-08-01T09:12:57.625Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Add Clips Gallery Widget",
+                        "Add Clip",
+                        "Uploading clip",
+                        "Show clip",
+                        "Profile Widgets",
+                        "gameplay clips"
+                    ],
+                    "search_intent": "Discord에서 ‘Show clip {clipNumber}’ 문구가 어느 화면에서 왜 나타났는지, 무엇을 의미하고 필요한 조치가 있는지 확인하려는 검색입니다.",
+                    "source_context": "현재 Canary localization이 Add Clips Gallery Widget, Add Clip, Uploading clip, Show clip과 게임 클립 제한을 기존 Profile Widgets 묶음 안에 직접 배치합니다.",
+                    "summary": "Discord 프로필의 Clips Gallery 위젯에 게임 클립을 추가하고 순서를 정해 보여 주는 기능 문구입니다.",
+                    "what_it_means": "프로필 방문자에게 보여 줄 게임 클립 모음을 구성하는 단계이며, 적어도 한 개의 게임 클립이 있어야 위젯이 프로필에 나타납니다.",
+                    "when_it_appears": "프로필 편집에서 Clips Gallery 위젯을 추가하고, 위젯에 표시할 게임 클립을 선택·업로드·정렬할 때 나타납니다."
+                },
+                "analysis_en": {
+                    "confidence": "high",
+                    "detailed_summary": "Current Profile Widgets strings group Add Clips Gallery Widget, clip uploading, numbered display controls, and a restriction to clips from a game. The description explicitly says the widget remains hidden from the profile until at least one clip is added. This is a gameplay-clip selection flow for a profile widget, not a general video-upload surface.",
+                    "generated_at": "2026-08-01T09:12:57.625Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Add Clips Gallery Widget",
+                        "Add Clip",
+                        "Uploading clip",
+                        "Show clip",
+                        "Profile Widgets",
+                        "gameplay clips"
+                    ],
+                    "search_intent": "A visitor likely searched for “Show clip {clipNumber}” to learn where it appears in Discord, what it means, and whether any action is needed.",
+                    "source_context": "Current Canary localization directly places Add Clips Gallery Widget, Add Clip, Uploading clip, Show clip, and the game-clip restriction inside the existing Profile Widgets group.",
+                    "summary": "Copy for adding gameplay clips to a Clips Gallery widget and arranging what the widget shows on a Discord profile.",
+                    "what_it_means": "It configures a collection of gameplay clips for profile visitors, and the widget needs at least one eligible clip before it becomes visible.",
+                    "when_it_appears": "It appears while adding a Clips Gallery widget in profile editing and selecting, uploading, or arranging gameplay clips for that widget."
+                }
+            }
+        },
+        "ko": {
+            "7p5Zyy": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "함께 추가된 설명은 12일 간의 Discord를 새 겨울 번들과 기념한다고 말해요. 가격과 판매 기간은 제목에 없어요.",
+                    "generated_at": "2026-12-01T00:10:20Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Vice City",
+                        "테마",
+                        "앱 아이콘",
+                        "Hello Kitty",
+                        "겨울 번들",
+                        "상점"
+                    ],
+                    "search_intent": "Discord에 뜬 Hello Kitty 알림이 어떤 행사인지 찾는 검색이에요.",
+                    "source_context": "11월 25일에 Vice City 테마와 Hello Kitty 겨울 번들 홍보 문구가 각각 올라왔어요. 공개 보도에는 11월 중순의 Discord Vice City 테마가 소개돼 있어요.",
+                    "summary": "Hello Kitty 상품이 나왔음을 알리는 홍보 제목이에요.",
+                    "what_it_means": "캐릭터를 내세운 상점 신상품 소개예요.",
+                    "when_it_appears": "상점 홍보 배너와 지금 구매하기 버튼 근처에 보일 수 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "Its companion copy ties a new winter bundle to the 12 Days of Discord. No price or sale window appears in the title.",
+                    "generated_at": "2026-12-01T00:10:20Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Vice City",
+                        "theme",
+                        "app icon",
+                        "Hello Kitty",
+                        "winter bundle",
+                        "Shop"
+                    ],
+                    "search_intent": "You may be looking up which event a Hello Kitty banner in Discord belongs to.",
+                    "source_context": "Vice City theme and Hello Kitty winter bundle promotions were added on November 25. Press coverage reports a Discord Vice City theme from mid-November.",
+                    "summary": "This promotional title announces the arrival of Hello Kitty items.",
+                    "what_it_means": "It introduces new Shop merchandise featuring the character.",
+                    "when_it_appears": "It can appear on a Shop banner near a Shop Now button."
+                }
+            },
+            "lCtBoO": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "Discord 화면에 Grand Theft Auto VI 이벤트 테마를 적용하는 기능이에요. Nitro Basic과 미구독 이용자는 같은 날짜가 표시되고, Nitro 이용자는 별도 날짜를 확인할 수 있어요.",
+                    "generated_at": "2026-11-12T15:08:00Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Grand Theft Auto VI",
+                        "Vice City",
+                        "색상 테마",
+                        "앱 아이콘",
+                        "표시 이름 스타일"
+                    ],
+                    "search_intent": "한국어 화면에서 내 Nitro 플랜의 테마 종료일을 어느 부분에서 확인하는지 궁금할 수 있어요.",
+                    "source_context": "11월 10~11일 Canary에 Vice City의 색상, 앱 아이콘, 표시 이름 스타일과 구독 등급별 종료일이 같이 확인됐어요.",
+                    "summary": "한국어 Vice City 테마 안내에는 이벤트 기간과 Nitro 등급별 종료일이 나와요.",
+                    "what_it_means": "계정에 해당하는 날짜까지 테마를 유지할 수 있고, 그 전에 직접 제거할 수 있어요.",
+                    "when_it_appears": "Vice City 테마의 한국어 소개나 적용 화면에서 볼 수 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "It describes applying a Grand Theft Auto VI event theme to the Discord interface. The date shown for Nitro Basic is grouped with users without Nitro, while Nitro has its own date.",
+                    "generated_at": "2026-11-12T15:08:00Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Grand Theft Auto VI",
+                        "Vice City",
+                        "color theme",
+                        "app icon",
+                        "display name style"
+                    ],
+                    "search_intent": "Someone reading the Korean notice wants to work out which expiration date applies to their plan.",
+                    "source_context": "The Nov 10–11 Canary strings include the Vice City colors, app icon, display name style, and separate plan-based expiration dates.",
+                    "summary": "The Korean Vice City theme notice gives the event context and separate end dates for different plans.",
+                    "what_it_means": "The relevant date is the one beside your subscription group, and you can remove the theme earlier.",
+                    "when_it_appears": "It can appear in the Korean introduction to the event theme or when applying it."
+                }
+            }
+        }
+    },
+    "timestamp": "2026-12-09T05:10:01.405625+00:00"
 }
