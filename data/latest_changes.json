@@ -1,5 +1,5 @@
 {
-    "build_hash": "2882ab30a57722df23f0da8dd4aa8bbe6d9e36af",
+    "build_hash": "830a9ddb28015982cac7aa96b02c2a4bda2c04b4",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,7 +13,18 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "6AJPpT": "Delete old clips automatically",
+                "7mnM5X": "Clips to delete",
+                "7rpTvT": "This will delete {count} immediately, are you sure?",
+                "9ol8D6": "{days}",
+                "MIZQi8": "Turn On Auto Delete",
+                "Xl7zU5": "You can automatically delete Clips older than {days} to save device storage.",
+                "ob3gKS": "Free up {freed} GB of Clips.",
+                "scH52b": "Don’t Show Again",
+                "wU98w0": "Old clips will be deleted automatically if they haven’t been favorited or posted. Favorites and posted clips will never be deleted.",
+                "wwwOi1": "Keep clips for"
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +34,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-09T11:06:07.723193+00:00"
+    "timestamp": "2026-12-09T11:37:33.905808+00:00"
 }
