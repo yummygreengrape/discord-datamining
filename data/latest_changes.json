@@ -1,169 +1,8 @@
 {
-    "build_hash": "4ed1982ffac320ddfbe0d8eff33e83d07894e52d",
+    "build_hash": "1820fb2a9bee99ac7d7bf423f023b2c7f52dfffb",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2025-11-age-verification-expressive-everywhere",
-            "kind": "user",
-            "status": "deleted",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        },
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-03-age-verification-google-wallet",
-            "kind": "user",
-            "status": "deleted",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        },
-        {
-            "analysis": {
-                "config_notes": [
-                    {
-                        "key": "enabled",
-                        "note": "켜지면 시도 제한 응답을 받았을 때 전용 안내를 보여 주고 그 시간 동안 재시도를 막아요."
-                    }
-                ],
-                "detailed_summary": "기본 상태에서는 인증을 시작하지 못하면 일반 오류 알림을 보여 줘요. 비교안에서는 서버가 '요청이 너무 많음'과 다시 시도할 수 있는 시점을 알려 주면, 앱이 그 시점까지를 기억하고 '인증 시도가 너무 많아요' 알림을 띄워요. 그동안 다시 눌러도 새 요청을 보내지 않고 같은 알림만 보여 줘요. 같은 시점의 문자열에는 '최근 인증 시도가 너무 많으니 몇 시간 뒤에 다시 시도하라'는 영어 안내가 추가됐고, 인증 시작 창에 이 경고를 보여 주는 영역이 있어요. 일시 정지된 계정의 제한 화면에서는 이 처리를 쓰지 않아요. 몇 번부터 제한되는지는 서버가 정하며 확인되지 않았어요.",
-                "evidence": [
-                    "web.347b9821433e57f1.js: the age-verification start handler reads this flag when the server answers 429 with a retry time, then blocks further attempts until that time",
-                    "Strings added in the same window: 'Too many verification attempts' and 'Too many recent verification attempts. Try again in a few hours.'"
-                ],
-                "evidence_level": "current_canary_consumer_and_strings",
-                "generated_at": "2026-12-08T03:30:45+00:00",
-                "importance": "medium",
-                "summary": "연령 인증을 짧은 시간에 너무 여러 번 시도했을 때, 시도가 제한됐다고 분명하게 알려 주는 실험이에요.",
-                "why_it_matters": "이유를 모른 채 같은 버튼을 반복해서 누르는 일을 줄이려는 변화로 보여요. 인증 제한 자체를 새로 만드는지는 클라이언트 코드만으로 알 수 없어요."
-            },
-            "analysis_en": {
-                "config_notes": [
-                    {
-                        "key": "enabled",
-                        "note": "When on, a rate-limit response shows a dedicated notice and further attempts are held until the retry time."
-                    }
-                ],
-                "detailed_summary": "By default a failed start shows a generic error. In the variant, when the server answers that there were too many requests and says when to retry, the app remembers that time and shows a 'Too many verification attempts' notice. Pressing again before then shows the same notice without sending a new request. Strings added in the same window ask you to try again in a few hours, and the verification start dialog has a spot for that warning. Suspended-account sessions do not use this handling. How many attempts trigger the limit is decided by the server and is not confirmed.",
-                "evidence": [
-                    "web.347b9821433e57f1.js: the age-verification start handler reads this flag when the server answers 429 with a retry time, then blocks further attempts until that time",
-                    "Strings added in the same window: 'Too many verification attempts' and 'Too many recent verification attempts. Try again in a few hours.'"
-                ],
-                "evidence_level": "current_canary_consumer_and_strings",
-                "generated_at": "2026-12-08T03:30:45+00:00",
-                "importance": "medium",
-                "summary": "Shows a clear notice when you have tried age verification too many times in a short period.",
-                "why_it_matters": "It appears meant to stop people from repeatedly pressing the same button without knowing why it fails. The client code does not show whether the limit itself is new."
-            },
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-age-verification-rate-limit-ux",
-            "kind": "user",
-            "status": "deleted",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
-    "deleted_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2025-11-age-verification-expressive-everywhere",
-            "kind": "user",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        },
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-03-age-verification-google-wallet",
-            "kind": "user",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        },
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-age-verification-rate-limit-ux",
-            "kind": "user",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "deleted_experiment_details": [],
+    "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -175,20 +14,14 @@
     "string_changes": {
         "en": {
             "added": {},
-            "deleted": {
-                "aA6q/z": "Learn More",
-                "nhhy/R": "Age check in progress"
-            },
+            "deleted": {},
             "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {
-                "aA6q/z": "자세히 알아보기",
-                "nhhy/R": "연령 확인 절차 진행 중"
-            },
+            "deleted": {},
             "modified": {}
         }
     },
-    "timestamp": "2026-12-09T13:00:51.333466+00:00"
+    "timestamp": "2026-12-09T13:42:45.031218+00:00"
 }
