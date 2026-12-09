@@ -1,5 +1,5 @@
 {
-    "build_hash": "670cb0c7c6d8283a3347a35120cf2b364140f298",
+    "build_hash": "18b89d77c35b1ac4221340dbc4b4bdf652736fc5",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,16 +8,63 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiment_details": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-12-account-popout-hide-badges-menu-item",
+            "kind": "user",
+            "status": "added",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
+    "new_experiments": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-12-account-popout-hide-badges-menu-item",
+            "kind": "user",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "cJ6rdY": "Manage in App Store",
-                "jmqTOL": "Multiple Nitro subscriptions",
-                "zLZyT6": "You have more than one Nitro subscription, but you only need one to keep your perks. [Learn how to cancel extras.]({helpCenterLink})"
-            },
+            "added": {},
             "deleted": {},
             "modified": {}
         },
@@ -27,5 +74,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-09T22:41:38.917521+00:00"
+    "timestamp": "2026-12-09T22:52:37.292544+00:00"
 }
