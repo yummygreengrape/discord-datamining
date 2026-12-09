@@ -1,5 +1,5 @@
 {
-    "build_hash": "28b2d8628fa357435b7361d2528c3bd4ab87b6fe",
+    "build_hash": "798c2512c60564e80733b1110cc37cdf5381a0fc",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -7,13 +7,33 @@
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
     "modified_experiments": [],
-    "new_api_endpoints": [],
+    "new_api_endpoints": [
+        {
+            "name": "ENDPOINT_QUESTS_IN_PLATFORM_CHECK",
+            "status": "added",
+            "url": "/quests/:param/in-platform/check"
+        },
+        {
+            "name": "QUESTS_IN_PLATFORM_CHECK",
+            "status": "added",
+            "url": "/quests/:param/in-platform/check"
+        }
+    ],
     "new_experiment_details": [],
     "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "1DuiGd": "{count}",
+                "4q108g": "countHookHook{count} Online",
+                "IlqtL9": "You're a member",
+                "NO0i5i": "Check Status",
+                "PNVeh1": "We couldn’t check your status. Please try again.",
+                "QamCXx": "Join the {serverName} server to win {rewardNameWithArticle}. Join status may take a few minutes to reflect.",
+                "bnuYkB": "Join Server",
+                "pIsD81": "You’ve checked too many times. Please try again later."
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +43,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-09T20:19:45.594711+00:00"
+    "timestamp": "2026-12-09T20:30:41.305261+00:00"
 }
