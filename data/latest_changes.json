@@ -1,5 +1,5 @@
 {
-    "build_hash": "27a2cfdce044770eb2517d2b1f686fec1483bc49",
+    "build_hash": "d31f3cea78296a035d55079f728859af4a38b7c8",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -14,14 +14,104 @@
     "string_changes": {
         "en": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "4Rq3a7": "Clip tags",
+                "pWHvBI": "View all tags"
+            },
             "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "4Rq3a7": "클립 태그",
+                "pWHvBI": "모든 태그 보기"
+            },
             "modified": {}
         }
     },
-    "timestamp": "2026-12-09T19:36:01.664610+00:00"
+    "string_context": {
+        "en": {
+            "4Rq3a7": {
+                "analysis": {
+                    "confidence": "high",
+                    "detailed_summary": "현재 클라이언트 문자열은 Clip tags와 View all tags를 Play clip, Remove Clip, Show clip, Uploading clip과 같은 묶음에 둡니다. 또한 게임에서 만든 클립만 업로드할 수 있다는 안내가 있어 태그가 일반 서버 태그가 아니라 프로필에 올리는 게임 클립을 분류하는 맥락임이 확인됩니다.",
+                    "generated_at": "2026-08-31T00:15:44.939956Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Clip tags",
+                        "View all tags",
+                        "Add clip",
+                        "Play clip",
+                        "Profile Widget",
+                        "game clip"
+                    ],
+                    "search_intent": "Discord의 Clip tags가 무엇인지, 프로필에 클립을 추가하거나 태그를 보는 위치를 확인하려는 검색입니다.",
+                    "source_context": "현재 클라이언트 문자열에서 Clip tags, View all tags, Add clip, Play clip, 업로드 상태와 게임 클립 제한 안내가 한 묶음으로 확인됩니다.",
+                    "summary": "프로필 위젯에서 클립을 추가하고 게임별 태그를 확인하는 클립 관리 문구입니다.",
+                    "what_it_means": "프로필에 표시할 게임 클립과 그 클립을 설명하는 태그를 관리하는 항목입니다.",
+                    "when_it_appears": "프로필 위젯에서 클립을 추가·업로드하거나 이미 추가된 클립의 태그를 펼쳐 볼 때 나타납니다."
+                },
+                "analysis_en": {
+                    "confidence": "high",
+                    "detailed_summary": "The current client strings place Clip tags and View all tags beside Play clip, Remove Clip, Show clip, and Uploading clip. A companion notice says only clips from a game can be uploaded, confirming that these tags classify game clips added to a profile rather than server tags.",
+                    "generated_at": "2026-08-31T00:15:44.939956Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Clip tags",
+                        "View all tags",
+                        "Add clip",
+                        "Play clip",
+                        "Profile Widget",
+                        "game clip"
+                    ],
+                    "search_intent": "The searcher likely wants to know what Discord Clip tags are or where to add a clip and view its tags on a profile.",
+                    "source_context": "Current client strings group Clip tags, View all tags, Add clip, Play clip, upload states, and the game-clip-only notice.",
+                    "summary": "These labels belong to adding and managing clips, including game-related tags, in a Profile Widget.",
+                    "what_it_means": "It identifies a game clip shown on a profile and the tags used to describe or filter that clip.",
+                    "when_it_appears": "It appears while adding or uploading a clip to a Profile Widget or expanding the tags on an existing clip."
+                }
+            },
+            "pWHvBI": {
+                "analysis": {
+                    "confidence": "high",
+                    "detailed_summary": "현재 클라이언트 문자열은 Clip tags와 View all tags를 Play clip, Remove Clip, Show clip, Uploading clip과 같은 묶음에 둡니다. 또한 게임에서 만든 클립만 업로드할 수 있다는 안내가 있어 태그가 일반 서버 태그가 아니라 프로필에 올리는 게임 클립을 분류하는 맥락임이 확인됩니다.",
+                    "generated_at": "2026-08-31T00:15:44.939956Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Clip tags",
+                        "View all tags",
+                        "Add clip",
+                        "Play clip",
+                        "Profile Widget",
+                        "game clip"
+                    ],
+                    "search_intent": "Discord의 Clip tags가 무엇인지, 프로필에 클립을 추가하거나 태그를 보는 위치를 확인하려는 검색입니다.",
+                    "source_context": "현재 클라이언트 문자열에서 Clip tags, View all tags, Add clip, Play clip, 업로드 상태와 게임 클립 제한 안내가 한 묶음으로 확인됩니다.",
+                    "summary": "프로필 위젯에서 클립을 추가하고 게임별 태그를 확인하는 클립 관리 문구입니다.",
+                    "what_it_means": "프로필에 표시할 게임 클립과 그 클립을 설명하는 태그를 관리하는 항목입니다.",
+                    "when_it_appears": "프로필 위젯에서 클립을 추가·업로드하거나 이미 추가된 클립의 태그를 펼쳐 볼 때 나타납니다."
+                },
+                "analysis_en": {
+                    "confidence": "high",
+                    "detailed_summary": "The current client strings place Clip tags and View all tags beside Play clip, Remove Clip, Show clip, and Uploading clip. A companion notice says only clips from a game can be uploaded, confirming that these tags classify game clips added to a profile rather than server tags.",
+                    "generated_at": "2026-08-31T00:15:44.939956Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Clip tags",
+                        "View all tags",
+                        "Add clip",
+                        "Play clip",
+                        "Profile Widget",
+                        "game clip"
+                    ],
+                    "search_intent": "The searcher likely wants to know what Discord Clip tags are or where to add a clip and view its tags on a profile.",
+                    "source_context": "Current client strings group Clip tags, View all tags, Add clip, Play clip, upload states, and the game-clip-only notice.",
+                    "summary": "These labels belong to adding and managing clips, including game-related tags, in a Profile Widget.",
+                    "what_it_means": "It identifies a game clip shown on a profile and the tags used to describe or filter that clip.",
+                    "when_it_appears": "It appears while adding or uploading a clip to a Profile Widget or expanding the tags on an existing clip."
+                }
+            }
+        }
+    },
+    "timestamp": "2026-12-09T19:46:56.254599+00:00"
 }
