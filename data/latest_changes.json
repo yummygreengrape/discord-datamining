@@ -1,5 +1,5 @@
 {
-    "build_hash": "b2484ecd097a60f8099a4de01df8bc27137355ec",
+    "build_hash": "a718673bd5d6ce93a366630695aab475b758b0b8",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -20,8 +20,25 @@
         "ko": {
             "added": {},
             "deleted": {},
-            "modified": {}
+            "modified": {
+                "L9YdGH": {
+                    "new_value": "channelHookHook{channelName} • 회원님이 멘션되었어요",
+                    "old_value": "channelHookHook{channelName}{count}개 채널 • 회원님이 멘션되었어요"
+                },
+                "l6iRLs": {
+                    "new_value": "stepsHookHookbHook총 {total} 단계 중 {numFinished} 단계를 완료했어요.",
+                    "old_value": "총 {total} 단계bHook](stepsHook) 중 $[{numFinished} 단계를 완료했어요."
+                },
+                "qXazAb": {
+                    "new_value": "userHookHookbHook{user} 님이 bHook{uniqueCount}명 이상의 사용자를 channelHookHookbHook{channel} 채널(bHook활동 {count}건)로 이동했어요",
+                    "old_value": "userHookHookbHook{user} 님이 bHook{uniqueCount}명 이상의 사용자를 bHook{channel}](channelHook) 채널(bHook활동 {count}건)로 이동했어요"
+                },
+                "xSDcLk": {
+                    "new_value": "정리 기능을 사용하면 최근 bHook{days} 일 동안 Discord에서 활동하지 않은 멤버 중 내가 배정해 준 역할만 있는 멤버를 bHook{members} 추방해요. 역할이 없는 멤버도 포함돼요. 추방당한 멤버도 초대를 받으면 다시 서버에 참가할 수 있어요.",
+                    "old_value": "정리 기능을 사용하면 최근 bHook{days} 일 동안 Discord에서 활동하지 않은 멤버 중 내가 배정해 준 역할만 있는 멤버를 bHook{members} 추방해요. 역할이 없는 멤버는 그대로 유지돼요. 추방당한 멤버도 초대를 받으면 다시 서버에 참가할 수 있어요."
+                }
+            }
         }
     },
-    "timestamp": "2026-12-09T21:46:58.144141+00:00"
+    "timestamp": "2026-12-09T21:57:57.222640+00:00"
 }
