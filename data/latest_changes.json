@@ -1,12 +1,138 @@
 {
-    "build_hash": "40ff7fc9f10dc9e74a53d00d4175a0a006126ca9",
+    "build_hash": "360dd8d4277c827f03ed54dad5ab4ebdb4281b8f",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
-    "modified_experiment_details": [],
-    "modified_experiments": [],
+    "modified_experiment_details": [
+        {
+            "analysis": {
+                "detailed_summary": "기본 상태에서는 이 실험으로 서버 공간 화면을 열지 않습니다. 비교안에서는 해당 서버가 기능 대상일 때 서버 관리 권한이 있거나 이미 공개된 공간이 있는 사용자에게 화면 접근을 허용합니다. 현재 클라이언트는 서버 공간으로 이동하는 경로와 화면 표시에서 정확한 실험 설정을 읽습니다. 앞선 서버 공간 실험과 같은 기능 표면이지만 새 ID로 바뀌었다는 사실만으로 기능의 출시 범위를 단정할 수 없습니다.",
+                "evidence": [
+                    "The new guild experiment is read by the guild-space access helper.",
+                    "Access combines the assignment with Manage Guild permission or a published space state."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "focus_area": "서버 공간 접근",
+                "generated_at": "2026-09-26T04:08:03Z",
+                "importance": "high",
+                "summary": "서버의 별도 관리 공간을 열 수 있는 조건을 비교합니다.",
+                "why_it_matters": "서버 관리 도구와 공개된 공간을 찾는 이동 경로에 영향을 줄 수 있습니다."
+            },
+            "analysis_en": {
+                "detailed_summary": "The default does not open the space through this experiment. In the variant, the current client allows access for people with server-management permission or when that server already has a published space. Navigation and rendering read the exact new experiment. An earlier guild-space experiment used a different ID; the ID change alone does not establish a rollout.",
+                "evidence": [
+                    "The new guild experiment is read by the guild-space access helper.",
+                    "Access combines the assignment with Manage Guild permission or a published space state."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "focus_area": "Server space access",
+                "generated_at": "2026-09-26T04:08:03Z",
+                "importance": "high",
+                "summary": "Tests access to a separate space inside a server.",
+                "why_it_matters": "It can affect how members reach server management and published space content."
+            },
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-09-guild-spaces",
+            "kind": "guild",
+            "old_config_keys": [
+                "enabled"
+            ],
+            "old_default_config": {
+                "enabled": false
+            },
+            "old_experiment_type": "apex",
+            "old_kind": "guild",
+            "old_treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "old_variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            },
+            "status": "modified",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                },
+                "2": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
+    "modified_experiments": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-09-guild-spaces",
+            "kind": "guild",
+            "old_config_keys": [
+                "enabled"
+            ],
+            "old_default_config": {
+                "enabled": false
+            },
+            "old_experiment_type": "apex",
+            "old_kind": "guild",
+            "old_treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "old_variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            },
+            "status": "modified",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                },
+                "2": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
     "new_api_endpoints": [],
     "new_experiment_details": [],
     "new_experiments": [],
@@ -23,5 +149,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-10T20:56:35.459808+00:00"
+    "timestamp": "2026-12-10T21:07:27.927473+00:00"
 }
