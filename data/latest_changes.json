@@ -1,5 +1,5 @@
 {
-    "build_hash": "7bd6021dc9704fadb748b4533ab65a0b43e414e0",
+    "build_hash": "63428e1adbb3abeaa1b00b3f369eaf95605da9bd",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -14,14 +14,38 @@
     "string_changes": {
         "en": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "+5b01q": "{minutes}",
+                "3/DOFo": "Updates daily showing last 7 days",
+                "7X+3f8": "{count}",
+                "7hHUIS": "countHookHook{count} {trend}",
+                "AzIhRB": "listened to by countHookHook{count} this week. {trend}",
+                "W8etVA": "{count}",
+                "bFIg0R": "+{count}",
+                "h+LUpk": "{percent}%",
+                "hFYyGU": "Popular Music views",
+                "jUr+wF": "Open in Spotify",
+                "yGqf0D": "by memberCountHookHook{memberCount} across artistCountHookHook{artistCount} this week. {trend}"
+            },
             "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "+5b01q": "{minutes}분",
+                "3/DOFo": "최근 7일 기준 매일 업데이트됨",
+                "7X+3f8": "재생 {count}회",
+                "7hHUIS": "재생 {count}회 {trend}",
+                "AzIhRB": "이번 주에 멤버 {count}명이 들었어요. {trend}",
+                "W8etVA": "{count}곡 재생",
+                "bFIg0R": "+{count}개",
+                "h+LUpk": "{percent}%",
+                "hFYyGU": "인기 음악 보기",
+                "jUr+wF": "Spotify에서 열기",
+                "yGqf0D": "이번 주 멤버 {artistCount}명의 아티스트를 멤버 {memberCount}명이 들었어요. {trend}"
+            },
             "modified": {}
         }
     },
-    "timestamp": "2026-12-10T18:46:04.249411+00:00"
+    "timestamp": "2026-12-10T18:56:59.590201+00:00"
 }
