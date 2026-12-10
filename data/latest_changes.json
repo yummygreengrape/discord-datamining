@@ -1,5 +1,5 @@
 {
-    "build_hash": "cae43af1a03fe0290572c58362f41254caeb7ec6",
+    "build_hash": "a545a968f72bdd6f4115433647f58bdde39d57ea",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,7 +13,9 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "d0D2qr": "By clicking '{purchaseButtonText}', you are signing up for a recurring subscription. You'll be charged {totalDue} today, then {renewalPrice} plus applicable taxes every {interval} starting {startDate} until canceled. If the recipient doesn't accept your gift within 5 days, we'll cancel your subscription and you'll keep a gift code to send to someone else. Prices subject to change. Cancel anytime in your Settings. [Paid Services Terms]({paidServicesTermsUrl}) apply. Have questions? [Contact us]({contactUsUrl}) or see our [Subscriptions FAQ]({subscriptionsFaqUrl})."
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +25,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-10T20:03:21.393239+00:00"
+    "timestamp": "2026-12-10T20:34:43.508058+00:00"
 }
