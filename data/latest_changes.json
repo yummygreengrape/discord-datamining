@@ -1,5 +1,5 @@
 {
-    "build_hash": "c8cdd77811f8472d63bdb87635600000a8ac4aff",
+    "build_hash": "45670032154469b7c47061356afa9c966aac6da7",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,58 +8,13 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-11-clips-live-ranking",
-            "kind": "user",
-            "status": "added",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-11-clips-live-ranking",
-            "kind": "user",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
             "added": {},
-            "deleted": {
-                "6anmu1": "Want Conjuring in your own server? Request access in [#{channel}]({onNavigate})"
-            },
+            "deleted": {},
             "modified": {}
         },
         "ko": {
@@ -68,5 +23,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-11T20:29:07.378550+00:00"
+    "timestamp": "2026-12-11T20:39:58.496853+00:00"
 }
