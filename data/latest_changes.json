@@ -1,5 +1,5 @@
 {
-    "build_hash": "c5719a76f4d6ede07f8c8d6a1e1cd9b2af74f989",
+    "build_hash": "9a4b69cced126873e297cadd1f4671e8d60174df",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,87 +8,8 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "avSyncDisabled",
-                "dtxEnabled"
-            ],
-            "default_config": {
-                "avSyncDisabled": false,
-                "dtxEnabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-screen-share-dtx-av-sync",
-            "kind": "guild",
-            "status": "added",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2",
-                "Variant 3"
-            ],
-            "variations": {
-                "0": {
-                    "avSyncDisabled": false,
-                    "dtxEnabled": false
-                },
-                "1": {
-                    "avSyncDisabled": false,
-                    "dtxEnabled": true
-                },
-                "2": {
-                    "avSyncDisabled": true,
-                    "dtxEnabled": true
-                },
-                "3": {
-                    "avSyncDisabled": true,
-                    "dtxEnabled": false
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "avSyncDisabled",
-                "dtxEnabled"
-            ],
-            "default_config": {
-                "avSyncDisabled": false,
-                "dtxEnabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-screen-share-dtx-av-sync",
-            "kind": "guild",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2",
-                "Variant 3"
-            ],
-            "variations": {
-                "0": {
-                    "avSyncDisabled": false,
-                    "dtxEnabled": false
-                },
-                "1": {
-                    "avSyncDisabled": false,
-                    "dtxEnabled": true
-                },
-                "2": {
-                    "avSyncDisabled": true,
-                    "dtxEnabled": true
-                },
-                "3": {
-                    "avSyncDisabled": true,
-                    "dtxEnabled": false
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
@@ -102,5 +23,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-11T00:03:26.024515+00:00"
+    "timestamp": "2026-12-11T00:14:23.002669+00:00"
 }
