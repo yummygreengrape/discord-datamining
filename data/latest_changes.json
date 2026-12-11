@@ -1,5 +1,5 @@
 {
-    "build_hash": "7bc13bfe07a17e09d40553e26e1290911ebd9487",
+    "build_hash": "41fa471ff8ca686ca39e7b81b653f73d326ad398",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,7 +13,9 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "BudgU2": "This app’s bot cannot view or post in this channel. Grant it channel permissions or pick another channel."
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +25,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-11T22:39:44.623746+00:00"
+    "timestamp": "2026-12-11T22:50:35.942290+00:00"
 }
