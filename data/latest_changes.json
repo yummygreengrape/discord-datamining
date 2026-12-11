@@ -1,182 +1,27 @@
 {
-    "build_hash": "29e7b4383e4411b8d41de69105a0cece3dbd1ad1",
+    "build_hash": "77c4cef2aa6774622e86acd180a518c5b2c15990",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
-    "modified_experiment_details": [
-        {
-            "config_keys": [
-                "canSet",
-                "canView"
-            ],
-            "default_config": {
-                "canSet": false,
-                "canView": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-custom-typing-indicator-desktop",
-            "kind": "user",
-            "old_config_keys": [
-                "enabled"
-            ],
-            "old_default_config": {
-                "enabled": false
-            },
-            "old_experiment_type": "apex",
-            "old_kind": "user",
-            "old_treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "old_variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            },
-            "status": "modified",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2"
-            ],
-            "variations": {
-                "0": {
-                    "canSet": false,
-                    "canView": false
-                },
-                "1": {
-                    "canSet": true,
-                    "canView": true
-                },
-                "2": {
-                    "canSet": false,
-                    "canView": true
-                }
-            }
-        }
-    ],
-    "modified_experiments": [
-        {
-            "config_keys": [
-                "canSet",
-                "canView"
-            ],
-            "default_config": {
-                "canSet": false,
-                "canView": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-custom-typing-indicator-desktop",
-            "kind": "user",
-            "old_config_keys": [
-                "enabled"
-            ],
-            "old_default_config": {
-                "enabled": false
-            },
-            "old_experiment_type": "apex",
-            "old_kind": "user",
-            "old_treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "old_variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            },
-            "status": "modified",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2"
-            ],
-            "variations": {
-                "0": {
-                    "canSet": false,
-                    "canView": false
-                },
-                "1": {
-                    "canSet": true,
-                    "canView": true
-                },
-                "2": {
-                    "canSet": false,
-                    "canView": true
-                }
-            }
-        }
-    ],
+    "modified_experiment_details": [],
+    "modified_experiments": [],
     "new_api_endpoints": [],
     "new_experiment_details": [],
     "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "6l8pR5": "Suggested Clips",
-                "XMBaa+": "Add “{clipName}”"
-            },
-            "deleted": {
-                "gPRdVj": "Add Clip: {clipName}"
-            },
+            "added": {},
+            "deleted": {},
             "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {
-                "gPRdVj": "클립 추가: {clipName}"
-            },
+            "deleted": {},
             "modified": {}
         }
     },
-    "string_context": {
-        "en": {
-            "gPRdVj": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "목록에서 클립을 하나씩 고를 때 번호 대신 제목으로 대상을 알려 주는 문구예요. 화면에 보이는 실제 클립 이름이 자리표시자를 대신해요.",
-                    "generated_at": "2026-12-11T12:11:19Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Clips Showcase",
-                        "클립 추가",
-                        "클립 태그"
-                    ],
-                    "search_intent": "‘Add Clip’에서 뒤에 읽히는 이름은 무엇을 가리키나요?",
-                    "source_context": "12월 8~9일에 클립 추가, 이름 변경, 태그, 프로필 쇼케이스 관련 문구가 함께 기록됐어요.",
-                    "summary": "‘Add Clip’ 뒤에 이름이 붙으면 그 클립을 추가하는 선택 항목이에요.",
-                    "what_it_means": "이름이 표시된 클립 한 개를 추가하는 동작이에요.",
-                    "when_it_appears": "추가할 클립을 고르는 목록이나 그 컨트롤의 접근성 이름에서 볼 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "In a list of available clips, the wording lets you identify the target by name. The displayed title comes from the clip you are selecting.",
-                    "generated_at": "2026-12-11T12:11:19Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Clips Showcase",
-                        "Add Clip",
-                        "Clip tags"
-                    ],
-                    "search_intent": "Which clip does the “Add Clip” control add?",
-                    "source_context": "The December 8–9 history groups prompts for adding and naming a clip, viewing tags, and displaying a showcase on a profile.",
-                    "summary": "“Add Clip” followed by a title identifies the clip the control will add.",
-                    "what_it_means": "It adds the specific clip named in the control.",
-                    "when_it_appears": "It can be used as the accessible name of an item in the clip selector."
-                }
-            }
-        }
-    },
-    "timestamp": "2026-12-11T19:12:48.331830+00:00"
+    "timestamp": "2026-12-11T19:23:40.879307+00:00"
 }
