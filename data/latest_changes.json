@@ -1,5 +1,5 @@
 {
-    "build_hash": "92b48fcb04f73170cd3429eee25cc1f08c6c8c37",
+    "build_hash": "c5719a76f4d6ede07f8c8d6a1e1cd9b2af74f989",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,29 +8,93 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiment_details": [
+        {
+            "config_keys": [
+                "avSyncDisabled",
+                "dtxEnabled"
+            ],
+            "default_config": {
+                "avSyncDisabled": false,
+                "dtxEnabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-12-screen-share-dtx-av-sync",
+            "kind": "guild",
+            "status": "added",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2",
+                "Variant 3"
+            ],
+            "variations": {
+                "0": {
+                    "avSyncDisabled": false,
+                    "dtxEnabled": false
+                },
+                "1": {
+                    "avSyncDisabled": false,
+                    "dtxEnabled": true
+                },
+                "2": {
+                    "avSyncDisabled": true,
+                    "dtxEnabled": true
+                },
+                "3": {
+                    "avSyncDisabled": true,
+                    "dtxEnabled": false
+                }
+            }
+        }
+    ],
+    "new_experiments": [
+        {
+            "config_keys": [
+                "avSyncDisabled",
+                "dtxEnabled"
+            ],
+            "default_config": {
+                "avSyncDisabled": false,
+                "dtxEnabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-12-screen-share-dtx-av-sync",
+            "kind": "guild",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2",
+                "Variant 3"
+            ],
+            "variations": {
+                "0": {
+                    "avSyncDisabled": false,
+                    "dtxEnabled": false
+                },
+                "1": {
+                    "avSyncDisabled": false,
+                    "dtxEnabled": true
+                },
+                "2": {
+                    "avSyncDisabled": true,
+                    "dtxEnabled": true
+                },
+                "3": {
+                    "avSyncDisabled": true,
+                    "dtxEnabled": false
+                }
+            }
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
             "added": {},
-            "deleted": {
-                "/zOv9+": "Discard",
-                "5zG+CR": "Add a note for the whole set below, or just send.",
-                "6eW9lg": "Edit",
-                "7b49dS": "{count} will be sent with your next message.",
-                "SxaIQA": "Comment {index} on {target}. Open it to edit or remove it.",
-                "friIzR": "Remove",
-                "iicRP9": "Save",
-                "knUjL3": "Add a note for your comments, then send them all",
-                "wOHvts": "Remove this comment?"
-            },
-            "modified": {
-                "dTSqLF": {
-                    "new_value": "Comment mode is on.",
-                    "old_value": "Comment mode is on, with {count}."
-                }
-            }
+            "deleted": {},
+            "modified": {}
         },
         "ko": {
             "added": {},
@@ -38,5 +102,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-10T23:52:30.301925+00:00"
+    "timestamp": "2026-12-11T00:03:26.024515+00:00"
 }
