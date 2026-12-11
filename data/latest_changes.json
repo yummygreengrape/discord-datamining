@@ -1,5 +1,5 @@
 {
-    "build_hash": "542f8b24cc9747f7518adf95b53668ec0ae4f107",
+    "build_hash": "66a31ff955e324e03fb2db8915241672c14ca549",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,1499 +8,393 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-custom-typing-indicator-desktop",
-            "kind": "user",
-            "status": "added",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-custom-typing-indicator-desktop",
-            "kind": "user",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "/qaFpv": "Make {channel} private",
-                "/wXIQV": "is thinking...",
-                "0Z9/o9": "bHook{name} is meowing...",
-                "123+VB": "is keysmashing...",
-                "2Fj3+5": "Add emojis and swap \"is typing...\" for something that fits your vibe.",
-                "2TomgB": "Reset emojis",
-                "3hOLod": "bHook{name} is daydreaming...",
-                "6Cdy4a": "is typing...",
-                "6NP6ic": "Check It Out",
-                "6ZxPAQ": "Apply",
-                "8t5EiI": "Wave",
-                "AoBaEw": "bHook{name} is babbling...",
-                "BGCQqw": "Styling",
-                "BstttJ": "Custom typing indicator. Tap to learn more.",
-                "ByhEOe": "Fresh picks like \"{preset}\" just joined the list.",
-                "CroLGN": "Maybe later",
-                "DZ5my8": "Select 3 emojis to replace the dots.",
-                "E5VRaj": "is yapping...",
-                "EfxyQI": "is meowing...",
-                "EgekTm": "Ring",
-                "Eq5jIA": "Customize your typing indicator",
-                "F7RLTP": "is daydreaming...",
-                "HyvucT": "bHook{name} is squeaking...",
-                "JPVvqj": "bHook{name} is chirping...",
-                "JfieQ4": "bHook{name} is keysmashing...",
-                "L5aWEN": "bHook{name} is barking...",
-                "LGMA0i": "New typing indicators just dropped",
-                "M282uk": "is barking...",
-                "N8cWE8": "bHook{name} is oversharing...",
-                "O0Pe85": "Emoji {slot} of {total}: empty",
-                "PXYYXj": "is purring...",
-                "SZ0/Qu": "bHook{name} is venting...",
-                "SpKoKG": "Choose how your emojis move while you type.",
-                "TswY68": "Check It Out",
-                "UnIf+S": "Reset",
-                "VVBcIQ": "Change your typing indicator",
-                "X+ijyw": "Text",
-                "aNEBmV": "Pick an option that shows after your name instead of \"is typing...\".",
-                "gyL/ce": "Pulse",
-                "hrl2cG": "Dismiss typing text picker",
-                "iVKTbA": "Animation",
-                "k6c2yP": "When you're typing, others will see this instead of the default typing indicator. [Learn More]({helpCenterUrl}).",
-                "kh4K4F": "bHook{name} is typing...",
-                "khnYc8": "is squeaking...",
-                "kz3mf0": "bHook{name} is thinking...",
-                "l8CZ7+": "Emojis",
-                "lEsZ+N": "Emoji {slot} of {total}: {emojiName}",
-                "lSBp2M": "Add emojis and swap \"is typing...\" to something that feels more you.",
-                "m9AeqG": "bHook{name} is yapping...",
-                "mnCAqf": "is chirping...",
-                "myNZDT": "is babbling...",
-                "oK1MLW": "bHook{name} is purring...",
-                "pT+BVM": "Typing Indicator",
-                "q+qHax": "Dismiss animation picker",
-                "qGaH/9": "is oversharing...",
-                "sGIFh1": "{username}'s Typing Indicator",
-                "uGxDiu": "Say something before you say anything",
-                "vuKNKu": "Make Your Own",
-                "xmxdPC": "is venting...",
-                "yFm1cC": "Typing text",
-                "yezU3E": "Add emojis and swap out \"is typing...\" for something that's a little more you. New with Nitro."
-            },
+            "added": {},
             "deleted": {},
             "modified": {}
         },
         "ko": {
             "added": {
-                "/wXIQV": "생각 중이에요...",
-                "0Z9/o9": "bHook{name} 님이 야옹거리고 있어요...",
-                "123+VB": "키보드를 마구 두드리고 있어요...",
-                "2Fj3+5": "이모지를 추가하고 \"입력 중...\"을 내 스타일에 맞는 문구로 바꿔보세요.",
-                "3hOLod": "bHook{name} 님이 공상 중이에요...",
-                "6Cdy4a": "입력하고 있어요...",
-                "6NP6ic": "확인하러 가기",
-                "6ZxPAQ": "적용하기",
-                "8t5EiI": "웨이브",
-                "AoBaEw": "bHook{name} 님이 두서없이 말하고 있어요...",
-                "BGCQqw": "스타일링",
-                "BstttJ": "사용자 지정 입력 표시기. 탭하여 자세히 알아보세요.",
-                "ByhEOe": "\"{preset}\" 같은 신선한 선택이 목록에 올라왔어요.",
-                "CroLGN": "나중에",
-                "DZ5my8": "점 세 개 대신 표시할 이모지 3개를 선택하세요.",
-                "E5VRaj": "주절거리고 있어요...",
-                "EfxyQI": "야옹거리고 있어요...",
-                "EgekTm": "고리",
-                "Eq5jIA": "입력 표시기 사용자 지정",
-                "F7RLTP": "공상 중이에요...",
-                "HyvucT": "bHook{name} 님이 찍찍 소리 내는 중이에요...",
-                "JPVvqj": "bHook{name} 님이 재잘거리고 있어요...",
-                "JfieQ4": "bHook{name} 님이 키보드를 마구 두드리고 있어요...",
-                "L5aWEN": "bHook{name} 님이 짖고 있어요...",
-                "LGMA0i": "신규 입력 표시기가 방금 떴어요",
-                "M282uk": "짖고 있어요...",
-                "N8cWE8": "bHook{name} 님이 너무 많이 공유하고 있어요...",
-                "O0Pe85": "이모지 {total}개 중 {slot}개: 비어 있음",
-                "PXYYXj": "가르랑거리고 있어요...",
-                "SZ0/Qu": "bHook{name} 님이 울분을 토하고 있어요...",
-                "SpKoKG": "입력하는 동안 이모지가 어떻게 움직일지 선택하세요.",
-                "TswY68": "확인하러 가기",
-                "UnIf+S": "초기화",
-                "VVBcIQ": "입력 표시기 변경",
-                "X+ijyw": "텍스트",
-                "aNEBmV": "이름 뒤에 \"입력 중...\" 대신 표시할 문구를 선택하세요.",
-                "gyL/ce": "펄스",
-                "hrl2cG": "입력 텍스트 선택기 닫기",
-                "iVKTbA": "애니메이션",
-                "k6c2yP": "입력 중일 때 다른 사람들에게 기본 입력 표시기 대신 이 문구가 표시됩니다. [더 알아보기]({helpCenterUrl}).",
-                "kh4K4F": "bHook{name} 님이 입력하고 있어요...",
-                "khnYc8": "님이 찍찍 소리 내는 중이에요...",
-                "kz3mf0": "bHook{name}(이)가 생각 중이에요...",
-                "l8CZ7+": "이모지",
-                "lEsZ+N": "이모지 {total}개 중 {slot}개: {emojiName}",
-                "lSBp2M": "이모지를 추가하고 \"입력 중...\"을 내게 더 잘 맞는 문구로 바꿔보세요.",
-                "m9AeqG": "bHook{name} 님이 주절거리고 있어요...",
-                "mnCAqf": "재잘거리고 있어요...",
-                "myNZDT": "두서없이 말하고 있어요...",
-                "oK1MLW": "bHook{name} 님이 가르랑거리고 있어요...",
-                "pT+BVM": "입력 표시기",
-                "q+qHax": "애니메이션 선택기 닫기",
-                "qGaH/9": "너무 많이 공유하고 있어요...",
-                "sGIFh1": "입력 표시기: {username}",
-                "uGxDiu": "말을 건네기 전에 미리 보여주세요",
-                "vuKNKu": "나만의 입력 표시기 만들기",
-                "xmxdPC": "울분을 토하고 있어요...",
-                "yFm1cC": "입력 문구",
-                "yezU3E": "이모지를 추가하고 \"입력 중...\"을 나만의 개성이 담긴 문구로 바꿔보세요. Nitro의 새로운 기능입니다."
+                "+cobPu": "상태: 생존",
+                "01tRiQ": "잠금 해제",
+                "0Q67BD": "서버 음소거됨",
+                "0bB1fR": "수정됨",
+                "0jZObP": "이름@school.edu처럼 유효한 학교 이메일 주소를 입력해 주세요.",
+                "0m7MEt": "진행 중",
+                "1VnJY9": "콘솔 하트비트 시작",
+                "2TomgB": "이모지 초기화",
+                "2d7Mkg": "색조",
+                "2noI/e": "퀘스트 확인 상태 초기화",
+                "3AhdkK": "나만의 영상 배경과 사용자 지정 글로벌 이모지를 업로드해 더 다양하게 꾸며 보세요.",
+                "3OxSVW": "{trackTitle}, spotify에서 열기",
+                "4C4nNA": "{percentage}% 할인",
+                "4Dgqx4": "최대 파일 크기는 {maxSize}예요(베타). Discord Nitro로 업그레이드하면 최대 {premiumMaxSize}의 파일을 업로드할 수 있어요.",
+                "4ZT33b": "알림 제거됨",
+                "4nzdSy": "탭",
+                "4tgZFj": "채도 낮추기",
+                "4w8hVb": "기본값으로 전환",
+                "5/kSa8": "마지막으로 조회",
+                "5J59hU": "16진수 색상 코드",
+                "5x+7Jv": "딱 맞는 감정표현 찾기",
+                "60NhCK": "{name} 아래로 이동",
+                "6AJPpT": "오래된 클립 자동 삭제",
+                "6K1f+H": "Quick Switcher 전환",
+                "6iMo+4": "선물 배지 진행 상황",
+                "6m4oj/": "카테고리를 만들어 좋아하는 GIF를 정렬해 보세요.",
+                "6mjjuF": "회원님의 연령대가 확인되지 않았어요. 성인임을 인증하기 전까지는 청소년 자녀의 활동을 보거나 특정 설정을 관리하도록 도울 수 없어요.",
+                "7Hx0g8": "{tabName} 탭을 {count}개 위치 중 {position}번째로 옮겼어요",
+                "7bhBym": "대용량 파일 업로드",
+                "7mnM5X": "삭제할 클립",
+                "7rpTvT": "클립 {count}개가 즉시 삭제돼요. 정말 진행할까요?",
+                "9FoDB/": "{total}개 중 {index}번째. 두 번 탭해 포커스하세요",
+                "9ol8D6": "{days}일",
+                "AHecub": "{name} 위로 이동",
+                "Amioqg": "계속하려면 게임을 선택해 주세요.",
+                "BuFOwE": "형식",
+                "C0Od/f": "Orbs 아케이드가 열렸어요",
+                "DIu9Pl": "이 카테고리의 GIF는 즐겨찾기에 그대로 남아 있어요.",
+                "Dfr/du": "{artistName}의 {trackTitle}, Spotify에서 열기",
+                "DpJ1Ap": "플레이 시작",
+                "DymT/f": "{tierName}, 잠김",
+                "E7JBwL": "스크린샷 {index}",
+                "F1bZkG": "이 서버에는 성인(18+) 전용 콘텐츠가 포함되어 있을 수 있어요. 콘텐츠에 접근하려면 성인임을 인증해 주세요. 서버 설정은 계속 관리할 수 있으며, 이 결정에 동의하지 않으면 티켓을 제출할 수 있어요.",
+                "Feh0EL": "색조 높이기",
+                "FxyDby": "Spotify 보기",
+                "G2SwcG": "정지됐어요",
+                "Gf6Bxb": "회원님의 연령대가 아직 확인되지 않았어요. 부모님이나 보호자라면 성인임을 인증해 주세요.",
+                "GljgLJ": "즐겨찾기한 음향",
+                "GyrJO+": "{tabLabel}, 고정됨",
+                "HfIHG1": "아이템을 놓았어요",
+                "I8RvS0": "{tierName}, 현재 배지",
+                "I9hCsP": "초대 전송 실패함",
+                "IPIZLu": "{tierName} 배지 잠금 해제됨",
+                "IXl42j": "공유한 내용을 Discord가 읽지 못했어요. 다시 공유해 주세요.",
+                "IamGW0": "{zone} (UTC{offset}) · 각자의 현지 시간으로 표시돼요",
+                "IdLbJn": "길게 더블 탭하여 드래그하기",
+                "IprHdI": "{label}, {value}",
+                "J8HTtz": "보상 {totalCount}개 중 {earnedCount}개를 획득했어요",
+                "JXHHkx": "\"{name}\" 에셋을 삭제할까요?",
+                "JbLY/A": "{defaultDeviceName}({deviceName})",
+                "Jr50DK": "다음 탭",
+                "JtvMPB": "이 서버에는 성인(18세 이상) 전용 콘텐츠가 있을 수 있어요. 이 결정에 동의하지 않으면 티켓을 제출할 수 있어요. 서버 설정은 계속 관리할 수 있지만, 콘텐츠에 접근하려면 성인임을 인증해야 해요.",
+                "K8p7An": "1~9번째 탭으로 이동",
+                "KC3qmW": "타임스탬프 삽입",
+                "KhwPWn": "퀘스트 홈에서 게임에 Orbs를 사용해 보세요. 높은 점수를 얻어 희귀 보상을 받아 보세요.",
+                "L25KAJ": "개선됨",
+                "LT8Yck": "무작위 퀘스트 진행 상황 설정",
+                "MG75to": "그리기",
+                "MIZQi8": "자동 삭제 켜기",
+                "MM/fZo": "모든 선물 배지를 잠금 해제했어요!",
+                "MhWODo": "카테고리 이름",
+                "Mssjzg": "{premiumGroupProductName} 플랜의 멤버인 동안에는 Nitro 크레딧을 구매할 수 없어요.",
+                "NFFOs1": "콘솔 하트비트 중지",
+                "NO0i5i": "상태 확인",
+                "NcD0yW": "누군가 입력하고 있어요",
+                "Ngilpj": "프로필에 추가",
+                "OHS3mC": "서버에 성인(18세 이상) 전용 콘텐츠가 포함되어 있을 수 있어서 Discord가 이 서버에 연령 제한을 설정했어요. 이에 동의하지 않으시면 [티켓을 제출]({handleOnSubmitTicketHook})하실 수 있어요.",
+                "PnKwcR": "위젯은 최대 {maxWidgets}개까지만 추가할 수 있어요. 다른 위젯을 추가하려면 먼저 하나를 삭제해 주세요.",
+                "PwbnCt": "남은 슬롯 없음",
+                "QGSgD0": "{name} 편집",
+                "QPvddI": "새로운 카테고리...",
+                "QivJT2": "아직 GIF가 없어요. 원하는 GIF를 즐겨찾기로 추가해 이 카테고리에 추가해 보세요.",
+                "RIanNU": "이제 친구의 방송 위에 그림을 그리고 스탬프를 찍을 수 있어요. 스트리머와 모든 시청자의 화면에도 보여요!",
+                "RgWfAj": "artistHookHook{artistName}spotifyHookHookSpotify에서 열기",
+                "S59LxB": "탭 고정 또는 고정 해제",
+                "S9BDBg": "결과 {count}개",
+                "T/w5HF": "이모지 검색 결과",
+                "THciW3": "밝기 낮추기",
+                "UThTzx": "티켓 제출",
+                "UW1Eqt": "퀘스트 바에 표시",
+                "VRczbQ": "멘션 추천이 {count}",
+                "VgiM46": "슈퍼 반응으로 더 신나는 채팅을 해봐요. 이제 Nitro 구독 시 이용할 수 있어요.",
+                "Vtxuz2": "서버 음소거 해제됨",
+                "WkhwPC": "활동 패널에 표시",
+                "Xl7zU5": "기기 저장 공간을 확보하기 위해 {days}일이 지난 클립을 자동으로 삭제할 수 있어요.",
+                "XtOb8Q": "인증 시도가 너무 많아요",
+                "YNkH4t": "이 플랫폼에서는 아직 클립 위젯을 사용할 수 없어요. 해당 위젯을 수정하려면 웹이나 PC 앱을 사용해 보세요.",
+                "YNxR98": "콘솔 하트비트",
+                "YZ6nme": "{itemName} 아래",
+                "YdICLA": "타임스탬프 수정: {date}",
+                "Z1+mZU": "타임스탬프 수정 도구 열기",
+                "ZDndBD": "Nitro 음향 미리 보기",
+                "Zu/c2d": "Discord가 이 서버에 연령 제한을 설정했어요",
+                "Zv4BCi": "탭 닫기",
+                "aN87O7": "청소년 연령 그룹에 속해 있어요. 연령 그룹이 정확하지 않다면 [성인 인증]({handleOnConfirmAgeHook})하세요.",
+                "bGjkAy": "검색 결과",
+                "bUJQNG": "카테고리에 추가",
+                "bZpyGN": "{itemName} 위",
+                "bg0AOx": "음성 채널 헤더에 표시",
+                "bnuYkB": "서버 참가하기",
+                "c+eVbX": "색상을 선택하세요",
+                "dA3UoS": "서버에 성인(18세 이상) 전용 콘텐츠가 포함되어 있을 수 있어서 Discord가 이 서버에 연령 제한을 설정했어요. 이에 동의하지 않으면 [티켓을 제출]({handleOnSubmitTicketHook})하거나 [성인임을 인증]({handleOnConfirmAgeHook})하여 이 서버의 콘텐츠에 접근할 수 있어요.",
+                "dDIU0a": "[Nitro]({onLearnMore})로 더 긴 메시지를 보내세요",
+                "eFWBML": "음향 즐겨찾기 취소",
+                "eLbAHJ": "Family Center의 청소년용 화면을 보고 있어요",
+                "eMPWlT": "스티커 팩으로 스크롤해요",
+                "eVN92/": "핑",
+                "ewW6pM": "Nitro로 사용할 수 있는 스티커",
+                "fC7aQW": "음성 및 비디오 열기",
+                "fLgtLA": "새로운 카테고리",
+                "fS+WZ0": "{categoryName} 지우기",
+                "fUfSsZ": "캐러셀",
+                "fhamSZ": "하트비트 중지",
+                "flJBig": "Nitro로 사용할 수 있는 이모지",
+                "fnfz1u": "오디오 장치가 Steam Remote Play로 설정되어 있는 것 같아요. 한번 해결해 보죠!",
+                "gi5HMy": "{soundName}, {total}개 중 {position}번째",
+                "h55fr3": "\"{query}\"(을)를 이해할 수 없어요. 다른 날짜를 입력하거나 타임스탬프 수정 도구를 열어보세요.",
+                "htRfPJ": "Orbs {orbAmount}개 교환",
+                "iKGy5C": "게임 컨트롤러",
+                "ijeDN5": "{name}, {color}",
+                "jRSNUe": "즐겨찾기에 있는 이모지만 순서를 바꿀 수 있어요",
+                "jb6ad9": "공유할 수 없어요.",
+                "jmqTOL": "여러 Nitro 구독",
+                "kEJnd+": "{index}/{total}",
+                "kHGYj3": "이 플랫폼에서는 아직 클립 위젯을 사용할 수 없어요. 해당 위젯의 순서를 바꾸려면 웹이나 PC 앱을 사용해 보세요.",
+                "kweNBL": "공유하려면 Discord에 로그인해 주세요.",
+                "l0mChp": "채도 및 밝기",
+                "lDw27s": "이모지를 강화하세요",
+                "lS0xTe": "섬네일 미리 보기",
+                "lmPwG5": "밝기 높이기",
+                "ltj4So": "최근 인증 시도가 너무 많아요. 몇 시간 후에 다시 시도해 주세요.",
+                "m/it2X": "회원님은 청소년 연령대(13~17세)에 속해 있어 자녀의 활동을 보거나 특정 설정을 관리하도록 도울 수 없어요. 연령대가 잘못 설정되어 있다면 성인임을 인증해야 해요.",
+                "mRmvIb": "위로 이동",
+                "n01jzv": "카테고리는 최대 {count}개까지 만들 수 있어요.",
+                "nZJq+A": "{itemName}을(를) 집었어요",
+                "oX0kVA": "이제 친구들이 내 방송 위에 그림을 그리고 스탬프를 찍을 수 있어요. 언제든 방송 설정에서 이 기능을 켜거나 끌 수 있어요.",
+                "ob3gKS": "{freed}GB의 클립 저장 공간 확보",
+                "op+V1J": "이전 탭",
+                "pDCIPB": "다른 선물 보내기",
+                "pSn/VW": "상태: 사망",
+                "pWVgH/": "최대 파일 크기는 {maxSize}예요(베타).",
+                "qDxWRO": "선물이 곧 도착할 거예요",
+                "qJsqv/": "{tierName} 배지를 잠금 해제하려면 선물을 {count}개 더 보내세요.",
+                "qSVpwd": "카테고리 관리",
+                "qlfwKn": "카테고리 이름 변경",
+                "scH52b": "다시 보지 않기",
+                "smWHul": "멤버 목록에 표시",
+                "tWnL3X": "장착됨",
+                "u2FU0s": "{productName}, 마지막으로 조회",
+                "u3qPjv": "스티커 검색 결과",
+                "uSmpaV": "GIF 검색 결과",
+                "vbpZ+M": "하트비트 시작 (치트 모드)",
+                "vyFDEI": "탭 간에 이동",
+                "wKyPGI": "색조 낮추기",
+                "wU98w0": "즐겨찾기에 추가하거나 게시하지 않은 오래된 클립은 자동으로 삭제돼요. 즐겨찾기에 추가했거나 게시한 클립은 삭제되지 않아요.",
+                "wwwOi1": "클립 보관 기간",
+                "xVq7HE": "{label} 지우기",
+                "xfryaP": "Orbs {orbAmount}개 사용 가능",
+                "xjVHBb": "아래로 이동",
+                "y2BeR8": "타임스탬프 수정",
+                "yAZgxF": "신규 탭 열기",
+                "zCUVwC": "채도 높이기",
+                "zLZyT6": "회원님에게는 Nitro 구독이 여러 개 있지만, 특전을 유지하려면 하나만 있으면 돼요. 나머지 구독을 취소하는 방법은 [여기]({helpCenterLink})서 확인하세요.",
+                "zkXn2B": "즐겨찾기 순서를 바꾸려면 기본 정렬로 전환하세요",
+                "zrDnxE": "최대 파일 크기는 {maxUploadStandard}예요(베타). bHookDiscord Nitro로 업그레이드하면 {maxUploadPremium}(으)로 늘어나요!"
             },
             "deleted": {},
-            "modified": {}
-        }
-    },
-    "string_context": {
-        "en": {
-            "3hOLod": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
+            "modified": {
+                "2Fj3+5": {
+                    "new_value": "이모지를 추가하고 \"입력 중...\"을 내 스타일에 맞는 문구로 바꿔 보세요.",
+                    "old_value": "이모지를 추가하고 \"입력 중...\"을 내 스타일에 맞는 문구로 바꿔보세요."
                 },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "6Cdy4a": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
+                "5IJNK3": {
+                    "new_value": "Nitro 체험하기",
+                    "old_value": "Nitro 이용해 보기"
                 },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "6NP6ic": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
+                "6kD6N8": {
+                    "new_value": "{name} 삭제",
+                    "old_value": "{name} 삭제하기"
                 },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "8t5EiI": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
+                "8NN5eX": {
+                    "new_value": "답례 선물 보내기",
+                    "old_value": "답례 선물하기"
                 },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "AoBaEw": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
+                "CN0Hvb": {
+                    "new_value": "당사는 지난달에 정책에 대한 업데이트를 공지했으며, 해당 정책을 시행 중입니다. 이 변경 사항에 대한 요약본은 [이 문서]({url})를 참조하시고 아래의 정책 전문을 읽어보시기 바랍니다.",
+                    "old_value": "당사는 지난달 정책에 대한 업데이트를 공지했으며, 해당 정책을 시행 중입니다. 이 변경 사항에 대한 요약본은 [이 문서]({url})를 참조하시고 아래의 정책 전문을 읽어보시기 바랍니다."
                 },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "E5VRaj": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
+                "DZ5my8": {
+                    "new_value": "점을 대체할 이모지 3개를 선택해 주세요.",
+                    "old_value": "점 세 개 대신 표시할 이모지 3개를 선택하세요."
                 },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "EgekTm": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
+                "EkdZ+M": {
+                    "new_value": "선택된 음성 채널",
+                    "old_value": "선택한 음성 채널"
                 },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "Eq5jIA": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
+                "FkWR/p": {
+                    "new_value": "위젯이 {from} 위치에서 {to} 위치로 이동했어요",
+                    "old_value": "위젯이 {from}번째 위치에서 {to}번째 위치로 이동했어요"
                 },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "F7RLTP": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
+                "GP8IbM": {
+                    "new_value": "디스크가 거의 꽉 차서 자동 클립이 일시 정지되었어요. 최소 {limit}GB의 공간을 확보하면 자동으로 다시 켜져요.",
+                    "old_value": "디스크 공간이 거의 가득 차서 자동 클립이 일시 중지됐어요. 최소 {limit}GB의 공간을 확보하면 자동으로 다시 켜져요."
                 },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "L5aWEN": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
+                "JjL5D6": {
+                    "new_value": "자동 클립에 더 많은 저장 공간이 필요해요",
+                    "old_value": "자동 클립에 저장공간이 더 필요해요"
                 },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "M282uk": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
+                "KyJJ2U": {
+                    "new_value": "Discord를 더욱 안전하게 만들어 주셔서 감사해요.",
+                    "old_value": "Discord를 더 안전하게 만드는 데 도움을 주셔서 감사합니다."
                 },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "N8cWE8": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
+                "SpKoKG": {
+                    "new_value": "입력하는 동안 이모지가 어떻게 움직일지 선택해 주세요.",
+                    "old_value": "입력하는 동안 이모지가 어떻게 움직일지 선택하세요."
                 },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "O0Pe85": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
+                "UHz/AS": {
+                    "new_value": "통화 종료하기",
+                    "old_value": "통화에서 나가기"
                 },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "SZ0/Qu": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
+                "aNEBmV": {
+                    "new_value": "\"입력 중...\" 대신 이름 뒤에 표시할 옵션을 선택해 주세요.",
+                    "old_value": "이름 뒤에 \"입력 중...\" 대신 표시할 문구를 선택하세요."
                 },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "TswY68": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
+                "k2Kyqz": {
+                    "new_value": "이 통화에 대한 신고가 이미 접수되었으니 더 하실 일은 없어요.",
+                    "old_value": "이 통화에 대한 신고가 이미 접수되었어요."
                 },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "VVBcIQ": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
+                "sGIFh1": {
+                    "new_value": "{username} 님의 입력 표시기",
+                    "old_value": "입력 표시기: {username}"
                 },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "gyL/ce": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
+                "vuKNKu": {
+                    "new_value": "직접 만들기",
+                    "old_value": "나만의 입력 표시기 만들기"
                 },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "hrl2cG": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "k6c2yP": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "kh4K4F": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "l8CZ7+": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "같은 시점의 문자열은 `Typing Indicator`, `Custom Typing Indicator`, `is yapping`, 이모지, 애니메이션, 그리고 메시지를 주고받는 상대에게 대체 표시가 보인다는 설명을 한 묶음으로 제공합니다. 문자열 그룹은 기능 의도를 분명히 보여 주지만 현재 Canary에서 직접 소비하는 화면은 확인되지 않아 실제 제공 범위는 확정할 수 없습니다.",
-                    "generated_at": "2026-07-28T09:12:22.356Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "Typing Suggestion",
-                        "is yapping",
-                        "Emojis",
-                        "Animation",
-                        "avatar",
-                        "three dots"
-                    ],
-                    "search_intent": "Discord에서 `Emojis` 문구가 무엇을 뜻하고 어떤 화면에서 보이는지, 그리고 별도 조치가 필요한지 확인하려는 검색입니다.",
-                    "source_context": "동일 시점에 기능명, 설명, 이모지·애니메이션 제어, 상대방 노출 안내가 함께 추가되었습니다.",
-                    "summary": "기본 입력 중 점 세 개 표시를 이모지·아바타·애니메이션으로 바꾸는 사용자 지정 입력 표시 기능의 문구입니다.",
-                    "what_it_means": "상대방에게 보이는 입력 중 표시의 시각적 모양을 바꾸는 옵션이며, 메시지 내용 자체를 바꾸는 기능은 아닙니다.",
-                    "when_it_appears": "입력 중 표시를 꾸미는 설정이나 기능 제안 화면이 노출될 때 나타날 가능성이 큽니다."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "The same string batch groups `Typing Indicator`, `Custom Typing Indicator`, `is yapping`, emoji and animation controls, and copy saying the replacement appears to people you message. The strings clearly describe the intended feature, but a current Canary consumer was not confirmed, so availability remains uncertain.",
-                    "generated_at": "2026-07-28T09:12:22.356Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "Typing Suggestion",
-                        "is yapping",
-                        "Emojis",
-                        "Animation",
-                        "avatar",
-                        "three dots"
-                    ],
-                    "search_intent": "A search to understand what `Emojis` means in Discord, where it appears, and whether any action is required.",
-                    "source_context": "The same timestamp adds the feature name, explanatory copy, emoji and animation controls, and recipient-visibility guidance together.",
-                    "summary": "Copy for a Custom Typing Indicator that replaces the default three dots with emojis, an avatar, or animation.",
-                    "what_it_means": "It changes the visual typing signal shown to other people; it does not change the message itself.",
-                    "when_it_appears": "It is likely to appear in a setting or suggestion surface for customizing how typing activity is shown."
-                }
-            },
-            "lEsZ+N": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "lSBp2M": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "m9AeqG": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "myNZDT": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "pT+BVM": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "같은 시점의 문자열은 `Typing Indicator`, `Custom Typing Indicator`, `is yapping`, 이모지, 애니메이션, 그리고 메시지를 주고받는 상대에게 대체 표시가 보인다는 설명을 한 묶음으로 제공합니다. 문자열 그룹은 기능 의도를 분명히 보여 주지만 현재 Canary에서 직접 소비하는 화면은 확인되지 않아 실제 제공 범위는 확정할 수 없습니다.",
-                    "generated_at": "2026-07-28T09:12:22.356Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "Typing Suggestion",
-                        "is yapping",
-                        "Emojis",
-                        "Animation",
-                        "avatar",
-                        "three dots"
-                    ],
-                    "search_intent": "Discord에서 `Typing Indicator` 문구가 무엇을 뜻하고 어떤 화면에서 보이는지, 그리고 별도 조치가 필요한지 확인하려는 검색입니다.",
-                    "source_context": "동일 시점에 기능명, 설명, 이모지·애니메이션 제어, 상대방 노출 안내가 함께 추가되었습니다.",
-                    "summary": "기본 입력 중 점 세 개 표시를 이모지·아바타·애니메이션으로 바꾸는 사용자 지정 입력 표시 기능의 문구입니다.",
-                    "what_it_means": "상대방에게 보이는 입력 중 표시의 시각적 모양을 바꾸는 옵션이며, 메시지 내용 자체를 바꾸는 기능은 아닙니다.",
-                    "when_it_appears": "입력 중 표시를 꾸미는 설정이나 기능 제안 화면이 노출될 때 나타날 가능성이 큽니다."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "The same string batch groups `Typing Indicator`, `Custom Typing Indicator`, `is yapping`, emoji and animation controls, and copy saying the replacement appears to people you message. The strings clearly describe the intended feature, but a current Canary consumer was not confirmed, so availability remains uncertain.",
-                    "generated_at": "2026-07-28T09:12:22.356Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "Typing Suggestion",
-                        "is yapping",
-                        "Emojis",
-                        "Animation",
-                        "avatar",
-                        "three dots"
-                    ],
-                    "search_intent": "A search to understand what `Typing Indicator` means in Discord, where it appears, and whether any action is required.",
-                    "source_context": "The same timestamp adds the feature name, explanatory copy, emoji and animation controls, and recipient-visibility guidance together.",
-                    "summary": "Copy for a Custom Typing Indicator that replaces the default three dots with emojis, an avatar, or animation.",
-                    "what_it_means": "It changes the visual typing signal shown to other people; it does not change the message itself.",
-                    "when_it_appears": "It is likely to appear in a setting or suggestion surface for customizing how typing activity is shown."
-                }
-            },
-            "q+qHax": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "qGaH/9": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "uGxDiu": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "xmxdPC": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
-                }
-            },
-            "yezU3E": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "수정·추가된 문자열은 is yapping, is venting, is daydreaming 같은 대체 문구와 이모지 슬롯, 애니메이션 선택, 미리 보기 문장을 하나의 설정으로 묶습니다. 이 표시는 메시지를 입력하는 동안 상대방에게 보이는 신호를 꾸미며, 메시지 본문을 바꾸지는 않습니다. Nitro 안내가 함께 있어 제공 조건이나 계정별 노출은 달라질 수 있습니다.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "사용자 지정 입력 표시",
-                        "is yapping",
-                        "이모지 슬롯",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "Discord에서 is yapping 같은 문구가 왜 보이는지, 입력 중 표시를 어떻게 꾸미는 기능인지 확인하려는 검색입니다.",
-                    "source_context": "같은 변경 묶음에 기능명, 상대방 노출 설명, 대체 문구, 이모지 슬롯과 세 애니메이션 선택지가 함께 확인됩니다.",
-                    "summary": "기본 입력 중 표시를 짧은 문구, 이모지와 Wave·Ring·Pulse 애니메이션으로 꾸미는 Nitro 사용자 지정 기능입니다.",
-                    "what_it_means": "기본 점 세 개 대신 선택한 텍스트, 이모지와 애니메이션으로 입력 중 상태를 표현하는 시각적 꾸미기입니다.",
-                    "when_it_appears": "사용자 지정 입력 중 표시를 설정하거나 다른 사용자가 메시지를 입력하는 상태를 볼 때 나타날 수 있습니다."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The modified and added strings group choices such as is yapping, is venting, and is daydreaming with emoji slots, animation selection, and preview copy. This customizes the signal other people see while someone is typing; it does not alter the message body. Nitro discovery copy appears in the same group, so availability may vary by account.",
-                    "generated_at": "2026-08-13T09:11:50.762Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Custom Typing Indicator",
-                        "is yapping",
-                        "emoji slots",
-                        "Wave",
-                        "Ring",
-                        "Pulse",
-                        "Nitro"
-                    ],
-                    "search_intent": "A search to understand why Discord shows wording such as is yapping or what the Custom Typing Indicator setting does.",
-                    "source_context": "The same change set contains the feature name, recipient-visibility copy, text choices, emoji slots, and three animation choices.",
-                    "summary": "A Nitro customization that replaces the default typing signal with short text, emojis, and Wave, Ring, or Pulse animation.",
-                    "what_it_means": "It is a visual replacement for the default three-dot typing state using selected text, emoji, and animation.",
-                    "when_it_appears": "May appear while configuring a Custom Typing Indicator or while viewing another person who is typing."
+                "yFm1cC": {
+                    "new_value": "텍스트 입력 중",
+                    "old_value": "입력 문구"
                 }
             }
         }
     },
-    "timestamp": "2026-12-11T02:48:21.043490+00:00"
+    "string_context": {
+        "ko": {
+            "GP8IbM": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "영어 원문과 같이 {limit}GB를 확보하면 자동으로 재개된다고 말해요. 한국어 번역은 영어보다 하루 늦은 12월 3일에 들어왔어요.",
+                    "generated_at": "2026-12-04T00:06:36Z",
+                    "intent_type": "voice_video_or_device_issue",
+                    "related_terms": [
+                        "자동 클립",
+                        "Auto Clips",
+                        "디스크 공간",
+                        "저장공간 부족",
+                        "클립 녹화"
+                    ],
+                    "search_intent": "자동 클립이 ‘일시 중지됐어요’라고 나올 때 해결 방법을 찾는 검색이에요.",
+                    "source_context": "12월 2일에 자동 클립 저장공간 부족 제목과 일시 중지 설명이 함께 추가됐고, 한국어 번역은 12월 3일에 들어왔어요. 같은 주에 Clips 라이브러리 관련 실험(2026-10-conjure-clips-library)도 추가됐지만 이 경고와 직접 연결된다고 확인되지는 않았어요.",
+                    "summary": "디스크 공간이 거의 가득 차 자동 클립이 일시 중지됐고, 최소 용량을 확보하면 다시 켜진다는 한국어 안내예요.",
+                    "what_it_means": "공간이 생기면 따로 켜지 않아도 자동 클립이 다시 동작한다는 뜻이에요.",
+                    "what_to_do": "안내된 GB 이상을 비우고 잠시 기다린 뒤 자동 클립이 다시 켜졌는지 확인하세요.",
+                    "when_it_appears": "자동 클립 설정이나 디스크 부족 알림 본문에 보일 가능성이 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "Like the English source it says freeing {limit} GB restarts it automatically. The Korean version arrived on December 3, a day after English.",
+                    "generated_at": "2026-12-04T00:06:36Z",
+                    "intent_type": "voice_video_or_device_issue",
+                    "related_terms": [
+                        "Auto Clips",
+                        "disk space",
+                        "low storage",
+                        "clip recording",
+                        "Clips"
+                    ],
+                    "search_intent": "You may be searching how to fix Auto Clips showing as paused in Korean.",
+                    "source_context": "The Auto Clips low-storage title and pause explanation were added together on December 2, with Korean versions on December 3. A Clips library experiment (2026-10-conjure-clips-library) also appeared that week, but no direct link to this warning was confirmed.",
+                    "summary": "The Korean notice that Auto Clips paused on a nearly full disk and resumes after freeing the minimum space.",
+                    "what_it_means": "Once space is available, Auto Clips runs again without manual action.",
+                    "what_to_do": "Free at least the stated GB, then confirm Auto Clips has turned back on.",
+                    "when_it_appears": "Possibly the body of the Auto Clips setting or low-disk notification."
+                }
+            },
+            "JjL5D6": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "영어 Auto Clips를 ‘자동 클립’으로 옮겼어요. 경고 제목이라 원인과 해결 방법은 아래 설명 문구에 있어요.",
+                    "generated_at": "2026-12-04T00:06:36Z",
+                    "intent_type": "voice_video_or_device_issue",
+                    "related_terms": [
+                        "자동 클립",
+                        "Auto Clips",
+                        "디스크 공간",
+                        "저장공간 부족",
+                        "클립 녹화"
+                    ],
+                    "search_intent": "‘자동 클립에 저장공간이 더 필요해요’ 알림이 뜬 이유를 찾는 검색이에요.",
+                    "source_context": "12월 2일에 자동 클립 저장공간 부족 제목과 일시 중지 설명이 함께 추가됐고, 한국어 번역은 12월 3일에 들어왔어요. 같은 주에 Clips 라이브러리 관련 실험(2026-10-conjure-clips-library)도 추가됐지만 이 경고와 직접 연결된다고 확인되지는 않았어요.",
+                    "summary": "‘자동 클립에 저장공간이 더 필요해요’는 자동 클립 저장공간 부족 경고의 한국어 제목이에요.",
+                    "what_it_means": "자동 클립을 계속 저장할 공간이 부족하다는 뜻이에요.",
+                    "what_to_do": "PC의 디스크 여유 공간을 확인하고 필요 없는 파일을 정리하세요.",
+                    "when_it_appears": "PC 저장공간이 부족할 때 클립 관련 알림이나 설정 화면 상단에 보일 수 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "Auto Clips is translated as “자동 클립”. Being a heading, the cause and fix are in the text below it.",
+                    "generated_at": "2026-12-04T00:06:36Z",
+                    "intent_type": "voice_video_or_device_issue",
+                    "related_terms": [
+                        "Auto Clips",
+                        "disk space",
+                        "low storage",
+                        "clip recording",
+                        "Clips"
+                    ],
+                    "search_intent": "You may be looking up why the Korean Auto Clips storage alert appeared.",
+                    "source_context": "The Auto Clips low-storage title and pause explanation were added together on December 2, with Korean versions on December 3. A Clips library experiment (2026-10-conjure-clips-library) also appeared that week, but no direct link to this warning was confirmed.",
+                    "summary": "The Korean heading of the Auto Clips low-storage warning.",
+                    "what_it_means": "There is not enough space to keep saving automatic clips.",
+                    "what_to_do": "Check the PC's free disk space and remove files you do not need.",
+                    "when_it_appears": "Could show at the top of a clip notification or settings screen when the PC is low on space."
+                }
+            },
+            "k2Kyqz": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "영어 원문의 ‘You're all set’ 부분은 빼고 접수 사실만 옮겼어요. 신고가 처리 대기 중이라는 뜻이지 결과가 나왔다는 뜻은 아니에요.",
+                    "generated_at": "2026-12-04T00:06:36Z",
+                    "intent_type": "account_or_safety_notice",
+                    "related_terms": [
+                        "통화 신고",
+                        "음성 채널",
+                        "신고 접수",
+                        "통화 나가기",
+                        "안전 신고"
+                    ],
+                    "search_intent": "통화 신고가 이미 접수됐다는 메시지가 신고 결과인지 확인하려는 검색이에요.",
+                    "source_context": "12월 2일에 통화 신고하기, 선택한 음성 채널, 통화에서 나가기, 이미 접수된 신고, 신고 감사 문구가 함께 추가됐고 한국어 번역은 12월 3일에 올라왔어요.",
+                    "summary": "‘이 통화에 대한 신고가 이미 접수되었어요’는 같은 통화의 중복 신고를 알리는 한국어 안내예요.",
+                    "what_it_means": "이전에 낸 신고가 이미 들어가 있다는 뜻이에요.",
+                    "what_to_do": "다시 신고할 필요는 없고, 계속 불편하다면 통화에서 나가거나 차단 기능을 쓰세요.",
+                    "when_it_appears": "같은 통화를 다시 신고하려 할 때 신고 화면에 보일 가능성이 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "It drops the “You're all set” phrase and keeps only the received status. It means the report is in, not that a decision was made.",
+                    "generated_at": "2026-12-04T00:06:36Z",
+                    "intent_type": "account_or_safety_notice",
+                    "related_terms": [
+                        "Report Call",
+                        "voice channel",
+                        "report received",
+                        "Leave the call",
+                        "safety report"
+                    ],
+                    "search_intent": "You may be checking whether the Korean “already received” message is a report outcome.",
+                    "source_context": "On December 2 Report Call, Selected Voice Channel, Leave the call, an already-reported notice and a thank-you for reporting were added together; Korean translations arrived on December 3.",
+                    "summary": "The Korean notice that a report for this call was already received.",
+                    "what_it_means": "Your earlier report is already on file.",
+                    "what_to_do": "No need to report again; leave the call or use blocking if you still feel uncomfortable.",
+                    "when_it_appears": "Possibly on the report screen when the same call is reported again."
+                }
+            }
+        }
+    },
+    "timestamp": "2026-12-11T02:59:20.878444+00:00"
 }
