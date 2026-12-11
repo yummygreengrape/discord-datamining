@@ -1,5 +1,5 @@
 {
-    "build_hash": "47456a95751cf7ab8d78889dc23c715c5c938fb4",
+    "build_hash": "24ab7ff23c968dbc7bc9a1f4dfc83dcb6d35e5b9",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -14,58 +14,14 @@
     "string_changes": {
         "en": {
             "added": {},
-            "deleted": {
-                "18ToNc": "{count}"
-            },
+            "deleted": {},
             "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {
-                "18ToNc": "플레이하려면 보상 받기"
-            },
+            "deleted": {},
             "modified": {}
         }
     },
-    "string_context": {
-        "en": {
-            "18ToNc": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "보상 개수에 따라 단수나 복수로 표시되며 수령 동작을 플레이와 연결해요. 같은 묶음에 Orbs가 있어도 이 문구만으로 모든 보상이 Orbs라고 단정할 수는 없어요.",
-                    "generated_at": "2026-10-31T15:12:45.439607Z",
-                    "intent_type": "quest_or_reward_status",
-                    "related_terms": [
-                        "Orbs",
-                        "Next Round",
-                        "Claim Rewards to Play",
-                        "Avatar Decoration"
-                    ],
-                    "search_intent": "Discord의 Claim Rewards to Play가 플레이 전에 무엇을 요구하는지 알아보려는 검색이에요.",
-                    "source_context": "10월 31일 Orbs 플레이 비용·다음 라운드·이전 회차 당첨·아바타 장식 수령 문구가 함께 추가됐어요. 게임 이름이나 당첨 확률은 이 묶음에 명시되지 않아요.",
-                    "summary": "플레이하려면 보상을 수령하라는 버튼 문구예요.",
-                    "what_it_means": "표시된 보상을 먼저 받는 동작이 플레이 진입과 연결돼요.",
-                    "when_it_appears": "받을 보상이 있는 상태에서 수령 후 플레이로 이어질 때 보일 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "The label changes between singular and plural according to the count. Orbs appear nearby, but this wording does not establish that every reward is Orbs.",
-                    "generated_at": "2026-10-31T15:12:45.439607Z",
-                    "intent_type": "quest_or_reward_status",
-                    "related_terms": [
-                        "Orbs",
-                        "Next Round",
-                        "Claim Rewards to Play",
-                        "Avatar Decoration"
-                    ],
-                    "search_intent": "To understand the reward-claiming step before playing in Discord.",
-                    "source_context": "October 31 adds Orbs play costs, the next round, previous-cycle wins, and avatar-decoration collection. The group does not specify a game name or winning odds.",
-                    "summary": "Claim Reward to Play asks for reward collection before play.",
-                    "what_it_means": "Collecting the indicated reward is linked to proceeding to play.",
-                    "when_it_appears": "When available rewards can be claimed as part of entering play."
-                }
-            }
-        }
-    },
-    "timestamp": "2026-12-11T21:12:34.709408+00:00"
+    "timestamp": "2026-12-11T21:23:28.262580+00:00"
 }
