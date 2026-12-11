@@ -1,5 +1,5 @@
 {
-    "build_hash": "51447cfc50aa5159aded2a62b688a4c4dea314f2",
+    "build_hash": "a0eb71ad12a955fdb6c7a1e8af0cfd6f3d634876",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,18 +13,19 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "8qFYH7": "usernameHookHook{username} changed the thread name: bHook{channelName}",
-                "yREUp4": "[{username}]({usernameOnClick}) changed the thread name: bHook{channelName}"
+            "added": {},
+            "deleted": {
+                "FYkioq": "Take a video selfie or scan your ID"
             },
-            "deleted": {},
             "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "FYkioq": "영상 셀카를 찍거나 신분증을 스캔하세요"
+            },
             "modified": {}
         }
     },
-    "timestamp": "2026-12-11T01:20:24.334878+00:00"
+    "timestamp": "2026-12-11T01:31:22.395803+00:00"
 }
