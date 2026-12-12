@@ -1,5 +1,5 @@
 {
-    "build_hash": "0d6d4e71777a26f3eadf6c05e95d4c40807e022d",
+    "build_hash": "c7f3b59278615a9188fdeb1307ea45b6299ee1e7",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,12 +8,90 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiment_details": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-07-clips-on-profile-setter",
+            "kind": "user",
+            "status": "added",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        },
+        {
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-12-clear-fetching-offer-cache",
+            "kind": "user",
+            "status": "added",
+            "treatments": [],
+            "variations": {
+                "0": false,
+                "1": true
+            }
+        }
+    ],
+    "new_experiments": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-07-clips-on-profile-setter",
+            "kind": "user",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        },
+        {
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-12-clear-fetching-offer-cache",
+            "kind": "user",
+            "treatments": [],
+            "variations": {
+                "0": false,
+                "1": true
+            }
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "67T1VD": "Add Widget",
+                "G9seUg": "Add your best moments to your profile so they never get buried.",
+                "lKtw5F": "Showcase your best Clips"
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +101,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-12T01:54:00.776893+00:00"
+    "timestamp": "2026-12-12T02:04:54.733503+00:00"
 }
