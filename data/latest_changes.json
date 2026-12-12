@@ -1,5 +1,5 @@
 {
-    "build_hash": "d9ab8cd19624e26f4b06f8ea10af386032d5e66a",
+    "build_hash": "17caa2e1dfd0b7550bf580c888517b48cdeb8500",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,84 +8,12 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "colorUnreadBar",
-                "enabled"
-            ],
-            "default_config": {
-                "colorUnreadBar": false,
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-contextual-mention-badge-colors",
-            "kind": "user",
-            "status": "added",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2"
-            ],
-            "variations": {
-                "0": {
-                    "colorUnreadBar": false,
-                    "enabled": false
-                },
-                "1": {
-                    "colorUnreadBar": true,
-                    "enabled": true
-                },
-                "2": {
-                    "colorUnreadBar": true,
-                    "enabled": true
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "colorUnreadBar",
-                "enabled"
-            ],
-            "default_config": {
-                "colorUnreadBar": false,
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-contextual-mention-badge-colors",
-            "kind": "user",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2"
-            ],
-            "variations": {
-                "0": {
-                    "colorUnreadBar": false,
-                    "enabled": false
-                },
-                "1": {
-                    "colorUnreadBar": true,
-                    "enabled": true
-                },
-                "2": {
-                    "colorUnreadBar": true,
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "6qM+lz": "Contextual mention badge colors",
-                "B7YADZ": "Use teal for role mentions and blurple for @everyone and @here mentions. Direct mentions stay red."
-            },
+            "added": {},
             "deleted": {},
             "modified": {}
         },
@@ -95,5 +23,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-12T00:50:08.312645+00:00"
+    "timestamp": "2026-12-12T01:11:14.375447+00:00"
 }
