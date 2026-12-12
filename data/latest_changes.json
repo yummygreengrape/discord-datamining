@@ -1,5 +1,5 @@
 {
-    "build_hash": "889a6d5ce8a6363731322fba4f836f034b9617bb",
+    "build_hash": "3ba78a92928e3c3de317377313f9c07689b7b583",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,9 +13,44 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "VwhCK/": "Your Projects in {server}"
+            },
             "deleted": {},
-            "modified": {}
+            "modified": {
+                "8OUg09": {
+                    "new_value": "MP saved by memory",
+                    "old_value": "Mana saved by memory"
+                },
+                "QnUV8M": {
+                    "new_value": "Faster, more MP.",
+                    "old_value": "Faster, more Mana."
+                },
+                "UPLaGM": {
+                    "new_value": "Personal",
+                    "old_value": "For me"
+                },
+                "Z4LvGa": {
+                    "new_value": "{mp} MP used across {turns} turn(s)",
+                    "old_value": "{mana} Mana used across {turns} turn(s)"
+                },
+                "edgGBJ": {
+                    "new_value": "Your Projects in This Server",
+                    "old_value": "Your Projects"
+                },
+                "gMuw5d": {
+                    "new_value": "{mp} MP used",
+                    "old_value": "{mana} Mana used"
+                },
+                "j3/Aai": {
+                    "new_value": "You don’t have any projects yet.",
+                    "old_value": "You don’t have any personal projects yet."
+                },
+                "p5EGzq": {
+                    "new_value": "Session MP usage",
+                    "old_value": "Session Mana usage"
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -23,5 +58,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-12T05:31:49.369870+00:00"
+    "timestamp": "2026-12-12T09:40:04.124178+00:00"
 }
