@@ -1,5 +1,5 @@
 {
-    "build_hash": "049994cb1a5232396bba779db3c46dbffe685f7f",
+    "build_hash": "6567095a835b10246e77c7a72544d19b4b767aa9",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,7 +13,28 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "25ufLG": "No traces yet",
+                "8bqZ/R": "no reason given",
+                "HEpbKX": "Turns and project operations over 100ms show up here as they run. Periodic checks and live preview requests show up only when they take a second or fail. Launches of this app on this device show up as they finish.",
+                "O6nNjP": "Trace",
+                "QUfY2T": "Shift-click a span to expand everything under it.",
+                "TcW+PW": "Expand all",
+                "Vfxk7i": "Export as JSON",
+                "X5yRea": "Perf Trace",
+                "gdNkw5": "Collapse all",
+                "hg7Htg": "Long-press a span to expand everything under it.",
+                "k816xe": "{count}",
+                "lXKLs/": "Time sinks",
+                "nGUkob": "{count}",
+                "nUFNQz": "This trace is no longer available.",
+                "qr85rh": "No traces match this search.",
+                "qrxxEn": "Started by {name}",
+                "wsn0BW": "Turns and project operations over 100ms show up here as they run. Periodic checks and live preview requests show up only when they take a second or fail.",
+                "yMn68a": "Git",
+                "yxj1Va": "{input} in · {output} out · {cacheRead} cache read",
+                "zNEBix": "Search traces"
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +44,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-13T00:38:48.154113+00:00"
+    "timestamp": "2026-12-13T05:17:28.227974+00:00"
 }
