@@ -1,5 +1,5 @@
 {
-    "build_hash": "341fdd244f491f8ab4b387ea87dfebd2e11fa761",
+    "build_hash": "8047da61f09626feece0f6e7e30dc27292fdbadf",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,9 +13,19 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "EhlAIs": "Open Bot DM",
+                "d2sT9m": "Your bot is live",
+                "omAJZf": "Couldn’t add the bot to this server. Try again.",
+                "w80StK": "Chat with it in Discord, or ask for a change in chat to preview a new version."
+            },
             "deleted": {},
-            "modified": {}
+            "modified": {
+                "ThLkCA": {
+                    "new_value": "Couldn’t add the bot. Ask someone with Manage Server.",
+                    "old_value": "Couldn’t add the bot. Someone with Manage Server needs to open this project first."
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -23,5 +33,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-14T21:11:52.798687+00:00"
+    "timestamp": "2026-12-14T21:22:42.920926+00:00"
 }
