@@ -1,5 +1,5 @@
 {
-    "build_hash": "1e9aa9e334239f2a1e0c1fd944162e0db5ccff36",
+    "build_hash": "2e989d1e69b740e8d133899bcf2e3b3e15d8a9df",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,60 +13,9 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "2hi1uN": "Loading...",
-                "EcB0kq": "Anyone with a temporary link can copy.",
-                "GLdC7b": "Collaborators only",
-                "HOTPt+": "Anyone with a temporary link can copy this project.",
-                "HzpEcv": "Temporary links revoked",
-                "KLSEDd": "Anyone with this link or using your published app can copy this project.",
-                "LNDHxq": "Every link you’ve sent stops working. Copies people already made stay.",
-                "NAlaya": "Couldn’t revoke links. Try again.",
-                "Nvva0C": "Only collaborators can copy this project.",
-                "SOmT0e": "Who can copy",
-                "Zl16qn": "Revoke links",
-                "ZtU4Lm": "Edit link",
-                "ZwhEmP": "Allow anyone to copy",
-                "ezD+PA": "Anyone with a link",
-                "f9AcX6": "Anyone",
-                "iVp3Nx": "Temporary link",
-                "llZUpk": "Anyone with a link or using your published app can copy this project.",
-                "mU6fzr": "Only you can copy this project.",
-                "rg38hP": "Revoke temporary links?",
-                "umob1Q": "Only me",
-                "vA37l0": "Copy from a link or your published app."
-            },
-            "deleted": {
-                "/lZVfj": "Private link",
-                "5lL390": "Couldn’t reset links. Try again.",
-                "98MAcX": "Public",
-                "LQawVH": "Reset private links?",
-                "a/Tlqf": "Collaborators",
-                "b/B1S+": "Only the owner can share link",
-                "e0VakN": "Anyone with a link",
-                "jDBYrs": "Who can make a copy?",
-                "oq0hBy": "Reset links",
-                "w9w1Zh": "Private links reset",
-                "xBBqXx": "Every link you’ve sent stops working. Copies people already made stay."
-            },
-            "modified": {
-                "0e9nOP": {
-                    "new_value": "Couldn’t load whether temporary links are on.",
-                    "old_value": "Couldn’t load whether private links are on."
-                },
-                "BrzFak": {
-                    "new_value": "Temporary link. Expires in {duration}.",
-                    "old_value": "Your link expires after {duration}."
-                },
-                "Rdc7MC": {
-                    "new_value": "Copies",
-                    "old_value": "Sharing Copies"
-                },
-                "mbybxl": {
-                    "new_value": "Let others make their own copy of this project.",
-                    "old_value": "Choose who can make a copy of this app."
-                }
-            }
+            "added": {},
+            "deleted": {},
+            "modified": {}
         },
         "ko": {
             "added": {},
@@ -74,89 +23,5 @@
             "modified": {}
         }
     },
-    "string_context": {
-        "en": {
-            "LQawVH": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "같이 추가된 문구에 따르면 이전에 보낸 링크는 작동을 멈춰요. 이미 만들어진 복사본과 리믹스는 남는다고 설명해요.",
-                    "generated_at": "2026-11-09T15:10:09.650845Z",
-                    "intent_type": "server_or_permission_notice",
-                    "related_terms": [
-                        "Sharing",
-                        "Private link",
-                        "Create link",
-                        "Expire after",
-                        "Reset private links"
-                    ],
-                    "search_intent": "비공개 링크 초기화가 기존 공유와 복사본에 어떤 영향을 주는지 찾는 검색이에요.",
-                    "source_context": "같은 변경분에 비공개 링크 만들기, 만료 기간 선택, 기존 링크 초기화 문구가 있어요.",
-                    "summary": "Conjure 프로젝트의 비공개 링크를 초기화하기 전에 묻는 확인 창이에요.",
-                    "what_it_means": "계속하면 지금까지 보낸 링크가 더 이상 프로젝트를 열어주지 않아요.",
-                    "what_to_do": "기존 링크로 계속 접근해야 하는 사람이 있다면 초기화 전에 공유 범위를 확인하세요.",
-                    "when_it_appears": "프로젝트 공유 설정에서 비공개 링크 초기화를 선택하면 보일 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "The accompanying warning says previously sent links will stop working. It also says existing copies and remixes stay in place.",
-                    "generated_at": "2026-11-09T15:10:09.650845Z",
-                    "intent_type": "server_or_permission_notice",
-                    "related_terms": [
-                        "Sharing",
-                        "Private link",
-                        "Create link",
-                        "Expire after",
-                        "Reset private links"
-                    ],
-                    "search_intent": "You may be checking what a private link reset changes for recipients and copies.",
-                    "source_context": "The same update includes private link creation, link expiry, and private link reset copy.",
-                    "summary": "Conjure asks you to confirm before resetting a project’s private links.",
-                    "what_it_means": "Continuing will invalidate links that have already been sent.",
-                    "what_to_do": "Before confirming, check whether anyone still needs access through those links.",
-                    "when_it_appears": "It can appear after you choose to reset private links in the project’s Sharing settings."
-                }
-            },
-            "xBBqXx": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "이전 문장은 복사본과 리믹스가 남는다고 했고, 새 문장은 사람들이 이미 만든 복사본으로 표현을 정리했어요.",
-                    "generated_at": "2026-12-01T00:10:20Z",
-                    "intent_type": "server_or_permission_notice",
-                    "related_terms": [
-                        "복사본 만들기",
-                        "Remix",
-                        "자동 업데이트",
-                        "원본 앱",
-                        "비밀값과 설정"
-                    ],
-                    "search_intent": "링크를 초기화하면 다른 사람의 복사본도 사라지는지 확인하려는 검색이에요.",
-                    "source_context": "11월 26일에 Remix 표현이 copy로 바뀌고, 개인·서버 프로젝트 선택과 복사본 자동 업데이트 문구가 함께 추가됐어요.",
-                    "summary": "비공개 링크를 재설정하면 보낸 링크는 모두 끊기지만 이미 만든 복사본은 남는다고 경고해요.",
-                    "what_it_means": "접근용 링크와 이미 만들어진 사본은 서로 다르게 처리돼요.",
-                    "what_to_do": "재설정 전에 링크를 다시 보내야 할 대상이 있는지 확인하세요.",
-                    "when_it_appears": "비공개 링크 재설정 확인 창에서 보일 가능성이 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "The earlier sentence mentioned copies and remixes; the new one refers to copies people have already made.",
-                    "generated_at": "2026-12-01T00:10:20Z",
-                    "intent_type": "server_or_permission_notice",
-                    "related_terms": [
-                        "Make a copy",
-                        "Remix",
-                        "auto-updates",
-                        "original app",
-                        "secrets and settings"
-                    ],
-                    "search_intent": "You may be checking whether a link reset also deletes other people’s copies.",
-                    "source_context": "On November 26, Remix wording changed to copy, alongside new personal-or-server choices and auto-update strings for copies.",
-                    "summary": "Resetting private links breaks every link you sent, while copies already made remain.",
-                    "what_it_means": "Access links and existing duplicates are treated differently.",
-                    "what_to_do": "Before resetting, note who will need a new link.",
-                    "when_it_appears": "It may appear in the confirmation before resetting private links."
-                }
-            }
-        }
-    },
-    "timestamp": "2026-12-14T09:50:24.199106+00:00"
+    "timestamp": "2026-12-14T10:11:35.386011+00:00"
 }
