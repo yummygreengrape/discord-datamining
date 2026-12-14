@@ -1,5 +1,5 @@
 {
-    "build_hash": "2eb688b8994481954d818f9237231dbc36610758",
+    "build_hash": "3926e7a311cdb4abcb40a1dfbd835b830da5f6ec",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,297 +8,77 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [],
-    "new_experiments": [],
+    "new_experiment_details": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-10-composer-character-limit-overflow",
+            "kind": "user",
+            "status": "added",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
+    "new_experiments": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-10-composer-character-limit-overflow",
+            "kind": "user",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
     "rollout_changes": [],
     "string_changes": {
         "en": {
             "added": {
-                "0XMcJf": "You must be 18+ to be a connected guardian",
-                "asr1ST": "You’re in the teen age group",
-                "bFUXIH": "Your age group hasn’t been confirmed yet."
+                "9DOyj6": "View Launch Trace",
+                "BAP3M2": "Waiting for the current launch trace…",
+                "R1td0S": "No trace is available for this launch.",
+                "omWG4/": "Reload for new trace",
+                "t3256f": "{count} characters remaining. Select the text over the limit"
             },
-            "deleted": {
-                "eLbAHJ": "You’re seeing the teen view of Family Center"
-            },
-            "modified": {
-                "6mjjuF": {
-                    "new_value": "Your age group hasn’t been confirmed yet, so you can’t see your teen’s activity or manage their safety settings. Confirm you’re an adult to keep using Family Center.",
-                    "old_value": "Your age group hasn’t been confirmed yet, so you can’t see your teen’s activity or help manage certain settings until you confirm you’re an adult."
-                },
-                "Gf6Bxb": {
-                    "new_value": "If you’re a parent or guardian, confirm you’re an adult to connect with your teen.",
-                    "old_value": "Your age group hasn’t been confirmed yet. If you’re a parent or guardian, confirm you’re an adult."
-                },
-                "aN87O7": {
-                    "new_value": "If your age group isn’t correct, you can [confirm you’re an adult]({handleOnConfirmAgeHook}).",
-                    "old_value": "You’re in the teen age group. If your age group isn’t correct, you can [confirm you’re an adult]({handleOnConfirmAgeHook})."
-                },
-                "m/it2X": {
-                    "new_value": "You’re in the teen age group (13-17), so you can’t see your teen’s activity or manage their safety settings. If your age group isn’t correct, confirm you’re an adult to keep using Family Center.",
-                    "old_value": "You’re in the teen age group (13-17), so you can’t see your teen’s activity or help manage certain settings. If your age group isn’t correct, you can confirm you’re an adult."
-                }
-            }
+            "deleted": {},
+            "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {
-                "eLbAHJ": "Family Center의 청소년용 화면을 보고 있어요"
-            },
+            "deleted": {},
             "modified": {}
         }
     },
-    "string_context": {
-        "en": {
-            "6mjjuF": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "청소년으로 판정된 경우와 달리, 이 문구는 연령대 판정 자체가 아직 없는 상태를 다뤄요. 보호자 기능을 쓰려면 먼저 성인 확인을 마쳐야 한다는 순서를 알려 줘요.",
-                    "generated_at": "2026-12-04T00:06:36Z",
-                    "intent_type": "account_or_safety_notice",
-                    "related_terms": [
-                        "Family Center",
-                        "연령대",
-                        "청소년 보기",
-                        "성인 확인",
-                        "보호자",
-                        "청소년 활동"
-                    ],
-                    "search_intent": "Family Center 보호자 기능이 ‘연령대 미확인’ 때문에 막힐 때 무엇을 해야 하는지 찾는 검색이에요.",
-                    "source_context": "12월 2일에 Family Center의 연령대 미확인, 청소년 연령대(13-17), 청소년 보기 안내와 성인 확인 링크 문구가 함께 추가됐어요. 12월 3일 한국어 번역에는 청소년 연결과 설정 변경 제한 문구가 들어왔어요.",
-                    "summary": "연령대가 아직 확인되지 않아 성인 확인 전까지 자녀 활동 보기와 일부 설정 관리를 할 수 없다는 안내예요.",
-                    "what_it_means": "보호자 기능은 성인 확인이 끝나야 열린다는 뜻이에요.",
-                    "what_to_do": "보호자라면 안내된 성인 확인 절차를 먼저 진행하세요.",
-                    "when_it_appears": "연령대가 확인되지 않은 계정이 Family Center 보호자 화면을 열 때 보일 가능성이 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "Unlike the teen-group case, this covers an account with no age-group result yet. It sets the order: finish an adult confirmation before parent tools open.",
-                    "generated_at": "2026-12-04T00:06:36Z",
-                    "intent_type": "account_or_safety_notice",
-                    "related_terms": [
-                        "Family Center",
-                        "age group",
-                        "teen view",
-                        "confirm you're an adult",
-                        "parent or guardian",
-                        "teen activity"
-                    ],
-                    "search_intent": "You may be looking up what to do when Family Center parent tools are blocked by an unconfirmed age group.",
-                    "source_context": "On December 2 Family Center strings for an unconfirmed age group, the teen age group (13-17), the teen view and a confirm-you're-an-adult link were added together. Korean strings about an existing teen link and settings teens cannot change arrived on December 3.",
-                    "summary": "A notice that your age group is unconfirmed, so teen activity and some settings stay off until you confirm you are an adult.",
-                    "what_it_means": "Parent tools stay closed until adult confirmation is done.",
-                    "what_to_do": "If you are a parent or guardian, complete the adult confirmation first.",
-                    "when_it_appears": "May appear when an account without a confirmed age group opens the parent side of Family Center."
-                }
-            },
-            "Gf6Bxb": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "6mjjuF가 제한 내용을 설명한다면 이 문구는 해야 할 행동만 짧게 알려 줘요. 보호자를 직접 지칭해, Family Center에서 보호자 역할을 시작하려는 사람에게 보이는 문구로 읽혀요.",
-                    "generated_at": "2026-12-04T00:06:36Z",
-                    "intent_type": "account_or_safety_notice",
-                    "related_terms": [
-                        "Family Center",
-                        "연령대",
-                        "청소년 보기",
-                        "성인 확인",
-                        "보호자",
-                        "청소년 활동"
-                    ],
-                    "search_intent": "Family Center 연결 중 ‘Your age group hasn’t been confirmed yet’이 떠서 뜻을 찾는 검색이에요.",
-                    "source_context": "12월 2일에 Family Center의 연령대 미확인, 청소년 연령대(13-17), 청소년 보기 안내와 성인 확인 링크 문구가 함께 추가됐어요. 12월 3일 한국어 번역에는 청소년 연결과 설정 변경 제한 문구가 들어왔어요.",
-                    "summary": "연령대가 확인되지 않았으니 보호자라면 성인 확인을 하라는 짧은 안내예요.",
-                    "what_it_means": "보호자로 쓰려면 먼저 성인임을 확인해야 한다는 뜻이에요.",
-                    "what_to_do": "부모나 보호자라면 화면의 성인 확인을 진행하세요.",
-                    "when_it_appears": "Family Center를 처음 설정하는 보호자에게 배너나 안내로 보일 가능성이 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "Where 6mjjuF explains the limits, this one only states the action. Because it names parents and guardians, it reads as copy for someone starting the parent role in Family Center.",
-                    "generated_at": "2026-12-04T00:06:36Z",
-                    "intent_type": "account_or_safety_notice",
-                    "related_terms": [
-                        "Family Center",
-                        "age group",
-                        "teen view",
-                        "confirm you're an adult",
-                        "parent or guardian",
-                        "teen activity"
-                    ],
-                    "search_intent": "You may have seen “Your age group hasn’t been confirmed yet” while setting up Family Center.",
-                    "source_context": "On December 2 Family Center strings for an unconfirmed age group, the teen age group (13-17), the teen view and a confirm-you're-an-adult link were added together. Korean strings about an existing teen link and settings teens cannot change arrived on December 3.",
-                    "summary": "A short prompt that your age group is unconfirmed and parents or guardians should confirm they are adults.",
-                    "what_it_means": "To act as a guardian you first need to confirm you are an adult.",
-                    "what_to_do": "If you are a parent or guardian, complete the adult confirmation on screen.",
-                    "when_it_appears": "Possibly a banner or prompt for a guardian setting up Family Center for the first time."
-                }
-            },
-            "aN87O7": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "본문은 두 가지만 말해요. 계정이 청소년 연령대에 있다는 사실과, 틀렸다면 성인 확인 링크를 쓰라는 것이에요. 13-17 범위와 제한 내용을 풀어 쓴 긴 문구와 나란히 추가됐어요.",
-                    "generated_at": "2026-12-04T00:06:36Z",
-                    "intent_type": "account_or_safety_notice",
-                    "related_terms": [
-                        "Family Center",
-                        "연령대",
-                        "청소년 보기",
-                        "성인 확인",
-                        "보호자",
-                        "청소년 활동"
-                    ],
-                    "search_intent": "Discord가 나를 청소년으로 분류했는데 어떻게 바로잡는지 찾는 검색이에요.",
-                    "source_context": "12월 2일에 Family Center의 연령대 미확인, 청소년 연령대(13-17), 청소년 보기 안내와 성인 확인 링크 문구가 함께 추가됐어요. 12월 3일 한국어 번역에는 청소년 연결과 설정 변경 제한 문구가 들어왔어요.",
-                    "summary": "청소년 연령대로 분류됐고, 잘못됐다면 성인 확인을 할 수 있다는 짧은 안내예요.",
-                    "what_it_means": "현재 연령대 판정은 청소년이며, 성인이면 확인 절차로 바꿀 수 있다는 뜻이에요.",
-                    "what_to_do": "성인인데 청소년으로 분류됐다면 문구 안의 ‘confirm you’re an adult’ 링크를 따라가세요.",
-                    "when_it_appears": "Family Center나 계정 화면에서 연령대를 알려 주는 자리에 보일 가능성이 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "It states two things: the account sits in the teen group, and an adult-confirmation link exists if that is wrong. A longer version spelling out 13-17 and the limits was added alongside it.",
-                    "generated_at": "2026-12-04T00:06:36Z",
-                    "intent_type": "account_or_safety_notice",
-                    "related_terms": [
-                        "Family Center",
-                        "age group",
-                        "teen view",
-                        "confirm you're an adult",
-                        "parent or guardian",
-                        "teen activity"
-                    ],
-                    "search_intent": "You may be trying to fix Discord placing you in the teen age group.",
-                    "source_context": "On December 2 Family Center strings for an unconfirmed age group, the teen age group (13-17), the teen view and a confirm-you're-an-adult link were added together. Korean strings about an existing teen link and settings teens cannot change arrived on December 3.",
-                    "summary": "A short notice that you are in the teen age group, with an option to confirm you are an adult.",
-                    "what_it_means": "Your current age group is teen, and adults can change it through confirmation.",
-                    "what_to_do": "If you are an adult placed in the teen group, follow the “confirm you’re an adult” link.",
-                    "when_it_appears": "May appear where Family Center or account screens show your age group."
-                }
-            },
-            "eLbAHJ": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "Family Center는 보호자와 청소년이 연결해 활동을 확인하는 기능이에요. 이 문구는 지금 계정이 청소년 연령대로 분류돼 보호자용 대신 청소년 보기가 열렸다는 상태 표시예요.",
-                    "generated_at": "2026-12-04T00:06:36Z",
-                    "intent_type": "account_or_safety_notice",
-                    "related_terms": [
-                        "Family Center",
-                        "연령대",
-                        "청소년 보기",
-                        "성인 확인",
-                        "보호자",
-                        "청소년 활동"
-                    ],
-                    "search_intent": "보호자인데 Family Center가 왜 청소년 보기로 열리는지 알아보려는 검색이에요.",
-                    "source_context": "12월 2일에 Family Center의 연령대 미확인, 청소년 연령대(13-17), 청소년 보기 안내와 성인 확인 링크 문구가 함께 추가됐어요. 12월 3일 한국어 번역에는 청소년 연결과 설정 변경 제한 문구가 들어왔어요.",
-                    "summary": "Family Center를 청소년용 화면으로 보고 있다는 안내예요.",
-                    "what_it_means": "계정이 청소년 연령대로 인식돼 보호자 기능 대신 청소년 화면이 표시된다는 뜻이에요.",
-                    "what_to_do": "보호자라면 같은 화면의 성인 확인 링크로 연령대를 바로잡을 수 있는지 확인하세요.",
-                    "when_it_appears": "청소년 연령대로 분류된 계정이 Family Center를 열 때 화면 상단에 보일 가능성이 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "Family Center links parents and teens so activity can be reviewed. This line signals that the account is treated as a teen, so the teen view opened instead of the parent view.",
-                    "generated_at": "2026-12-04T00:06:36Z",
-                    "intent_type": "account_or_safety_notice",
-                    "related_terms": [
-                        "Family Center",
-                        "age group",
-                        "teen view",
-                        "confirm you're an adult",
-                        "parent or guardian",
-                        "teen activity"
-                    ],
-                    "search_intent": "You may be a parent wondering why Family Center opened in teen view.",
-                    "source_context": "On December 2 Family Center strings for an unconfirmed age group, the teen age group (13-17), the teen view and a confirm-you're-an-adult link were added together. Korean strings about an existing teen link and settings teens cannot change arrived on December 3.",
-                    "summary": "A notice that you are looking at the teen version of Family Center.",
-                    "what_it_means": "The account is recognised as a teen, so the teen screen is shown instead of parent tools.",
-                    "what_to_do": "If you are a parent, look for the adult-confirmation link on the same screen to correct the age group.",
-                    "when_it_appears": "Possibly shown at the top of Family Center for accounts classed in the teen age group."
-                }
-            },
-            "m/it2X": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "보호자 기능인 청소년 활동 보기와 설정 관리를 쓰려 했는데 계정 자체가 13-17세로 분류돼 막힌 상황을 설명해요. 연령대가 틀렸다면 성인 확인으로 풀 수 있다고 덧붙였어요.",
-                    "generated_at": "2026-12-04T00:06:36Z",
-                    "intent_type": "account_or_safety_notice",
-                    "related_terms": [
-                        "Family Center",
-                        "연령대",
-                        "청소년 보기",
-                        "성인 확인",
-                        "보호자",
-                        "청소년 활동"
-                    ],
-                    "search_intent": "보호자인데 Family Center에서 자녀 활동이 보이지 않는 이유를 찾는 검색이에요.",
-                    "source_context": "12월 2일에 Family Center의 연령대 미확인, 청소년 연령대(13-17), 청소년 보기 안내와 성인 확인 링크 문구가 함께 추가됐어요. 12월 3일 한국어 번역에는 청소년 연결과 설정 변경 제한 문구가 들어왔어요.",
-                    "summary": "청소년 연령대(13-17)라서 자녀 활동 보기와 일부 설정 관리가 막힌다는 안내예요.",
-                    "what_it_means": "연령대 판정 때문에 보호자 권한이 잠겨 있다는 뜻이에요.",
-                    "what_to_do": "실제로 성인 보호자라면 성인 확인을 마친 뒤 Family Center를 다시 열어 보세요.",
-                    "when_it_appears": "청소년 연령대 계정이 보호자용 기능을 열려고 할 때 보일 가능성이 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "It covers someone trying to use parent tools, such as seeing a teen's activity, while their own account is classed as 13-17. It adds that confirming adulthood fixes a wrong age group.",
-                    "generated_at": "2026-12-04T00:06:36Z",
-                    "intent_type": "account_or_safety_notice",
-                    "related_terms": [
-                        "Family Center",
-                        "age group",
-                        "teen view",
-                        "confirm you're an adult",
-                        "parent or guardian",
-                        "teen activity"
-                    ],
-                    "search_intent": "A parent may be searching for why their teen's activity is not visible in Family Center.",
-                    "source_context": "On December 2 Family Center strings for an unconfirmed age group, the teen age group (13-17), the teen view and a confirm-you're-an-adult link were added together. Korean strings about an existing teen link and settings teens cannot change arrived on December 3.",
-                    "summary": "A notice that being in the teen group (13-17) blocks viewing a teen's activity and managing some settings.",
-                    "what_it_means": "Parent permissions are locked because of the age-group result.",
-                    "what_to_do": "If you are an adult guardian, complete the adult confirmation and reopen Family Center.",
-                    "when_it_appears": "May show when a teen-group account tries to open parent-side tools."
-                }
-            }
-        },
-        "ko": {
-            "eLbAHJ": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "Family Center는 접속한 계정에 따라 청소년용 화면과 보호자용 기능을 다르게 보여 줘요. 이 문구로 현재 어디에 있는지 확인할 수 있어요.",
-                    "generated_at": "2026-12-11T12:11:19Z",
-                    "intent_type": "account_or_safety_notice",
-                    "related_terms": [
-                        "Family Center",
-                        "청소년용 화면",
-                        "연령대 확인",
-                        "보호자 제어"
-                    ],
-                    "search_intent": "‘Family Center의 청소년용 화면을 보고 있어요’는 어떤 화면이라는 뜻인가요?",
-                    "source_context": "12월 11일 Family Center의 청소년 화면, 연령대, 보호자 기능, 활동 공유 관련 문구가 묶여 확인됐어요. Discord는 보호자용과 청소년용 도움말을 각각 제공해요.",
-                    "summary": "Family Center의 청소년용 화면을 열었다는 표시예요.",
-                    "what_it_means": "화면에 나온 정보와 설정은 청소년 이용자에게 제공되는 항목이에요.",
-                    "when_it_appears": "Family Center에 청소년용 화면이 표시될 때 상단 안내로 나올 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "Family Center shows different information and controls to teens and guardians. The message indicates which view is currently open.",
-                    "generated_at": "2026-12-11T12:11:19Z",
-                    "intent_type": "account_or_safety_notice",
-                    "related_terms": [
-                        "Family Center",
-                        "Teen view",
-                        "Age confirmation",
-                        "Guardian controls"
-                    ],
-                    "search_intent": "Why does Family Center say I am looking at the teen view?",
-                    "source_context": "December 11 Family Center copy covers the teen view, age confirmation, guardian controls, and what activity is shared. Discord provides separate guides for teens and guardians.",
-                    "summary": "This label identifies the teen view of Family Center.",
-                    "what_it_means": "The current page is showing the information and settings intended for a teen user.",
-                    "when_it_appears": "It can appear at the top of Family Center when the teen view is displayed."
-                }
-            }
-        }
-    },
-    "timestamp": "2026-12-14T22:17:01.599108+00:00"
+    "timestamp": "2026-12-14T22:33:59.139129+00:00"
 }
