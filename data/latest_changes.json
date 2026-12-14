@@ -1,5 +1,5 @@
 {
-    "build_hash": "b9779ca4bef199c4bca0ad6ce94f40a0456ded3f",
+    "build_hash": "43f4a06389f0af3c354a2d6de22987791b131124",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,9 +13,16 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "2v0NoQ": "This removes the widget from your profile. You can add it again at any time."
+            },
             "deleted": {},
-            "modified": {}
+            "modified": {
+                "wve4kB": {
+                    "new_value": "This removes the live version from your account. Your draft stays saved, and you can add it again anytime.",
+                    "old_value": "This removes the widget from your profile. You can add it again at any time."
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -23,5 +30,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-14T18:40:42.917851+00:00"
+    "timestamp": "2026-12-14T18:51:37.100869+00:00"
 }
