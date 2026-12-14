@@ -1,5 +1,5 @@
 {
-    "build_hash": "8ef09e51e7b904fd1c745adf4b0b9adce55cf806",
+    "build_hash": "de5a22f49eb40ad7ab0944a7d867cb25cab443bd",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -14,7 +14,14 @@
     "string_changes": {
         "en": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "9iFuxr": "In Preview, uses {target}’s live data",
+                "FKHnHv": "In Preview, uses {target}’s preview data",
+                "I5F6YX": "Change",
+                "MLa86y": "Live Data",
+                "Q0D9Ie": "Always uses {target}’s preview data. Change it in Connected Apps settings.",
+                "rCqv8t": "Which {target} data {caller} uses in Preview"
+            },
             "modified": {}
         },
         "ko": {
@@ -23,5 +30,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-14T04:15:42.473162+00:00"
+    "timestamp": "2026-12-14T04:36:55.676883+00:00"
 }
