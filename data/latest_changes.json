@@ -1,5 +1,5 @@
 {
-    "build_hash": "c341846de50ee63d5d047adf8fe048efeb59b86e",
+    "build_hash": "86b93c15a145888e9e4f0e1f37c16274b616fbe5",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -14,10 +14,151 @@
     "string_changes": {
         "en": {
             "added": {
-                "eeyL+q": "Couldn't check for updates"
+                "5/XYee": "Connected games",
+                "5mm4Eu": "Use test data in editor",
+                "6HM3q+": "Changes stay in Preview until you publish {name}. This chat will continue automatically once it’s ready.",
+                "6ZzPbr": "Connect an App",
+                "6rbn4J": "Also publish these apps.",
+                "7PCPT1": "Keeps editor tests separate from {target}’s real server data. Your live app always uses live data.",
+                "7QrosO": "Approve Update to {name}",
+                "8sBs86": "Database",
+                "8uZLia": "Changes stay in Preview until you publish them. This chat will continue automatically once they’re ready.",
+                "9iTzqy": "Not Published Yet",
+                "ApimDg": "Connected Apps",
+                "DP2PAp": "Finishing connection…",
+                "DwC4Rm": "Manage Backups",
+                "HLPZMu": "Let your apps share data and work together with no URLs or manual setup.",
+                "LDcVj4": "Not live yet. Publish {target} so this works in your server.",
+                "LXh3yd": "Created automatically the first time you publish your app.",
+                "Lzc5tO": "I want to connect this app with another one of my apps.",
+                "NBIzSZ": "Used while building and testing in the editor. Safe to experiment without affecting your server.",
+                "OMUkXO": "Updating {names}…",
+                "Os0o04": "Connect Your Apps",
+                "PpgWc1": "Warning: There are other changes on these apps, this would publish those changes too.",
+                "Yj0oT9": "See what I’m changing",
+                "am3RPD": "Warning: There are other changes on {name}, this would publish those changes too.",
+                "djGfCK": "Active",
+                "fRTWn2": "Server rewards",
+                "h/6q4B": "Hide",
+                "hGUZMk": "See what I’m changing",
+                "hTSow9": "Starts in chat so Conjuring can wire both apps for you.",
+                "huArw2": "Approve",
+                "ktShzF": "Connected apps always use Live data when Live. Toggle test data for editor testing in Connected Apps.",
+                "lIpyky": "Updated {names}, but publishing didn’t finish. Open {names} to publish it.",
+                "lOHlck": "Also publish {name}.",
+                "oLIrTG": "Switch Live to Live Data",
+                "p7G7PQ": "A bot tracks engagement and awards points, and a shop app lets members spend them.",
+                "rOjt5M": "Server apps have two separate databases. Preview data stays in your editor and never copies to Live when you publish.",
+                "rdQhKP": "Hatch chickens in one game, then play with the ones you hatched in another.",
+                "sKTdqC": "Publishing {names}…",
+                "sk1otB": "All saved data for this app lives here.",
+                "v3ACTL": "Connect Another App",
+                "wRcCY8": "Personal apps use one database for both Preview and Live.",
+                "xFr/Q+": "Approve Update to {count} Apps",
+                "zhnA45": "Real data used by everyone in your server."
             },
-            "deleted": {},
-            "modified": {}
+            "deleted": {
+                "GNcOoY": "Add {target} first",
+                "dpSkBA": "Preview {caller} uses {target}’s"
+            },
+            "modified": {
+                "7TX+mR": {
+                    "new_value": "{name} and this app won’t share data anymore. You can connect them again later.",
+                    "old_value": "{name} won’t be able to use this app’s data anymore. You can link it again later."
+                },
+                "DfBXSF": {
+                    "new_value": "Open {target} Settings",
+                    "old_value": "Change in {target}"
+                },
+                "KdWkms": {
+                    "new_value": "Saving disconnects {name}. You can connect it again later.",
+                    "old_value": "Saving removes this link. {name} won’t be able to use this app’s data anymore."
+                },
+                "L3Bf1s": {
+                    "new_value": "Connected To",
+                    "old_value": "Apps {name} talks to"
+                },
+                "MLa86y": {
+                    "new_value": "Live Data",
+                    "old_value": "Live data"
+                },
+                "MZuPO3": {
+                    "new_value": "In Preview, uses {preview}. Live uses {live}.",
+                    "old_value": "Preview {caller} uses {preview}. Live {caller} uses {live}."
+                },
+                "O4wBbC": {
+                    "new_value": "Send Update",
+                    "old_value": "Conjure"
+                },
+                "Q0D9Ie": {
+                    "new_value": "Always uses {target}’s preview data. Change it in Connected Apps settings.",
+                    "old_value": "Always uses {target}’s preview data. Change it in {target}’s settings."
+                },
+                "QEIP5j": {
+                    "new_value": "{caller} and {target} share data",
+                    "old_value": "{caller} and {target} send each other data"
+                },
+                "Tt5ih9": {
+                    "new_value": "Uses {live}.",
+                    "old_value": "{caller} uses {live}."
+                },
+                "U+jxta": {
+                    "new_value": "Live {caller} is currently using {target}’s preview data.",
+                    "old_value": "People using {caller} will see preview data."
+                },
+                "XZNsDA": {
+                    "new_value": "Instructions",
+                    "old_value": "What to ask it"
+                },
+                "bN1S9T": {
+                    "new_value": "Disconnect",
+                    "old_value": "Remove link"
+                },
+                "cjJdqL": {
+                    "new_value": "Preview Database",
+                    "old_value": "Preview database"
+                },
+                "fBEHdq": {
+                    "new_value": "Connected Apps",
+                    "old_value": "Linked apps"
+                },
+                "gG4j6o": {
+                    "new_value": "Send Update",
+                    "old_value": "Conjure"
+                },
+                "h9rT1n": {
+                    "new_value": "Only you and collaborators can see Preview until you publish to the server.",
+                    "old_value": "Only you and collaborators can see drafts until you publish to the server."
+                },
+                "swzUJ3": {
+                    "new_value": "Safe to experiment in Preview",
+                    "old_value": "Safe to experiment in draft"
+                },
+                "tkCyiM": {
+                    "new_value": "{caller} connects to {target}",
+                    "old_value": "{caller} talks to {target}"
+                },
+                "uLPdNT": {
+                    "new_value": "Used By",
+                    "old_value": "Apps that talk to {name}"
+                },
+                "vDZEGQ": {
+                    "new_value": "Disconnect",
+                    "old_value": "Remove"
+                },
+                "wxgCmI": {
+                    "new_value": "Send Update",
+                    "old_value": "Conjure"
+                },
+                "yLsAhA": {
+                    "new_value": "Live Database",
+                    "old_value": "Live database"
+                },
+                "zSfIvv": {
+                    "new_value": "Disconnect {name}?",
+                    "old_value": "Remove {name}?"
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -25,5 +166,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-14T01:17:53.119561+00:00"
+    "timestamp": "2026-12-14T02:09:45.334136+00:00"
 }
