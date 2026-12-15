@@ -1,51 +1,8 @@
 {
-    "build_hash": "331bdc4d77737a3d1305d8e6e055a9d674b59f9c",
+    "build_hash": "54d30a75785440cfcf7c16e110888de8f83863a9",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-dcf-skip-rearbitration-on-unchanged-pool-removal",
-            "kind": "user",
-            "status": "deleted",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
-    "deleted_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-dcf-skip-rearbitration-on-unchanged-pool-removal",
-            "kind": "user",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "deleted_experiment_details": [],
+    "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -66,5 +23,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-15T20:22:27.745801+00:00"
+    "timestamp": "2026-12-15T20:33:21.558809+00:00"
 }
