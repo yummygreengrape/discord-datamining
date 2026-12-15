@@ -1,5 +1,5 @@
 {
-    "build_hash": "54d30a75785440cfcf7c16e110888de8f83863a9",
+    "build_hash": "6f57b13f01dfe33bb1577f80b95a27318fe2ee2a",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,9 +13,21 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "G9jQWL": "You transferred to this device",
+                "xLiOC0": "You transferred to {deviceName}"
+            },
             "deleted": {},
-            "modified": {}
+            "modified": {
+                "dEp6yI": {
+                    "new_value": "transferred to {deviceName}",
+                    "old_value": "Transferred to {deviceName}"
+                },
+                "tiCyVr": {
+                    "new_value": "transferred to this device",
+                    "old_value": "Transferred to this device"
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -23,5 +35,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-15T20:33:21.558809+00:00"
+    "timestamp": "2026-12-15T20:44:10.961305+00:00"
 }
