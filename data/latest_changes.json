@@ -1,5 +1,5 @@
 {
-    "build_hash": "7266030770aa13dd30da59c5e74f1c3eff7e81bb",
+    "build_hash": "6446e081dc728ce07a4983a021c07d2c53329982",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,9 +13,30 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
-            "deleted": {},
-            "modified": {}
+            "added": {
+                "RfW4Z7": "Conjured by"
+            },
+            "deleted": {
+                "HOTPt+": "Anyone with a temporary link can copy this project."
+            },
+            "modified": {
+                "EcB0kq": {
+                    "new_value": "People with a temporary share link.",
+                    "old_value": "Anyone with a temporary link can copy."
+                },
+                "Nvva0C": {
+                    "new_value": "Only people you have invited to this project.",
+                    "old_value": "Only collaborators can copy this project."
+                },
+                "mU6fzr": {
+                    "new_value": "Not shared with anyone else.",
+                    "old_value": "Only you can copy this project."
+                },
+                "vA37l0": {
+                    "new_value": "Anyone with a link or your published app.",
+                    "old_value": "Copy from a link or your published app."
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -23,5 +44,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-15T04:08:21.539810+00:00"
+    "timestamp": "2026-12-15T04:19:18.642573+00:00"
 }
