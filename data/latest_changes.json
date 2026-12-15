@@ -1,5 +1,5 @@
 {
-    "build_hash": "81d9410d8de3c29685bd2dd88ad41f9edd188a30",
+    "build_hash": "cbf6960df76dcfd9f0ec1b41e338249d9d01f4b8",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -14,14 +14,72 @@
     "string_changes": {
         "en": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "6tG8ho": "A Game Server Is Expiring Soon",
+                "9L0pAN": "A game server is expiring soon",
+                "BNS5zl": "Add {boostCount} before it expires today to keep it active.",
+                "C6aZwm": "{perkName} Expiring Soon",
+                "Xla/TL": "Add {boostCount} before it expires in {days} to keep it active.",
+                "gG8bI8": "{perkName} expiring soon"
+            },
             "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "9L0pAN": "곧 게임 서버가 만료될 예정이에요",
+                "BNS5zl": "오늘 만료되기 전에 {boostCount}개의 부스트를 추가해서 계속 활성 상태로 유지하세요.",
+                "Xla/TL": "만료되기 전에 {boostCount}개의 부스트를 {days}일 이내에 추가해서 활성 상태를 유지하세요.",
+                "gG8bI8": "{perkName} 곧 만료 예정"
+            },
             "modified": {}
         }
     },
-    "timestamp": "2026-12-15T22:13:19.429983+00:00"
+    "string_context": {
+        "ko": {
+            "BNS5zl": {
+                "analysis": {
+                    "confidence": "high",
+                    "detailed_summary": "“Unlock a Server Tag with Boosts”와 “Let your members represent this server everywhere on Discord”가 함께 추가되어 Server Tag가 부스트 기반 서버 특전으로 노출되는 흐름이 확인됩니다. 같은 창의 한국어 문구도 필요한 부스트 개수와 만료 전 추가 부스트 안내를 더 명확히 다듬었습니다. 이는 서버 관리자가 부스트 수를 채워 구성원에게 표시형 특전을 제공하는 영역으로 볼 수 있습니다.",
+                    "generated_at": "2026-07-12T09:08:55.364783Z",
+                    "intent_type": "server_or_permission_notice",
+                    "related_terms": [
+                        "Server Tag",
+                        "Boosts",
+                        "server perks",
+                        "represent this server",
+                        "unlock",
+                        "active"
+                    ],
+                    "search_intent": "사용자는 Discord Server Tag가 왜 부스트와 연결되는지, 몇 개의 부스트가 더 필요한지, 만료 전에 무엇을 해야 하는지 확인하려고 검색했을 가능성이 큽니다.",
+                    "source_context": "The same string window added Unlock a Server Tag with Boosts and represent-this-server copy, while Korean strings refined boost-count messages for unlocking or keeping server perks active.",
+                    "summary": "이 문구들은 서버 부스트로 Server Tag나 서버 특전을 잠금 해제하고 유지하는 흐름을 설명합니다.",
+                    "what_it_means": "서버가 충분한 부스트를 받으면 구성원이 Discord 전반에서 서버를 대표하는 태그나 특전을 쓸 수 있다는 뜻입니다.",
+                    "what_to_do": "서버 특전이 잠기거나 비활성화될 예정이라면 필요한 부스트 수와 만료일을 확인해야 합니다. 실제 잠금 해제 여부는 서버의 현재 부스트 수와 Discord가 정한 특전 조건에 따라 달라집니다.",
+                    "when_it_appears": "서버 부스트/Powerup 안내, Server Tag 잠금 해제 화면, 서버 특전 만료 경고에서 보일 가능성이 높습니다."
+                },
+                "analysis_en": {
+                    "confidence": "high",
+                    "detailed_summary": "Unlock a Server Tag with Boosts and Let your members represent this server everywhere on Discord were added together, confirming a Boost-based Server Tag perk surface. Korean strings in the same window also clarify the number of Boosts needed and reminders to add Boosts before a perk expires. This points to a server-owner flow for unlocking visible member perks through Boosts.",
+                    "generated_at": "2026-07-12T09:08:55.364783Z",
+                    "intent_type": "server_or_permission_notice",
+                    "related_terms": [
+                        "Server Tag",
+                        "Boosts",
+                        "server perks",
+                        "represent this server",
+                        "unlock",
+                        "active"
+                    ],
+                    "search_intent": "Searchers likely want to know why a Discord Server Tag is tied to Boosts, how many Boosts are needed, or what to do before a perk expires.",
+                    "source_context": "The same string window added Unlock a Server Tag with Boosts and represent-this-server copy, while Korean strings refined boost-count messages for unlocking or keeping server perks active.",
+                    "summary": "These strings explain unlocking and maintaining Server Tag or server perks through Boosts.",
+                    "what_it_means": "It means a server can unlock a tag or perk that lets members represent the server across Discord once enough Boosts are applied.",
+                    "what_to_do": "If the perk is locked or about to expire, check the required Boost count and expiration timing. Actual unlock status depends on the server’s current Boost count and Discord’s perk requirements.",
+                    "when_it_appears": "Likely appears in server Boost or Powerup prompts, Server Tag unlock screens, and server perk expiration warnings."
+                }
+            }
+        }
+    },
+    "timestamp": "2026-12-15T22:24:21.115570+00:00"
 }
