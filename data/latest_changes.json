@@ -1,5 +1,5 @@
 {
-    "build_hash": "2541cd43005988457c577cbb7965db83515bcee0",
+    "build_hash": "9f6006be3755e5d21cd71955ba13c5635616674e",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,44 +13,9 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "+lAaTT": "The creator of {name} turned off updates.",
-                "5/M5Gm": "Auto-updates on",
-                "9BOi1s": "bHookYour stuff stays yours: your name, icon, settings, and data are separate.",
-                "BjYCsY": "bHookMake it your own: chat with Conjuring anytime to personalize this project for yourself.",
-                "D1ITKf": "Tell me what changed in the original project and if we should add any of the changes.",
-                "F/Sm+O": "Copied from {name}",
-                "H6hbWW": "Couldn’t update. Still running the previous version.",
-                "O/blcf": "The creator turned off updates.",
-                "TQN0MY": "bHookOriginal updates: whenever the original project gets new changes, we’ll notify you so you can choose whether to add them.",
-                "UEv41P": "New changes",
-                "VzGvA/": "Update paused. The original added a new setting.",
-                "WpSU8x": "Why didn’t the latest update work?",
-                "YNr0YO": "bHookAuto-updates are on: when the original project changes, your copy updates automatically.",
-                "aE9VFn": "See what changed",
-                "afXzZ1": "Auto-updates paused",
-                "c2b5Fe": "Updated {time}",
-                "gXV1cv": "What changed in the latest update?",
-                "j3UtB9": "What changed?",
-                "m6iDSK": "Send",
-                "s8PIYh": "bHookYour own version: change it however you like. Your name, icon, settings, and data are separate.",
-                "sQQL6V": "See why",
-                "setC1f": "Help me set up the new setting needed for the latest update.",
-                "tIYcrF": "Finish setup",
-                "uXeVun": "Copied from original project",
-                "vroUpo": "This project currently receives updates automatically when the original project changes. If you change this project, you’ll need to manually ask Conjuring to check for updates and apply them."
-            },
+            "added": {},
             "deleted": {},
-            "modified": {
-                "6qjRAz": {
-                    "new_value": "Your copy updates automatically when the original changes. If you make changes later, you can still get the original’s updates whenever you want.",
-                    "old_value": "Your copy gets new versions of the original automatically. Updates stop if you make changes."
-                },
-                "EIh4da": {
-                    "new_value": "Make any changes you want. We’ll still let you know when the original has new changes.",
-                    "old_value": "Make any changes you want, but you won’t get updates anymore."
-                }
-            }
+            "modified": {}
         },
         "ko": {
             "added": {},
@@ -58,85 +23,5 @@
             "modified": {}
         }
     },
-    "string_context": {
-        "en": {
-            "6qjRAz": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "자동 반영과 중단 조건이 두 문장에 나뉘어 있어요. 멈춘 업데이트를 다시 켤 수 있는지는 나오지 않아요.",
-                    "generated_at": "2026-12-01T00:10:20Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "복사본 만들기",
-                        "Remix",
-                        "자동 업데이트",
-                        "원본 앱",
-                        "비밀값과 설정"
-                    ],
-                    "search_intent": "복사한 앱이 더 이상 업데이트되지 않는 이유를 미리 확인하려는 검색이에요.",
-                    "source_context": "11월 26일에 Remix 표현이 copy로 바뀌고, 개인·서버 프로젝트 선택과 복사본 자동 업데이트 문구가 함께 추가됐어요.",
-                    "summary": "내 복사본이 원본의 새 버전을 자동으로 받으며, 직접 고치면 업데이트가 멈춘다고 설명해요.",
-                    "what_it_means": "원본을 계속 따라갈지, 손대서 독자적으로 바꿀지에 따라 갱신 여부가 갈려요.",
-                    "when_it_appears": "복사본을 만들 때 자동 업데이트 옵션의 설명으로 보일 가능성이 커요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "One sentence covers automatic delivery and the next covers when it stops. Whether updates can be turned back on is not stated.",
-                    "generated_at": "2026-12-01T00:10:20Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Make a copy",
-                        "Remix",
-                        "auto-updates",
-                        "original app",
-                        "secrets and settings"
-                    ],
-                    "search_intent": "You may want to understand why a copied app would stop updating.",
-                    "source_context": "On November 26, Remix wording changed to copy, alongside new personal-or-server choices and auto-update strings for copies.",
-                    "summary": "Your copy receives new versions of the original until you make changes.",
-                    "what_it_means": "Following the original and editing your own version lead to different update behavior.",
-                    "when_it_appears": "It is likely shown under the auto-update option while creating a copy."
-                }
-            },
-            "EIh4da": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "‘Just a copy’에는 원본 업데이트를 계속 받는다고 따로 적혀 있어요. 리믹스의 이 선택지는 내 변경을 허용하면서 자동 업데이트를 끊는 방식이에요.",
-                    "generated_at": "2026-11-21T15:08:26Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Conjure",
-                        "Remix",
-                        "Customize",
-                        "Just a copy",
-                        "automatic updates"
-                    ],
-                    "search_intent": "Conjure 앱을 편집한 뒤에도 원본 변경을 계속 받는지 확인하려는 검색이에요.",
-                    "source_context": "리믹스 화면에서 Customize와 Just a copy, 그리고 사본의 업데이트 조건이 함께 관측됐어요.",
-                    "summary": "이 문구는 Conjure 앱 사본을 직접 바꾸면 원본 업데이트를 계속 받지 않는다고 설명해요.",
-                    "what_it_means": "리믹스의 이 선택지는 내 변경을 허용하면서 자동 업데이트를 끊는 방식이에요.",
-                    "when_it_appears": "리믹스 방법 중 ‘Customize’를 고르는 화면에서 쓰여요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "The “Just a copy” option describes keeping those updates instead. The customization option lets you make your own changes and stops automatic updates.",
-                    "generated_at": "2026-11-21T15:08:26Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Conjure",
-                        "Remix",
-                        "Customize",
-                        "Just a copy",
-                        "automatic updates"
-                    ],
-                    "search_intent": "Will my customized Conjure copy still pick up changes from the original?",
-                    "source_context": "Customize and Just a copy appeared together with descriptions of how a copy receives updates.",
-                    "summary": "This description says changes to a customized Conjure copy stop updates from the original.",
-                    "what_it_means": "The customization option lets you make your own changes and stops automatic updates.",
-                    "when_it_appears": "It appears next to the “Customize” choice in the remix dialog."
-                }
-            }
-        }
-    },
-    "timestamp": "2026-12-15T05:55:04.767940+00:00"
+    "timestamp": "2026-12-15T06:16:16.207949+00:00"
 }
