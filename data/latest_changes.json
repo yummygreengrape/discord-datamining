@@ -1,5 +1,5 @@
 {
-    "build_hash": "24dc9f7922810219c8abd42269d1f1e34151deff",
+    "build_hash": "08bee193e6c275746032c653c17976a2ae1881e7",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -7,97 +7,13 @@
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
     "modified_experiments": [],
-    "new_api_endpoints": [
-        {
-            "name": "ENDPOINT_USERS_CONNECTIONS_STEAM_FRIEND_MATCHES",
-            "status": "added",
-            "url": "/users/@me/connections/steam/friend-matches"
-        }
-    ],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-steam-friend-matching",
-            "kind": "user",
-            "status": "added",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-steam-friend-matching",
-            "kind": "user",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "new_api_endpoints": [],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "2r/xkl": "{count}",
-                "4COMor": "Request sent to {name}",
-                "4rR1sH": "Looking for your Steam friends…",
-                "58irhM": "Find Steam friends",
-                "5Mt/U5": "Find friends",
-                "7aUUwm": "{count} There may be more.",
-                "DFGY2A": "Too many searches right now. Try again later.",
-                "G+vX5Y": "Friends since {date}",
-                "IHiHFE": "Request received",
-                "JG3LRv": "@{username}",
-                "KZNE8t": "Request sent",
-                "LHwPNM": "We will only suggest friends to you.",
-                "Lmo4d7": "Add Friend: {name}",
-                "OJ0Nzn": "{name} · Friends since {date}",
-                "UctapC": "Reconnect Steam to find your friends.",
-                "V9ut6T": "{name}",
-                "eGJAzE": "Friend request received from {name}",
-                "gcpZbi": "Add Friend",
-                "mA26IP": "Friends",
-                "mJZBMU": "Connect Steam",
-                "pbv3st": "We couldn’t send your friend request. Try again.",
-                "qQpO9G": "Make your Steam friends list public, then try again.",
-                "qVQ2l7": "Friends with {name}",
-                "tYsYUY": "We couldn’t find your Steam friends. Try again.",
-                "uFYW8k": "Steam:",
-                "z8daJ8": "Search again"
-            },
+            "added": {},
             "deleted": {},
             "modified": {}
         },
@@ -107,5 +23,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-16T22:50:29.236086+00:00"
+    "timestamp": "2026-12-16T23:01:26.282740+00:00"
 }
