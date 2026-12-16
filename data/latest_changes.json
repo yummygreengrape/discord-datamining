@@ -1,19 +1,241 @@
 {
-    "build_hash": "31c2da66310addd2fac583a72b4ff4f5f70d3d6c",
+    "build_hash": "ff7944e0e695772bafb9182c270cd72e4cc0420e",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
-    "modified_experiment_details": [],
-    "modified_experiments": [],
+    "modified_experiment_details": [
+        {
+            "config_keys": [
+                "exposures",
+                "libdiscoreBackend",
+                "reads",
+                "suppressions",
+                "writer"
+            ],
+            "default_config": {
+                "exposures": false,
+                "libdiscoreBackend": false,
+                "reads": false,
+                "suppressions": false,
+                "writer": true
+            },
+            "experiment_source": "self_extraction",
+            "id": "2026-11-apex-launch-latch",
+            "kind": "installation",
+            "old_config_keys": [
+                "exposures",
+                "reads",
+                "suppressions",
+                "writer"
+            ],
+            "old_default_config": {
+                "exposures": false,
+                "reads": false,
+                "suppressions": false,
+                "writer": true
+            },
+            "old_kind": "installation",
+            "old_treatments": [
+                "Variant 1",
+                "Variant 2",
+                "Variant 3",
+                "Variant 4",
+                "Variant 5"
+            ],
+            "old_variations": {
+                "1": {
+                    "writer": false
+                },
+                "2": {
+                    "reads": true
+                },
+                "3": {
+                    "exposures": true,
+                    "reads": true
+                },
+                "4": {
+                    "exposures": true,
+                    "reads": true,
+                    "suppressions": true
+                },
+                "5": {
+                    "suppressions": true
+                }
+            },
+            "status": "modified",
+            "treatments": [
+                "Variant 1",
+                "Variant 2",
+                "Variant 3",
+                "Variant 4",
+                "Variant 5",
+                "Variant 6",
+                "Variant 7",
+                "Variant 8",
+                "Variant 9"
+            ],
+            "variations": {
+                "1": {
+                    "writer": false
+                },
+                "2": {
+                    "reads": true
+                },
+                "3": {
+                    "exposures": true,
+                    "reads": true
+                },
+                "4": {
+                    "exposures": true,
+                    "reads": true,
+                    "suppressions": true
+                },
+                "5": {
+                    "suppressions": true
+                },
+                "6": {
+                    "libdiscoreBackend": true
+                },
+                "7": {
+                    "exposures": true,
+                    "libdiscoreBackend": true,
+                    "reads": true,
+                    "suppressions": true
+                },
+                "8": {
+                    "libdiscoreBackend": true,
+                    "reads": true
+                },
+                "9": {
+                    "exposures": true,
+                    "libdiscoreBackend": true,
+                    "reads": true
+                }
+            }
+        }
+    ],
+    "modified_experiments": [
+        {
+            "config_keys": [
+                "exposures",
+                "libdiscoreBackend",
+                "reads",
+                "suppressions",
+                "writer"
+            ],
+            "default_config": {
+                "exposures": false,
+                "libdiscoreBackend": false,
+                "reads": false,
+                "suppressions": false,
+                "writer": true
+            },
+            "experiment_source": "self_extraction",
+            "id": "2026-11-apex-launch-latch",
+            "kind": "installation",
+            "old_config_keys": [
+                "exposures",
+                "reads",
+                "suppressions",
+                "writer"
+            ],
+            "old_default_config": {
+                "exposures": false,
+                "reads": false,
+                "suppressions": false,
+                "writer": true
+            },
+            "old_kind": "installation",
+            "old_treatments": [
+                "Variant 1",
+                "Variant 2",
+                "Variant 3",
+                "Variant 4",
+                "Variant 5"
+            ],
+            "old_variations": {
+                "1": {
+                    "writer": false
+                },
+                "2": {
+                    "reads": true
+                },
+                "3": {
+                    "exposures": true,
+                    "reads": true
+                },
+                "4": {
+                    "exposures": true,
+                    "reads": true,
+                    "suppressions": true
+                },
+                "5": {
+                    "suppressions": true
+                }
+            },
+            "status": "modified",
+            "treatments": [
+                "Variant 1",
+                "Variant 2",
+                "Variant 3",
+                "Variant 4",
+                "Variant 5",
+                "Variant 6",
+                "Variant 7",
+                "Variant 8",
+                "Variant 9"
+            ],
+            "variations": {
+                "1": {
+                    "writer": false
+                },
+                "2": {
+                    "reads": true
+                },
+                "3": {
+                    "exposures": true,
+                    "reads": true
+                },
+                "4": {
+                    "exposures": true,
+                    "reads": true,
+                    "suppressions": true
+                },
+                "5": {
+                    "suppressions": true
+                },
+                "6": {
+                    "libdiscoreBackend": true
+                },
+                "7": {
+                    "exposures": true,
+                    "libdiscoreBackend": true,
+                    "reads": true,
+                    "suppressions": true
+                },
+                "8": {
+                    "libdiscoreBackend": true,
+                    "reads": true
+                },
+                "9": {
+                    "exposures": true,
+                    "libdiscoreBackend": true,
+                    "reads": true
+                }
+            }
+        }
+    ],
     "new_api_endpoints": [],
     "new_experiment_details": [],
     "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "gsBH1Z": "Complete to earn"
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +245,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-16T19:35:02.120784+00:00"
+    "timestamp": "2026-12-16T19:45:53.532667+00:00"
 }
