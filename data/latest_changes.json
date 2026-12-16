@@ -1,5 +1,5 @@
 {
-    "build_hash": "4f268382aab17d15a23f8f02b21d369120fd14dd",
+    "build_hash": "fd9b0298db31b87a97741a1852c6034a3e3ad025",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,53 +8,20 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "contentTypes"
-            ],
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-waterwheels-discover-content-types",
-            "kind": "user",
-            "status": "added",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ]
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "contentTypes"
-            ],
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-waterwheels-discover-content-types",
-            "kind": "user",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ]
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "ccGCTu": "iOS"
-            },
+            "added": {},
             "deleted": {},
             "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {
-                "OPUqI3": "Meta Quest"
-            },
+            "deleted": {},
             "modified": {}
         }
     },
-    "timestamp": "2026-12-16T01:51:41.835706+00:00"
+    "timestamp": "2026-12-16T02:12:59.458842+00:00"
 }
