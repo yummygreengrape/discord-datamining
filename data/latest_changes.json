@@ -1,5 +1,5 @@
 {
-    "build_hash": "e27f53614d3007c697648d369fdaff511d7098b6",
+    "build_hash": "f6b4404346eab7fb4f1fca07f96d82c5e1b77da2",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -14,14 +14,22 @@
     "string_changes": {
         "en": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "0w8SvT": "{percent}% Off {premiumGroupProductName}",
+                "WkQY/4": "Nitro for you and {totalSeats}, {price} for {discountInterval}",
+                "t3TzwQ": "Your {percent}% discount will end {discountEndDate}. After that you’ll be charged {regularPrice}/month."
+            },
             "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "0w8SvT": "{premiumGroupProductName} {percent}% 할인",
+                "WkQY/4": "나와 {totalSeats}명의 친구를 위해 {discountInterval}개월 동안 {price}의 가격에 Nitro 구독",
+                "t3TzwQ": "{percent}% 할인이 {discountEndDate}에 종료돼요. 이후에는 월 {regularPrice}의 금액이 청구돼요."
+            },
             "modified": {}
         }
     },
-    "timestamp": "2026-12-15T23:52:16.935619+00:00"
+    "timestamp": "2026-12-16T00:03:08.523663+00:00"
 }
