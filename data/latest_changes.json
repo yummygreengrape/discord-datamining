@@ -1,5 +1,5 @@
 {
-    "build_hash": "94d1a9f32a9196808cc0bbbceb2e45a4a31c46fa",
+    "build_hash": "b1e157fc6d96e8778848af8fa2cf120169669509",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,51 +8,8 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "openInFavoritesGuild"
-            ],
-            "default_config": {
-                "openInFavoritesGuild": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-10-open-in-favorites-guild",
-            "kind": "user",
-            "status": "added",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "openInFavoritesGuild": true
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "openInFavoritesGuild"
-            ],
-            "default_config": {
-                "openInFavoritesGuild": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-10-open-in-favorites-guild",
-            "kind": "user",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "openInFavoritesGuild": true
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
@@ -66,5 +23,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-16T18:06:42.780516+00:00"
+    "timestamp": "2026-12-16T18:17:36.291493+00:00"
 }
