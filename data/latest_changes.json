@@ -1,5 +1,5 @@
 {
-    "build_hash": "f3e3921a830fd0e4e4b7039560b24afb20b05328",
+    "build_hash": "d37ed37c9057f8222c5bbae1fb64893abc146c32",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,7 +13,13 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "I8GvNC": "We couldn’t connect Steam. Try again.",
+                "QMF0hj": "After connecting, we’ll look for your Steam friends who are on Discord.",
+                "c8M8qT": "Steam is connected, but we couldn’t enable friend sync. Try again.",
+                "rj5OyB": "Finish connecting in Steam, then return here. You can retry if you closed the login.",
+                "sZqDsh": "Sync friends"
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +29,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-17T17:54:36.445354+00:00"
+    "timestamp": "2026-12-17T18:05:26.743389+00:00"
 }
