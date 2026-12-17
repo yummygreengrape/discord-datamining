@@ -1,5 +1,5 @@
 {
-    "build_hash": "beedc5340a37f79178dd97ec8fe96a22d4132306",
+    "build_hash": "064640e5cb2937376b01b4ba1b53c836f90fc35a",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,55 +8,15 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-game-invites-channels-list-view",
-            "kind": "user",
-            "status": "added",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-game-invites-channels-list-view",
-            "kind": "user",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "PS0IEO": "Export launch trace",
+                "YOqDDO": "Import launch trace"
+            },
             "deleted": {},
             "modified": {}
         },
@@ -66,5 +26,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-17T15:48:18.298978+00:00"
+    "timestamp": "2026-12-17T16:30:07.566812+00:00"
 }
