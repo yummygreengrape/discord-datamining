@@ -1,59 +1,8 @@
 {
-    "build_hash": "ae730c54fce3a0b9d091f76b8c7f3f1a6f3e10a7",
+    "build_hash": "615c301a7eb1e118788a5620351b2dc6e628bbd6",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-09-mobile-request-to-stream",
-            "kind": "guild",
-            "status": "deleted",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
-    "deleted_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-09-mobile-request-to-stream",
-            "kind": "guild",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "deleted_experiment_details": [],
+    "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -64,12 +13,7 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "1xn9qT": "Your bHook{percent}% discount will end {discountEndDate}.",
-                "I4S0hw": "Your {percent}% discount will end on your next renewal date, {renewalDate}.",
-                "UUcWTt": "Your {percent}% discount will end {numMonths} after purchase.",
-                "s4XiTS": "Your bHookfree trial ends {remainingTime}."
-            },
+            "added": {},
             "deleted": {},
             "modified": {}
         },
@@ -79,5 +23,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-18T22:41:48.101737+00:00"
+    "timestamp": "2026-12-18T22:52:43.103467+00:00"
 }
