@@ -1,5 +1,5 @@
 {
-    "build_hash": "c7b44e792112d4d7181cb7da03bd3efa18817d9e",
+    "build_hash": "bc68f707d68acc1ee1df0a93e9d4bd88c54a61a3",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,28 +13,9 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "Amjgus": "Raise the cap to allow purchases"
-            },
+            "added": {},
             "deleted": {},
-            "modified": {
-                "04rD6m": {
-                    "new_value": "Spending not available",
-                    "old_value": "Spending disabled"
-                },
-                "6T6kjM": {
-                    "new_value": "Purchases you made in the last 35 days, including Shop and subscriptions.",
-                    "old_value": "Purchases you made in the last 35 days, including Shop and subscriptions. Subscriptions appear in the week they're billed."
-                },
-                "MEIjba": {
-                    "new_value": "Purchases your teen made in the last 35 days, including Shop and subscriptions.",
-                    "old_value": "Purchases your teen made in the last 35 days, including Shop and subscriptions. Subscriptions appear in the week they're billed."
-                },
-                "v4z/im": {
-                    "new_value": "This includes Nitro, Nitro Basic, Server Boosts, trials, and more.",
-                    "old_value": "This includes Nitro, Nitro Basic, Server Boosts, recurring gifts, and free trials."
-                }
-            }
+            "modified": {}
         },
         "ko": {
             "added": {},
@@ -42,45 +23,5 @@
             "modified": {}
         }
     },
-    "string_context": {
-        "en": {
-            "v4z/im": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "정기 결제 상품인 Nitro와 Nitro Basic, 서버 부스트, 반복 선물, 무료 체험을 함께 열거해요. ‘이 설정’이 적용되는 범위를 설명하는 보조 문장이에요.",
-                    "generated_at": "2026-12-11T12:11:19Z",
-                    "intent_type": "billing_or_subscription_issue",
-                    "related_terms": [
-                        "Family Center",
-                        "구독 구매",
-                        "Nitro",
-                        "앱 스토어 결제"
-                    ],
-                    "search_intent": "무료 체험이나 반복 선물도 Discord의 구독 구매 설정에 포함되나요?",
-                    "source_context": "12월 11일 구독을 허용하는 설정 제목과 확인 문구가 관측됐어요. 확인 내용에 적용 상품과 Discord 직접 결제 범위가 적혀 있어요.",
-                    "summary": "구독 구매 제어에 어떤 상품이 들어가는지 나열한 문구예요.",
-                    "what_it_means": "열거된 상품과 체험을 모두 구독 구매 설정 범위에 넣는다는 뜻이에요.",
-                    "when_it_appears": "Family Center의 구독 제어를 설명하는 설정 항목 아래에 보일 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "The examples include both Nitro plans, Server Boosts, recurring gifts, and trials. The sentence describes the scope of the surrounding control.",
-                    "generated_at": "2026-12-11T12:11:19Z",
-                    "intent_type": "billing_or_subscription_issue",
-                    "related_terms": [
-                        "Family Center",
-                        "Subscription purchases",
-                        "Nitro",
-                        "App store purchases"
-                    ],
-                    "search_intent": "Do free trials or recurring gifts count under Discord's subscription purchase control?",
-                    "source_context": "The December 11 setting and confirmation text identify the covered subscriptions and specify that the control applies to purchases made directly on Discord.",
-                    "summary": "This is the list of products covered by the subscription purchase setting.",
-                    "what_it_means": "The listed purchase types and trials are included in the setting.",
-                    "when_it_appears": "It can appear beneath the subscription control in Family Center."
-                }
-            }
-        }
-    },
-    "timestamp": "2026-12-18T21:37:07.684827+00:00"
+    "timestamp": "2026-12-18T21:47:59.901693+00:00"
 }
