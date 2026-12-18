@@ -1,5 +1,5 @@
 {
-    "build_hash": "5e0729e767af49df58c832cbbaaf53f09a275f51",
+    "build_hash": "99a75c025d8dbb5690fa730bb35a60521652042f",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -14,8 +14,23 @@
     "string_changes": {
         "en": {
             "added": {},
-            "deleted": {},
-            "modified": {}
+            "deleted": {
+                "KZNE8t": "Request Sent"
+            },
+            "modified": {
+                "5e9MdS": {
+                    "new_value": "Your Steam account now appears on your Discord profile. We'll let you know when your Steam friends join Discord.",
+                    "old_value": "We didn’t find any new matches this time. You can look again later from Add Friend."
+                },
+                "G+il9Q": {
+                    "new_value": "Manage your Steam connection in User Settings.",
+                    "old_value": "No saved Steam friends to show right now."
+                },
+                "aR4B1d": {
+                    "new_value": "Nice, your Steam account is linked",
+                    "old_value": "No new friends found"
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -23,5 +38,43 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-18T06:10:30.087988+00:00"
+    "string_context": {
+        "en": {
+            "KZNE8t": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "친구 추가 버튼을 누른 결과로 요청이 전송됐음을 표시해요. Steam 친구 찾기와 함께 바뀐 Discord 친구 목록과 요청 상태 문구에 해당해요.",
+                    "generated_at": "2026-12-17T06:05:36Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Steam 친구 찾기",
+                        "친구 추가",
+                        "친구 요청"
+                    ],
+                    "search_intent": "버튼에 Request sent가 보이는 상태에서 다음 단계가 무엇인지 확인하는 검색이에요.",
+                    "source_context": "Steam 연결, 친구 찾기, 요청 전송·수신·실패 문구가 같은 시점에 추가됐어요.",
+                    "summary": "친구 요청을 보낸 상태를 짧게 표시하는 라벨이에요.",
+                    "what_it_means": "친구 추가 버튼을 누른 결과로 요청이 전송됐음을 표시해요.",
+                    "when_it_appears": "Steam 친구 찾기와 함께 바뀐 Discord 친구 목록과 요청 상태 문구에 해당해요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "The label confirms the send step while the request awaits a response. It belongs to the friend status labels observed with Discord’s Steam friend finder.",
+                    "generated_at": "2026-12-17T06:05:36Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Find Steam friends",
+                        "Add Friend",
+                        "friend request"
+                    ],
+                    "search_intent": "Someone may search after the Add Friend button changes to the sent status.",
+                    "source_context": "Connect Steam, friend search, and sent, received and failed request messages appeared together.",
+                    "summary": "Request sent is the short status for an outgoing friend request.",
+                    "what_it_means": "The label confirms the send step while the request awaits a response.",
+                    "when_it_appears": "It belongs to the friend status labels observed with Discord’s Steam friend finder."
+                }
+            }
+        }
+    },
+    "timestamp": "2026-12-18T06:31:51.577698+00:00"
 }
