@@ -1,12 +1,162 @@
 {
-    "build_hash": "9f4175e2a3fef2526b4c29f46781c563a79f2d84",
+    "build_hash": "66cef5b95b42d00024e5364e51dac5cfb344296e",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
-    "modified_experiment_details": [],
-    "modified_experiments": [],
+    "modified_experiment_details": [
+        {
+            "config_keys": [
+                "enabled",
+                "entrypoint",
+                "rowStyle"
+            ],
+            "default_config": {
+                "enabled": false,
+                "entrypoint": "tile",
+                "rowStyle": "default"
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-12-steam-friend-matching-desktop",
+            "kind": "user",
+            "old_config_keys": [
+                "enabled",
+                "rowStyle"
+            ],
+            "old_default_config": {
+                "enabled": false,
+                "rowStyle": "default"
+            },
+            "old_experiment_type": "apex",
+            "old_kind": "user",
+            "old_treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2"
+            ],
+            "old_variations": {
+                "0": {
+                    "enabled": false,
+                    "rowStyle": "default"
+                },
+                "1": {
+                    "enabled": true,
+                    "rowStyle": "default"
+                },
+                "2": {
+                    "enabled": true,
+                    "rowStyle": "stacked"
+                }
+            },
+            "status": "modified",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2",
+                "Variant 3"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false,
+                    "entrypoint": "tile",
+                    "rowStyle": "default"
+                },
+                "1": {
+                    "enabled": true,
+                    "entrypoint": "tile",
+                    "rowStyle": "default"
+                },
+                "2": {
+                    "enabled": true,
+                    "entrypoint": "tile",
+                    "rowStyle": "stacked"
+                },
+                "3": {
+                    "enabled": true,
+                    "entrypoint": "inline_card",
+                    "rowStyle": "default"
+                }
+            }
+        }
+    ],
+    "modified_experiments": [
+        {
+            "config_keys": [
+                "enabled",
+                "entrypoint",
+                "rowStyle"
+            ],
+            "default_config": {
+                "enabled": false,
+                "entrypoint": "tile",
+                "rowStyle": "default"
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-12-steam-friend-matching-desktop",
+            "kind": "user",
+            "old_config_keys": [
+                "enabled",
+                "rowStyle"
+            ],
+            "old_default_config": {
+                "enabled": false,
+                "rowStyle": "default"
+            },
+            "old_experiment_type": "apex",
+            "old_kind": "user",
+            "old_treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2"
+            ],
+            "old_variations": {
+                "0": {
+                    "enabled": false,
+                    "rowStyle": "default"
+                },
+                "1": {
+                    "enabled": true,
+                    "rowStyle": "default"
+                },
+                "2": {
+                    "enabled": true,
+                    "rowStyle": "stacked"
+                }
+            },
+            "status": "modified",
+            "treatments": [
+                "Variant 0",
+                "Variant 1",
+                "Variant 2",
+                "Variant 3"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false,
+                    "entrypoint": "tile",
+                    "rowStyle": "default"
+                },
+                "1": {
+                    "enabled": true,
+                    "entrypoint": "tile",
+                    "rowStyle": "default"
+                },
+                "2": {
+                    "enabled": true,
+                    "entrypoint": "tile",
+                    "rowStyle": "stacked"
+                },
+                "3": {
+                    "enabled": true,
+                    "entrypoint": "inline_card",
+                    "rowStyle": "default"
+                }
+            }
+        }
+    ],
     "new_api_endpoints": [],
     "new_experiment_details": [],
     "new_experiments": [],
@@ -14,32 +164,37 @@
     "string_changes": {
         "en": {
             "added": {
-                "l4EE7R": "Table",
-                "y0gNwM": "Expand table"
+                "mGvVi5": "Find your Steam friends"
             },
             "deleted": {
-                "o6K53X": "Sync Again"
+                "5Mt/U5": "Sync Friends",
+                "70RjqC": "Display on profile",
+                "OwGoQj": "Show your Steam name and profile link.",
+                "QMF0hj": "Find Steam friends after connecting.",
+                "TBqrra": "Steam is connected",
+                "ZtosOq": "Turn on friend sync to look for familiar faces on Discord.",
+                "sZqDsh": "Sync friends"
             },
             "modified": {
-                "DwevPs": {
-                    "new_value": "Find friends through other accounts or explore new communities.",
-                    "old_value": "Don't have a username on hand? Check out our list of public servers that includes everything from gaming to cooking, music, anime and more."
+                "58irhM": {
+                    "new_value": "Find your Steam friends",
+                    "old_value": "Connect your Steam account"
                 },
-                "G+il9Q": {
-                    "new_value": "No saved Steam friends to show right now.",
-                    "old_value": "Search again to find new matches from your Steam friends list."
+                "DFGY2A": {
+                    "new_value": "There have been too many searches. You can keep going.",
+                    "old_value": "There have been too many searches. You can try again later from Add Friend."
                 },
-                "WPGSn0": {
-                    "new_value": "Find friends through other accounts or explore new communities.",
-                    "old_value": "Don't have a username on hand? Check out our list of public servers that includes everything from gaming to cooking, music, anime, and more."
+                "Hpy1gj": {
+                    "new_value": "Steam is connected, but we couldn’t finish setting it up. Try again.",
+                    "old_value": "Steam is connected, but we couldn’t save your choices. Try again."
                 },
-                "qnDz2l": {
-                    "new_value": "Steam is connected",
-                    "old_value": "Ready for another look?"
+                "pJQaOg": {
+                    "new_value": "Steam is connected, but friend search isn’t available right now.",
+                    "old_value": "Steam is connected, but search isn’t working right now. You can try again later from Add Friend."
                 },
-                "tljOvy": {
-                    "new_value": "Find friends through other accounts or explore new communities.",
-                    "old_value": "Don't have a username on hand? Check out our list of public servers that includes everything from gaming to cooking, music, anime, and more."
+                "uAokJy": {
+                    "new_value": "Connect your Steam account to find your friends on Discord.",
+                    "old_value": "Find your Steam friends on Discord and show your Steam profile on your Discord profile."
                 }
             }
         },
@@ -49,5 +204,43 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-18T05:00:33.418776+00:00"
+    "string_context": {
+        "en": {
+            "58irhM": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "Steam 친구 중 Discord에서 찾아볼 사람을 확인하는 흐름을 열어요. Steam 계정 연결과 친구 찾기 화면의 시작 항목으로 볼 수 있어요.",
+                    "generated_at": "2026-12-17T06:05:36Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Steam 친구 찾기",
+                        "친구 추가",
+                        "친구 요청"
+                    ],
+                    "search_intent": "Find Steam friends를 누르면 Discord가 무슨 목록을 보여 주는지 알아보는 검색이에요.",
+                    "source_context": "Steam 연결, 친구 찾기, 요청 전송·수신·실패 문구가 같은 시점에 추가됐어요.",
+                    "summary": "Steam 친구를 Discord에서 찾아보는 기능이에요.",
+                    "what_it_means": "Steam 친구 중 Discord에서 찾아볼 사람을 확인하는 흐름을 열어요.",
+                    "when_it_appears": "Steam 계정 연결과 친구 찾기 화면의 시작 항목으로 볼 수 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "The flow looks for people from your Steam friends you may want to add in Discord. It belongs with the Connect Steam prompt and the Steam friend search screen.",
+                    "generated_at": "2026-12-17T06:05:36Z",
+                    "intent_type": "feature_or_setting_explanation",
+                    "related_terms": [
+                        "Find Steam friends",
+                        "Add Friend",
+                        "friend request"
+                    ],
+                    "search_intent": "Someone may search to understand what list the Find Steam friends option uses.",
+                    "source_context": "Connect Steam, friend search, and sent, received and failed request messages appeared together.",
+                    "summary": "This opens Discord’s flow for finding people from your Steam friends list.",
+                    "what_it_means": "The flow looks for people from your Steam friends you may want to add in Discord.",
+                    "when_it_appears": "It belongs with the Connect Steam prompt and the Steam friend search screen."
+                }
+            }
+        }
+    },
+    "timestamp": "2026-12-18T05:17:12.935169+00:00"
 }
