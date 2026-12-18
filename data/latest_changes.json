@@ -1,220 +1,30 @@
 {
-    "build_hash": "e6dcfe25d125ba9c7817d667a0a0612fbf9609da",
+    "build_hash": "f79e3ecbff6e79683e9f14e33100f82c2f0ee991",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-steam-friend-matching",
-            "kind": "user",
-            "status": "deleted",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
-    "deleted_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-steam-friend-matching",
-            "kind": "user",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false
-                },
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "deleted_experiment_details": [],
+    "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "enabled",
-                "rowStyle"
-            ],
-            "default_config": {
-                "enabled": false,
-                "rowStyle": "default"
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-steam-friend-matching-desktop",
-            "kind": "user",
-            "status": "added",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false,
-                    "rowStyle": "default"
-                },
-                "1": {
-                    "enabled": true,
-                    "rowStyle": "default"
-                },
-                "2": {
-                    "enabled": true,
-                    "rowStyle": "stacked"
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "enabled",
-                "rowStyle"
-            ],
-            "default_config": {
-                "enabled": false,
-                "rowStyle": "default"
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-steam-friend-matching-desktop",
-            "kind": "user",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false,
-                    "rowStyle": "default"
-                },
-                "1": {
-                    "enabled": true,
-                    "rowStyle": "default"
-                },
-                "2": {
-                    "enabled": true,
-                    "rowStyle": "stacked"
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
             "added": {
-                "/CInos": "Steam",
-                "3WXr4z": "Cancel",
-                "5e9MdS": "We didn’t find any new matches this time. You can look again later from Add Friend.",
-                "70RjqC": "Display on profile",
-                "7w5Kmm": "We couldn’t finish searching",
-                "ApvBgn": "Your friends list is private",
-                "CUrTVb": "Let’s keep going",
-                "G+il9Q": "Search again to find new matches from your Steam friends list.",
-                "Hpy1gj": "Steam is connected, but we couldn’t save your choices. Try again.",
-                "KRiQCD": "Looking for familiar faces",
-                "N6YAzE": "Discord",
-                "OwGoQj": "Show your Steam name and profile link.",
-                "QzSq6z": "Finish connecting Steam",
-                "TBqrra": "Steam is connected",
-                "TdobFh": "Search is taking a break",
-                "ZtosOq": "Turn on friend sync to look for familiar faces on Discord.",
-                "aR4B1d": "No new friends found",
-                "lSdbWe": "Done",
-                "npvTTS": "In Steam, open Profile → Edit Profile → Privacy Settings. Set My profile and Friends List to Public.",
-                "pJQaOg": "Steam is connected, but search isn’t working right now. You can try again later from Add Friend.",
-                "qnDz2l": "Ready for another look?",
-                "uAokJy": "Find your Steam friends on Discord and show your Steam profile on your Discord profile.",
-                "ymZ7E3": "Send a friend request to someone you know from Steam."
+                "6qX6RH": "Dismiss All",
+                "9Gdk53": "Conjured by creatorHookHook{name}",
+                "CbSGXO": "From serverHookHook{guildName}",
+                "HQDNpU": "Dismiss {applicationName}",
+                "oHPXDU": "Available Widgets"
             },
-            "deleted": {
-                "7aUUwm": "{count} There may be more.",
-                "IHiHFE": "Request received",
-                "LHwPNM": "We will only suggest friends to you.",
-                "OJ0Nzn": "{name} · Friends since {date}",
-                "UctapC": "Reconnect Steam to find your friends.",
-                "V9ut6T": "{name}",
-                "c8M8qT": "Steam is connected, but we couldn’t enable friend sync. Try again.",
-                "eGJAzE": "Friend request received from {name}",
-                "mA26IP": "Friends",
-                "qVQ2l7": "Friends with {name}",
-                "z8daJ8": "Search again"
-            },
+            "deleted": {},
             "modified": {
-                "4rR1sH": {
-                    "new_value": "We’re checking your Steam friends for matches on Discord. This can take up to 15 seconds.",
-                    "old_value": "Looking for your Steam friends…"
-                },
-                "58irhM": {
-                    "new_value": "Connect your Steam account",
-                    "old_value": "Find Steam friends"
-                },
-                "5Mt/U5": {
-                    "new_value": "Sync Friends",
-                    "old_value": "Find friends"
-                },
-                "DFGY2A": {
-                    "new_value": "There have been too many searches. You can try again later from Add Friend.",
-                    "old_value": "Too many searches right now. Try again later."
-                },
-                "KZNE8t": {
-                    "new_value": "Request Sent",
-                    "old_value": "Request sent"
-                },
-                "QMF0hj": {
-                    "new_value": "Find Steam friends after connecting.",
-                    "old_value": "After connecting, we’ll look for your Steam friends who are on Discord."
-                },
-                "o6K53X": {
-                    "new_value": "Sync Again",
-                    "old_value": "Re-sync friends from Steam"
-                },
-                "qQpO9G": {
-                    "new_value": "To look for friends, your Steam profile and friends list need to be public.",
-                    "old_value": "Make your Steam friends list public, then try again."
-                },
-                "rj5OyB": {
-                    "new_value": "Sign in to Steam in your browser, then return here.",
-                    "old_value": "Finish connecting in Steam, then return here. You can retry if you closed the login."
-                },
-                "tYsYUY": {
-                    "new_value": "Steam is connected. Try searching again, or keep going for now.",
-                    "old_value": "We couldn’t find your Steam friends. Try again."
-                },
-                "uFYW8k": {
-                    "new_value": "Steam friend",
-                    "old_value": "Steam:"
+                "7VC+3O": {
+                    "new_value": "Your widget is ready",
+                    "old_value": "Your copy is ready"
                 }
             }
         },
@@ -224,111 +34,5 @@
             "modified": {}
         }
     },
-    "string_context": {
-        "en": {
-            "58irhM": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "Steam 친구 중 Discord에서 찾아볼 사람을 확인하는 흐름을 열어요. Steam 계정 연결과 친구 찾기 화면의 시작 항목으로 볼 수 있어요.",
-                    "generated_at": "2026-12-17T06:05:36Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Steam 친구 찾기",
-                        "친구 추가",
-                        "친구 요청"
-                    ],
-                    "search_intent": "Find Steam friends를 누르면 Discord가 무슨 목록을 보여 주는지 알아보는 검색이에요.",
-                    "source_context": "Steam 연결, 친구 찾기, 요청 전송·수신·실패 문구가 같은 시점에 추가됐어요.",
-                    "summary": "Steam 친구를 Discord에서 찾아보는 기능이에요.",
-                    "what_it_means": "Steam 친구 중 Discord에서 찾아볼 사람을 확인하는 흐름을 열어요.",
-                    "when_it_appears": "Steam 계정 연결과 친구 찾기 화면의 시작 항목으로 볼 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "The flow looks for people from your Steam friends you may want to add in Discord. It belongs with the Connect Steam prompt and the Steam friend search screen.",
-                    "generated_at": "2026-12-17T06:05:36Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Find Steam friends",
-                        "Add Friend",
-                        "friend request"
-                    ],
-                    "search_intent": "Someone may search to understand what list the Find Steam friends option uses.",
-                    "source_context": "Connect Steam, friend search, and sent, received and failed request messages appeared together.",
-                    "summary": "This opens Discord’s flow for finding people from your Steam friends list.",
-                    "what_it_means": "The flow looks for people from your Steam friends you may want to add in Discord.",
-                    "when_it_appears": "It belongs with the Connect Steam prompt and the Steam friend search screen."
-                }
-            },
-            "KZNE8t": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "친구 추가 버튼을 누른 결과로 요청이 전송됐음을 표시해요. Steam 친구 찾기와 함께 바뀐 Discord 친구 목록과 요청 상태 문구에 해당해요.",
-                    "generated_at": "2026-12-17T06:05:36Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Steam 친구 찾기",
-                        "친구 추가",
-                        "친구 요청"
-                    ],
-                    "search_intent": "버튼에 Request sent가 보이는 상태에서 다음 단계가 무엇인지 확인하는 검색이에요.",
-                    "source_context": "Steam 연결, 친구 찾기, 요청 전송·수신·실패 문구가 같은 시점에 추가됐어요.",
-                    "summary": "친구 요청을 보낸 상태를 짧게 표시하는 라벨이에요.",
-                    "what_it_means": "친구 추가 버튼을 누른 결과로 요청이 전송됐음을 표시해요.",
-                    "when_it_appears": "Steam 친구 찾기와 함께 바뀐 Discord 친구 목록과 요청 상태 문구에 해당해요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "The label confirms the send step while the request awaits a response. It belongs to the friend status labels observed with Discord’s Steam friend finder.",
-                    "generated_at": "2026-12-17T06:05:36Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Find Steam friends",
-                        "Add Friend",
-                        "friend request"
-                    ],
-                    "search_intent": "Someone may search after the Add Friend button changes to the sent status.",
-                    "source_context": "Connect Steam, friend search, and sent, received and failed request messages appeared together.",
-                    "summary": "Request sent is the short status for an outgoing friend request.",
-                    "what_it_means": "The label confirms the send step while the request awaits a response.",
-                    "when_it_appears": "It belongs to the friend status labels observed with Discord’s Steam friend finder."
-                }
-            },
-            "eGJAzE": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "이름은 요청을 보낸 사람을 뜻하며, 받은 요청은 수락하기 전 단계예요. 친구 찾기 결과나 친구 상태를 알리는 화면에서 확인할 수 있어요.",
-                    "generated_at": "2026-12-17T06:05:36Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Steam 친구 찾기",
-                        "친구 추가",
-                        "친구 요청"
-                    ],
-                    "search_intent": "Friend request received from 뒤에 나온 이름이 누구인지 확인하려는 검색이에요.",
-                    "source_context": "Steam 연결, 친구 찾기, 요청 전송·수신·실패 문구가 같은 시점에 추가됐어요.",
-                    "summary": "표시된 사람이 나에게 친구 요청을 보냈다는 안내예요.",
-                    "what_it_means": "이름은 요청을 보낸 사람을 뜻하며, 받은 요청은 수락하기 전 단계예요.",
-                    "when_it_appears": "친구 찾기 결과나 친구 상태를 알리는 화면에서 확인할 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "The displayed person is the sender, and the request is still an incoming request. It belongs to the friend discovery and request status messages.",
-                    "generated_at": "2026-12-17T06:05:36Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Find Steam friends",
-                        "Add Friend",
-                        "friend request"
-                    ],
-                    "search_intent": "A reader may search to understand the name shown after “received from.”",
-                    "source_context": "Connect Steam, friend search, and sent, received and failed request messages appeared together.",
-                    "summary": "This tells you who sent you a Discord friend request.",
-                    "what_it_means": "The displayed person is the sender, and the request is still an incoming request.",
-                    "when_it_appears": "It belongs to the friend discovery and request status messages."
-                }
-            }
-        }
-    },
-    "timestamp": "2026-12-18T01:16:39.403938+00:00"
+    "timestamp": "2026-12-18T01:27:37.831328+00:00"
 }
