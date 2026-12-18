@@ -1,199 +1,40 @@
 {
-    "build_hash": "82f76a35c669502a54182700ef5bb42948e7ebb4",
+    "build_hash": "c7b44e792112d4d7181cb7da03bd3efa18817d9e",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
     "extractor_version": 24,
     "modified_api_endpoints": [],
-    "modified_experiment_details": [
-        {
-            "analysis": {
-                "detailed_summary": "기본 상태에서는 높은 우선순위와 기본 작업 배분으로 통화를 시작해요. 네 비교안은 일반 우선순위를 쓰면서 통화 작업을 나누는 방식을 각각 달리해요. 이번에 바뀐 것은 우선순위의 코드 표기예요. 현재 빌드에서도 같은 우선순위와 네 가지 조합이 연결 시작에 전달돼요.",
-                "evidence": [
-                    "777636 reads both priority values in media_engine_connect and passes them to the call connection. History changes the local reference z.E6 to q.E6 while HIGH/NORMAL and all four thread values agree."
-                ],
-                "evidence_build_hash": "332d32709fa395a8e7ae240a906776516320065c",
-                "evidence_level": "current_canary_consumer",
-                "generated_at": "2026-11-21T00:49:29.792158+00:00",
-                "importance": "low",
-                "summary": "데스크톱에서 음성 통화를 시작할 때 Discord에 할당하는 실행 우선순위를 비교해요.",
-                "why_it_matters": "다른 앱과 컴퓨터 자원을 나누는 방식의 비교예요. 끊김이나 자원 사용량에 어떤 차이가 나는지는 측정되지 않았어요."
-            },
-            "analysis_en": {
-                "detailed_summary": "The default starts the call with high priority and the default work distribution. All four alternatives use normal priority and differ in how work is distributed. This record changed the reference name in the client code. The current connection still receives the same priority choices and four combinations.",
-                "evidence": [
-                    "777636 reads both priority values in media_engine_connect and passes them to the call connection. History changes the local reference z.E6 to q.E6 while HIGH/NORMAL and all four thread values agree."
-                ],
-                "evidence_build_hash": "332d32709fa395a8e7ae240a906776516320065c",
-                "evidence_level": "current_canary_consumer",
-                "generated_at": "2026-11-21T00:49:29.792158+00:00",
-                "importance": "low",
-                "summary": "Desktop voice calls test how Discord prioritizes its work when connecting.",
-                "why_it_matters": "This comparison affects how Discord shares computer resources with other apps during calls. Its effect on stutter or resource use has not been measured."
-            },
-            "config_keys": [
-                "processPriority",
-                "threadPriorityConfiguration"
-            ],
-            "default_config": {
-                "processPriority": "Q.E6.HIGH",
-                "threadPriorityConfiguration": 0
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-02-process-boost-on-voice",
-            "kind": "user",
-            "old_config_keys": [
-                "processPriority",
-                "threadPriorityConfiguration"
-            ],
-            "old_default_config": {
-                "processPriority": "q.E6.HIGH",
-                "threadPriorityConfiguration": 0
-            },
-            "old_experiment_type": "apex",
-            "old_kind": "user",
-            "old_treatments": [
-                "Variant 1",
-                "Variant 2",
-                "Variant 3",
-                "Variant 4"
-            ],
-            "old_variations": {
-                "1": {
-                    "processPriority": "q.E6.NORMAL",
-                    "threadPriorityConfiguration": 0
-                },
-                "2": {
-                    "processPriority": "q.E6.NORMAL",
-                    "threadPriorityConfiguration": 1
-                },
-                "3": {
-                    "processPriority": "q.E6.NORMAL",
-                    "threadPriorityConfiguration": 2
-                },
-                "4": {
-                    "processPriority": "q.E6.NORMAL",
-                    "threadPriorityConfiguration": 3
-                }
-            },
-            "status": "modified",
-            "treatments": [
-                "Variant 1",
-                "Variant 2",
-                "Variant 3",
-                "Variant 4"
-            ],
-            "variations": {
-                "1": {
-                    "processPriority": "Q.E6.NORMAL",
-                    "threadPriorityConfiguration": 0
-                },
-                "2": {
-                    "processPriority": "Q.E6.NORMAL",
-                    "threadPriorityConfiguration": 1
-                },
-                "3": {
-                    "processPriority": "Q.E6.NORMAL",
-                    "threadPriorityConfiguration": 2
-                },
-                "4": {
-                    "processPriority": "Q.E6.NORMAL",
-                    "threadPriorityConfiguration": 3
-                }
-            }
-        }
-    ],
-    "modified_experiments": [
-        {
-            "config_keys": [
-                "processPriority",
-                "threadPriorityConfiguration"
-            ],
-            "default_config": {
-                "processPriority": "Q.E6.HIGH",
-                "threadPriorityConfiguration": 0
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-02-process-boost-on-voice",
-            "kind": "user",
-            "old_config_keys": [
-                "processPriority",
-                "threadPriorityConfiguration"
-            ],
-            "old_default_config": {
-                "processPriority": "q.E6.HIGH",
-                "threadPriorityConfiguration": 0
-            },
-            "old_experiment_type": "apex",
-            "old_kind": "user",
-            "old_treatments": [
-                "Variant 1",
-                "Variant 2",
-                "Variant 3",
-                "Variant 4"
-            ],
-            "old_variations": {
-                "1": {
-                    "processPriority": "q.E6.NORMAL",
-                    "threadPriorityConfiguration": 0
-                },
-                "2": {
-                    "processPriority": "q.E6.NORMAL",
-                    "threadPriorityConfiguration": 1
-                },
-                "3": {
-                    "processPriority": "q.E6.NORMAL",
-                    "threadPriorityConfiguration": 2
-                },
-                "4": {
-                    "processPriority": "q.E6.NORMAL",
-                    "threadPriorityConfiguration": 3
-                }
-            },
-            "status": "modified",
-            "treatments": [
-                "Variant 1",
-                "Variant 2",
-                "Variant 3",
-                "Variant 4"
-            ],
-            "variations": {
-                "1": {
-                    "processPriority": "Q.E6.NORMAL",
-                    "threadPriorityConfiguration": 0
-                },
-                "2": {
-                    "processPriority": "Q.E6.NORMAL",
-                    "threadPriorityConfiguration": 1
-                },
-                "3": {
-                    "processPriority": "Q.E6.NORMAL",
-                    "threadPriorityConfiguration": 2
-                },
-                "4": {
-                    "processPriority": "Q.E6.NORMAL",
-                    "threadPriorityConfiguration": 3
-                }
-            }
-        }
-    ],
-    "new_api_endpoints": [
-        {
-            "name": "ENDPOINT_CHANNELS_CAP",
-            "status": "added",
-            "url": "/channels/@cap"
-        }
-    ],
+    "modified_experiment_details": [],
+    "modified_experiments": [],
+    "new_api_endpoints": [],
     "new_experiment_details": [],
     "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "Amjgus": "Raise the cap to allow purchases"
+            },
             "deleted": {},
-            "modified": {}
+            "modified": {
+                "04rD6m": {
+                    "new_value": "Spending not available",
+                    "old_value": "Spending disabled"
+                },
+                "6T6kjM": {
+                    "new_value": "Purchases you made in the last 35 days, including Shop and subscriptions.",
+                    "old_value": "Purchases you made in the last 35 days, including Shop and subscriptions. Subscriptions appear in the week they're billed."
+                },
+                "MEIjba": {
+                    "new_value": "Purchases your teen made in the last 35 days, including Shop and subscriptions.",
+                    "old_value": "Purchases your teen made in the last 35 days, including Shop and subscriptions. Subscriptions appear in the week they're billed."
+                },
+                "v4z/im": {
+                    "new_value": "This includes Nitro, Nitro Basic, Server Boosts, trials, and more.",
+                    "old_value": "This includes Nitro, Nitro Basic, Server Boosts, recurring gifts, and free trials."
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -201,5 +42,45 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-18T21:15:54.139412+00:00"
+    "string_context": {
+        "en": {
+            "v4z/im": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "정기 결제 상품인 Nitro와 Nitro Basic, 서버 부스트, 반복 선물, 무료 체험을 함께 열거해요. ‘이 설정’이 적용되는 범위를 설명하는 보조 문장이에요.",
+                    "generated_at": "2026-12-11T12:11:19Z",
+                    "intent_type": "billing_or_subscription_issue",
+                    "related_terms": [
+                        "Family Center",
+                        "구독 구매",
+                        "Nitro",
+                        "앱 스토어 결제"
+                    ],
+                    "search_intent": "무료 체험이나 반복 선물도 Discord의 구독 구매 설정에 포함되나요?",
+                    "source_context": "12월 11일 구독을 허용하는 설정 제목과 확인 문구가 관측됐어요. 확인 내용에 적용 상품과 Discord 직접 결제 범위가 적혀 있어요.",
+                    "summary": "구독 구매 제어에 어떤 상품이 들어가는지 나열한 문구예요.",
+                    "what_it_means": "열거된 상품과 체험을 모두 구독 구매 설정 범위에 넣는다는 뜻이에요.",
+                    "when_it_appears": "Family Center의 구독 제어를 설명하는 설정 항목 아래에 보일 수 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "The examples include both Nitro plans, Server Boosts, recurring gifts, and trials. The sentence describes the scope of the surrounding control.",
+                    "generated_at": "2026-12-11T12:11:19Z",
+                    "intent_type": "billing_or_subscription_issue",
+                    "related_terms": [
+                        "Family Center",
+                        "Subscription purchases",
+                        "Nitro",
+                        "App store purchases"
+                    ],
+                    "search_intent": "Do free trials or recurring gifts count under Discord's subscription purchase control?",
+                    "source_context": "The December 11 setting and confirmation text identify the covered subscriptions and specify that the control applies to purchases made directly on Discord.",
+                    "summary": "This is the list of products covered by the subscription purchase setting.",
+                    "what_it_means": "The listed purchase types and trials are included in the setting.",
+                    "when_it_appears": "It can appear beneath the subscription control in Family Center."
+                }
+            }
+        }
+    },
+    "timestamp": "2026-12-18T21:37:07.684827+00:00"
 }
