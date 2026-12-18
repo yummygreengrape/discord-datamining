@@ -1,5 +1,5 @@
 {
-    "build_hash": "f8667bdd366616a1c4bb8529fd093bac0b50c943",
+    "build_hash": "28a7c99895f39ba96d13f4d27b46f38e6109821b",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,7 +13,18 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "032RyX": "More long copy for wrapping. Resize Settings to check that each section keeps its spacing and that the footer stays on one line or wraps cleanly.",
+                "DJFf84": "Test lab: a deliberately very long experiment name for narrow Settings layouts",
+                "VRqob5": "A temporary test experiment for the Labs Settings image card. This does not enable a feature.",
+                "ipB042": "A fake test pattern labeled TEST IMAGE.",
+                "k2/+lR": "A test image caption",
+                "lWLqMp": "This temporary test experiment has deliberately long copy to exercise wrapping in Settings. Resize the window to check that the entire description stays readable, that the experiment name wraps, and that the toggle remains reachable. This does not enable a feature.",
+                "nDFUWV": "This section has deliberately long copy too, so the card can be checked at narrow widths. A real lab would explain here, in a sentence or two, exactly what changes in Discord when the lab is on, and what goes back to normal when it is off.",
+                "xRffm6": "Test lab: image",
+                "z8EBS/": "Turning it on or off only changes this card. It is safe to try.",
+                "zmk81A": "Nothing changes: this test lab exists so the card can show its sections. A real lab says what turning it on does."
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +34,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-18T02:31:15.220519+00:00"
+    "timestamp": "2026-12-18T03:02:35.946452+00:00"
 }
