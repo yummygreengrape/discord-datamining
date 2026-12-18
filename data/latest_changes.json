@@ -1,32 +1,8 @@
 {
-    "build_hash": "426239eb891d164407d81c7e26b698dbe3ee18ad",
+    "build_hash": "ae730c54fce3a0b9d091f76b8c7f3f1a6f3e10a7",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [
         {
-            "analysis": {
-                "detailed_summary": "기본 상태와 0번 비교안에서는 기존 배너 틀을 써요. 1번은 일부 공지에 새 틀을 적용해요. Nitro에서 결제가 지연되고 결제 수단이 없거나 유효하지 않은 경우처럼 지원하는 안내에서는 미납 청구서를 조회해 결제 화면에서 곧바로 열 수 있어요. 조회 가능한 청구서가 없으면 기존 안내 동작을 이용해요.",
-                "evidence": [
-                    "web.8309e9a8e3fde489.js:557768 and app_global_banner consumers at offsets 3211368 and 3246424",
-                    "dS reads the past-due invoice for eligible one-time, invalid, and missing payment notices and opens billing with that invoice if found"
-                ],
-                "evidence_level": "current_canary_consumer",
-                "generated_at": "2026-11-26T16:18:27.119147+00:00",
-                "importance": "medium",
-                "summary": "Discord 상단 공지 배너의 표시 틀과 Nitro 결제 지연 배너에서 결제로 이어지는 동작을 비교해요.",
-                "why_it_matters": "결제를 확인하라는 공지를 본 사람이 배너에서 해당 청구서로 바로 이동할 수 있어요."
-            },
-            "analysis_en": {
-                "detailed_summary": "The default and variant 0 keep the existing banner container. Variant 1 wraps some notices in a new container. For supported past-due notices, such as a missing or invalid payment method, Discord can look up the unpaid invoice and open it in billing. When no invoice is available, the existing notice action remains available.",
-                "evidence": [
-                    "web.8309e9a8e3fde489.js:557768 and app_global_banner consumers at offsets 3211368 and 3246424",
-                    "dS reads the past-due invoice for eligible one-time, invalid, and missing payment notices and opens billing with that invoice if found"
-                ],
-                "evidence_level": "current_canary_consumer",
-                "generated_at": "2026-11-26T16:18:27.119147+00:00",
-                "importance": "medium",
-                "summary": "Discord tests a different layout for app-wide notices and a direct billing path from certain past-due Nitro banners.",
-                "why_it_matters": "People who see a payment reminder can go straight from the banner to the relevant invoice."
-            },
             "config_keys": [
                 "enabled"
             ],
@@ -35,8 +11,8 @@
             },
             "experiment_source": "self_apex_extraction",
             "experiment_type": "apex",
-            "id": "2026-11-mana-global-banner",
-            "kind": "user",
+            "id": "2026-09-mobile-request-to-stream",
+            "kind": "guild",
             "status": "deleted",
             "treatments": [
                 "Variant 0",
@@ -62,8 +38,8 @@
             },
             "experiment_source": "self_apex_extraction",
             "experiment_type": "apex",
-            "id": "2026-11-mana-global-banner",
-            "kind": "user",
+            "id": "2026-09-mobile-request-to-stream",
+            "kind": "guild",
             "treatments": [
                 "Variant 0",
                 "Variant 1"
@@ -83,81 +59,17 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "enabled",
-                "primaryActionVariant"
-            ],
-            "default_config": {
-                "enabled": false,
-                "primaryActionVariant": "expressive"
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-mana-global-banner-promotion",
-            "kind": "user",
-            "status": "added",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false,
-                    "primaryActionVariant": "expressive"
-                },
-                "1": {
-                    "enabled": true,
-                    "primaryActionVariant": "overlay-primary"
-                },
-                "2": {
-                    "enabled": true,
-                    "primaryActionVariant": "expressive"
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "enabled",
-                "primaryActionVariant"
-            ],
-            "default_config": {
-                "enabled": false,
-                "primaryActionVariant": "expressive"
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-mana-global-banner-promotion",
-            "kind": "user",
-            "treatments": [
-                "Variant 0",
-                "Variant 1",
-                "Variant 2"
-            ],
-            "variations": {
-                "0": {
-                    "enabled": false,
-                    "primaryActionVariant": "expressive"
-                },
-                "1": {
-                    "enabled": true,
-                    "primaryActionVariant": "overlay-primary"
-                },
-                "2": {
-                    "enabled": true,
-                    "primaryActionVariant": "expressive"
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "1xn9qT": "Your bHook{percent}% discount will end {discountEndDate}.",
+                "I4S0hw": "Your {percent}% discount will end on your next renewal date, {renewalDate}.",
+                "UUcWTt": "Your {percent}% discount will end {numMonths} after purchase.",
+                "s4XiTS": "Your bHookfree trial ends {remainingTime}."
+            },
             "deleted": {},
             "modified": {}
         },
@@ -167,5 +79,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-18T22:30:51.754821+00:00"
+    "timestamp": "2026-12-18T22:41:48.101737+00:00"
 }
