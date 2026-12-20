@@ -1,5 +1,5 @@
 {
-    "build_hash": "8d9e6a72afa066bcade020f1fc9aca80b57a5fae",
+    "build_hash": "02eeafbe1b850328219e2d7db24d2e79e07697fd",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,9 +13,36 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "3+BkxD": "Restore {title}, {time}",
+                "9nHcoi": "Show all ({count})",
+                "NBvxo0": "Manual backup",
+                "kOm6hN": "Before update",
+                "wVzCFS": "Manual"
+            },
             "deleted": {},
-            "modified": {}
+            "modified": {
+                "4TpI2y": {
+                    "new_value": "Before live update",
+                    "old_value": "Automatic backup before live update"
+                },
+                "G2DTWl": {
+                    "new_value": "No backups yet.",
+                    "old_value": "A backup is saved automatically before every preview update and every live update. You can also save one yourself."
+                },
+                "NdyxPu": {
+                    "new_value": "Before preview update",
+                    "old_value": "Automatic backup before preview update"
+                },
+                "VjJT5R": {
+                    "new_value": "Before last restore",
+                    "old_value": "Backup before your last restore"
+                },
+                "ptsHZu": {
+                    "new_value": "Backups are saved automatically before each update and kept for {days} days.",
+                    "old_value": "Backups from the last {days} days can be restored."
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -23,5 +50,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-20T09:00:36.734064+00:00"
+    "timestamp": "2026-12-20T10:13:26.126381+00:00"
 }
