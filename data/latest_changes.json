@@ -1,5 +1,5 @@
 {
-    "build_hash": "02eeafbe1b850328219e2d7db24d2e79e07697fd",
+    "build_hash": "3dec95f41aa2ec032617fa939a751e53988c7c74",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -14,35 +14,14 @@
     "string_changes": {
         "en": {
             "added": {
-                "3+BkxD": "Restore {title}, {time}",
-                "9nHcoi": "Show all ({count})",
-                "NBvxo0": "Manual backup",
-                "kOm6hN": "Before update",
-                "wVzCFS": "Manual"
+                "3JeZQH": "Show All ({count})",
+                "H1PSOm": "Your Projects",
+                "VDn7uf": "{title} in {server}"
             },
-            "deleted": {},
-            "modified": {
-                "4TpI2y": {
-                    "new_value": "Before live update",
-                    "old_value": "Automatic backup before live update"
-                },
-                "G2DTWl": {
-                    "new_value": "No backups yet.",
-                    "old_value": "A backup is saved automatically before every preview update and every live update. You can also save one yourself."
-                },
-                "NdyxPu": {
-                    "new_value": "Before preview update",
-                    "old_value": "Automatic backup before preview update"
-                },
-                "VjJT5R": {
-                    "new_value": "Before last restore",
-                    "old_value": "Backup before your last restore"
-                },
-                "ptsHZu": {
-                    "new_value": "Backups are saved automatically before each update and kept for {days} days.",
-                    "old_value": "Backups from the last {days} days can be restored."
-                }
-            }
+            "deleted": {
+                "zwEdDv": "{title} - {count}"
+            },
+            "modified": {}
         },
         "ko": {
             "added": {},
@@ -50,5 +29,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-20T10:13:26.126381+00:00"
+    "timestamp": "2026-12-20T11:26:24.012389+00:00"
 }
