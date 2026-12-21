@@ -1,5 +1,5 @@
 {
-    "build_hash": "b82264734652c5bfe81fa844b6d073a74e5c8843",
+    "build_hash": "71fa687afaa24078518a140ffb21970875956d79",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,495 +13,115 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
-            "deleted": {},
-            "modified": {}
-        },
-        "ko": {
             "added": {
-                "04rD6m": "지출 기능 비활성화됨",
-                "0XMcJf": "연결된 보호자가 되려면 만 18세 이상이어야 해요",
-                "18TrKr": "대화를 열지 못했어요",
-                "1DuiGd": "멤버 countHookHook{count}명",
-                "1TVkQp": "{seconds}초 후 다시 연결...",
-                "2JzvO4": "보낸 사람과 지출 금액을 포함하여 자녀가 지난 한 달 동안 받은 모든 선물",
-                "3ogmQ+": "{online}명 온라인 · 멤버 {members}명",
-                "4cDvUT": "예: http://192.168.1.1:3000",
-                "4nIedb": "이 기기로 음성 전송",
-                "4q108g": "countHookHook{count}명 온라인",
-                "4xWajj": "여러분의 피드백은 Discord를 개선하는 데 도움이 돼요.",
-                "5L6gL3": "서버에 참가하지 않았어요. 상태가 반영되기까지 몇 분 정도 걸릴 수 있어요.",
-                "6T6kjM": "상점 및 구독을 포함하여 회원님이 최근 35일 동안 진행한 구매 내역입니다. 구독은 청구된 주에 표시됩니다.",
-                "6eKUyf": "현재 음성 채널에 참여하고 있지 않아요",
-                "6qM+lz": "상황별 멘션 배지 색상",
-                "8I9sPr": "Discord가 더 나아질 수 있도록 도와주세요",
-                "8h0pcW": "0 - 전혀 그렇지 않다, 10 - 매우 그렇다",
-                "8qFYH7": "usernameHookHook{username} 님이 스레드 이름을 변경했어요. 새 이름: bHook{channelName}",
-                "91bI1O": "버그 캐처 Clyde",
-                "9DOyj6": "실행 추적 보기",
-                "AnFZO9": "청소년 연령대에 해당하므로 보호자만 이 설정을 변경할 수 있어요.",
-                "Ap5idb": "전송",
-                "B7YADZ": "역할 멘션에는 청록색을, @everyone 및 @here 멘션에는 파랑보라를 사용해요. 직접 멘션은 빨간색으로 유지해요.",
-                "BAP3M2": "현재 실행 추적을 기다리고 있습니다...",
-                "BH4Fr8": "성인은 바로 계속할 수 있어요. 청소년은 보호자가 Family Center에서 이 기능을 활성화해야 해요.",
-                "BcGrrr": "10점 만점에 {score}점",
-                "BqYryl": "Windows 노트북",
-                "CLq3uY": "이 서버 참가하기",
-                "Cr/M4o": "애니메이션 이모티콘과 사용자 지정 이모티콘으로 채팅에 개성을 더해 보세요",
-                "G9jQWL": "이 기기로 전송했어요",
-                "GP4/M7": "서버 참가 여부를 자동으로 확인하지만, 항상 완벽하지는 않아요. 상태가 반영되기까지 몇 분 정도 걸릴 수 있어요.",
-                "H9HUvN": "다음",
-                "Hz8Po7": "그렇게 하면, 중단했던 부분부터 다시 진행할 수 있어요.",
-                "I1oAQ8": "서버에 가입하셨나요?",
-                "IOfV3x": "아이폰",
-                "IlqtL9": "멤버가 되셨어요",
-                "JK+LPq": "Family Center 설정",
-                "KFXuiR": "{deviceName} 통화를 위해",
-                "KHROXa": "보낸 사람 및 지출 금액을 포함하여 지난달에 받은 모든 선물입니다.",
-                "KbWvPG": "유용하지 않음",
-                "L1HVy6": "사진 권한이 필요합니다",
-                "MEIjba": "상점 및 구독을 포함하여 자녀가 최근 35일 동안 진행한 구매 내역입니다. 구독은 청구된 주에 표시됩니다.",
-                "MmBKoa": "고정된 메시지를 불러올 수 없어요",
-                "PF5woC": "Family Center에서 보호자와 연결",
-                "PLgAGy": "Mac",
-                "PNVeh1": "상태를 체크할 수 없어요. 다시 시도해 주세요.",
-                "Pa62Es": "이 브라우저나 기기에서는 Discord에서 메시지 보내기 서식을 표시할 수 없어요.",
-                "QamCXx": "{serverName} 서버에 참가하고 {rewardNameWithArticle} 보상을 받으세요. 참가 상태가 반영되기까지 몇 분 정도 걸릴 수 있어요.",
-                "R1td0S": "이번 실행에 대한 추적 정보가 없습니다.",
-                "RwbjOr": "Linux PC",
-                "SCHdnZ": "닫은 탭 다시 열기",
-                "SOZoha": "일회성 구매에 적용되며, 구독은 제외돼요",
-                "SdgFJP": "Android 태블릿",
-                "Se1UKB": "{feature}에 액세스",
-                "SschMo": "현지 규정에 따라 성인 인증을 마친 사람만 {feature}에 접근할 수 있어요.",
-                "TJZi2v": "청소년 연령대에 해당하므로 보호자만 이 설정을 변경할 수 있어요.",
-                "TeD6sn": "{deviceName}에 연결됨",
-                "V41CAD": "Discord가 메시지 표시 엔진을 불러오지 못했어요. 연결 상태를 체크하고 Discord를 다시 로드하세요.",
-                "Vg/Uvb": "Linux 노트북",
-                "VzNFbl": "퀘스트를 완료하려면 아래 버튼을 눌러 {serverName} 서버에 참가해 주세요.",
-                "WOSl2E": "아직 연령이 확인되지 않아 보호자만 이 설정을 변경할 수 있어요.",
-                "WW8FQx": "디지털 구매 상품의 즉시 제공에 동의하며, 구매가 완료되면 [환불 정책]({refundPolicyUrl})에 명시된 경우를 제외하고 14일 이내에 환불받을 법적 권리를 상실한다는 점을 확인합니다.",
-                "Wm4OMS": "노트북",
-                "XP7mtb": "액세스 권한을 확보하는 방법",
-                "XoiBXs": "수집품을 불러오지 못했어요",
-                "aAvNCr": ",",
-                "asr1ST": "청소년 연령대에 속해 있어요",
-                "bFUXIH": "아직 연령대가 확인되지 않았어요.",
-                "bUeYRf": "구독 추가",
-                "bhO39t": "MacBook",
-                "cI9c1r": "해당 메시지를 불러올 수 없어요",
-                "cJ6rdY": "App Store에서 관리",
-                "ccGCTu": "iOS",
-                "d0D2qr": "\"{purchaseButtonText}\"을(를) 클릭하면 반복 구독에 가입하게 됩니다. 오늘 {totalDue}의 금액이 청구되고, {startDate}부터 취소할 때까지 {interval}마다 {renewalPrice}에 해당 세금을 더한 금액이 청구됩니다. 받는 사람이 5일 이내에 선물을 수락하지 않으면 구독은 취소되며, 선물 코드는 다른 사람에게 보낼 수 있도록 보관하게 돼요. 가격은 변경될 수 있습니다. 설정에서 언제든지 취소할 수 있습니다. [유료 서비스 이용 약관]({paidServicesTermsUrl})이 적용됩니다. 질문이 있으신가요? [문의]({contactUsUrl})하거나 [구독 FAQ]({subscriptionsFaqUrl})를 참조하세요.",
-                "d0SsmC": "Family Center에서 {guardian_action} 진행 요청",
-                "d75D7b": "현지 규정에 따라 필요한 사항이에요. learnMoreHookHook자세히 알아보기.",
-                "dEp6yI": "{deviceName}(으)로 전송했어요",
-                "dHt+Mt": "아직 게임 통계를 동기화하고 있습니다. 조금 이따 다시 확인해 주세요!",
-                "dQU1VE": "그렇게 하면, 중단했던 부분부터 다시 진행할 수 있어요.",
-                "fBqerK": "구독을 허용할까요?",
-                "g0H7qA": "피드백 주셔서 감사합니다!",
-                "gyayqK": "Nitro로 업그레이드하여 파일 최대 크기를 {maxSize}까지 늘리세요",
-                "gyeFRQ": "{message}(코드: {code})",
-                "h/+y3n": "의견을 알려주세요",
-                "hCx3j/": "지지직! 버그를 찾았나요? 탭해서 제출해 주세요.",
-                "hgrowF": "친구에게 Discord를 추천할 가능성이 얼마나 되나요?",
-                "iDW5G5": "아이패드",
-                "iQTVdR": "메모를 저장하지 못했어요",
-                "jZljlZ": "상태 체크 중…",
-                "jfwz0v": "{guardian_action} 진행 요청",
-                "jnSZTM": "{teenName}님이 Nitro, Nitro Basic, 서버 부스트, 정기 선물, 무료 체험을 포함한 구독 상품을 구매할 수 있어요. 이 설정은 Discord에서 구매할 때만 적용돼요. App Store 또는 Google Play에서 구매할 때는 기기의 자녀 보호 기능을 사용하세요.",
-                "kV1E48": "보낸 사람과 지출 금액을 포함하여 회원님이 지난 한 달 동안 받은 모든 선물",
-                "lkFZEk": "Windows PC",
-                "lrmdGY": "기타",
-                "nUuUpI": "방금 답변하신 내용의 주된 이유는 무엇인가요?",
-                "oQE6BC": "전화 받기는 선택 사항이에요. 개인정보는 포함하지 마세요.",
-                "oRVh5u": "PC",
-                "oVt9CC": "질문 2개 중 {step}번",
-                "ojy11S": "인기",
-                "omWG4/": "신규 추적을 위해 다시 로드하기",
-                "pIsD81": "너무 여러 번 체크했어요. 나중에 다시 시도해 주세요.",
-                "pfadrC": "상태를 체크할 수 없어요",
-                "t3256f": "{count}자 남았어요. 제한을 초과한 문자를 선택하세요",
-                "tgWZR/": "Google Play 구매에는 청구서가 제공되지 않습니다. Google Play 주문 내역에서 영수증을 확인할 수 않습니다.",
-                "tiCyVr": "이 기기로 전송했어요",
-                "tz2XvI": "{deviceName}에서 음성 채널을 나가게 돼요",
-                "u9HEXB": "말하기 중지",
-                "v4z/im": "여기에는 Nitro, Nitro Basic, 서버 부스트, 정기 선물, 무료 체험이 포함돼요.",
-                "vKzde0": "{serverName} 서버 참가하기",
-                "vYpV58": "서버 참가 퀘스트 세부 정보 닫기",
-                "womQpS": "완료",
-                "xLiOC0": "{deviceName}(으)로 전송했어요",
-                "yREUp4": "[{username}]({usernameOnClick}) 님이 스레드 이름을 변경했어요. 새 이름: bHook{channelName}",
-                "zKgXUd": "Android 폰",
-                "zpPIzA": "먼저 연령대를 확인해야 해요.",
-                "zzBl6T": "App Store 구매에는 청구서가 제공되지 않습니다. App Store 구매 기록에서 영수증을 확인할 수 있습니다."
+                "RJVY0T": "Open Family Center",
+                "s3QVpU": "To comply with local regulation, subscriptions aren’t available until your guardian allows them. You can ask them to allow subscriptions in Family Center. [Learn more]({helpCenterLink})"
             },
             "deleted": {},
             "modified": {
-                "6AJPpT": {
-                    "new_value": "오래된 클립을 자동으로 삭제하세요",
-                    "old_value": "오래된 클립 자동 삭제"
+                "0qnDbd": {
+                    "new_value": "To comply with local regulation, confirm your age group to make this purchase. If you’re in the teen age group, a connected guardian will need to allow purchases in Family Center. [Learn more]({helpCenterLink})",
+                    "old_value": "To comply with local regulations, confirm your age group to make this purchase. If you’re in the teen age group, a connected guardian will need to allow purchases in Family Center. [Learn more]({helpCenterLink})"
                 },
-                "6mjjuF": {
-                    "new_value": "회원님의 연령대가 아직 인증되지 않아 청소년 자녀의 활동을 확인하거나 안전 설정을 관리할 수 없습니다. Family Center를 계속 이용하려면 성인임을 인증하세요.",
-                    "old_value": "회원님의 연령대가 확인되지 않았어요. 성인임을 인증하기 전까지는 청소년 자녀의 활동을 보거나 특정 설정을 관리하도록 도울 수 없어요."
-                },
-                "7AVpta": {
-                    "new_value": "클립 쇼케이스 위젯 추가",
-                    "old_value": "클립 갤러리 위젯 추가"
-                },
-                "7rpTvT": {
-                    "new_value": "클립 {count}개를 즉시 삭제합니다. 진행하시겠어요?",
-                    "old_value": "클립 {count}개가 즉시 삭제돼요. 정말 진행할까요?"
-                },
-                "FEcbkU": {
-                    "new_value": "최대 {maxClips}개의 클립을 추가하세요. 이 위젯은 클립을 1개 이상 추가할 때까지 프로필에 표시되지 않아요.",
-                    "old_value": "최대 {maxClips}개의 클립을 추가하여 게임 플레이를 사람들에게 자랑하세요! 이 위젯은 클립을 1개 이상 추가할 때까지 프로필에 표시되지 않습니다."
-                },
-                "G9seUg": {
-                    "new_value": "최고의 순간이 묻히지 않도록 프로필에 추가해 보세요.",
-                    "old_value": "최고의 순간을 프로필에 추가해 묻히지 않게 해 보세요."
-                },
-                "Gf6Bxb": {
-                    "new_value": "부모나 보호자는 성인 인증을 진행하면 청소년 자녀와 연결할 수 있습니다.",
-                    "old_value": "회원님의 연령대가 아직 확인되지 않았어요. 부모님이나 보호자라면 성인임을 인증해 주세요."
-                },
-                "MIZQi8": {
-                    "new_value": "자동 삭제를 켜세요",
-                    "old_value": "자동 삭제 켜기"
-                },
-                "XMBaa+": {
-                    "new_value": "\"{clipName}\" 추가",
-                    "old_value": "“{clipName}” 추가"
-                },
-                "Xl7zU5": {
-                    "new_value": "기기 저장 공간을 확보하려면 {days}일이 지난 클립을 자동으로 삭제할 수 있습니다.",
-                    "old_value": "기기 저장 공간을 확보하기 위해 {days}일이 지난 클립을 자동으로 삭제할 수 있어요."
-                },
-                "aN87O7": {
-                    "new_value": "연령대가 잘못 등록되어 있다면, [성인 인증을 진행하실 수 있어요]({handleOnConfirmAgeHook}).",
-                    "old_value": "청소년 연령 그룹에 속해 있어요. 연령 그룹이 정확하지 않다면 [성인 인증]({handleOnConfirmAgeHook})하세요."
-                },
-                "ib6Mgx": {
-                    "new_value": "쇼케이스에서 제거",
-                    "old_value": "클립 삭제하기"
-                },
-                "iw6BvM": {
-                    "new_value": "최고의 순간을 저장하려면 [클립을 켜세요]({onTurnOnClips})",
-                    "old_value": "[클립을 켜고]({onTurnOnClips}) 최고의 순간을 저장해 보세요"
-                },
-                "lKtw5F": {
-                    "new_value": "최고의 클립을 마음껏 자랑하세요",
-                    "old_value": "최고의 클립을 소개해 보세요"
-                },
-                "m/it2X": {
-                    "new_value": "회원님은 청소년 연령대(만 13~17세)에 속해 있으므로 자녀의 활동을 확인하거나 안전 설정을 관리할 수 없습니다. 연령대가 올바르지 않은 경우, Family Center를 계속 이용하려면 성인 인증을 진행하세요.",
-                    "old_value": "회원님은 청소년 연령대(13~17세)에 속해 있어 자녀의 활동을 보거나 특정 설정을 관리하도록 도울 수 없어요. 연령대가 잘못 설정되어 있다면 성인임을 인증해야 해요."
-                },
-                "ob3gKS": {
-                    "new_value": "클립 {freed}GB를 정리해 공간을 확보하세요.",
-                    "old_value": "{freed}GB의 클립 저장 공간 확보"
-                },
-                "wU98w0": {
-                    "new_value": "오래된 클립은 즐겨찾기에 추가하거나 게시하지 않으면 자동으로 삭제돼요. 즐겨찾기에 추가하거나 게시한 클립은 절대 삭제되지 않아요.",
-                    "old_value": "즐겨찾기에 추가하거나 게시하지 않은 오래된 클립은 자동으로 삭제돼요. 즐겨찾기에 추가했거나 게시한 클립은 삭제되지 않아요."
-                },
-                "wwwOi1": {
-                    "new_value": "클립 보관 기간:",
-                    "old_value": "클립 보관 기간"
-                },
-                "yFm1cC": {
-                    "new_value": "입력 중 텍스트",
-                    "old_value": "텍스트 입력 중"
-                },
-                "zY8Ghg": {
-                    "new_value": "클립 쇼케이스",
-                    "old_value": "클립 갤러리"
+                "cvSgzR": {
+                    "new_value": "To comply with local regulation, confirm your age group to subscribe. If you’re in the teen age group, a connected guardian will need to allow subscriptions in Family Center. [Learn more]({helpCenterLink})",
+                    "old_value": "To comply with local regulations, confirm your age group to subscribe. If you’re in the teen age group, a connected guardian will need to allow subscriptions in Family Center. [Learn more]({helpCenterLink})"
                 }
             }
+        },
+        "ko": {
+            "added": {},
+            "deleted": {},
+            "modified": {}
         }
     },
     "string_context": {
-        "ko": {
-            "6mjjuF": {
+        "en": {
+            "0qnDbd": {
                 "analysis": {
                     "confidence": "medium",
-                    "detailed_summary": "문구는 계정의 연령대가 아직 확인되지 않았다고 설명해요. 영향을 받는 기능으로 연결된 청소년의 활동 보기와 특정 설정 관리를 직접 들어요.",
-                    "generated_at": "2026-12-11T12:11:19Z",
+                    "detailed_summary": "지역 규정에 따라 이번 구매에 필요한 연령대 확인 절차를 설명해요. 청소년 연령대라면 연결된 보호자가 Family Center에서 구매를 허용해야 한다고 적혀 있어요.",
+                    "generated_at": "2026-12-20T06:13:10Z",
                     "intent_type": "account_or_safety_notice",
                     "related_terms": [
                         "Family Center",
-                        "청소년용 화면",
-                        "연령대 확인",
-                        "보호자 제어"
+                        "guardian",
+                        "purchases",
+                        "subscriptions",
+                        "spending cap",
+                        "age group"
                     ],
-                    "search_intent": "연령 확인 때문에 Family Center에서 자녀 활동이 안 보이는 건가요?",
-                    "source_context": "12월 11일 Family Center의 청소년 화면, 연령대, 보호자 기능, 활동 공유 관련 문구가 묶여 확인됐어요. Discord는 보호자용과 청소년용 도움말을 각각 제공해요.",
-                    "summary": "성인 인증 전까지 자녀 활동 보기와 일부 보호자 제어를 사용할 수 없다는 안내예요.",
-                    "what_it_means": "성인 확인을 마치기 전에는 안내에 나온 보호자 기능이 제한돼요.",
-                    "what_to_do": "성인 보호자라면 앱에서 안내하는 연령 확인을 진행해 주세요.",
-                    "when_it_appears": "연령대가 확인되지 않은 보호자 계정에서 제한된 화면을 열 때 보일 수 있어요."
+                    "search_intent": "Discord 상품을 결제하는데 연령대 확인 화면이 나타나는 이유를 알아보려는 검색이에요.",
+                    "source_context": "12월 14일 구독 보호자 동의 관련 실험 기록이 추가됐고, 12월 17~18일에는 Family Center 구매·구독 허용, 연령대 확인, 지출 내역 및 한도 문구가 확인됐어요.",
+                    "summary": "상품 구매 전에 연령대를 확인하도록 안내하는 결제 관련 문구예요.",
+                    "what_it_means": "연령대 확인 결과에 따라 보호자의 구매 허용도 필요할 수 있어요.",
+                    "what_to_do": "안내에 따라 연령대를 확인하고 해당되는 경우 보호자에게 구매 허용을 요청하세요.",
+                    "when_it_appears": "Shop 등 상품 구매 중 연령대 확인이 요구되는 단계에 나타날 수 있어요."
                 },
                 "analysis_en": {
                     "confidence": "medium",
-                    "detailed_summary": "It explains that the account's age group is still unconfirmed. The affected tools include seeing a connected teen's activity and managing selected settings.",
-                    "generated_at": "2026-12-11T12:11:19Z",
+                    "detailed_summary": "The text connects the check to local regulations. For users in the teen age group, it says a connected guardian must permit purchases in Family Center.",
+                    "generated_at": "2026-12-20T06:13:10Z",
                     "intent_type": "account_or_safety_notice",
                     "related_terms": [
                         "Family Center",
-                        "Teen view",
-                        "Age confirmation",
-                        "Guardian controls"
+                        "guardian",
+                        "purchases",
+                        "subscriptions",
+                        "spending cap",
+                        "age group"
                     ],
-                    "search_intent": "Is the unconfirmed age group why I cannot see my teen's activity in Family Center?",
-                    "source_context": "December 11 Family Center copy covers the teen view, age confirmation, guardian controls, and what activity is shared. Discord provides separate guides for teens and guardians.",
-                    "summary": "This notice names the Family Center tools unavailable until adult status is confirmed.",
-                    "what_it_means": "The listed guardian functions stay unavailable until the account is confirmed as adult.",
-                    "what_to_do": "If you are an adult guardian, follow the age confirmation prompt shown in the app.",
-                    "when_it_appears": "It can appear when an account with unconfirmed age opens a restricted guardian tool."
+                    "search_intent": "A reader may want to know why age-group confirmation has appeared during a Discord purchase.",
+                    "source_context": "The December 14 records include a parental-consent experiment for subscriptions. December 17–18 strings cover Family Center purchase and subscription permissions, age-group checks, spending history and caps.",
+                    "summary": "This checkout notice asks for age-group confirmation before making a purchase.",
+                    "what_it_means": "The purchase can depend on age-group confirmation and applicable guardian permission.",
+                    "what_to_do": "Complete the prompted age-group check and request purchase permission from the guardian if required.",
+                    "when_it_appears": "It may be shown when a purchase requires an age-group check."
                 }
             },
-            "7AVpta": {
+            "cvSgzR": {
                 "analysis": {
                     "confidence": "high",
-                    "detailed_summary": "영어에는 Remove Clip과 Clip removed 상태가 함께 추가됐고, 새 한국어 locale에는 Clips Gallery 위젯 추가, 클립 업로드, 클립 정보, 게임 클립만 업로드 가능, 번호별 클립 보기가 함께 있습니다. 이 묶음은 클립 라이브러리의 제거 상태와 프로필 위젯 편집을 모두 가리키지만, 로컬 파일 삭제 여부는 별도 확인 문구 없이 단정할 수 없습니다.",
-                    "generated_at": "2026-08-07T09:14:11.258Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Discord Clips",
-                        "Remove Clip",
-                        "Clip removed",
-                        "Clips Gallery",
-                        "Profile Widget",
-                        "Upload clip",
-                        "gameplay clip"
-                    ],
-                    "search_intent": "사용자는 Discord의 Remove Clip 또는 Clip removed가 무엇을 지우는지, Clips Gallery에 어떤 클립을 올릴 수 있는지 확인하려고 검색했을 가능성이 큽니다.",
-                    "source_context": "현재 locale은 Remove Clip·Clip removed와 Clips Gallery widget, upload, clip info, game-only upload 문구를 같은 Clips 제품 영역에 둡니다.",
-                    "summary": "Discord Clips에서 클립을 삭제하거나 프로필의 Clips Gallery 위젯에 게임 클립을 추가·업로드하는 흐름의 문구입니다.",
-                    "what_it_means": "선택한 클립이 Discord의 해당 목록 또는 위젯에서 제거됐거나, 프로필 위젯에 표시할 게임 클립을 추가하는 상태를 뜻합니다.",
-                    "when_it_appears": "Discord Clips 목록에서 클립을 제거하거나 프로필 편집기에서 Clips Gallery 위젯을 추가하고 게임 클립을 업로드할 때 나타날 수 있습니다."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "English adds Remove Clip and Clip removed together, while the new Korean locale includes adding a Clips Gallery widget, uploading clips, clip information, game-only upload eligibility, and opening a numbered clip. The group covers both removal in Clips and profile-widget editing, but it does not by itself establish whether a local file is deleted.",
-                    "generated_at": "2026-08-07T09:14:11.258Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Discord Clips",
-                        "Remove Clip",
-                        "Clip removed",
-                        "Clips Gallery",
-                        "Profile Widget",
-                        "Upload clip",
-                        "gameplay clip"
-                    ],
-                    "search_intent": "Searchers likely want to know what Remove Clip or Clip removed affects and which clips can be uploaded to a Discord Clips Gallery.",
-                    "source_context": "The current locale places Remove Clip and Clip removed with Clips Gallery widget, upload, clip-info, and game-only upload copy in the same Clips product area.",
-                    "summary": "Copy for removing a Discord Clip or adding and uploading gameplay clips to a profile Clips Gallery widget.",
-                    "what_it_means": "It means a selected clip was removed from the relevant Discord list or widget, or that gameplay clips are being added for display in a profile widget.",
-                    "when_it_appears": "May appear when removing a clip from Discord Clips or when adding a Clips Gallery widget and uploading gameplay clips in the profile editor."
-                }
-            },
-            "FEcbkU": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "영어에는 Remove Clip과 Clip removed 상태가 함께 추가됐고, 새 한국어 locale에는 Clips Gallery 위젯 추가, 클립 업로드, 클립 정보, 게임 클립만 업로드 가능, 번호별 클립 보기가 함께 있습니다. 이 묶음은 클립 라이브러리의 제거 상태와 프로필 위젯 편집을 모두 가리키지만, 로컬 파일 삭제 여부는 별도 확인 문구 없이 단정할 수 없습니다.",
-                    "generated_at": "2026-08-07T09:14:11.258Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Discord Clips",
-                        "Remove Clip",
-                        "Clip removed",
-                        "Clips Gallery",
-                        "Profile Widget",
-                        "Upload clip",
-                        "gameplay clip"
-                    ],
-                    "search_intent": "사용자는 Discord의 Remove Clip 또는 Clip removed가 무엇을 지우는지, Clips Gallery에 어떤 클립을 올릴 수 있는지 확인하려고 검색했을 가능성이 큽니다.",
-                    "source_context": "현재 locale은 Remove Clip·Clip removed와 Clips Gallery widget, upload, clip info, game-only upload 문구를 같은 Clips 제품 영역에 둡니다.",
-                    "summary": "Discord Clips에서 클립을 삭제하거나 프로필의 Clips Gallery 위젯에 게임 클립을 추가·업로드하는 흐름의 문구입니다.",
-                    "what_it_means": "선택한 클립이 Discord의 해당 목록 또는 위젯에서 제거됐거나, 프로필 위젯에 표시할 게임 클립을 추가하는 상태를 뜻합니다.",
-                    "when_it_appears": "Discord Clips 목록에서 클립을 제거하거나 프로필 편집기에서 Clips Gallery 위젯을 추가하고 게임 클립을 업로드할 때 나타날 수 있습니다."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "English adds Remove Clip and Clip removed together, while the new Korean locale includes adding a Clips Gallery widget, uploading clips, clip information, game-only upload eligibility, and opening a numbered clip. The group covers both removal in Clips and profile-widget editing, but it does not by itself establish whether a local file is deleted.",
-                    "generated_at": "2026-08-07T09:14:11.258Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Discord Clips",
-                        "Remove Clip",
-                        "Clip removed",
-                        "Clips Gallery",
-                        "Profile Widget",
-                        "Upload clip",
-                        "gameplay clip"
-                    ],
-                    "search_intent": "Searchers likely want to know what Remove Clip or Clip removed affects and which clips can be uploaded to a Discord Clips Gallery.",
-                    "source_context": "The current locale places Remove Clip and Clip removed with Clips Gallery widget, upload, clip-info, and game-only upload copy in the same Clips product area.",
-                    "summary": "Copy for removing a Discord Clip or adding and uploading gameplay clips to a profile Clips Gallery widget.",
-                    "what_it_means": "It means a selected clip was removed from the relevant Discord list or widget, or that gameplay clips are being added for display in a profile widget.",
-                    "when_it_appears": "May appear when removing a clip from Discord Clips or when adding a Clips Gallery widget and uploading gameplay clips in the profile editor."
-                }
-            },
-            "Gf6Bxb": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "Family Center가 아직 계정의 연령 그룹을 확정하지 못했을 때 쓰여요. 보호자로 접근하려는 성인은 화면에서 성인 확인 안내를 볼 수 있어요.",
-                    "generated_at": "2026-12-11T12:11:19Z",
+                    "detailed_summary": "지역 규정을 이유로 연령대 확인을 요청하는 문구예요. 청소년 연령대라면 Family Center에 연결된 보호자가 구독을 허용해야 한다고 설명해요.",
+                    "generated_at": "2026-12-20T06:13:10Z",
                     "intent_type": "account_or_safety_notice",
                     "related_terms": [
                         "Family Center",
-                        "청소년용 화면",
-                        "연령대 확인",
-                        "보호자 제어"
+                        "guardian",
+                        "purchases",
+                        "subscriptions",
+                        "spending cap",
+                        "age group"
                     ],
-                    "search_intent": "Family Center에서 왜 아직 연령대가 확인되지 않았다고 하나요?",
-                    "source_context": "12월 11일 Family Center의 청소년 화면, 연령대, 보호자 기능, 활동 공유 관련 문구가 묶여 확인됐어요. Discord는 보호자용과 청소년용 도움말을 각각 제공해요.",
-                    "summary": "계정 연령대가 확인되지 않아 부모나 보호자에게 성인 인증을 요청하는 안내예요.",
-                    "what_it_means": "보호자 역할로 이용하려면 계정이 성인임을 확인해야 하는 상태예요.",
-                    "what_to_do": "부모나 보호자라면 Family Center에 표시되는 성인 인증 절차를 확인해 주세요.",
-                    "when_it_appears": "연령이 확인되지 않은 계정이 보호자 설정을 열 때 나올 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "The notice describes an account whose age group has yet to be confirmed. It gives adults seeking guardian access a way to proceed with confirmation.",
-                    "generated_at": "2026-12-11T12:11:19Z",
-                    "intent_type": "account_or_safety_notice",
-                    "related_terms": [
-                        "Family Center",
-                        "Teen view",
-                        "Age confirmation",
-                        "Guardian controls"
-                    ],
-                    "search_intent": "Why is Family Center asking me to confirm that I am an adult when my age group is unknown?",
-                    "source_context": "December 11 Family Center copy covers the teen view, age confirmation, guardian controls, and what activity is shared. Discord provides separate guides for teens and guardians.",
-                    "summary": "Family Center asks a parent or guardian to confirm adult status when the account's age group is unknown.",
-                    "what_it_means": "Adult status still needs to be confirmed for guardian access.",
-                    "what_to_do": "If you are the parent or guardian, check the adult confirmation prompt in Family Center.",
-                    "when_it_appears": "It can appear when a guardian opens Family Center before Discord confirms the account's age group."
-                }
-            },
-            "ib6Mgx": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "영어에는 Remove Clip과 Clip removed 상태가 함께 추가됐고, 새 한국어 locale에는 Clips Gallery 위젯 추가, 클립 업로드, 클립 정보, 게임 클립만 업로드 가능, 번호별 클립 보기가 함께 있습니다. 이 묶음은 클립 라이브러리의 제거 상태와 프로필 위젯 편집을 모두 가리키지만, 로컬 파일 삭제 여부는 별도 확인 문구 없이 단정할 수 없습니다.",
-                    "generated_at": "2026-08-07T09:14:11.258Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Discord Clips",
-                        "Remove Clip",
-                        "Clip removed",
-                        "Clips Gallery",
-                        "Profile Widget",
-                        "Upload clip",
-                        "gameplay clip"
-                    ],
-                    "search_intent": "사용자는 Discord의 Remove Clip 또는 Clip removed가 무엇을 지우는지, Clips Gallery에 어떤 클립을 올릴 수 있는지 확인하려고 검색했을 가능성이 큽니다.",
-                    "source_context": "현재 locale은 Remove Clip·Clip removed와 Clips Gallery widget, upload, clip info, game-only upload 문구를 같은 Clips 제품 영역에 둡니다.",
-                    "summary": "Discord Clips에서 클립을 삭제하거나 프로필의 Clips Gallery 위젯에 게임 클립을 추가·업로드하는 흐름의 문구입니다.",
-                    "what_it_means": "선택한 클립이 Discord의 해당 목록 또는 위젯에서 제거됐거나, 프로필 위젯에 표시할 게임 클립을 추가하는 상태를 뜻합니다.",
-                    "when_it_appears": "Discord Clips 목록에서 클립을 제거하거나 프로필 편집기에서 Clips Gallery 위젯을 추가하고 게임 클립을 업로드할 때 나타날 수 있습니다."
+                    "search_intent": "Discord가 Nitro 등 구독 과정에서 연령대 확인을 요구하는 이유를 검색한 상황이에요.",
+                    "source_context": "12월 14일 구독 보호자 동의 관련 실험 기록이 추가됐고, 12월 17~18일에는 Family Center 구매·구독 허용, 연령대 확인, 지출 내역 및 한도 문구가 확인됐어요.",
+                    "summary": "구독을 시작하기 전에 자신의 연령대를 확인해야 한다는 안내예요.",
+                    "what_it_means": "구독 가능 여부를 확인하는 과정에 연령대와 청소년 보호자 조건이 포함돼요.",
+                    "what_to_do": "표시된 연령대 확인 절차를 완료하고 청소년이라면 연결된 보호자의 구독 허용을 확인하세요.",
+                    "when_it_appears": "연령대 확인이 필요한 계정에서 구독을 신청할 때 표시될 수 있어요."
                 },
                 "analysis_en": {
                     "confidence": "high",
-                    "detailed_summary": "English adds Remove Clip and Clip removed together, while the new Korean locale includes adding a Clips Gallery widget, uploading clips, clip information, game-only upload eligibility, and opening a numbered clip. The group covers both removal in Clips and profile-widget editing, but it does not by itself establish whether a local file is deleted.",
-                    "generated_at": "2026-08-07T09:14:11.258Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Discord Clips",
-                        "Remove Clip",
-                        "Clip removed",
-                        "Clips Gallery",
-                        "Profile Widget",
-                        "Upload clip",
-                        "gameplay clip"
-                    ],
-                    "search_intent": "Searchers likely want to know what Remove Clip or Clip removed affects and which clips can be uploaded to a Discord Clips Gallery.",
-                    "source_context": "The current locale places Remove Clip and Clip removed with Clips Gallery widget, upload, clip-info, and game-only upload copy in the same Clips product area.",
-                    "summary": "Copy for removing a Discord Clip or adding and uploading gameplay clips to a profile Clips Gallery widget.",
-                    "what_it_means": "It means a selected clip was removed from the relevant Discord list or widget, or that gameplay clips are being added for display in a profile widget.",
-                    "when_it_appears": "May appear when removing a clip from Discord Clips or when adding a Clips Gallery widget and uploading gameplay clips in the profile editor."
-                }
-            },
-            "m/it2X": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "이 계정은 자녀 활동을 보거나 일부 설정을 도와서 관리할 수 없어요. 계정의 연령대가 잘못돼 있다면 성인 확인으로 이어지는 안내가 나와요.",
-                    "generated_at": "2026-12-11T12:11:19Z",
+                    "detailed_summary": "The message cites local regulations for the age-group check. It says that a linked guardian must allow subscriptions if the user is in the teen age group.",
+                    "generated_at": "2026-12-20T06:13:10Z",
                     "intent_type": "account_or_safety_notice",
                     "related_terms": [
                         "Family Center",
-                        "청소년용 화면",
-                        "연령대 확인",
-                        "보호자 제어"
+                        "guardian",
+                        "purchases",
+                        "subscriptions",
+                        "spending cap",
+                        "age group"
                     ],
-                    "search_intent": "성인인데 Family Center가 나를 청소년으로 분류해 보호자 설정을 막는 이유가 뭔가요?",
-                    "source_context": "12월 11일 Family Center의 청소년 화면, 연령대, 보호자 기능, 활동 공유 관련 문구가 묶여 확인됐어요. Discord는 보호자용과 청소년용 도움말을 각각 제공해요.",
-                    "summary": "Family Center에서 13~17세 청소년으로 분류된 계정이 보호자 기능을 쓸 수 없다는 안내예요.",
-                    "what_it_means": "현재 연령대 분류에서는 보호자 활동 보기와 일부 관리 기능을 사용할 수 없어요.",
-                    "what_to_do": "표시된 연령대가 사실과 다르고 성인이라면 화면의 성인 인증 안내를 확인해 주세요.",
-                    "when_it_appears": "Family Center에서 보호자 기능을 열었지만 계정이 13~17세 연령대에 속할 때 보일 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "That age group cannot view a teen's activity or help manage the covered settings as a guardian. The notice points to adult confirmation when the classification is wrong.",
-                    "generated_at": "2026-12-11T12:11:19Z",
-                    "intent_type": "account_or_safety_notice",
-                    "related_terms": [
-                        "Family Center",
-                        "Teen view",
-                        "Age confirmation",
-                        "Guardian controls"
-                    ],
-                    "search_intent": "Why does Family Center block guardian controls when it thinks I am a teen?",
-                    "source_context": "December 11 Family Center copy covers the teen view, age confirmation, guardian controls, and what activity is shared. Discord provides separate guides for teens and guardians.",
-                    "summary": "Family Center shows this when an account marked as 13–17 tries to use guardian tools.",
-                    "what_it_means": "The account's current age group prevents access to guardian activity and settings controls.",
-                    "what_to_do": "If you are an adult and the displayed age group is wrong, follow the in-app adult confirmation prompt.",
-                    "when_it_appears": "It can appear when an account in the 13–17 age group opens a guardian feature."
-                }
-            },
-            "zY8Ghg": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "한국어 `클립 갤러리`가 현재 Profile Widgets localization에 추가되었고, 클라이언트는 이 라벨을 위젯 유형 `CLIPS_GALLERY`에 직접 매핑합니다. Discord Clips와 연결되는 것은 확인되지만 모든 프로필에 제공되는지 또는 몇 개의 클립을 보여 주는지는 현재 근거로 확정할 수 없습니다.",
-                    "generated_at": "2026-07-30T09:14:41.320Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Clips Gallery",
-                        "Discord Clips",
-                        "Profile Widgets",
-                        "captured clips",
-                        "latest clips"
-                    ],
-                    "search_intent": "Discord에서 `클립 갤러리` 문구가 왜 보였는지, 어떤 기능·상태를 뜻하는지, 필요한 대응이 있는지 확인하려는 검색입니다.",
-                    "source_context": "현재 Canary 소비자가 `CLIPS_GALLERY` 위젯 유형을 이 한국어 localization 키에 직접 연결합니다.",
-                    "summary": "Discord Clips를 모아 보여 주는 갤러리 또는 프로필 위젯의 한국어 라벨입니다.",
-                    "what_it_means": "프로필에서 Discord Clips를 한곳에 모아 보여 주는 위젯 또는 갤러리 유형 이름입니다.",
-                    "when_it_appears": "프로필 위젯을 추가하거나 프로필에서 저장·캡처된 Clips 묶음을 볼 때 나타날 가능성이 큽니다."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "Korean `Clips Gallery` was added to current Profile Widgets localization, and the client directly maps the label to the `CLIPS_GALLERY` widget type. Its connection to Discord Clips is confirmed, but current evidence does not establish availability on every profile or the exact number of clips shown.",
-                    "generated_at": "2026-07-30T09:14:41.320Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Clips Gallery",
-                        "Discord Clips",
-                        "Profile Widgets",
-                        "captured clips",
-                        "latest clips"
-                    ],
-                    "search_intent": "A search to understand the Korean wording shown in Discord's Clips Gallery in Korean surface, why it appeared, and whether any action is needed.",
-                    "source_context": "A current Canary consumer directly connects the `CLIPS_GALLERY` widget type to this Korean localization key.",
-                    "summary": "The Korean label for a gallery or profile widget that collects Discord Clips.",
-                    "what_it_means": "It names a widget or gallery type that displays a collection of Discord Clips on a profile.",
-                    "when_it_appears": "It is likely to appear while adding a profile widget or viewing a collection of saved or captured Clips on a profile."
+                    "search_intent": "Someone may wonder why Discord asks for age-group confirmation while starting a subscription.",
+                    "source_context": "The December 14 records include a parental-consent experiment for subscriptions. December 17–18 strings cover Family Center purchase and subscription permissions, age-group checks, spending history and caps.",
+                    "summary": "Discord asks the user to confirm their age group before subscribing.",
+                    "what_it_means": "Eligibility to subscribe includes age-group confirmation and, for teens, guardian permission.",
+                    "what_to_do": "Follow the age-group confirmation prompt and, if applicable, ask the connected guardian about subscription permission.",
+                    "when_it_appears": "It may appear when an age-group check is required in the subscription flow."
                 }
             }
         }
     },
-    "timestamp": "2026-12-21T18:34:36.196943+00:00"
+    "timestamp": "2026-12-21T18:45:28.928035+00:00"
 }
