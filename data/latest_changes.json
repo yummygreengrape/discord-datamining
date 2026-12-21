@@ -1,5 +1,5 @@
 {
-    "build_hash": "71fa687afaa24078518a140ffb21970875956d79",
+    "build_hash": "9cf058a0aac2999b7b1317c392b9f1fdc2de9bbe",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,19 +13,16 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "RJVY0T": "Open Family Center",
-                "s3QVpU": "To comply with local regulation, subscriptions aren’t available until your guardian allows them. You can ask them to allow subscriptions in Family Center. [Learn more]({helpCenterLink})"
-            },
+            "added": {},
             "deleted": {},
             "modified": {
-                "0qnDbd": {
-                    "new_value": "To comply with local regulation, confirm your age group to make this purchase. If you’re in the teen age group, a connected guardian will need to allow purchases in Family Center. [Learn more]({helpCenterLink})",
-                    "old_value": "To comply with local regulations, confirm your age group to make this purchase. If you’re in the teen age group, a connected guardian will need to allow purchases in Family Center. [Learn more]({helpCenterLink})"
+                "5qdUrO": {
+                    "new_value": "bHookPressing \"{buyButtonLabel}\" on an item from the Shop means you’re claiming a limited license to use this item on Discord. Learn more in the [“Virtual Goods” section]({virtualGoodsURL}). By redeeming using Orbs, you agree to the [Paid Services Terms]({paidServiceTermURL}). Orbs redemptions are non-refundable.",
+                    "old_value": "bHookPressing \"{buyButtonLabel}\" on an item from the Shop means you’re claiming a limited license to use this item on Discord. Learn more in the “Virtual Goods” section [here]({virtualGoodsURL}). By redeeming using Orbs, you agree to the [Paid Services Terms]({paidServiceTermURL}). Orbs redemptions are non-refundable."
                 },
-                "cvSgzR": {
-                    "new_value": "To comply with local regulation, confirm your age group to subscribe. If you’re in the teen age group, a connected guardian will need to allow subscriptions in Family Center. [Learn more]({helpCenterLink})",
-                    "old_value": "To comply with local regulations, confirm your age group to subscribe. If you’re in the teen age group, a connected guardian will need to allow subscriptions in Family Center. [Learn more]({helpCenterLink})"
+                "xlJyOM": {
+                    "new_value": "bHookPressing \"Claim\" on an item from the Shop means you’re claiming a limited license to use this item on Discord. Learn more in the [“Virtual Goods” section]({virtualGoodsURL}). By Claiming this item, you agree to the [Paid Services Terms]({paidURL}). Orbs redemptions are non-refundable.",
+                    "old_value": "bHookPressing \"Claim\" on an item from the Shop means you’re claiming a limited license to use this item on Discord. Learn more in the “Virtual Goods” section [here]({virtualGoodsURL}). By Claiming this item, you agree to the [Paid Services Terms]({paidURL}). Orbs redemptions are non-refundable."
                 }
             }
         },
@@ -35,93 +32,5 @@
             "modified": {}
         }
     },
-    "string_context": {
-        "en": {
-            "0qnDbd": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "지역 규정에 따라 이번 구매에 필요한 연령대 확인 절차를 설명해요. 청소년 연령대라면 연결된 보호자가 Family Center에서 구매를 허용해야 한다고 적혀 있어요.",
-                    "generated_at": "2026-12-20T06:13:10Z",
-                    "intent_type": "account_or_safety_notice",
-                    "related_terms": [
-                        "Family Center",
-                        "guardian",
-                        "purchases",
-                        "subscriptions",
-                        "spending cap",
-                        "age group"
-                    ],
-                    "search_intent": "Discord 상품을 결제하는데 연령대 확인 화면이 나타나는 이유를 알아보려는 검색이에요.",
-                    "source_context": "12월 14일 구독 보호자 동의 관련 실험 기록이 추가됐고, 12월 17~18일에는 Family Center 구매·구독 허용, 연령대 확인, 지출 내역 및 한도 문구가 확인됐어요.",
-                    "summary": "상품 구매 전에 연령대를 확인하도록 안내하는 결제 관련 문구예요.",
-                    "what_it_means": "연령대 확인 결과에 따라 보호자의 구매 허용도 필요할 수 있어요.",
-                    "what_to_do": "안내에 따라 연령대를 확인하고 해당되는 경우 보호자에게 구매 허용을 요청하세요.",
-                    "when_it_appears": "Shop 등 상품 구매 중 연령대 확인이 요구되는 단계에 나타날 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "The text connects the check to local regulations. For users in the teen age group, it says a connected guardian must permit purchases in Family Center.",
-                    "generated_at": "2026-12-20T06:13:10Z",
-                    "intent_type": "account_or_safety_notice",
-                    "related_terms": [
-                        "Family Center",
-                        "guardian",
-                        "purchases",
-                        "subscriptions",
-                        "spending cap",
-                        "age group"
-                    ],
-                    "search_intent": "A reader may want to know why age-group confirmation has appeared during a Discord purchase.",
-                    "source_context": "The December 14 records include a parental-consent experiment for subscriptions. December 17–18 strings cover Family Center purchase and subscription permissions, age-group checks, spending history and caps.",
-                    "summary": "This checkout notice asks for age-group confirmation before making a purchase.",
-                    "what_it_means": "The purchase can depend on age-group confirmation and applicable guardian permission.",
-                    "what_to_do": "Complete the prompted age-group check and request purchase permission from the guardian if required.",
-                    "when_it_appears": "It may be shown when a purchase requires an age-group check."
-                }
-            },
-            "cvSgzR": {
-                "analysis": {
-                    "confidence": "high",
-                    "detailed_summary": "지역 규정을 이유로 연령대 확인을 요청하는 문구예요. 청소년 연령대라면 Family Center에 연결된 보호자가 구독을 허용해야 한다고 설명해요.",
-                    "generated_at": "2026-12-20T06:13:10Z",
-                    "intent_type": "account_or_safety_notice",
-                    "related_terms": [
-                        "Family Center",
-                        "guardian",
-                        "purchases",
-                        "subscriptions",
-                        "spending cap",
-                        "age group"
-                    ],
-                    "search_intent": "Discord가 Nitro 등 구독 과정에서 연령대 확인을 요구하는 이유를 검색한 상황이에요.",
-                    "source_context": "12월 14일 구독 보호자 동의 관련 실험 기록이 추가됐고, 12월 17~18일에는 Family Center 구매·구독 허용, 연령대 확인, 지출 내역 및 한도 문구가 확인됐어요.",
-                    "summary": "구독을 시작하기 전에 자신의 연령대를 확인해야 한다는 안내예요.",
-                    "what_it_means": "구독 가능 여부를 확인하는 과정에 연령대와 청소년 보호자 조건이 포함돼요.",
-                    "what_to_do": "표시된 연령대 확인 절차를 완료하고 청소년이라면 연결된 보호자의 구독 허용을 확인하세요.",
-                    "when_it_appears": "연령대 확인이 필요한 계정에서 구독을 신청할 때 표시될 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "high",
-                    "detailed_summary": "The message cites local regulations for the age-group check. It says that a linked guardian must allow subscriptions if the user is in the teen age group.",
-                    "generated_at": "2026-12-20T06:13:10Z",
-                    "intent_type": "account_or_safety_notice",
-                    "related_terms": [
-                        "Family Center",
-                        "guardian",
-                        "purchases",
-                        "subscriptions",
-                        "spending cap",
-                        "age group"
-                    ],
-                    "search_intent": "Someone may wonder why Discord asks for age-group confirmation while starting a subscription.",
-                    "source_context": "The December 14 records include a parental-consent experiment for subscriptions. December 17–18 strings cover Family Center purchase and subscription permissions, age-group checks, spending history and caps.",
-                    "summary": "Discord asks the user to confirm their age group before subscribing.",
-                    "what_it_means": "Eligibility to subscribe includes age-group confirmation and, for teens, guardian permission.",
-                    "what_to_do": "Follow the age-group confirmation prompt and, if applicable, ask the connected guardian about subscription permission.",
-                    "when_it_appears": "It may appear when an age-group check is required in the subscription flow."
-                }
-            }
-        }
-    },
-    "timestamp": "2026-12-21T18:45:28.928035+00:00"
+    "timestamp": "2026-12-21T18:56:24.614999+00:00"
 }
