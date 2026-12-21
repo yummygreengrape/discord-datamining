@@ -1,8 +1,81 @@
 {
-    "build_hash": "67b9c7c7b6fa5f66106ec2fecfe9adb422b69eaa",
+    "build_hash": "a87c2ec61014a740fa9d0c2f157d5a30986990bf",
     "deleted_api_endpoints": [],
-    "deleted_experiment_details": [],
-    "deleted_experiments": [],
+    "deleted_experiment_details": [
+        {
+            "analysis": {
+                "detailed_summary": "기본 상태에서는 이 실험이 제어하는 재생 속도 메뉴가 숨겨져요. 비교안에서는 0.5배, 0.75배, 1배, 1.2배, 1.5배, 2배 중 하나를 고를 수 있어요. 선택한 속도는 실제 영상 재생에 적용되고, 1배가 아니면 버튼에도 변경된 속도가 표시돼요. 확인한 대상은 메시지 미디어 재생기이며 모든 영상 화면이 같은 실험을 쓴다고 단정할 수는 없어요.",
+                "evidence": [
+                    "MessageMediaPlayer reads the exact experiment; its menu enumerates six rates and the media component applies playbackRate."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-10-18T05:44:25.340695+00:00",
+                "importance": "medium",
+                "summary": "메시지에 첨부된 영상을 느리게 보거나 최대 두 배 속도로 볼 수 있는 메뉴를 시험해요.",
+                "why_it_matters": "긴 영상을 빠르게 훑거나 짧은 장면을 천천히 확인할 수 있어요."
+            },
+            "analysis_en": {
+                "detailed_summary": "The default hides the speed menu controlled by this experiment. The enabled variant offers 0.5x, 0.75x, 1x, 1.2x, 1.5x and 2x. The chosen rate is applied to video playback, and the button indicates a non-default rate. The confirmed consumer is the message media player; other video surfaces may use different gates.",
+                "evidence": [
+                    "MessageMediaPlayer reads the exact experiment; its menu enumerates six rates and the media component applies playbackRate."
+                ],
+                "evidence_level": "current_canary_consumer",
+                "generated_at": "2026-10-18T05:44:25.340695+00:00",
+                "importance": "medium",
+                "summary": "Videos attached to messages can gain a menu for slower playback or speeds up to twice normal.",
+                "why_it_matters": "People can skim longer videos or slow down a short moment."
+            },
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-10-video-player-playback-speed",
+            "kind": "user",
+            "status": "deleted",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
+    "deleted_experiments": [
+        {
+            "config_keys": [
+                "enabled"
+            ],
+            "default_config": {
+                "enabled": false
+            },
+            "experiment_source": "self_apex_extraction",
+            "experiment_type": "apex",
+            "id": "2026-10-video-player-playback-speed",
+            "kind": "user",
+            "treatments": [
+                "Variant 0",
+                "Variant 1"
+            ],
+            "variations": {
+                "0": {
+                    "enabled": false
+                },
+                "1": {
+                    "enabled": true
+                }
+            }
+        }
+    ],
     "extractor_version": 24,
     "modified_api_endpoints": [],
     "modified_experiment_details": [],
@@ -23,5 +96,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-21T21:17:19.792696+00:00"
+    "timestamp": "2026-12-21T21:28:18.269645+00:00"
 }
