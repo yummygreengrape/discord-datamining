@@ -1,5 +1,5 @@
 {
-    "build_hash": "b67fea4a033cd7c2537ee4d6196324afbbec9ea9",
+    "build_hash": "b57d3162bf3702f5465556d759b8e03be156f8dc",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,100 +8,8 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-11-discord-labs",
-            "kind": "user",
-            "status": "added",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        },
-        {
-            "config_keys": [
-                "showNitroTabCoachmark"
-            ],
-            "default_config": {
-                "showNitroTabCoachmark": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-labs-encouragement",
-            "kind": "user",
-            "status": "added",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "showNitroTabCoachmark": false
-                },
-                "1": {
-                    "showNitroTabCoachmark": true
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-11-discord-labs",
-            "kind": "user",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        },
-        {
-            "config_keys": [
-                "showNitroTabCoachmark"
-            ],
-            "default_config": {
-                "showNitroTabCoachmark": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-labs-encouragement",
-            "kind": "user",
-            "treatments": [
-                "Variant 0",
-                "Variant 1"
-            ],
-            "variations": {
-                "0": {
-                    "showNitroTabCoachmark": false
-                },
-                "1": {
-                    "showNitroTabCoachmark": true
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
@@ -110,21 +18,10 @@
             "modified": {}
         },
         "ko": {
-            "added": {
-                "/cBx53": "피드백 보내기",
-                "3WQXBU": "얼리 액세스",
-                "BCqv61": "활성화",
-                "QXv0ze": "실험",
-                "Rw+VCZ": "상세 내역",
-                "aHHGnu": "PC",
-                "jUHtHd": "다시 시도",
-                "stKnus": "자세히 알아보기",
-                "vPtY/l": "세부 정보 숨기기",
-                "zl3yMl": "이름순"
-            },
+            "added": {},
             "deleted": {},
             "modified": {}
         }
     },
-    "timestamp": "2026-12-21T23:05:25.309733+00:00"
+    "timestamp": "2026-12-21T23:36:50.555341+00:00"
 }
