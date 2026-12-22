@@ -1,5 +1,5 @@
 {
-    "build_hash": "40fc7507a63a8c4988b0437ed714d1cec5733920",
+    "build_hash": "adf02938e12f1aea2bfb0c42b13a21f17611c677",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,15 +13,32 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
-            "deleted": {},
+            "added": {
+                "I73pIg": "Linked to {chatName}",
+                "PX425m": "Messages stop syncing right away, but the channel and its history stay.",
+                "W+b0pu": "Unlink Channel",
+                "enMskr": "channelHookHook{channelName} is linked to chatHookHook{chatName}",
+                "oG5Hfx": "Linked to chatHookHook{chatName} in applicationHookHook{applicationName}",
+                "qXNIMd": "Linked to applicationHookHook{applicationName}"
+            },
+            "deleted": {
+                "0NJZAU": "Linked to bHook{channelName}",
+                "LLWaxQ": "Remove channel link",
+                "OJknhi": "Edit Channel Link",
+                "pvR5o7": "Edit channel link",
+                "qlm4Mk": "Remove Channel Link"
+            },
             "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "0NJZAU": "bHook{channelName}에 연결됨",
+                "LLWaxQ": "채널 링크 제거하기",
+                "OJknhi": "채널 편집 링크"
+            },
             "modified": {}
         }
     },
-    "timestamp": "2026-12-22T00:08:58.564311+00:00"
+    "timestamp": "2026-12-22T00:19:52.884885+00:00"
 }
