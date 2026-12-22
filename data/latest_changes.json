@@ -1,5 +1,5 @@
 {
-    "build_hash": "200379ac51041e604f9f5e20df156eb60f94493f",
+    "build_hash": "51766ccec47ab6317e6e7238177be8208912390f",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,9 +13,16 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "9fmb/7": "Couldn’t Add or Update Your App"
+            },
             "deleted": {},
-            "modified": {}
+            "modified": {
+                "txHfjn": {
+                    "new_value": "Upon accepting the invite, {username} will automatically join the guild's linked server if not already a member. Your invite expires in {days}.",
+                    "old_value": "Upon accepting the invite, {username} will automatically join the guild's linked server if not already a member. Your invite expires in {days} days."
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -23,5 +30,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-22T17:56:02.196877+00:00"
+    "timestamp": "2026-12-22T18:27:27.984363+00:00"
 }
