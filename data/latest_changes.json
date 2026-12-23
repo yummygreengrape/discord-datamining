@@ -1,5 +1,5 @@
 {
-    "build_hash": "c13fade4356882ed575fc1a32f0b32bd7013ba9a",
+    "build_hash": "bf878e69a47cffb3b7f6328f0059d735c9644358",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -14,7 +14,11 @@
     "string_changes": {
         "en": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "UN2H+/": "Conjure works in a server you’re in. Join one or create your own, then come back.",
+                "UXnWHj": "You Need a Server First",
+                "rCU6IG": "You Need a Server First"
+            },
             "modified": {}
         },
         "ko": {
@@ -23,5 +27,45 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-23T16:38:36.378246+00:00"
+    "string_context": {
+        "en": {
+            "UN2H+/": {
+                "analysis": {
+                    "confidence": "medium",
+                    "detailed_summary": "이 화면은 서버에 가입하거나 직접 만든 뒤 돌아오는 경로를 알려 줘요. 앱 제작 용도로 선택할 서버가 없는 상황에 표시될 수 있어요.",
+                    "generated_at": "2026-12-17T06:05:36Z",
+                    "intent_type": "server_or_permission_notice",
+                    "related_terms": [
+                        "Conjure",
+                        "서버 이동",
+                        "서버 참여"
+                    ],
+                    "search_intent": "Conjure 시작 화면에서 서버 가입이나 생성을 요구하는 이유를 알아보는 검색이에요.",
+                    "source_context": "프로젝트 이동 결과와 Conjure를 사용할 수 있는 서버의 조건을 설명하는 관련 문구가 확인돼요.",
+                    "summary": "Conjure를 사용하려면 참여 중인 서버가 있어야 한다는 안내예요.",
+                    "what_it_means": "이 화면은 서버에 가입하거나 직접 만든 뒤 돌아오는 경로를 알려 줘요.",
+                    "what_to_do": "안내에 따라 서버에 참여하거나 서버를 만든 뒤 Conjure로 돌아와요.",
+                    "when_it_appears": "앱 제작 용도로 선택할 서버가 없는 상황에 표시될 수 있어요."
+                },
+                "analysis_en": {
+                    "confidence": "medium",
+                    "detailed_summary": "The message points to joining or creating a server before returning to the builder. This can appear when the builder has no server to associate with your work.",
+                    "generated_at": "2026-12-17T06:05:36Z",
+                    "intent_type": "server_or_permission_notice",
+                    "related_terms": [
+                        "Conjure",
+                        "move project",
+                        "server membership"
+                    ],
+                    "search_intent": "Someone may search after being asked for a server when trying to start.",
+                    "source_context": "Related strings cover project move results and conditions for using Conjure in a server.",
+                    "summary": "Conjure asks you to work in a server you’ve joined.",
+                    "what_it_means": "The message points to joining or creating a server before returning to the builder.",
+                    "what_to_do": "Join or create a server, then return to Conjure as the notice suggests.",
+                    "when_it_appears": "This can appear when the builder has no server to associate with your work."
+                }
+            }
+        }
+    },
+    "timestamp": "2026-12-23T17:31:40.902148+00:00"
 }
