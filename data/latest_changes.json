@@ -1,5 +1,5 @@
 {
-    "build_hash": "a8a08e0df686aa8e450b5e4721c7bed0309a70f3",
+    "build_hash": "aa8e0db4e3050f0d6b55dc126c6bd4deb6f369d1",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -14,35 +14,11 @@
     "string_changes": {
         "en": {
             "added": {
-                "2TH5KD": "Setting this up for personal use.",
-                "5hZZcU": "Setting this up for a server.",
-                "9GD0lR": "Copy & Convert",
-                "JWCfwt": "Copied bHook{source} over! Since it was a personal project, I’m updating it to work in this server.",
-                "OiqZcK": "Opening editor to update it",
-                "S7cmxq": "Convert my copy of {projectName} for personal use.",
-                "ic4+9u": "Setting this up for {server}.",
-                "nN91Bk": "Convert my copy of {projectName} for a server.",
-                "sdBqx4": "Copied bHook{source} over! Since it was designed to be used in a server, I’m updating it to work for personal use."
+                "/7e8gv": "A new version of {appName} is ready. Reload to use it.",
+                "UKYaC0": "Update available"
             },
             "deleted": {},
-            "modified": {
-                "+1Em5x": {
-                    "new_value": "I’m getting your app ready for its new home.",
-                    "old_value": "Conjure is getting your app ready for its new home."
-                },
-                "BjYCsY": {
-                    "new_value": "bHookMake it your own: chat with me anytime to personalize this project.",
-                    "old_value": "bHookMake it your own: chat with Conjure anytime to personalize this project for yourself."
-                },
-                "F2yVHg": {
-                    "new_value": "Copies don’t include the original’s keys or settings. Add yours to finish setup.",
-                    "old_value": "A copy doesn’t bring the original’s secrets or settings. Add yours to finish setting it up."
-                },
-                "IO+at5": {
-                    "new_value": "After the move, I’ll make sure everything still works.",
-                    "old_value": "After the move, I will help you make sure everything still works."
-                }
-            }
+            "modified": {}
         },
         "ko": {
             "added": {},
@@ -50,47 +26,5 @@
             "modified": {}
         }
     },
-    "string_context": {
-        "en": {
-            "F2yVHg": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "복사만으로 설정이 완성되지 않는 이유를 설명해요. 원본 제작자의 키를 공유받는 방식이 아니라는 점이 문장에 드러나요.",
-                    "generated_at": "2026-12-01T00:10:20Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "복사본 만들기",
-                        "Remix",
-                        "자동 업데이트",
-                        "원본 앱",
-                        "비밀값과 설정"
-                    ],
-                    "search_intent": "복사한 앱이 바로 동작하지 않고 설정을 요구하는 이유를 찾는 검색이에요.",
-                    "source_context": "11월 26일에 Remix 표현이 copy로 바뀌고, 개인·서버 프로젝트 선택과 복사본 자동 업데이트 문구가 함께 추가됐어요.",
-                    "summary": "복사본에는 원본의 비밀값과 설정이 넘어오지 않아 직접 넣어야 한다고 알려요.",
-                    "what_it_means": "내 복사본에서 필요한 값과 설정을 새로 채워야 해요.",
-                    "when_it_appears": "비밀값이 필요한 앱의 복사 후 설정 화면에서 보일 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "It explains why copying alone does not finish setup and shows that the original creator’s keys are not shared with you.",
-                    "generated_at": "2026-12-01T00:10:20Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Make a copy",
-                        "Remix",
-                        "auto-updates",
-                        "original app",
-                        "secrets and settings"
-                    ],
-                    "search_intent": "You may be trying to learn why a copied app asks for configuration before working.",
-                    "source_context": "On November 26, Remix wording changed to copy, alongside new personal-or-server choices and auto-update strings for copies.",
-                    "summary": "A copy leaves out the original’s secrets and settings, so you have to add your own.",
-                    "what_it_means": "Required values and settings must be filled in again for your copy.",
-                    "when_it_appears": "It can appear on the setup screen after copying an app that needs secrets."
-                }
-            }
-        }
-    },
-    "timestamp": "2026-12-23T07:59:46.760951+00:00"
+    "timestamp": "2026-12-23T09:43:25.990583+00:00"
 }
