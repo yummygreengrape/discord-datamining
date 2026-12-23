@@ -57,7 +57,7 @@ what may or may not be published is listed in [`docs/DATA_INVENTORY.md`](docs/DA
 | File | Contents | Consumed by |
 | --- | --- | --- |
 | [`data/latest_changes.json`](data/latest_changes.json) | The newest build's diff only: new, modified and deleted experiments, API routes and strings, plus `build_hash` and `extractor_version`; optional `rollout_changes` lists guild experiment rollout changes from the last 7 days | Discord bot |
-| [`data/web/meta.json`](data/web/meta.json) | Build hash, generation time, schema version and dataset counts; optional `rollout_status` holds the last rollout check per source | Web |
+| [`data/web/meta.json`](data/web/meta.json) | Build hash, generation time, schema version and dataset counts; optional `rollout_status` holds the last rollout check per source; optional `client_assets` lists the Discord client asset file names the build was read from | Web |
 | [`data/web/experiments.json`](data/web/experiments.json) | Experiment records — `id`, `experiment_type`, `kind`, `treatments`, `config_keys`, `variations`, `status`, `timestamp`; guild experiments with a public rollout setting carry an optional `rollout` | Web (list, search) |
 | [`data/web/experiment-details.json`](data/web/experiment-details.json) | Byte-for-byte identical to `experiments.json`; it is the file the per-experiment detail view and the sitemap read (see *Design notes*) | Web (detail pages, sitemap) |
 | [`data/web/apis.json`](data/web/apis.json) | REST route records — `name`, `url`, `old_url`, `status`, `timestamp` | Web |
