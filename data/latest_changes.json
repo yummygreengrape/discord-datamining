@@ -1,5 +1,5 @@
 {
-    "build_hash": "525a074f402d5acad835f4fb8c3cd836c0f36bf3",
+    "build_hash": "4de81d0a14a517ba2e1f4249fb98c0c9295c843f",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,15 +13,24 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
-            "deleted": {},
+            "added": {
+                "SW6Qfb": "Discord can't use the microphone on {deviceName}. Allow microphone access on that device to unmute.",
+                "V0Q/qS": "Microphone Unavailable",
+                "byMXNS": "Sent to {deviceName}",
+                "uWHJZf": "For your call on {deviceName}"
+            },
+            "deleted": {
+                "KFXuiR": "For your call on {deviceName}"
+            },
             "modified": {}
         },
         "ko": {
             "added": {},
-            "deleted": {},
+            "deleted": {
+                "KFXuiR": "{deviceName} 통화를 위해"
+            },
             "modified": {}
         }
     },
-    "timestamp": "2026-12-23T23:36:07.960946+00:00"
+    "timestamp": "2026-12-23T23:48:00.574344+00:00"
 }
