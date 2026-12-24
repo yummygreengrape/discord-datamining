@@ -1,5 +1,5 @@
 {
-    "build_hash": "21efb344ea384bda3d628c971e764ee8c3529199",
+    "build_hash": "3c8986fa7853f53279f5d28864cd7177a2d1cde3",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -15,7 +15,32 @@
         "en": {
             "added": {},
             "deleted": {},
-            "modified": {}
+            "modified": {
+                "CYYB01": {
+                    "new_value": "Move this to another server or make it personal with its data and settings. [Make a Copy]({onMakeCopy}) if you want it in both places.",
+                    "old_value": "Move this to another server or make it personal. You can also [Make a Copy]({onMakeCopy}) instead."
+                },
+                "PrV2rD": {
+                    "new_value": "Make your own copy of {projectName}. Its data and settings won’t be copied over.",
+                    "old_value": "Make your own copy of {projectName}."
+                },
+                "Tm08Vx": {
+                    "new_value": "Move this to a server with its data and settings. [Make a Copy]({onMakeCopy}) if you want it in both places.",
+                    "old_value": "Move this to a server. Want to keep a personal version too? [Make a Copy]({onMakeCopy}) instead."
+                },
+                "V2LFbV": {
+                    "new_value": "Move this to a server with its data and settings.",
+                    "old_value": "Move this to a server."
+                },
+                "ZepqrX": {
+                    "new_value": "Move this to another server or make it personal with its data and settings.",
+                    "old_value": "Move this to another server or make it personal."
+                },
+                "aR/jb7": {
+                    "new_value": "Make your own copy of projectHookHook{projectName}. Its data and settings won’t be copied over.",
+                    "old_value": "Make your own copy of projectHookHook{projectName}."
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -23,5 +48,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-24T03:16:43.531240+00:00"
+    "timestamp": "2026-12-24T04:30:21.781296+00:00"
 }
