@@ -1,5 +1,5 @@
 {
-    "build_hash": "4e571007679992d883494222a5ea032dafaf119e",
+    "build_hash": "31d98250b7523f32bc00c2030271d6ed99a2c66b",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,9 +13,28 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
-            "deleted": {},
-            "modified": {}
+            "added": {
+                "6EgzdB": "Uses more MP",
+                "CxCOHy": "Uses less MP, zoom zoom"
+            },
+            "deleted": {
+                "Mqb8mc": "Quick ideas & tweaks",
+                "zCZfA6": "Balanced building"
+            },
+            "modified": {
+                "aBPQxX": {
+                    "new_value": "Mode",
+                    "old_value": "Effort"
+                },
+                "k2JN/p": {
+                    "new_value": "Change mode",
+                    "old_value": "Tune effort"
+                },
+                "wNhuGQ": {
+                    "new_value": "Normal",
+                    "old_value": "Balanced"
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -23,5 +42,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-24T04:42:07.468949+00:00"
+    "timestamp": "2026-12-24T04:53:54.342906+00:00"
 }
