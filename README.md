@@ -58,7 +58,7 @@ what may or may not be published is listed in [`docs/DATA_INVENTORY.md`](docs/DA
 | --- | --- | --- |
 | [`data/latest_changes.json`](data/latest_changes.json) | The newest build's diff only: new, modified and deleted experiments, API routes and strings, plus `build_hash` and `extractor_version`; optional `rollout_changes` lists guild experiment rollout changes from the last 7 days | Discord bot |
 | [`data/web/meta.json`](data/web/meta.json) | Build hash, generation time, schema version and dataset counts; optional `rollout_status` holds the last rollout check per source; optional `client_assets` lists the Discord client asset file names the build was read from | Web |
-| [`data/web/experiments.json`](data/web/experiments.json) | Experiment records — `id`, `experiment_type`, `kind`, `treatments`, `config_keys`, `variations`, `status`, `timestamp`; guild experiments with a public rollout setting carry an optional `rollout` | Web (list, search) |
+| [`data/web/experiments.json`](data/web/experiments.json) | Experiment records — `id`, `experiment_type`, `kind`, `treatments`, `config_keys`, `variations`, `status`, `timestamp`; guild experiments with a public rollout setting carry an optional `rollout`; records found late carry an optional `estimated_month` (see *Design notes*) | Web (list, search) |
 | [`data/web/experiment-details.json`](data/web/experiment-details.json) | Byte-for-byte identical to `experiments.json`; it is the file the per-experiment detail view and the sitemap read (see *Design notes*) | Web (detail pages, sitemap) |
 | [`data/web/apis.json`](data/web/apis.json) | REST route records — `name`, `url`, `old_url`, `status`, `timestamp` | Web |
 | [`data/web/strings.en.json`](data/web/strings.en.json) | Localized string records — `key`, `lang`, `value`, `status`, `timestamp` | Web |
@@ -79,6 +79,12 @@ Records are history entries, not current-state rows: a key that changed twice ap
   directly, so new fields are added as optional and existing fields keep their meaning.
 - **History is a log.** Past records are appended; a later build changing state does not rewrite what
   was already recorded.
+- **`estimated_month` is an estimate, not an observation.** When the runner learns to read a part of
+  the client it could not read before, experiments that may be months old show up all at once. Those
+  `added` records keep the time they were found in `timestamp`. When the experiment has no earlier
+  record and its ID starts with a usable year and month (`YYYY-MM`), that month is also stored in
+  `estimated_month`, so a list can place the record near where it belongs. It says nothing about when
+  Discord actually started the experiment.
 - **Experiment type is explicit.** Apex experiments are identified by `experiment_type == "apex"`,
   never inferred from treatment names.
 - **Rollout settings are configuration, not measurements.** A guild experiment's optional `rollout`
@@ -118,6 +124,10 @@ Canary 클라이언트 chunk를 추출해 이전 상태와 비교하고, 실험(
 - **발행되는 JSON은 저장소 경계를 넘는 공개 인터페이스입니다.** 봇과 웹이 직접 읽으므로 새 필드는
   optional로만 추가하고, 기존 필드의 의미는 바꾸지 않아요.
 - **History는 로그입니다.** 이후 빌드에서 상태가 바뀌어도 이미 기록된 항목을 덮어쓰지 않아요.
+- **`estimated_month`는 관측값이 아니라 추정값입니다.** 러너가 전에는 읽지 못하던 부분을 읽게 되면 몇 달
+  지난 실험일 수도 있는 기록이 한꺼번에 들어와요. 이런 `added` 기록은 `timestamp`에 찾아낸 시각을 그대로
+  둬요. 더 이른 기록이 없고 실험 ID가 쓸 수 있는 연월(`YYYY-MM`)로 시작하면 그 달을 `estimated_month`에
+  따로 실어요. 목록에서 자리를 잡는 데 쓰는 값이고, Discord가 실제로 실험을 시작한 때를 뜻하지 않아요.
 - **실험 종류는 명시된 값으로만 구분합니다.** Apex 실험은 `experiment_type == "apex"`로 식별하고,
   treatment 이름을 보고 추정하지 않아요.
 - **실험 배포 정보는 측정값이 아니라 설정값입니다.** 서버 실험의 optional `rollout`은 Discord의 비인증
