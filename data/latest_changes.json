@@ -1,5 +1,5 @@
 {
-    "build_hash": "51bc647c1bf00dc9bb127cb229eaf3948e7dce42",
+    "build_hash": "fd52eecb408b5de01f4af9940dc4af67680aa7e8",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,7 +13,13 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
+            "added": {
+                "2FUwwJ": "Move Left",
+                "974G+P": "Move Right",
+                "G/TRv6": "Set as First",
+                "sxPbJj": "Couldn't save the new order. Try again once reconnected.",
+                "ycJyGw": "{label} moved to position {position} of {total}"
+            },
             "deleted": {},
             "modified": {}
         },
@@ -23,5 +29,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-29T08:13:56.023335+00:00"
+    "timestamp": "2026-12-29T10:10:33.980505+00:00"
 }
