@@ -1,5 +1,5 @@
 {
-    "build_hash": "c3f9b4776014c62240dface3efc99de96c93d44c",
+    "build_hash": "395dc4250da070fbf4409d17735fcedd3f288cdd",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -8,68 +8,12 @@
     "modified_experiment_details": [],
     "modified_experiments": [],
     "new_api_endpoints": [],
-    "new_experiment_details": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-conjure-connected-apps-panel",
-            "kind": "user",
-            "status": "added",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
-    "new_experiments": [
-        {
-            "config_keys": [
-                "enabled"
-            ],
-            "default_config": {
-                "enabled": false
-            },
-            "experiment_source": "self_apex_extraction",
-            "experiment_type": "apex",
-            "id": "2026-12-conjure-connected-apps-panel",
-            "kind": "user",
-            "treatments": [
-                "Variant 1"
-            ],
-            "variations": {
-                "1": {
-                    "enabled": true
-                }
-            }
-        }
-    ],
+    "new_experiment_details": [],
+    "new_experiments": [],
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "1wFFRD": "Open {name} in full screen",
-                "3mrTGA": "Close {appName}",
-                "Jq7aLs": "Connected apps",
-                "MQSMW3": "{appName}, connected. Open app",
-                "MnGj7G": "Turn on sound for {appName}",
-                "Xn5l1z": "{appName}, connected in {origin}. Open app",
-                "b+Wa7A": "Play {name}",
-                "g53mTE": "Loading {name}",
-                "oKzkvl": "Turn off sound for {appName}",
-                "pTdlPp": "Pause {name}",
-                "tar/j3": "Play {name}",
-                "tbvgaB": "Loading {name}"
-            },
+            "added": {},
             "deleted": {},
             "modified": {}
         },
@@ -79,5 +23,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-28T23:08:04.714744+00:00"
+    "timestamp": "2026-12-29T01:04:35.677684+00:00"
 }
