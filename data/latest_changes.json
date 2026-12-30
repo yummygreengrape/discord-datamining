@@ -1,5 +1,5 @@
 {
-    "build_hash": "56549a1c5e25728e4662825b6252a041c631fa76",
+    "build_hash": "3538ba53f0473c820614456078e433f452dee823",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,9 +13,46 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
-            "deleted": {},
-            "modified": {}
+            "added": {
+                "1IDTvc": "Open Bot Chat",
+                "A7wAq0": "Show Bot Chat",
+                "G1zp9+": "View on Profile",
+                "H4l0Rc": "Move {name} up",
+                "HOiFJu": "Back to Chat",
+                "IkuBYe": "Game Overlay Settings",
+                "M6fiPx": "Pinned apps open with the first item as primary. Bot DMs always open Chat first and use this order for your app views.",
+                "PD+a67": "Move {name} down",
+                "aNGe6r": "Bot Chat",
+                "dfMGct": "Hide App",
+                "i/26hH": "Reorder Views",
+                "p2KoQE": "App",
+                "ph2/mo": "Show App",
+                "qpnmTJ": "Open App",
+                "vlRbjR": "{name} views",
+                "x4yeZg": "Hide Bot Chat",
+                "yEPeK4": "Primary"
+            },
+            "deleted": {
+                "tMXUiV": "Make a cover image for this app."
+            },
+            "modified": {
+                "/SoEe4": {
+                    "new_value": "Couldn’t capture a preview of your app. Try again.",
+                    "old_value": "Couldn’t get a screenshot of your app. Try again."
+                },
+                "KW9Lbz": {
+                    "new_value": "No app preview yet. Open its preview or upload a cover.",
+                    "old_value": "No screenshot of your app yet. Open its preview and try again."
+                },
+                "eQFG7M": {
+                    "new_value": "Generated from your app preview. Once you save it, anyone can see it.",
+                    "old_value": "This screenshot shows what you see in your preview. Once you add it, anyone can see it."
+                },
+                "oNaz83": {
+                    "new_value": "Use App Preview",
+                    "old_value": "Use Screenshot"
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -23,5 +60,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-29T21:36:32.388456+00:00"
+    "timestamp": "2026-12-30T01:08:18.201136+00:00"
 }
