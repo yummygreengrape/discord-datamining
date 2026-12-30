@@ -1,5 +1,5 @@
 {
-    "build_hash": "6beea8780c5b83480930efef0761cad0f7cde5a3",
+    "build_hash": "6179251345a1e2f655703a221afa551c8dd9cc13",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,14 +13,8 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {
-                "LF5BJo": "Conjured by {name} · Original by {originalName}",
-                "Y8MVen": "Customize your Discord",
-                "j0iDW9": "conjureHookHookConjured by {name}"
-            },
-            "deleted": {
-                "ex1Y03": "Copied by"
-            },
+            "added": {},
+            "deleted": {},
             "modified": {}
         },
         "ko": {
@@ -29,45 +23,5 @@
             "modified": {}
         }
     },
-    "string_context": {
-        "en": {
-            "ex1Y03": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "이 문구 자체는 제작자 역할만 표시해요. 같은 문자열 묶음에는 이름을 넣거나 이름을 링크로 표시하는 형식도 있어요.",
-                    "generated_at": "2026-12-29T06:12:06Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Conjure",
-                        "프로젝트 사본",
-                        "Copied by",
-                        "Original by"
-                    ],
-                    "search_intent": "이름 없이 쓰인 Copied by가 가리키는 정보",
-                    "source_context": "원본 및 사본 제작자 표시, 이름 링크, 두 역할을 한 줄에 표시하는 문구가 같은 시점에 추가됐어요.",
-                    "summary": "Conjure에서 사본 제작자 정보에 붙는 짧은 제목이에요.",
-                    "what_it_means": "사본 제작 정보를 읽는 자리라는 뜻이에요.",
-                    "when_it_appears": "앱을 복사한 사람의 정보를 표시하는 영역에서 제목으로 쓰일 수 있어요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "This short version labels the attribution role. The same group includes forms that insert the person’s name or render it as a link.",
-                    "generated_at": "2026-12-29T06:12:06Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Conjure",
-                        "project copy",
-                        "Copied by",
-                        "Original by"
-                    ],
-                    "search_intent": "What the short Copied by label refers to",
-                    "source_context": "Original and copy credits, clickable names, and a combined credit line were added together.",
-                    "summary": "Copied by labels the copy creator credit in Conjure.",
-                    "what_it_means": "It identifies a credit for the maker of the copy.",
-                    "when_it_appears": "It can label the attribution area for the person who copied the app."
-                }
-            }
-        }
-    },
-    "timestamp": "2026-12-30T09:42:53.431220+00:00"
+    "timestamp": "2026-12-30T10:15:56.298497+00:00"
 }
