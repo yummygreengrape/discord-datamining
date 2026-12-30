@@ -1,5 +1,5 @@
 {
-    "build_hash": "0480aaa519e32732002b40c60cdbf1320887b42e",
+    "build_hash": "6beea8780c5b83480930efef0761cad0f7cde5a3",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -14,17 +14,14 @@
     "string_changes": {
         "en": {
             "added": {
-                "TTkpzz": "{count}"
+                "LF5BJo": "Conjured by {name} · Original by {originalName}",
+                "Y8MVen": "Customize your Discord",
+                "j0iDW9": "conjureHookHookConjured by {name}"
             },
             "deleted": {
-                "6u+3yl": "{botName} cannot view or post in this channel. Grant it channel permissions or pick another channel."
+                "ex1Y03": "Copied by"
             },
-            "modified": {
-                "BudgU2": {
-                    "new_value": "{count}",
-                    "old_value": "This app’s bot cannot view or post in this channel. Grant it channel permissions or pick another channel."
-                }
-            }
+            "modified": {}
         },
         "ko": {
             "added": {},
@@ -34,77 +31,43 @@
     },
     "string_context": {
         "en": {
-            "6u+3yl": {
+            "ex1Y03": {
                 "analysis": {
-                    "confidence": "low",
-                    "detailed_summary": "{botName}에는 권한이 부족한 봇 이름이 표시돼요. 문구에 채널 권한을 부여하거나 다른 채널을 선택하라는 대응 방법이 명시돼 있어요.",
-                    "generated_at": "2026-12-20T06:13:10Z",
-                    "intent_type": "server_or_permission_notice",
+                    "confidence": "medium",
+                    "detailed_summary": "이 문구 자체는 제작자 역할만 표시해요. 같은 문자열 묶음에는 이름을 넣거나 이름을 링크로 표시하는 형식도 있어요.",
+                    "generated_at": "2026-12-29T06:12:06Z",
+                    "intent_type": "feature_or_setting_explanation",
                     "related_terms": [
-                        "bot",
-                        "channel permissions",
-                        "view channel",
-                        "post in channel"
+                        "Conjure",
+                        "프로젝트 사본",
+                        "Copied by",
+                        "Original by"
                     ],
-                    "search_intent": "Discord 봇이 특정 채널을 볼 수 없거나 메시지를 게시할 수 없는 오류를 해결하려는 검색이에요.",
-                    "source_context": "12월 19일 봇의 채널 보기·게시 권한과 다른 채널 선택을 직접 언급한 문구 한 건이 확인됐어요.",
-                    "summary": "선택한 채널에서 봇이 채널을 보거나 게시할 권한이 없어 동작이 제한된다는 안내예요.",
-                    "what_it_means": "지정한 봇이 해당 채널에서 필요한 접근 또는 게시 권한을 가지고 있지 않다는 뜻이에요.",
-                    "when_it_appears": "봇이 이용할 채널을 지정하는 단계에서 필요한 권한을 확인할 때 나타날 수 있어요."
+                    "search_intent": "이름 없이 쓰인 Copied by가 가리키는 정보",
+                    "source_context": "원본 및 사본 제작자 표시, 이름 링크, 두 역할을 한 줄에 표시하는 문구가 같은 시점에 추가됐어요.",
+                    "summary": "Conjure에서 사본 제작자 정보에 붙는 짧은 제목이에요.",
+                    "what_it_means": "사본 제작 정보를 읽는 자리라는 뜻이에요.",
+                    "when_it_appears": "앱을 복사한 사람의 정보를 표시하는 영역에서 제목으로 쓰일 수 있어요."
                 },
                 "analysis_en": {
-                    "confidence": "low",
-                    "detailed_summary": "The botName placeholder identifies the affected bot. The message explicitly suggests granting channel permissions or selecting another channel.",
-                    "generated_at": "2026-12-20T06:13:10Z",
-                    "intent_type": "server_or_permission_notice",
+                    "confidence": "medium",
+                    "detailed_summary": "This short version labels the attribution role. The same group includes forms that insert the person’s name or render it as a link.",
+                    "generated_at": "2026-12-29T06:12:06Z",
+                    "intent_type": "feature_or_setting_explanation",
                     "related_terms": [
-                        "bot",
-                        "channel permissions",
-                        "view channel",
-                        "post in channel"
+                        "Conjure",
+                        "project copy",
+                        "Copied by",
+                        "Original by"
                     ],
-                    "search_intent": "Someone may be trying to fix a Discord bot that cannot access or post in a channel.",
-                    "source_context": "The December 19 string directly mentions a bot's ability to view and post in a channel and the option to choose another channel.",
-                    "summary": "The named bot lacks permission to view or post in the chosen channel.",
-                    "what_it_means": "The bot lacks the channel access or posting permissions required for that choice.",
-                    "when_it_appears": "It may appear when choosing a destination channel for a bot and checking its permissions."
-                }
-            },
-            "BudgU2": {
-                "analysis": {
-                    "confidence": "low",
-                    "detailed_summary": "오류 문구는 해당 채널의 보기 또는 게시 권한을 가리켜요. 앱에 사용할 채널을 지정할 때 나올 수 있는 문구예요.",
-                    "generated_at": "2026-12-17T06:05:36Z",
-                    "intent_type": "server_or_permission_notice",
-                    "related_terms": [
-                        "채널 보기",
-                        "게시 권한",
-                        "앱 봇"
-                    ],
-                    "search_intent": "앱이 이 채널에 글을 쓰지 못한다는 메시지가 나온 이유를 알아보는 검색이에요.",
-                    "source_context": "채널을 보거나 게시할 수 없고 채널 권한을 부여하거나 다른 채널을 선택하라는 한 문구에서 확인돼요.",
-                    "summary": "이 앱의 봇이 지금 채널을 보거나 글을 올릴 수 없다는 오류예요.",
-                    "what_it_means": "오류 문구는 해당 채널의 보기 또는 게시 권한을 가리켜요.",
-                    "when_it_appears": "앱에 사용할 채널을 지정할 때 나올 수 있는 문구예요."
-                },
-                "analysis_en": {
-                    "confidence": "low",
-                    "detailed_summary": "The message narrows the issue to the bot’s ability to see or post in that channel. The error can appear when choosing a channel for the app to use.",
-                    "generated_at": "2026-12-17T06:05:36Z",
-                    "intent_type": "server_or_permission_notice",
-                    "related_terms": [
-                        "View Channel",
-                        "posting permissions",
-                        "app bot"
-                    ],
-                    "search_intent": "A reader may search after the app says its bot cannot post in a channel.",
-                    "source_context": "The evidence is the message itself, which names viewing, posting, and selecting a different channel.",
-                    "summary": "The app’s bot can’t view or post in the selected channel.",
-                    "what_it_means": "The message narrows the issue to the bot’s ability to see or post in that channel.",
-                    "when_it_appears": "The error can appear when choosing a channel for the app to use."
+                    "search_intent": "What the short Copied by label refers to",
+                    "source_context": "Original and copy credits, clickable names, and a combined credit line were added together.",
+                    "summary": "Copied by labels the copy creator credit in Conjure.",
+                    "what_it_means": "It identifies a credit for the maker of the copy.",
+                    "when_it_appears": "It can label the attribution area for the person who copied the app."
                 }
             }
         }
     },
-    "timestamp": "2026-12-30T07:46:02.343331+00:00"
+    "timestamp": "2026-12-30T09:42:53.431220+00:00"
 }
