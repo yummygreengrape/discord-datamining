@@ -1,5 +1,5 @@
 {
-    "build_hash": "313fd5b57da8a0c3273655d48e2c6ab912466f6c",
+    "build_hash": "5696e94a0a65469876f09719176e20aaf4a12f44",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -15,7 +15,24 @@
         "en": {
             "added": {},
             "deleted": {},
-            "modified": {}
+            "modified": {
+                "/dd3Tc": {
+                    "new_value": "Read only. They read only your own Discord, and can’t send or change anything.",
+                    "old_value": "Read only. It reads only your own Discord, and it can’t send or change anything."
+                },
+                "3uwqln": {
+                    "new_value": "Allowed. Conjure and this app can read your Discord.",
+                    "old_value": "Allowed. Your app can read your Discord."
+                },
+                "7xEld5": {
+                    "new_value": "Not allowed. Conjure and this app won’t read your Discord.",
+                    "old_value": "Not allowed. Your app won’t read your Discord."
+                },
+                "VKVKOD": {
+                    "new_value": "Let Conjure and this app read your Discord? They can see your mentions, DMs, servers, channels, friends, and message search.",
+                    "old_value": "Let this app read your Discord? It can see your mentions, DMs, servers, channels, friends, and message search."
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -23,5 +40,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2026-12-30T21:56:27.332459+00:00"
+    "timestamp": "2026-12-30T23:52:52.105958+00:00"
 }
