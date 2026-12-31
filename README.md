@@ -2,12 +2,13 @@
 
 Automated change tracking for the Discord client. A private runner extracts Discord Canary client
 chunks on a schedule, diffs each build against the previous state, and publishes what changed —
-experiments, localized strings and REST API routes — as seven JSON files in this repository.
+experiments, localized strings, REST API routes and visual assets — as eight JSON files in this repository.
 
 Browse the data at **[dicoarki.com/datamining](https://dicoarki.com/datamining)**.
 
 > **This repository is published output, not source code.**
-> Apart from the first `data/web/assets.json` snapshot, every data commit here is written by the runner, not by hand. The only files a human edits are
+> Data commits here are written by the runner; the one exception is the first `data/web/assets.json`
+> list, extracted by the runner code and committed by hand. The only other files a human edits are
 > `README.md`, `.gitignore`, the two documents in `docs/` and the licence text in `LICENSE`. The
 > runner itself — its parsers, scanners, allowlists and tests — lives in a separate private
 > repository and is never published here.
@@ -32,7 +33,7 @@ flowchart TD
     R["Guild experiment rollouts<br/>Discord experiments response"] --> B
     B --> C{"Pre-publish<br/>security scan"}
     C -- fails --> D["Quarantined privately<br/>nothing is published"]
-    C -- passes --> E["This repository<br/>7 public JSON files"]
+    C -- passes --> E["This repository<br/>8 public JSON files"]
     E --> F["Discord bot<br/>latest_changes.json → subscribed channels"]
     E --> G["Web · dicoarki.com<br/>data/web/*.json → search and detail pages"]
 ```
@@ -44,7 +45,7 @@ flowchart TD
 3. **Scan** — candidates are written to an ignored directory first and checked for secrets, tokens,
    live webhooks, Discord snowflakes and mentions, contact data, forbidden private paths and JSON
    integrity. A failed candidate is quarantined privately and never reaches this repository.
-4. **Publish** — only the seven generated paths are staged, every blob is re-verified against the
+4. **Publish** — only the eight generated paths are staged, every blob is re-verified against the
    scanned candidate, and the push names the exact verified commit.
 5. **Consume** — the bot reads `latest_changes.json` to notify subscribed channels; the website
    reads `data/web/*.json` for its search and detail pages.
@@ -63,7 +64,7 @@ what may or may not be published is listed in [`docs/DATA_INVENTORY.md`](docs/DA
 | [`data/web/apis.json`](data/web/apis.json) | REST route records — `name`, `url`, `old_url`, `status`, `timestamp` | Web |
 | [`data/web/strings.en.json`](data/web/strings.en.json) | Localized string records — `key`, `lang`, `value`, `status`, `timestamp` | Web |
 | [`data/web/strings.ko.json`](data/web/strings.ko.json) | Same shape, Korean locale | Web |
-| [`data/web/assets.json`](data/web/assets.json) | Visual asset records (images, video, Rive and Lottie animations the client bundle references) — `id`, `kind`, `type`, `status`, `timestamp`, optional `name`, `url` and size fields. For now a one-time snapshot of build `7e32ba04`, every record marked `baseline`; the scheduled runner does not update it yet | Web |
+| [`data/web/assets.json`](data/web/assets.json) | Visual asset records (images, video, Rive and Lottie animations the client bundle references) — `id`, `kind`, `type`, `status`, `timestamp`, optional `name`, `url` and size fields. Records marked `baseline` were already in the client when tracking began (build `7e32ba04`), so their `timestamp` is not when Discord added them | Web |
 
 Records are history entries, not current-state rows: a key that changed twice appears twice, with
 `old_value` retained on modifications.
@@ -74,9 +75,8 @@ Records are history entries, not current-state rows: a key that changed twice ap
   public repository does not erase it from Git history, so anything that must never be public has to
   be stopped before a commit exists.
 - **The public file set is fixed at exactly thirteen paths, enforced by a pre-push hook.** Each
-  commit's tree must match that set exactly — additions *and* deletions fail the push. Seven of
-  them are the generated JSON files; `data/web/assets.json` is an eighth that
-  holds a one-time snapshot until the runner starts updating it. Runner code,
+  commit's tree must match that set exactly — additions *and* deletions fail the push. Eight of
+  them are the generated JSON files. Runner code,
   scanners, allowlists, tests, CI workflows and internal reports cannot land here by accident.
 - **The published JSON is a cross-repository contract.** The bot and the website read these files
   directly, so new fields are added as optional and existing fields keep their meaning.
@@ -114,17 +114,16 @@ Records are history entries, not current-state rows: a key that changed twice ap
 
 이 저장소는 **Discord 클라이언트의 변경 사항을 자동으로 추적한 결과물**입니다. 비공개 러너가 주기적으로
 Canary 클라이언트 chunk를 추출해 이전 상태와 비교하고, 실험(Experiments) · 문자열(Strings) · REST API
-엔드포인트의 변경을 JSON 7개로 발행해요. 데이터를 편하게 보려면
+엔드포인트 · 비주얼 에셋의 변경을 JSON 8개로 발행해요. 데이터를 편하게 보려면
 [dicoarki.com/datamining](https://dicoarki.com/datamining)을 이용해 주세요.
 
-- **이 저장소의 데이터 커밋은 `data/web/assets.json`의 첫 목록을 빼고 전부 러너가 만듭니다.** 사람이 직접 편집하는 파일은 `README.md`,
+- **이 저장소의 데이터 커밋은 `data/web/assets.json`의 첫 목록을 빼고 전부 러너가 만듭니다.** 그 밖에 사람이 직접 편집하는 파일은 `README.md`,
   `.gitignore`, `docs/` 문서 두 개, 라이선스 전문 `LICENSE`뿐이고, 러너 코드·검사기·테스트는
   별도의 비공개 저장소에 있어요.
 - **발행 전 보안 검사가 프라이버시 경계입니다.** 공개 Git 이력은 파일을 지워도 남기 때문에, 공개되면
   안 되는 것은 커밋이 생기기 전에 막아요. 검사에 실패한 산출물은 발행하지 않고 비공개로 격리해요.
 - **공개 파일 집합은 13개로 고정돼 있고 pre-push 훅이 강제합니다.** 파일을 추가해도 삭제해도 push가
-  막혀요. 그중 `data/web/assets.json`은 비주얼 에셋 기록이에요. 지금은
-  빌드 `7e32ba04`의 목록을 한 번 뽑아 직접 올린 것이고, 러너가 아직 자동으로 갱신하지 않아요.
+  막혀요. 그중 8개가 러너가 만드는 JSON이에요.
 - **발행되는 JSON은 저장소 경계를 넘는 공개 인터페이스입니다.** 봇과 웹이 직접 읽으므로 새 필드는
   optional로만 추가하고, 기존 필드의 의미는 바꾸지 않아요.
 - **History는 로그입니다.** 이후 빌드에서 상태가 바뀌어도 이미 기록된 항목을 덮어쓰지 않아요.

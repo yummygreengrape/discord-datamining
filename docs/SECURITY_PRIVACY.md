@@ -8,7 +8,7 @@ instructions, or CI workflow. Those controls live in the private runner
 repository, whose CI checks out this repository and validates it before
 publication.
 
-The private publisher installs and stages exactly these seven generated files
+The private publisher installs and stages exactly these eight generated files
 after candidate scanning and digest attestation:
 
 - `data/latest_changes.json`
@@ -18,11 +18,7 @@ after candidate scanning and digest attestation:
 - `data/web/apis.json`
 - `data/web/strings.en.json`
 - `data/web/strings.ko.json`
-
-`data/web/assets.json` is tracked as well but is not one of the seven: it holds a
-one-time snapshot of visual asset records that passed the same scanner before it
-was committed. The publisher neither writes it nor accepts a publication that
-changes it.
+- `data/web/assets.json`
 
 The scanner fails publication for:
 
