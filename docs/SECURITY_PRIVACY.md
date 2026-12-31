@@ -19,9 +19,10 @@ after candidate scanning and digest attestation:
 - `data/web/strings.en.json`
 - `data/web/strings.ko.json`
 
-`data/web/assets.json` is tracked as well but is not one of the seven: it is a
-reserved file for visual asset records, holds an empty array, and the publisher
-neither writes it nor accepts a publication that changes it.
+`data/web/assets.json` is tracked as well but is not one of the seven: it holds a
+one-time snapshot of visual asset records that passed the same scanner before it
+was committed. The publisher neither writes it nor accepts a publication that
+changes it.
 
 The scanner fails publication for:
 

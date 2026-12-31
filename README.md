@@ -7,7 +7,7 @@ experiments, localized strings and REST API routes — as seven JSON files in th
 Browse the data at **[dicoarki.com/datamining](https://dicoarki.com/datamining)**.
 
 > **This repository is published output, not source code.**
-> Every data commit here is written by the runner, not by hand. The only files a human edits are
+> Apart from the first `data/web/assets.json` snapshot, every data commit here is written by the runner, not by hand. The only files a human edits are
 > `README.md`, `.gitignore`, the two documents in `docs/` and the licence text in `LICENSE`. The
 > runner itself — its parsers, scanners, allowlists and tests — lives in a separate private
 > repository and is never published here.
@@ -63,7 +63,7 @@ what may or may not be published is listed in [`docs/DATA_INVENTORY.md`](docs/DA
 | [`data/web/apis.json`](data/web/apis.json) | REST route records — `name`, `url`, `old_url`, `status`, `timestamp` | Web |
 | [`data/web/strings.en.json`](data/web/strings.en.json) | Localized string records — `key`, `lang`, `value`, `status`, `timestamp` | Web |
 | [`data/web/strings.ko.json`](data/web/strings.ko.json) | Same shape, Korean locale | Web |
-| [`data/web/assets.json`](data/web/assets.json) | Reserved for visual asset records (images, video, Rive and Lottie animations the client bundle references). An empty array for now; the runner does not generate it yet | Nothing yet |
+| [`data/web/assets.json`](data/web/assets.json) | Visual asset records (images, video, Rive and Lottie animations the client bundle references) — `id`, `kind`, `type`, `status`, `timestamp`, optional `name`, `url` and size fields. For now a one-time snapshot of build `7e32ba04`, every record marked `baseline`; the scheduled runner does not update it yet | Web |
 
 Records are history entries, not current-state rows: a key that changed twice appears twice, with
 `old_value` retained on modifications.
@@ -75,7 +75,8 @@ Records are history entries, not current-state rows: a key that changed twice ap
   be stopped before a commit exists.
 - **The public file set is fixed at exactly thirteen paths, enforced by a pre-push hook.** Each
   commit's tree must match that set exactly — additions *and* deletions fail the push. Seven of
-  them are the generated JSON files; `data/web/assets.json` is a reserved, still-empty eighth. Runner code,
+  them are the generated JSON files; `data/web/assets.json` is an eighth that
+  holds a one-time snapshot until the runner starts updating it. Runner code,
   scanners, allowlists, tests, CI workflows and internal reports cannot land here by accident.
 - **The published JSON is a cross-repository contract.** The bot and the website read these files
   directly, so new fields are added as optional and existing fields keep their meaning.
@@ -116,14 +117,14 @@ Canary 클라이언트 chunk를 추출해 이전 상태와 비교하고, 실험(
 엔드포인트의 변경을 JSON 7개로 발행해요. 데이터를 편하게 보려면
 [dicoarki.com/datamining](https://dicoarki.com/datamining)을 이용해 주세요.
 
-- **이 저장소의 데이터 커밋은 전부 러너가 만듭니다.** 사람이 직접 편집하는 파일은 `README.md`,
+- **이 저장소의 데이터 커밋은 `data/web/assets.json`의 첫 목록을 빼고 전부 러너가 만듭니다.** 사람이 직접 편집하는 파일은 `README.md`,
   `.gitignore`, `docs/` 문서 두 개, 라이선스 전문 `LICENSE`뿐이고, 러너 코드·검사기·테스트는
   별도의 비공개 저장소에 있어요.
 - **발행 전 보안 검사가 프라이버시 경계입니다.** 공개 Git 이력은 파일을 지워도 남기 때문에, 공개되면
   안 되는 것은 커밋이 생기기 전에 막아요. 검사에 실패한 산출물은 발행하지 않고 비공개로 격리해요.
 - **공개 파일 집합은 13개로 고정돼 있고 pre-push 훅이 강제합니다.** 파일을 추가해도 삭제해도 push가
-  막혀요. 그중 `data/web/assets.json`은 비주얼 에셋 기록을 넣으려고 자리만 잡아 둔 파일이에요. 지금은
-  빈 배열이고 러너가 아직 만들지 않아요.
+  막혀요. 그중 `data/web/assets.json`은 비주얼 에셋 기록이에요. 지금은
+  빌드 `7e32ba04`의 목록을 한 번 뽑아 직접 올린 것이고, 러너가 아직 자동으로 갱신하지 않아요.
 - **발행되는 JSON은 저장소 경계를 넘는 공개 인터페이스입니다.** 봇과 웹이 직접 읽으므로 새 필드는
   optional로만 추가하고, 기존 필드의 의미는 바꾸지 않아요.
 - **History는 로그입니다.** 이후 빌드에서 상태가 바뀌어도 이미 기록된 항목을 덮어쓰지 않아요.
