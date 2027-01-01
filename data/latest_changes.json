@@ -1,5 +1,5 @@
 {
-    "build_hash": "880e3675e1e723295819c4e7335c60baef530ae5",
+    "build_hash": "472b75ea0b1f333918b2dbbcfcc77dc9bf1b135e",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -13,9 +13,35 @@
     "rollout_changes": [],
     "string_changes": {
         "en": {
-            "added": {},
-            "deleted": {},
-            "modified": {}
+            "added": {
+                "9+Mpie": "Importing a premade project?"
+            },
+            "deleted": {
+                "aotDee": "Add Other Files",
+                "tx8Azx": "Import a Project"
+            },
+            "modified": {
+                "M7H3sJ": {
+                    "new_value": "This will replace everything in this project with {fileName}. Previous versions stay in History. If you just want Conjure to use what’s inside a .zip or .tar without replacing your app, attach it to a message instead.",
+                    "old_value": "Importing swaps in the files from your archive and discards what’s here now. This can’t be undone."
+                },
+                "dkv/WO": {
+                    "new_value": "Drop images or files here to attach them to your next message.",
+                    "old_value": "Drop images or files here to bring them along with your next message."
+                },
+                "gFHykw": {
+                    "new_value": "Replace Project",
+                    "old_value": "Replace"
+                },
+                "p/k5i7": {
+                    "new_value": "Import Project",
+                    "old_value": "Import Existing Project"
+                },
+                "rWGY3e": {
+                    "new_value": "Import & Replace",
+                    "old_value": "Import"
+                }
+            }
         },
         "ko": {
             "added": {},
@@ -23,5 +49,5 @@
             "modified": {}
         }
     },
-    "timestamp": "2027-01-01T02:59:05.833352+00:00"
+    "timestamp": "2027-01-01T05:59:16.052518+00:00"
 }
