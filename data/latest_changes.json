@@ -1,5 +1,5 @@
 {
-    "build_hash": "6eefd9fec79933272ea97c48acaaaa2527202733",
+    "build_hash": "35c780ea574e66f847001006361923f35e2cb6a0",
     "deleted_api_endpoints": [],
     "deleted_experiment_details": [],
     "deleted_experiments": [],
@@ -14,13 +14,7 @@
     "string_changes": {
         "en": {
             "added": {},
-            "deleted": {
-                "MMWEH2": "App Preview Is Paused",
-                "VHxerm": "Pause App",
-                "WWGzqz": "Open or resume the preview to join.",
-                "ZKd2Cw": "Resume App",
-                "iKSu55": "Conjure can keep working. If it needs to check the preview, it'll auto resume."
-            },
+            "deleted": {},
             "modified": {}
         },
         "ko": {
@@ -29,83 +23,5 @@
             "modified": {}
         }
     },
-    "string_context": {
-        "en": {
-            "WWGzqz": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "Rich Presence 카드에서 참가 버튼이 비활성화되면 이 문구로 조건을 설명해요. 참가할 실행이 준비되면 버튼을 사용할 수 있어요.",
-                    "generated_at": "2026-12-29T06:12:06Z",
-                    "intent_type": "error_or_blocked_action",
-                    "related_terms": [
-                        "Conjure",
-                        "Rich Presence",
-                        "미리보기",
-                        "Join",
-                        "프로젝트 접근"
-                    ],
-                    "search_intent": "미리보기에서 Join 버튼이 비활성화된 이유",
-                    "source_context": "미리보기, 참가 상태, 표시 대상 안내가 함께 추가됐어요. 실제 미리보기 카드의 제목과 참가 조작, 표시 범위 안내가 확인돼요.",
-                    "summary": "Conjure 앱 미리보기를 열거나 재개해야 참가할 수 있다는 안내예요.",
-                    "what_it_means": "참가하려면 미리보기 실행부터 준비해야 해요.",
-                    "what_to_do": "앱 미리보기를 열거나 재개한 뒤 참가 버튼을 확인하세요.",
-                    "when_it_appears": "미리보기 실행이 열려 있지 않아 참가할 수 없을 때 나타나요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "The Rich Presence card uses this hint when its Join button is unavailable. An open or resumed preview is required before you can use the button.",
-                    "generated_at": "2026-12-29T06:12:06Z",
-                    "intent_type": "error_or_blocked_action",
-                    "related_terms": [
-                        "Conjure",
-                        "Rich Presence",
-                        "Preview",
-                        "Join",
-                        "project access"
-                    ],
-                    "search_intent": "Why Join is disabled in the preview card",
-                    "source_context": "Preview, join states and visibility notices were added together. They appear in the preview card’s heading, join controls and visibility footer.",
-                    "summary": "The preview must be opened or resumed before Join can be used.",
-                    "what_it_means": "Joining depends on the preview being active.",
-                    "what_to_do": "Open or resume the app preview and check the Join button again.",
-                    "when_it_appears": "It appears when the preview is unavailable for joining until it is opened or resumed."
-                }
-            },
-            "iKSu55": {
-                "analysis": {
-                    "confidence": "medium",
-                    "detailed_summary": "나중에 작업에 미리보기가 필요해지면 Conjure가 자동으로 다시 열 수 있어요. 앱 미리보기 동작을 잠시 멈추는 제어와 함께 나오는 설명이에요.",
-                    "generated_at": "2026-12-17T06:05:36Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Conjure Editor",
-                        "앱 미리보기",
-                        "앱 제작 채팅"
-                    ],
-                    "search_intent": "미리보기 재생을 멈추면 앱 제작 작업도 멈추는지 확인하려는 검색이에요.",
-                    "source_context": "Conjure Editor, 앱 미리보기, 편집과 그리기 문구가 함께 관측됐어요.",
-                    "summary": "Conjure가 계속 작업하며 필요하면 미리보기를 다시 활성화한다는 안내예요.",
-                    "what_it_means": "나중에 작업에 미리보기가 필요해지면 Conjure가 자동으로 다시 열 수 있어요.",
-                    "when_it_appears": "앱 미리보기 동작을 잠시 멈추는 제어와 함께 나오는 설명이에요."
-                },
-                "analysis_en": {
-                    "confidence": "medium",
-                    "detailed_summary": "A later step can bring the preview back automatically if Conjure needs to inspect it. The message belongs to controls for pausing the app preview during work.",
-                    "generated_at": "2026-12-17T06:05:36Z",
-                    "intent_type": "feature_or_setting_explanation",
-                    "related_terms": [
-                        "Conjure Editor",
-                        "app preview",
-                        "builder chat"
-                    ],
-                    "search_intent": "Someone may search to see whether pausing the preview also pauses app creation.",
-                    "source_context": "Related Conjure strings name the editor, app preview and Edit and Draw.",
-                    "summary": "Conjure can keep working and resume the preview if it needs it.",
-                    "what_it_means": "A later step can bring the preview back automatically if Conjure needs to inspect it.",
-                    "when_it_appears": "The message belongs to controls for pausing the app preview during work."
-                }
-            }
-        }
-    },
-    "timestamp": "2027-01-02T01:37:01.863265+00:00"
+    "timestamp": "2027-01-02T02:30:29.986581+00:00"
 }
